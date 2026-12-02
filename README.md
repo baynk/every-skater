@@ -64,4 +64,4 @@ Issues and pull requests are welcome. Read [AGENTS.md](AGENTS.md) first: tests b
 
 ## Licence
 
-Code and the material made for this project: MIT, see [LICENSE](LICENSE). Borrowed files keep their own licences, see [SOURCES.md](SOURCES.md). The name and logo of Every are Every's marks and are not covered.
+Code and the material made for this project: MIT, see [LICENSE](LICENSE). Borrowed files keep their own licences, see [SOURCES.md](SOURCES.md). The name and logo of Every are Every's marks and are not covered. The details are in [NOTICE.md](NOTICE.md).
