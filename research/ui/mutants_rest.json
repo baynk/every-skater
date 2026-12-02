@@ -1,0 +1,1017 @@
+{
+ "tried": 104,
+ "noticed": 86,
+ "rows": [
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if false:",
+   "test": "t37_practice.gd:test_at_a_wall",
+   "fails": [
+    "test_at_a_wall_he_is_told_about_walls"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if _walls >= 1 and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [
+    "test_what_is_no_wall_asks_for_nothing"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if _walls >= WALLS and not known.has(\"pump\") and asking != \"pump\":",
+   "test": "t37_practice.gd:test_at_a_wall",
+   "fails": [
+    "test_at_a_wall_he_is_told_about_walls"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif sim.curve_acc > CURVE and sim.up.y < STEEP and not _in_curve:",
+   "instead": "elif sim.curve_acc > CURVE and not _in_curve:",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [
+    "test_what_is_no_wall_asks_for_nothing"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif sim.curve_acc > CURVE and sim.up.y < STEEP and not _in_curve:",
+   "instead": "elif sim.curve_acc > CURVE and sim.up.y < STEEP:",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [
+    "test_what_is_no_wall_asks_for_nothing"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if not known.has(l[0]) and int(_asked.get(l[0], 0)) < TWICE:",
+   "instead": "if not known.has(l[0]):",
+   "test": "t37_practice.gd:test_what_is_not_done",
+   "fails": [
+    "test_what_is_not_done_lets_the_others_have_their_turn"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "_t = REST - FIRST",
+   "instead": "_t = REST - 1.4",
+   "test": "t37_practice.gd:test_the_first_ten",
+   "fails": [
+    "test_the_first_ten_seconds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\t_walls = 0\n\t_in_curve = false\n\t_wound = 0.0\n\t_count()",
+   "instead": "\t_wound = 0.0\n\t_count()",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [
+    "test_what_is_no_wall_asks_for_nothing"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "elif e.e == \"land\" and e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > air:",
+   "instead": "elif e.e == \"land\" and float(e.get(\"height\", 0.0)) > air:",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "elif e.e == \"land\" and e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > air:",
+   "instead": "elif e.e == \"land\" and e.get(\"vert\", false):",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "\t_spots = {}\n\tair = 0.0\n\tair_on = 0\n",
+   "instead": "\t_spots = {}\n",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "if _wq.hit_n.y < 0.5 or _wet(_wq.hit_pos, 0.0):",
+   "instead": "if _wq.hit_n.y < 0.5:",
+   "test": "t30_replay.gd:test_nobody_stands",
+   "fails": [
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\t\tif _wet(p):\n\t\t\treturn {\"why\": \"in the water\"}\n",
+   "instead": "",
+   "test": "t30_replay.gd:test_no",
+   "fails": [
+    "test_no_lens_in_the_water",
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "p.y = maxf(p.y, _level(p) + OVER_WATER)",
+   "instead": "pass",
+   "test": "t30_replay.gd:test_nobody_stands",
+   "fails": [
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "var p := at_ + _way(_tip) * maxf(_rd, 0.05)",
+   "instead": "var p := at_ + _way(_tip) * maxf(_rd, 1.2)",
+   "test": "t30_replay.gd:test_round_him",
+   "fails": [
+    "test_round_him_in_a_passage"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "for t: float in TIPS:",
+   "instead": "for t: float in [0.28]:",
+   "test": "t30_replay.gd:test_round_him",
+   "fails": [
+    "test_round_him_beside_a_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "return \"push\" if s.loading else \"climb\"",
+   "instead": "return \"crouch\" if s.loading else \"ride\"",
+   "test": "t37_practice.gd:test_the_keys_up",
+   "fails": [
+    "test_the_keys_up_a_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "if e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > SPEAK:",
+   "instead": "if float(e.get(\"height\", 0.0)) > SPEAK:",
+   "test": "t37_practice.gd:test_how_high",
+   "fails": [
+    "test_how_high_it_was"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/screens.gd",
+   "what": "if float(r.get(\"air\", 0.0)) >= AIR_TOLD:",
+   "instead": "if float(r.get(\"air\", 0.0)) > 0.0:",
+   "test": "t36_pages.gd:test_result",
+   "fails": [
+    "test_result"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\t\tvar ids := _of_kind(n, atlas)\n\t\t\treturn _any(\"air\",",
+   "instead": "\t\t\tvar ids := _ids(n)\n\t\t\treturn _any(\"air\",",
+   "test": "t33_goals.gd:test_out_of_any",
+   "fails": [
+    "test_out_of_any_wall_of_a_district"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\treturn 64.0 + 44.0 * coach.text.count(\"\\n\")",
+   "instead": "\treturn 0.0",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place",
+    "test_a_lesson_stays_as_a_small_line_begins"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\treturn 64.0 + 44.0 * coach.text.count(\"\\n\")",
+   "instead": "\treturn 64.0",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "_made_room = clampf((_lift - under + 16.0) / 16.0, 0.0, 1.0) if under > 0.0 and line_there() else 1.0",
+   "instead": "_made_room = 1.0",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "_made_room = clampf((_lift - under + 16.0) / 16.0, 0.0, 1.0) if under > 0.0 and line_there() else 1.0",
+   "instead": "_made_room = 0.0 if line_there() else 1.0",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place",
+    "test_a_lesson_stays_as_a_small_line_begins"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "session.score.open and not session.score.spots.is_empty():",
+   "instead": "false:",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\treturn not line_there() or line_is_small()",
+   "instead": "\treturn not line_there()",
+   "test": "t31_hud.gd:test_a_lesson_st",
+   "fails": [
+    "test_a_lesson_stands_under_a_line_of_no_place",
+    "test_a_lesson_stays_as_a_small_line_begins"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\tif not fell.is_empty() or not _live.is_empty() or session.score.open",
+   "instead": "\tif not _live.is_empty() or session.score.open",
+   "test": "t31_hud.gd:test_",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\tif not fell.is_empty() or not _live.is_empty() or session.score.open",
+   "instead": "\tif not fell.is_empty() or session.score.open",
+   "test": "t31_hud.gd:test_",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\treturn out.is_empty() or not (out.lost or int(out.mult) > 1 or String(out.told) != \"\" or not (out.places as Array).is_empty())",
+   "instead": "\treturn true",
+   "test": "t31_hud.gd:test_",
+   "fails": [
+    "test_no_word_lies_on_another_or_outside",
+    "test_a_lesson_stands_under_a_line_of_no_place"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "const NEXT := 1.0 ",
+   "instead": "const NEXT := -4.0 ",
+   "test": "t37_practice.gd:test_the_first_ten",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "hud.lesson_fits())",
+   "instead": "not hud.line_there())",
+   "test": "t37_practice.gd:test_the_first_ten",
+   "fails": [
+    "test_the_first_ten_seconds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "64 if b <= 0.0 else 76, Ink.CREAM.lerp(Color.WHITE, b), Ink.tab, 2, 0.55, 1.0 if b <= 0.0 else (64.0 + 12.0 * b) / 76.0)",
+   "instead": "int(64 + 12.0 * b), Ink.CREAM.lerp(Color.WHITE, b), Ink.tab, 2)",
+   "test": "t45_ready.gd:test_a_number",
+   "fails": [
+    "test_a_number_that_grows_is_no_new_size"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "76 if b <= 0.0 else Ink.LARGE, Ink.CREAM.lerp(Color.WHITE, b), Ink.tab, 0, 0.55, 1.0 if b <= 0.0 else 76.0 * (1.0 + 0.35 * b * b) / Ink.LARGE)",
+   "instead": "int(76 * (1.0 + 0.35 * b * b)), Ink.CREAM.lerp(Color.WHITE, b), Ink.tab)",
+   "test": "t45_ready.gd:test_a_number",
+   "fails": [
+    "test_a_number_that_grows_is_no_new_size"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "1.0 if b <= 0.0 else 76.0 * (1.0 + 0.35 * b * b) / Ink.LARGE)",
+   "instead": "1.0)",
+   "test": "t45_ready.gd:test_a_number",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/ink.gd",
+   "what": "\tfor f: int in SMALLER:\n\t\tif f < size and f >= least and width(s, f, font) <= room:\n\t\t\treturn f\n\treturn least",
+   "instead": "\treturn maxi(least, int(floor(size * room / width(s, size, font))))",
+   "test": "t45_ready.gd:test_type",
+   "fails": [
+    "test_type_that_has_to_fit_comes_in_few_sizes"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/ink.gd",
+   "what": "const SMALLER := [38, 36, 34, 32, 30, 28, 26, 24]",
+   "instead": "const SMALLER := [24]",
+   "test": "t45_ready.gd:test_type",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t\tvar sizes: Array = [k[2], k[3]] + Ink",
+   "instead": "\t\tcontinue\n\t\tvar sizes: Array = [k[2], k[3]] + Ink",
+   "test": "t45_ready.gd:test_everything",
+   "fails": [
+    "test_everything_that_is_written_was_made_ready"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "return [_title, _card, _pause, _result, _settings, _keys, _credits, _place, _district]",
+   "instead": "return [_title, _card, _pause, _result, _settings, _keys, _credits, _place]",
+   "test": "t45_ready.gd:test_",
+   "fails": [
+    "test_everything_that_is_written_was_made_ready",
+    "test_the_bar_goes_on"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "return [_title, _card, _pause, _result, _settings, _keys, _credits, _place, _district]",
+   "instead": "return [_title, _card, _pause, _settings, _keys, _credits, _place, _district]",
+   "test": "t45_ready.gd:test_",
+   "fails": [
+    "test_everything_that_is_written_was_made_ready",
+    "test_it_leaves_nothing_behind",
+    "test_the_bar_goes_on"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "const FIGURES := \"0123456789,.:\u00d7- Time\"",
+   "instead": "const FIGURES := \"0123456789,.:-\"",
+   "test": "t45_ready.gd:test_everything",
+   "fails": [
+    "test_everything_that_is_written_was_made_ready"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_main.hud.sample(2)\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_everything",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_main.hud.sample(0)\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_main.watch.sample(false)\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\ts.about = {}\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\ts.result = {}\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\ts.before_run = false\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_main.practice.ring.visible = false\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\tInk.asked = null\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_put(_cover)\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "\t\twarm.lift.call_deferred()",
+   "instead": "\t\tpass",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "\twhile warm != null and not warm.over:\n\t\tawait get_tree().process_frame\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_it_leaves",
+   "fails": [
+    "test_it_leaves_nothing_behind"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t_main.screens._quiet = 1.0   #",
+   "instead": "\tpass   #",
+   "test": "t45_ready.gd:test_keys",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "\t\tscreens.progress = maxf(screens.progress, _loaded())",
+   "instead": "\t\tscreens.progress = _loaded() if session == null else screens.progress",
+   "test": "t45_ready.gd:test_the_bar",
+   "fails": [
+    "test_the_bar_goes_on"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "\treturn 0.75 + 0.25 * part",
+   "instead": "\treturn part",
+   "test": "t45_ready.gd:test_the_bar",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "\t\tif _wait < 0.0:\n\t\t\t_main.cut.fit()",
+   "instead": "\t\tif false:\n\t\t\t_main.cut.fit()",
+   "test": "t45_ready.gd:test_another",
+   "fails": [
+    "test_another_window"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "const SETTLED := 0.5 ",
+   "instead": "const SETTLED := 0.0 ",
+   "test": "t45_ready.gd:test_another",
+   "fails": [
+    "test_another_window"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "'`\\\"\u201c\u201d\u2019",
+   "instead": "'\\\"\u201c\u201d",
+   "test": "t45_ready.gd:test_no_sign",
+   "fails": [
+    "test_no_sign_is_forgotten"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\t_wait = 0.0 if _planned == 0 else -1.0",
+   "instead": "\tplan(220000)\n\t_wait = -1.0",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [
+    "test_it_begins_without_holding_anything_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\t_wait = 0.0 if _planned == 0 else -1.0",
+   "instead": "\t_wait = -1.0",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [
+    "test_it_begins_without_holding_anything_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\tif not on or _wait >= 0.0 or shot < 0 or not is_same(s, shots[shot]):\n\t\t_take(s)",
+   "instead": "\t_take(s)",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\t\t_take(shots[k])\n",
+   "instead": "",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "_planned == 0 and _wait < WAIT and _opening:",
+   "instead": "_planned == 0 and _opening:",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [
+    "test_it_begins_without_holding_anything_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "_planned == 0 and _wait < WAIT and _opening:",
+   "instead": "_planned == 0 and _wait < WAIT:",
+   "test": "t30_replay.gd:test_it_begins_without",
+   "fails": [
+    "test_it_begins_without_holding_anything_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _wound >= WOUND and absf(",
+   "instead": "if absf(",
+   "test": "t37_practice.gd:test_a_spin_is_one",
+   "fails": [
+    "test_a_spin_is_one_that_was_wound_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "const WOUND := 0.5 ",
+   "instead": "const WOUND := 0.2 ",
+   "test": "t37_practice.gd:test_a_spin_is_one",
+   "fails": [
+    "test_a_spin_is_one_that_was_wound_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _wound >= WOUND and absf(float(e.get(\"spin\", 0.0))) >= SPUN:",
+   "instead": "if _wound >= WOUND:",
+   "test": "t37_practice.gd:test_a_spin_is_one",
+   "fails": [
+    "test_a_spin_is_one_that_was_wound_up"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\tif e.e in [\"air\", \"land\", \"bail\", \"lock\"]:\n\t\t_wound = 0.0\n",
+   "instead": "",
+   "test": "t37_practice.gd:test_a_spin_is_one",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\tif e.e in [\"air\", \"land\", \"bail\", \"lock\"]:\n\t\t_wound = 0.0\n",
+   "instead": "\tif e.e in [\"air\", \"land\"]:\n\t\t_wound = 0.0\n",
+   "test": "t37_practice.gd:test_a_spin_is_one",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\tif sim.state == SkaterSim.S.AIR:\n\t\t_wound = sim.spin_wound\n",
+   "instead": "",
+   "test": "t37_practice.gd:test_a_real_360",
+   "fails": [
+    "test_a_real_360"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "\tif _up and absf(s.spin_total) > SPUN:",
+   "instead": "\tif absf(s.spin_total) > SPUN:",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [
+    "test_how_far_a_spin_came"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "\tif _up and absf(s.spin_total) > SPUN:",
+   "instead": "\tif _up:",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [
+    "test_how_far_a_spin_came"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "if s.spin_wound > 0.9 else",
+   "instead": "if s.spin_wound > 0.5 else",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [
+    "test_how_far_a_spin_came"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "\t\t\t_down()\n\t\t\t_spun()\n\t\t\tlanded = String",
+   "instead": "\t\t\t_down()\n\t\t\tlanded = String",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [
+    "test_how_far_a_spin_came"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "\t\t\"lock\":\n\t\t\t_up = false\n",
+   "instead": "",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "\tspin = \"\"\n\t_load = false",
+   "instead": "\t_load = false",
+   "test": "t37_practice.gd:test_how_far",
+   "fails": [
+    "test_how_far_a_spin_came"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "[turn, \"hold it too: wind up\"], ",
+   "instead": "",
+   "test": "t37_practice.gd:test_the_keys_of",
+   "fails": [
+    "test_the_keys_of_the_moment"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "or why != \"Landed sideways\":",
+   "instead": "or false:",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "if s.takeoff_kind != \"pop\" or ",
+   "instead": "if ",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "s.takeoff_up.y <= 0.8 or ",
+   "instead": "",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "s.spin_wound >= 0.5 or ",
+   "instead": "",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "s.turn_rel > TURN_LET or ",
+   "instead": "",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "absf(s.spin_total) < SPUN_FROM or ",
+   "instead": "",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": " or absf(s.spin_total) > SPUN_TO:",
+   "instead": ":",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "\"turn_r\" if s.spin_total > 0.0 else \"turn_l\"",
+   "instead": "\"turn_r\"",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [
+    "test_a_360_that_came_short"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/hud.gd",
+   "what": "return Ink.fit(tip, 28, Ink.cond, _room() - after - TIP)",
+   "instead": "return 28",
+   "test": "t31_hud.gd:test_a_360",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "const PLACE_S := 3.0",
+   "instead": "const PLACE_S := 1.0",
+   "test": "t37_practice.gd:test_who_comes",
+   "fails": [
+    "test_who_comes_at_the_guide_wall_is_told"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "absf(d.cross(p.way)) < PLACE_ASIDE",
+   "instead": "absf(d.cross(p.way)) < 30.0",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "v.normalized().dot(p.way) > PLACE_COS and ",
+   "instead": "",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if v.length() < PLACE_V or not known.has(\"pop\"):",
+   "instead": "if v.length() < PLACE_V:",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if v.length() < PLACE_V or not known.has(\"pop\"):",
+   "instead": "if not known.has(\"pop\"):",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": " and absf(p.at.y - sim.pos.y) < PLACE_UP",
+   "instead": "",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if not known.has(p.name) and along",
+   "instead": "if along",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if p != \"\" and int(_told.get(p, 0)) < PLACE_TIMES:",
+   "instead": "if p != \"\":",
+   "test": "t37_practice.gd:test_the_guide",
+   "fails": [
+    "test_the_guide_wall_is_told_a_few_times"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\t\t\tif p.group == int(e.get(\"group\", -1)):\n\t\t\t\t_learned(p.name)\n",
+   "instead": "\t\t\t_learned(p.name)\n",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif PLACES.has(asking) and _at_place(sim) != asking:",
+   "instead": "elif false:",
+   "test": "t37_practice.gd:test_who_comes",
+   "fails": [
+    "test_who_comes_at_the_guide_wall_is_told"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif (may or on) and free and sim.state",
+   "instead": "elif (may or on) and sim.state",
+   "test": "t37_practice.gd:test_who_is",
+   "fails": [
+    "test_who_is_not_told_about_the_guide_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "return asking == \"late\" or PLACES.has(asking)",
+   "instead": "return asking == \"late\"",
+   "test": "t37_practice.gd:test_who_comes",
+   "fails": [
+    "test_who_comes_at_the_guide_wall_is_told"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": " and (not n.get(\"flip\", false) or not (x.flips as Array).is_empty()))",
+   "instead": ")",
+   "test": "t33_goals.gd:test_a_flip",
+   "said": "stands there 0 times: the list is out of date"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "return str(settings.get(\"ready\", \"\")) != stamp()",
+   "instead": "return false",
+   "test": "t45_ready.gd:test_which",
+   "fails": [
+    "test_which_start_is_the_first"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/warm.gd",
+   "what": "return str(settings.get(\"ready\", \"\")) != stamp()",
+   "instead": "return str(settings.get(\"ready\", \"\")) == \"\"",
+   "test": "t45_ready.gd:test_which",
+   "fails": [
+    "test_which_start_is_the_first"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "screens.first = DisplayServer.get_name() != \"headless\" and Warm.is_first(settings)",
+   "instead": "screens.first = Warm.is_first(settings)",
+   "test": "t45_ready.gd:test_which",
+   "fails": [
+    "test_which_start_is_the_first"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/main.gd",
+   "what": "\t\tsettings.ready = Warm.stamp()\n",
+   "instead": "",
+   "test": "t45_ready.gd:test_which",
+   "fails": [
+    "test_which_start_is_the_first"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/screens.gd",
+   "what": "\tif the_first:\n",
+   "instead": "\tif true:\n",
+   "test": "t36_pages.gd:test_while",
+   "fails": [
+    "test_while_it_loads"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/screens.gd",
+   "what": "boot(ci, size, progress, first)",
+   "instead": "boot(ci, size, progress)",
+   "test": "t36_pages.gd:test_while",
+   "fails": [
+    "test_while_it_loads"
+   ],
+   "said": "noticed"
+  }
+ ]
+}

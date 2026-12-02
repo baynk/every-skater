@@ -1,0 +1,444 @@
+set	file	frames	fps	seconds	hip_start	hip_low	hip_end	head_low	metres	description
+CMU	cmu_bvh/02_04.bvh	484	120.0	4.0	0.98	0.69	0.98	0.92	0.7	jump, balance
+CMU	cmu_bvh/09_01.bvh	149	120.0	1.2	0.94	0.93	0.95	1.35	4.0	run
+CMU	cmu_bvh/104_13.bvh	551	120.0	4.6	1.0	0.83	0.94	1.17	5.3	StumbleWalk
+CMU	cmu_bvh/118_01.bvh	715	120.0	6.0	0.99	0.75	0.99	1.03	0.8	Jump
+CMU	cmu_bvh/118_10.bvh	524	120.0	4.4	0.99	0.82	0.99	1.13	0.9	Jump
+CMU	cmu_bvh/132_23.bvh	747	120.0	6.2	0.96	0.86	0.97	1.29	3.8	Hop on left foot
+CMU	cmu_bvh/136_10.bvh	1338	120.0	11.1	0.81	0.8	1.01	1.16	7.0	Walk Crouched
+CMU	cmu_bvh/136_13.bvh	1253	120.0	10.4	0.86	0.86	1.01	1.15	6.0	Walk on Toes Crouched
+CMU	cmu_bvh/137_28.bvh	3723	120.0	31.0	0.96	0.95	0.96	1.42	5.9	Normal Wait
+CMU	cmu_bvh/139_01.bvh	1091	120.0	9.1	0.98	0.68	0.83	0.92	2.3	Looking Around
+CMU	cmu_bvh/139_02.bvh	938	120.0	7.8	0.99	0.97	0.99	1.45	1.1	Shifting Weight
+CMU	cmu_bvh/139_09.bvh	989	120.0	8.2	0.95	0.42	0.98	0.63	2.0	Ducking
+CMU	cmu_bvh/139_16.bvh	654	120.0	5.4	0.01	0.01	0.91	0.07	2.0	Get Up From Ground
+CMU	cmu_bvh/139_17.bvh	720	120.0	6.0	0.04	0.04	0.93	0.11	2.3	Get Up From Ground
+CMU	cmu_bvh/139_18.bvh	855	120.0	7.1	0.1	0.08	1.03	0.1	2.4	Get Up From Ground Laying on Back
+CMU	cmu_bvh/139_29.bvh	2105	120.0	17.5	0.97	0.83	0.98	1.19	11.2	Sneaking
+CMU	cmu_bvh/13_11.bvh	416	120.0	3.5	0.99	0.76	0.98	1.15	1.3	forward jump
+CMU	cmu_bvh/13_39.bvh	352	120.0	2.9	0.95	0.67	0.97	1.05	0.3	jump
+CMU	cmu_bvh/140_01.bvh	831	120.0	6.9	0.1	0.1	0.92	0.08	1.8	Get Up Face Down
+CMU	cmu_bvh/140_02.bvh	938	120.0	7.8	0.06	0.06	0.84	0.13	2.0	Get Up Face Down
+CMU	cmu_bvh/140_03.bvh	1024	120.0	8.5	0.1	0.06	0.88	0.1	1.4	Get Up Laying on Side
+CMU	cmu_bvh/140_04.bvh	1104	120.0	9.2	0.12	0.03	0.89	0.08	1.6	Get Up Laying on Side
+CMU	cmu_bvh/140_06.bvh	3563	120.0	29.7	0.98	0.77	0.88	1.19	4.8	Idle
+CMU	cmu_bvh/140_07.bvh	1236	120.0	10.3	0.87	0.84	0.86	1.25	1.3	Idle
+CMU	cmu_bvh/140_08.bvh	899	120.0	7.5	0.03	0.03	0.89	0.01	1.3	Get Up From Ground Laying on Back
+CMU	cmu_bvh/140_09.bvh	816	120.0	6.8	0.05	0.03	0.87	0.02	1.3	Get Up From Ground Laying on Back
+CMU	cmu_bvh/141_04.bvh	548	120.0	4.6	1.07	0.92	1.03	1.28	4.6	Jump Distances
+CMU	cmu_bvh/141_06.bvh	652	120.0	5.4	1.04	0.91	1.04	1.34	1.3	Jump Twist
+CMU	cmu_bvh/141_08.bvh	332	120.0	2.8	1.04	0.96	1.0	1.45	3.8	Steop On Walk Down
+CMU	cmu_bvh/141_20.bvh	764	120.0	6.4	1.03	1.0	1.03	1.45	3.6	Waiting
+CMU	cmu_bvh/141_27.bvh	556	120.0	4.6	1.04	1.0	1.02	1.47	3.0	Mope
+CMU	cmu_bvh/142_04.bvh	3732	120.0	31.1	0.98	0.93	0.97	1.41	21.4	Cool
+CMU	cmu_bvh/143_01.bvh	101	120.0	0.8	0.98	0.91	0.91	1.36	4.5	Run
+CMU	cmu_bvh/143_02.bvh	209	120.0	1.7	0.94	0.88	0.97	1.34	4.0	Run to Stop
+CMU	cmu_bvh/143_03.bvh	240	120.0	2.0	0.95	0.89	0.95	1.32	3.1	Start to Run
+CMU	cmu_bvh/143_05.bvh	339	120.0	2.8	0.98	0.78	1.01	0.98	4.4	Jumping Distances
+CMU	cmu_bvh/143_06.bvh	394	120.0	3.3	0.98	0.81	0.98	1.18	0.6	Jumping Heights
+CMU	cmu_bvh/143_08.bvh	388	120.0	3.2	0.98	0.8	0.97	1.15	1.4	Jumping Twists
+CMU	cmu_bvh/143_18.bvh	753	120.0	6.3	0.98	0.54	0.98	0.84	1.7	Sit Down And Get Up
+CMU	cmu_bvh/143_29.bvh	1081	120.0	9.0	0.98	0.95	0.97	1.41	9.4	Pacing
+CMU	cmu_bvh/16_01.bvh	323	120.0	2.7	0.99	0.79	0.99	1.22	0.2	jump
+CMU	cmu_bvh/16_03.bvh	411	120.0	3.4	0.99	0.74	0.99	1.09	0.5	high jump
+CMU	cmu_bvh/16_35.bvh	163	120.0	1.4	0.99	0.9	0.9	1.36	3.2	run/jog
+CMU	cmu_bvh/49_18.bvh	1103	120.0	9.2	0.97	0.95	0.97	1.38	0.2	balance on one leg, outstretched arms
+CMU	cmu_bvh/49_19.bvh	958	120.0	8.0	0.98	0.94	0.94	1.32	0.2	balance on one leg, outstretched arms
+CMU	cmu_bvh/75_06.bvh	730	120.0	6.1	1.0	0.8	0.99	1.16	1.1	180 jump
+CMU	cmu_bvh/75_08.bvh	1116	120.0	9.3	1.02	0.8	1.0	1.14	4.2	360 jumps
+CMU	cmu_bvh/75_15.bvh	1746	120.0	14.5	0.97	0.63	0.97	1.06	14.1	long jumps
+CMU	cmu_bvh/77_14.bvh	991	120.0	8.3	0.84	0.83	0.87	1.19	8.9	careful creeping
+CMU	cmu_bvh/77_16.bvh	654	120.0	5.4	0.01	0.01	0.91	0.07	2.0	laying down, getting up, careful ready pose
+CMU	cmu_bvh/77_17.bvh	720	120.0	6.0	0.04	0.04	0.93	0.11	2.3	laying down, getting up, careful ready pose
+CMU	cmu_bvh/77_18.bvh	855	120.0	7.1	0.1	0.08	1.03	0.1	2.4	laying down on back, getting up, careful ready pose
+CMU	cmu_bvh/82_05.bvh	2248	120.0	18.7	0.18	0.15	0.15	0.55	0.3	sitting on ground relaxing
+CMU	cmu_bvh/85_07.bvh	960	120.0	8.0	0.93	0.21	0.91	0.61	3.5	KickFlipStumble
+CMU	cmu_bvh/85_15.bvh	1326	120.0	11.0	0.96	0.14	0.96	0.55	4.1	90TwistsFall
+CMU	cmu_bvh/89_06.bvh	4101	120.0	34.2	0.94	0.61	0.92	0.93	19.0	balance beam
+CMU	cmu_bvh/90_01.bvh	790	120.0	6.6	1.28	0.32	1.29	0.38	2.5	bkwd summersult
+CMU	cmu_bvh/90_12.bvh	827	120.0	6.9	1.03	-0.04	0.08	0.03	1.2	bck flp twst fall
+CMU	cmu_bvh/90_13.bvh	930	120.0	7.7	1.03	-0.04	0.14	0.12	1.4	bck flp twst fall
+CMU	cmu_bvh/90_16.bvh	725	120.0	6.0	0.98	0.02	0.13	0.14	0.9	fall on face
+CMU	cmu_bvh/90_17.bvh	606	120.0	5.0	0.97	0.12	0.14	0.13	2.1	BannanaPeelSlip
+CMU	cmu_bvh/90_18.bvh	395	120.0	3.3	0.97	-0.08	0.04	0.04	0.2	RugPullFall
+CMU	cmu_bvh/90_24.bvh	787	120.0	6.6	1.0	0.9	1.58	1.29	1.9	ball mount
+CMU	cmu_bvh/90_25.bvh	1267	120.0	10.6	1.57	0.8	0.92	1.04	4.0	fwd ball walk
+CMU	cmu_bvh/91_12.bvh	2223	120.0	18.5	0.96	0.91	0.93	1.33	10.0	TooCoolWalk
+CMU	cmu_bvh/91_23.bvh	2669	120.0	22.2	0.97	0.94	0.96	1.35	10.8	CoolWalk
+CMU	cmu_bvh/91_59.bvh	313	120.0	2.6	0.98	0.87	0.98	1.28	0.7	360 smallStumble
+100STYLE	100style_bvh/Angry_ID.bvh	1797	60.0	30.0	1.01	0.95	1.0	1.66	6.5	Angry style, idle
+100STYLE	100style_bvh/ArmsFolded_ID.bvh	1828	60.0	30.5	1.01	0.95	1.0	1.53	6.5	ArmsFolded style, idle
+100STYLE	100style_bvh/Balance_FR.bvh	5571	60.0	92.9	1.01	0.92	1.01	1.53	92.1	Balance style, run forward
+100STYLE	100style_bvh/Balance_FW.bvh	13672	60.0	227.9	0.98	0.95	0.98	1.54	82.0	Balance style, walk forward
+100STYLE	100style_bvh/Balance_ID.bvh	1871	60.0	31.2	1.01	0.95	1.01	1.63	7.4	Balance style, idle
+100STYLE	100style_bvh/BigSteps_FR.bvh	3472	60.0	57.9	1.01	0.77	1.02	1.43	92.9	BigSteps style, run forward
+100STYLE	100style_bvh/Crouched_FW.bvh	7250	60.0	120.8	1.0	0.85	1.0	1.45	85.1	Crouched style, walk forward
+100STYLE	100style_bvh/Crouched_ID.bvh	1636	60.0	27.3	1.01	0.84	1.0	1.48	6.9	Crouched style, idle
+100STYLE	100style_bvh/Drunk_FR.bvh	4287	60.0	71.5	1.0	0.82	1.01	1.05	101.4	Drunk style, run forward
+100STYLE	100style_bvh/Drunk_FW.bvh	7719	60.0	128.7	1.0	0.89	1.0	1.52	115.0	Drunk style, walk forward
+100STYLE	100style_bvh/Drunk_ID.bvh	1963	60.0	32.7	1.01	0.94	0.99	1.62	10.2	Drunk style, idle
+100STYLE	100style_bvh/Elated_FW.bvh	5223	60.0	87.1	1.01	0.89	1.02	1.55	103.6	Elated style, walk forward
+100STYLE	100style_bvh/Elated_ID.bvh	1481	60.0	24.7	1.02	0.94	1.0	1.64	6.6	Elated style, idle
+100STYLE	100style_bvh/HandsInPockets_FW.bvh	7399	60.0	123.3	1.0	0.95	0.98	1.64	96.6	HandsInPockets style, walk forward
+100STYLE	100style_bvh/HandsInPockets_ID.bvh	2095	60.0	34.9	1.02	0.94	1.0	1.63	7.3	HandsInPockets style, idle
+100STYLE	100style_bvh/LeanBack_ID.bvh	1671	60.0	27.9	0.99	0.95	0.99	1.42	7.1	LeanBack style, idle
+100STYLE	100style_bvh/LimpLeft_FW.bvh	9471	60.0	157.9	1.0	0.96	0.99	1.67	88.5	LimpLeft style, walk forward
+100STYLE	100style_bvh/Neutral_FR.bvh	4625	60.0	77.1	1.0	0.86	1.0	1.52	96.6	Neutral style, run forward
+100STYLE	100style_bvh/Neutral_FW.bvh	7896	60.0	131.6	1.0	0.95	1.0	1.67	98.4	Neutral style, walk forward
+100STYLE	100style_bvh/Neutral_ID.bvh	2103	60.0	35.1	1.02	0.94	1.0	1.65	7.2	Neutral style, idle
+100STYLE	100style_bvh/Neutral_TR1.bvh	7119	60.0	118.7	1.0	0.85	1.01	1.54	105.6	Neutral style, transitions
+100STYLE	100style_bvh/OnPhoneLeft_FW.bvh	7346	60.0	122.4	1.02	0.95	1.0	1.65	94.7	OnPhoneLeft style, walk forward
+100STYLE	100style_bvh/OnPhoneLeft_ID.bvh	1829	60.0	30.5	1.01	0.95	1.0	1.6	6.5	OnPhoneLeft style, idle
+100STYLE	100style_bvh/Proud_ID.bvh	1559	60.0	26.0	1.0	0.95	1.0	1.54	6.5	Proud style, idle
+100STYLE	100style_bvh/Rocket_FR.bvh	4171	60.0	69.5	1.01	0.85	0.97	1.27	84.8	Rocket style, run forward
+100STYLE	100style_bvh/Rushed_FR.bvh	2966	60.0	49.4	1.0	0.77	1.02	1.34	86.3	Rushed style, run forward
+100STYLE	100style_bvh/Skip_FW.bvh	5987	60.0	99.8	1.02	0.9	1.0	1.6	102.0	Skip style, walk forward
+100STYLE	100style_bvh/Superman_FR.bvh	3805	60.0	63.4	1.0	0.77	0.96	1.32	91.5	Superman style, run forward
+100STYLE	100style_bvh/Swat_ID.bvh	1781	60.0	29.7	1.02	0.92	0.99	1.32	6.8	Swat style, idle
+100STYLE	100style_bvh/Swimming_BR.bvh	4734	60.0	78.9	1.01	0.91	1.01	1.62	69.1	Swimming style, run backward
+100STYLE	100style_bvh/Swimming_BW.bvh	7496	60.0	124.9	1.0	0.95	1.0	1.64	70.8	Swimming style, walk backward
+100STYLE	100style_bvh/Swimming_FR.bvh	4358	60.0	72.6	1.01	0.86	1.0	1.44	97.5	Swimming style, run forward
+100STYLE	100style_bvh/Swimming_FW.bvh	8088	60.0	134.8	1.0	0.96	1.0	1.65	95.0	Swimming style, walk forward
+100STYLE	100style_bvh/Swimming_ID.bvh	1631	60.0	27.2	1.03	0.96	1.0	1.65	6.1	Swimming style, idle
+100STYLE	100style_bvh/Swimming_SR.bvh	2919	60.0	48.7	1.01	0.87	1.01	1.55	52.1	Swimming style, sidestep run
+100STYLE	100style_bvh/Swimming_SW.bvh	4948	60.0	82.5	0.98	0.9	1.0	1.61	42.7	Swimming style, sidestep walk
+100STYLE	100style_bvh/Swimming_TR1.bvh	5816	60.0	96.9	1.02	0.87	1.0	1.25	87.3	Swimming style, transitions
+100STYLE	100style_bvh/Teapot_BR.bvh	3982	60.0	66.4	1.01	0.87	0.99	1.49	70.0	Teapot style, run backward
+100STYLE	100style_bvh/Teapot_BW.bvh	6731	60.0	112.2	1.01	0.95	1.01	1.66	69.6	Teapot style, walk backward
+100STYLE	100style_bvh/Teapot_FR.bvh	3937	60.0	65.6	1.0	0.87	1.0	1.52	88.1	Teapot style, run forward
+100STYLE	100style_bvh/Teapot_FW.bvh	6551	60.0	109.2	1.02	0.95	1.0	1.65	85.7	Teapot style, walk forward
+100STYLE	100style_bvh/Teapot_ID.bvh	1744	60.0	29.1	1.02	0.96	1.0	1.57	6.6	Teapot style, idle
+100STYLE	100style_bvh/Teapot_SR.bvh	3117	60.0	52.0	1.01	0.87	0.99	1.56	49.8	Teapot style, sidestep run
+100STYLE	100style_bvh/Teapot_SW.bvh	5037	60.0	84.0	1.0	0.92	1.0	1.64	44.2	Teapot style, sidestep walk
+100STYLE	100style_bvh/Teapot_TR1.bvh	8099	60.0	135.0	1.0	0.86	0.98	1.38	119.0	Teapot style, transitions
+100STYLE	100style_bvh/WideLegs_FW.bvh	11643	60.0	194.1	1.0	0.94	1.01	1.57	106.2	WideLegs style, walk forward
+100STYLE	100style_bvh/WideLegs_ID.bvh	2102	60.0	35.0	1.02	0.94	1.0	1.54	7.6	WideLegs style, idle
+TH Koeln	koeln_bvh/Langsames_Gehen.bvh	1598	120.0	13.3	1.01	0.97	1.01	1.67	5.6	walking, slowly, forward, neutral, casual (actor Mercuryon, mood neutral)
+TH Koeln	koeln_bvh/Take2017-01-11_02.30.59PM.bvh	868	60.0	14.5	1.18	0.24	1.18	0.96	6.3	jubilating, raising arms above, bending to knees, champion, overwhelming joy (actor Paul, mood happy)
+TH Koeln	koeln_bvh/Take2017-01-11_02.34.54PM.bvh	2735	60.0	45.6	1.06	0.57	1.07	0.73	3.0	sitting on chair, crossed leg, turning on chair, sitting and thinking (actor Paul, mood neutral)
+TH Koeln	koeln_bvh/Take2017-01-11_11.31.54AM.bvh	602	60.0	10.0	1.0	0.84	1.0	1.77	0.8	cheering, jubilating, arms up (actor Fuchur, mood happy)
+TH Koeln	koeln_bvh/Take2017-01-11_11.37.22AM.bvh	674	60.0	11.2	1.0	0.27	0.28	0.03	4.6	handstand, rollover (actor Fuchur, mood neutral)
+TH Koeln	koeln_bvh/Take2018-01-17_10.49.04AM.bvh	203	60.0	3.4	1.0	0.83	0.91	1.58	8.2	jubilating, liftng arms above, thriumphant (actor Max, mood happy)
+TH Koeln	koeln_bvh/Take2018-01-17_12.13.12AM.bvh	577	60.0	9.6	1.01	0.88	1.03	1.58	4.4	score a goal, jubilating, raising arms air (actor Safari, mood happy)
+TH Koeln	koeln_bvh/Take_2014-12-16_03.16.30_PM.bvh	821	120.0	6.8	1.01	0.42	1.07	0.49	2.5	handstand, falling over, special (actor Krissy1502, mood neutral)
+TH Koeln	koeln_bvh/Take_2014-12-16_03.27.48_PM.bvh	965	120.0	8.0	1.02	0.35	1.02	1.02	0.4	crouch down, crouch up (actor Nico, mood neutral)
+TH Koeln	koeln_bvh/Take_2014-12-16_10.19.43_AM.bvh	1194	120.0	9.9	1.02	0.74	1.01	1.35	2.7	jumping, on the spot, high, legs together (actor LeInder, mood neutral)
+TH Koeln	koeln_bvh/Take_2014-12-16_10.20.06_AM.bvh	692	120.0	5.8	1.03	0.41	1.02	0.94	2.3	jumping, forward, far, stumble, legs together (actor LeInder, mood neutral)
+TH Koeln	koeln_bvh/Take_2014-12-16_10.23.53_AM.bvh	1848	120.0	15.4	1.02	0.71	1.02	1.24	9.5	shouting, cheering, jumping, crazy (actor LeInder, mood happy)
+TH Koeln	koeln_bvh/Take_2014-12-16_11.16.46_AM.bvh	567	120.0	4.7	1.1	0.34	1.11	1.07	0.6	crouch down, crouch up (actor Rocky, mood neutral)
+TH Koeln	koeln_bvh/Take_2014-12-16_11.35.19_AM.bvh	1160	120.0	9.7	1.02	0.85	1.02	1.6	5.0	jumping, sideways, left, right, legs together (actor Jacko, mood neutral)
+TH Koeln	koeln_bvh/Take_2015-11-25_03.00.43_PM_falling.bvh	1161	120.0	9.7	1.05	0.05	0.06	0.04	1.0	free falling, parachute jump, sky diving (actor Herakles, mood neutral)
+TH Koeln	koeln_bvh/Take_2015-11-25_03.02.43_PM_getsShot.bvh	924	120.0	7.7	1.02	0.12	0.12	0.08	2.3	get shot, tumbling, falling to ground, perishing (actor Herakles, mood strucked)
+TH Koeln	koeln_bvh/Take_2015-11-25_03.07.43_PM_superman.bvh	802	120.0	6.7	1.73	0.53	1.01	0.59	2.2	jumping down, landing on ground, cushioning the jump (actor Herakles, mood energetic)
+TH Koeln	koeln_bvh/Take_2016-01-05_03.43.20_PM.bvh	769	120.0	6.4	1.13	0.1	1.14	-0.01	3.8	forward roll, walkover (actor Peter, mood neutral)
+TH Koeln	koeln_bvh/Take_2016-01-06_10.22.20_AM.bvh	946	120.0	7.9	1.0	0.91	1.02	1.68	1.0	jumping up down, lifting arms up, triumphing (actor Dieter, mood joyful)
+TH Koeln	koeln_bvh/Take_2016-01-06_11.21.20_AM.bvh	1111	120.0	9.3	1.02	0.86	1.02	1.57	4.6	walking crouched, looking around, tripping (actor Manuel, mood nervous)
+TH Koeln	koeln_bvh/Take_2016-01-06_12.20.20_AM.bvh	1634	120.0	13.6	1.02	0.38	1.05	0.75	3.9	roar with laughter, triumphing, cheering, jubilating, jumping up down (actor Katniss, mood delighted)
+TH Koeln	koeln_bvh/Take_2019-01-08_G2_Aerger.bvh	469	60.0	7.8	0.99	0.96	1.02	1.0	2.3	Rage, through hands in despair (actor Nils, mood Anger)
+TH Koeln	koeln_bvh/Take_2019-01-08_hindernis2.bvh	600	60.0	10.0	1.02	0.58	0.99	1.1	6.2	obstacle, climbing on obstacle, jumping down (actor Peter Lustig, mood Neutral)
+TH Koeln	koeln_bvh/Take_2019-01-09_E_Nussknacker1.bvh	1480	60.0	24.7	1.0	0.81	1.0	0.99	6.9	getting kicked, wounded, crinching (actor Eunuche, mood hurted)
+TH Koeln	koeln_bvh/Take_2019-01-09_G3_Cafe_02.bvh	2304	60.0	38.4	1.09	0.98	1.01	1.74	6.7	scene in cafe, Cafe Full, talking (actor Bonno, mood neutral)
+TH Koeln	koeln_bvh/Take_2019-01-09_G4_tod.bvh	1151	60.0	19.2	1.02	0.0	1.02	0.08	7.3	getting shot (actor Tobkin, mood dying)
+TH Koeln	koeln_bvh/Take_2019-01-09_G5_Sprung.bvh	424	60.0	7.1	1.13	0.85	1.0	1.49	8.2	jumping over table, parcour, wide jump (actor Slim Sparrow, mood active)
+TH Koeln	koeln_bvh/Take_2019-01-09_G5_Sprung2.bvh	539	60.0	9.0	1.1	0.69	1.0	1.44	7.4	jumping over table, parcour, wide jump (actor Slim Sparrow, mood active)
+TH Koeln	koeln_bvh/Take_2019-01-09_G5_froehlich.bvh	748	60.0	12.5	1.06	0.83	1.03	1.55	9.3	winning gestures, happy, successful (actor Slim Sparrow, mood happy)
+TH Koeln	koeln_bvh/Take_2019-01-09_G7_Verzweiflung.bvh	582	60.0	9.7	1.02	0.92	1.0	1.73	1.5	desperate, asking for help, insecure (actor Gerri, mood despair)
+ACCAD	accad_bvh/Female1/Female1_A01_Stand.bvh	91	30.0	3.0	1.0	1.0	1.0	1.67	0.0	Female1/Female1_A01_Stand.bvh
+ACCAD	accad_bvh/Female1/Female1_A02_Sway.bvh	362	30.0	12.1	1.01	0.96	1.01	1.61	0.9	Female1/Female1_A02_Sway.bvh
+ACCAD	accad_bvh/Female1/Female1_A02_SwayT2.bvh	479	30.0	16.0	1.0	0.97	1.0	1.54	1.2	Female1/Female1_A02_SwayT2.bvh
+ACCAD	accad_bvh/Female1/Female1_A03_Swing.bvh	436	30.0	14.5	1.01	0.97	1.0	1.55	0.9	Female1/Female1_A03_Swing.bvh
+ACCAD	accad_bvh/Female1/Female1_A03_SwingT2.bvh	245	30.0	8.2	1.0	1.0	1.0	1.64	0.3	Female1/Female1_A03_SwingT2.bvh
+ACCAD	accad_bvh/Female1/Female1_A04_Look.bvh	639	30.0	21.3	1.0	1.0	1.0	1.59	0.2	Female1/Female1_A04_Look.bvh
+ACCAD	accad_bvh/Female1/Female1_A05_PickUpBox.bvh	189	30.0	6.3	1.0	0.34	1.0	0.66	0.5	Female1/Female1_A05_PickUpBox.bvh
+ACCAD	accad_bvh/Female1/Female1_A06_LiftBox.bvh	252	30.0	8.4	1.0	0.34	1.0	0.7	0.6	Female1/Female1_A06_LiftBox.bvh
+ACCAD	accad_bvh/Female1/Female1_A06_LiftBoxT2.bvh	213	30.0	7.1	1.0	0.99	1.0	1.66	0.3	Female1/Female1_A06_LiftBoxT2.bvh
+ACCAD	accad_bvh/Female1/Female1_A07_Crouch.bvh	153	30.0	5.1	1.0	0.31	0.31	0.7	0.3	Female1/Female1_A07_Crouch.bvh
+ACCAD	accad_bvh/Female1/Female1_A08_CrouchToLie.bvh	194	30.0	6.5	0.47	-0.0	-0.0	0.35	0.9	Female1/Female1_A08_CrouchToLie.bvh
+ACCAD	accad_bvh/Female1/Female1_A09_LieT2.bvh	237	30.0	7.9	1.27	0.93	1.11	-6.14	-1.6	Female1/Female1_A09_LieT2.bvh
+ACCAD	accad_bvh/Female1/Female1_A10_LieToCrouch.bvh	132	30.0	4.4	-0.01	-0.01	0.77	0.4	1.2	Female1/Female1_A10_LieToCrouch.bvh
+ACCAD	accad_bvh/Female1/Female1_A11_CrawlForward.bvh	601	30.0	20.0	0.3	0.19	0.19	0.78	17.0	Female1/Female1_A11_CrawlForward.bvh
+ACCAD	accad_bvh/Female1/Female1_A12_CrawlBackwards.bvh	663	30.0	22.1	-0.37	-0.37	-0.24	0.45	27.0	Female1/Female1_A12_CrawlBackwards.bvh
+ACCAD	accad_bvh/Female1/Female1_A13_Skipping.bvh	136	30.0	4.5	0.85	0.85	0.97	1.51	8.7	Female1/Female1_A13_Skipping.bvh
+ACCAD	accad_bvh/Female1/Female1_A14_StandToSkip.bvh	136	30.0	4.5	1.04	0.88	0.88	1.52	4.6	Female1/Female1_A14_StandToSkip.bvh
+ACCAD	accad_bvh/Female1/Female1_A15_SkipToStand.bvh	129	30.0	4.3	0.88	0.83	1.04	1.49	4.6	Female1/Female1_A15_SkipToStand.bvh
+ACCAD	accad_bvh/Female1/Female1_B01_StandToWalk.bvh	188	30.0	6.3	1.03	0.95	0.97	1.61	3.9	Female1/Female1_B01_StandToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B02_WalkToStand.bvh	166	30.0	5.5	0.94	0.94	1.0	1.6	3.8	Female1/Female1_B02_WalkToStand.bvh
+ACCAD	accad_bvh/Female1/Female1_B02_WalkToStandT2.bvh	148	30.0	4.9	0.96	0.94	1.0	1.6	3.6	Female1/Female1_B02_WalkToStandT2.bvh
+ACCAD	accad_bvh/Female1/Female1_B03_Walk1.bvh	230	30.0	7.7	0.95	0.95	1.05	1.63	8.5	Female1/Female1_B03_Walk1.bvh
+ACCAD	accad_bvh/Female1/Female1_B04_StandToWalkBack.bvh	221	30.0	7.4	1.0	0.95	0.96	1.58	3.8	Female1/Female1_B04_StandToWalkBack.bvh
+ACCAD	accad_bvh/Female1/Female1_B05_WalkBackwards.bvh	347	30.0	11.6	1.0	0.96	1.07	1.6	8.9	Female1/Female1_B05_WalkBackwards.bvh
+ACCAD	accad_bvh/Female1/Female1_B06_WalkBackwardsToStand.bvh	246	30.0	8.2	1.01	0.96	1.03	1.6	3.9	Female1/Female1_B06_WalkBackwardsToStand.bvh
+ACCAD	accad_bvh/Female1/Female1_B07_WalkBackwardsTurnForwards.bvh	261	30.0	8.7	0.93	0.93	1.03	1.59	8.6	Female1/Female1_B07_WalkBackwardsTurnForwards.bvh
+ACCAD	accad_bvh/Female1/Female1_B08_WalkBackwardsStopForwards.bvh	321	30.0	10.7	0.98	0.93	0.96	1.57	8.2	Female1/Female1_B08_WalkBackwardsStopForwards.bvh
+ACCAD	accad_bvh/Female1/Female1_B09_WalkTurnLeft90.bvh	214	30.0	7.1	1.01	0.94	0.99	1.6	6.2	Female1/Female1_B09_WalkTurnLeft90.bvh
+ACCAD	accad_bvh/Female1/Female1_B10_WalkTurnLeft45.bvh	231	30.0	7.7	1.02	0.93	0.96	1.6	7.6	Female1/Female1_B10_WalkTurnLeft45.bvh
+ACCAD	accad_bvh/Female1/Female1_B11_WalkTurnLeft135.bvh	246	30.0	8.2	1.02	0.96	1.03	1.62	7.8	Female1/Female1_B11_WalkTurnLeft135.bvh
+ACCAD	accad_bvh/Female1/Female1_B12_WalkTurnRight90.bvh	234	30.0	7.8	1.04	0.91	0.91	1.56	7.1	Female1/Female1_B12_WalkTurnRight90.bvh
+ACCAD	accad_bvh/Female1/Female1_B13_WalkTurnRight45.bvh	250	30.0	8.3	1.05	0.93	0.93	1.6	8.5	Female1/Female1_B13_WalkTurnRight45.bvh
+ACCAD	accad_bvh/Female1/Female1_B14_WalkTurnRight135.bvh	270	30.0	9.0	1.03	0.94	0.94	1.6	8.6	Female1/Female1_B14_WalkTurnRight135.bvh
+ACCAD	accad_bvh/Female1/Female1_B15_WalkTurnAround180.bvh	319	30.0	10.6	0.99	0.92	0.92	1.49	9.0	Female1/Female1_B15_WalkTurnAround180.bvh
+ACCAD	accad_bvh/Female1/Female1_B16_WalkTurnChangeDirection.bvh	326	30.0	10.9	0.96	0.94	0.97	1.61	8.1	Female1/Female1_B16_WalkTurnChangeDirection.bvh
+ACCAD	accad_bvh/Female1/Female1_B17_WalkToHopToWalk1.bvh	189	30.0	6.3	1.0	0.94	1.06	1.59	8.9	Female1/Female1_B17_WalkToHopToWalk1.bvh
+ACCAD	accad_bvh/Female1/Female1_B18_WalkToLeapToWalk.bvh	172	30.0	5.7	0.92	0.68	1.03	1.15	8.8	Female1/Female1_B18_WalkToLeapToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B19_WalkToPickUpBox.bvh	208	30.0	6.9	0.95	0.37	1.05	0.73	4.2	Female1/Female1_B19_WalkToPickUpBox.bvh
+ACCAD	accad_bvh/Female1/Female1_B20_WalkWithBox.bvh	129	30.0	4.3	1.0	0.94	0.98	1.6	3.9	Female1/Female1_B20_WalkWithBox.bvh
+ACCAD	accad_bvh/Female1/Female1_B21_PutDownBoxToWalk.bvh	284	30.0	9.5	0.92	0.91	1.01	0.82	8.0	Female1/Female1_B21_PutDownBoxToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B21_S2_PutDownBoxToWalk.bvh	265	30.0	8.8	0.96	0.83	1.02	0.83	7.1	Female1/Female1_B21_S2_PutDownBoxToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B21_S3_PutDownBoxToWalk.bvh	323	30.0	10.8	1.0	0.84	1.02	0.75	7.6	Female1/Female1_B21_S3_PutDownBoxToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B22_SideStepLeft.bvh	266	30.0	8.9	1.0	0.82	1.03	1.44	6.1	Female1/Female1_B22_SideStepLeft.bvh
+ACCAD	accad_bvh/Female1/Female1_B23_SideStepRight.bvh	251	30.0	8.4	1.06	0.88	0.9	1.52	7.2	Female1/Female1_B23_SideStepRight.bvh
+ACCAD	accad_bvh/Female1/Female1_B24_WalkToCrouch.bvh	213	30.0	7.1	1.01	0.37	0.39	0.75	3.1	Female1/Female1_B24_WalkToCrouch.bvh
+ACCAD	accad_bvh/Female1/Female1_B25_CrouchToWalk.bvh	178	30.0	5.9	0.42	0.38	0.98	0.78	4.2	Female1/Female1_B25_CrouchToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_B26_WalkToSkip.bvh	166	30.0	5.5	1.01	0.91	1.1	1.57	7.1	Female1/Female1_B26_WalkToSkip.bvh
+ACCAD	accad_bvh/Female1/Female1_B27_SkipToWalk1.bvh	203	30.0	6.8	1.06	0.93	0.94	1.59	7.4	Female1/Female1_B27_SkipToWalk1.bvh
+ACCAD	accad_bvh/Female1/Female1_C02_RunToStand.bvh	150	30.0	5.0	0.92	0.85	1.0	1.5	4.6	Female1/Female1_C02_RunToStand.bvh
+ACCAD	accad_bvh/Female1/Female1_C03_Run.bvh	36	30.0	1.2	0.94	0.94	1.01	1.61	6.2	Female1/Female1_C03_Run.bvh
+ACCAD	accad_bvh/Female1/Female1_C04_RunToWalk1.bvh	99	30.0	3.3	1.0	0.89	0.96	1.57	5.9	Female1/Female1_C04_RunToWalk1.bvh
+ACCAD	accad_bvh/Female1/Female1_C05_WalkToRun.bvh	156	30.0	5.2	1.01	0.85	0.92	1.47	7.6	Female1/Female1_C05_WalkToRun.bvh
+ACCAD	accad_bvh/Female1/Female1_C06_StandToRunBackwards.bvh	225	30.0	7.5	0.99	0.87	0.89	1.53	6.8	Female1/Female1_C06_StandToRunBackwards.bvh
+ACCAD	accad_bvh/Female1/Female1_C07_RunBackwards.bvh	94	30.0	3.1	0.93	0.93	0.97	1.63	8.8	Female1/Female1_C07_RunBackwards.bvh
+ACCAD	accad_bvh/Female1/Female1_C08_RunBackwardsToStand.bvh	117	30.0	3.9	0.96	0.87	1.0	1.52	6.7	Female1/Female1_C08_RunBackwardsToStand.bvh
+ACCAD	accad_bvh/Female1/Female1_C09_RunBackwardsTurnRunForward.bvh	60	30.0	2.0	0.99	0.9	0.93	1.58	6.3	Female1/Female1_C09_RunBackwardsTurnRunForward.bvh
+ACCAD	accad_bvh/Female1/Female1_C10_RunBackwardsStopRunForward.bvh	153	30.0	5.1	0.93	0.86	0.97	1.48	14.1	Female1/Female1_C10_RunBackwardsStopRunForward.bvh
+ACCAD	accad_bvh/Female1/Female1_C11_RunTurnLeft90.bvh	64	30.0	2.1	1.01	0.88	1.03	1.58	5.9	Female1/Female1_C11_RunTurnLeft90.bvh
+ACCAD	accad_bvh/Female1/Female1_C12_RunTurnLeft45.bvh	76	30.0	2.5	1.03	0.89	0.97	1.52	7.3	Female1/Female1_C12_RunTurnLeft45.bvh
+ACCAD	accad_bvh/Female1/Female1_C13_RunTurnLeft135.bvh	83	30.0	2.8	1.04	0.85	1.01	1.53	6.9	Female1/Female1_C13_RunTurnLeft135.bvh
+ACCAD	accad_bvh/Female1/Female1_C14_RunTurnRight90.bvh	129	30.0	4.3	1.03	0.82	0.94	1.48	7.0	Female1/Female1_C14_RunTurnRight90.bvh
+ACCAD	accad_bvh/Female1/Female1_C15_RunTurnRight45.bvh	64	30.0	2.1	1.0	0.94	0.97	1.62	7.7	Female1/Female1_C15_RunTurnRight45.bvh
+ACCAD	accad_bvh/Female1/Female1_C16_RunTurnRight135.bvh	71	30.0	2.4	0.99	0.88	1.0	1.56	7.1	Female1/Female1_C16_RunTurnRight135.bvh
+ACCAD	accad_bvh/Female1/Female1_C17_RunTurnAround.bvh	141	30.0	4.7	0.89	0.62	1.01	0.63	16.6	Female1/Female1_C17_RunTurnAround.bvh
+ACCAD	accad_bvh/Female1/Female1_C18_RunChangeDirection.bvh	126	30.0	4.2	0.96	0.86	0.89	1.46	8.7	Female1/Female1_C18_RunChangeDirection.bvh
+ACCAD	accad_bvh/Female1/Female1_C19_RunToHopToWalk.bvh	122	30.0	4.1	0.89	0.87	1.03	1.55	8.9	Female1/Female1_C19_RunToHopToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_C20_RunToJumpToWalk.bvh	121	30.0	4.0	0.9	0.69	1.03	1.25	8.6	Female1/Female1_C20_RunToJumpToWalk.bvh
+ACCAD	accad_bvh/Female1/Female1_C21_RunToPickUpBox.bvh	145	30.0	4.8	0.85	0.55	1.05	0.77	4.7	Female1/Female1_C21_RunToPickUpBox.bvh
+ACCAD	accad_bvh/Female1/Female1_C21_S2_RunToPickUpBox.bvh	64	30.0	2.1	1.02	0.8	1.03	0.84	7.1	Female1/Female1_C21_S2_RunToPickUpBox.bvh
+ACCAD	accad_bvh/Female1/Female1_C22_RunWithBox.bvh	52	30.0	1.7	0.95	0.94	1.0	1.6	7.4	Female1/Female1_C22_RunWithBox.bvh
+ACCAD	accad_bvh/Female1/Female1_C23_PutDownBoxToRun.bvh	87	30.0	2.9	0.98	0.83	1.06	0.86	7.6	Female1/Female1_C23_PutDownBoxToRun.bvh
+ACCAD	accad_bvh/Female1/Female1_C24_SideStepLeft.bvh	120	30.0	4.0	1.01	0.76	0.89	1.34	7.2	Female1/Female1_C24_SideStepLeft.bvh
+ACCAD	accad_bvh/Female1/Female1_C25_SideStepRight.bvh	130	30.0	4.3	1.01	0.76	0.89	1.41	7.2	Female1/Female1_C25_SideStepRight.bvh
+ACCAD	accad_bvh/Female1/Female1_C26_RunToCrouch.bvh	86	30.0	2.9	0.97	0.5	0.5	0.7	6.2	Female1/Female1_C26_RunToCrouch.bvh
+ACCAD	accad_bvh/Female1/Female1_C27_CrouchToRun1.bvh	88	30.0	2.9	0.47	0.47	1.01	0.81	7.3	Female1/Female1_C27_CrouchToRun1.bvh
+ACCAD	accad_bvh/Female1/Female1_D1_Urban.bvh	462	30.0	15.4	1.01	0.94	1.0	1.54	2.0	Female1/Female1_D1_Urban.bvh
+ACCAD	accad_bvh/Female1/Female1_D2_Wait.bvh	1157	30.0	38.6	1.0	0.91	1.01	0.66	2.7	Female1/Female1_D2_Wait.bvh
+ACCAD	accad_bvh/Female1/Female1_D3_ConversationGestures.bvh	1522	30.0	50.7	1.01	0.94	0.97	1.38	3.0	Female1/Female1_D3_ConversationGestures.bvh
+ACCAD	accad_bvh/Female1/Female1_D4_RandomStuff.bvh	603	30.0	20.1	1.05	0.11	0.92	0.21	5.7	Female1/Female1_D4_RandomStuff.bvh
+ACCAD	accad_bvh/Female1/Female1_D5_RandomStuff2.bvh	500	30.0	16.7	1.01	0.79	0.93	0.5	13.7	Female1/Female1_D5_RandomStuff2.bvh
+ACCAD	accad_bvh/Female1/Female1_D6_CartWheel.bvh	144	30.0	4.8	1.01	0.86	1.03	0.39	4.2	Female1/Female1_D6_CartWheel.bvh
+ACCAD	accad_bvh/Male1/Male1_A10_LieToCrouch.bvh	196	30.0	6.5	-0.01	-0.01	0.48	0.01	1.4	Male1/Male1_A10_LieToCrouch.bvh
+ACCAD	accad_bvh/Male1/Male1_A11_CrawlForward.bvh	321	30.0	10.7	0.39	0.34	0.34	0.53	27.8	Male1/Male1_A11_CrawlForward.bvh
+ACCAD	accad_bvh/Male1/Male1_A12_CrawlBackward.bvh	494	30.0	16.5	0.43	0.43	1.18	0.44	49.6	Male1/Male1_A12_CrawlBackward.bvh
+ACCAD	accad_bvh/Male1/Male1_A13_Skipping.bvh	114	30.0	3.8	0.89	0.88	0.98	1.52	7.4	Male1/Male1_A13_Skipping.bvh
+ACCAD	accad_bvh/Male1/Male1_A14_StandToSkip.bvh	143	30.0	4.8	1.0	0.88	0.9	1.47	6.3	Male1/Male1_A14_StandToSkip.bvh
+ACCAD	accad_bvh/Male1/Male1_A15_SkipToStand_Take_001.bvh	163	30.0	5.4	1.03	0.88	1.05	1.53	6.1	Male1/Male1_A15_SkipToStand_Take_001.bvh
+ACCAD	accad_bvh/Male1/Male1_A1_Stand.bvh	187	30.0	6.2	1.0	0.98	0.98	1.56	0.5	Male1/Male1_A1_Stand.bvh
+ACCAD	accad_bvh/Male1/Male1_A2_Sway.bvh	282	30.0	9.4	1.0	0.99	1.0	1.65	0.7	Male1/Male1_A2_Sway.bvh
+ACCAD	accad_bvh/Male1/Male1_A3_SwingArms.bvh	173	30.0	5.8	1.0	1.0	1.0	1.67	0.1	Male1/Male1_A3_SwingArms.bvh
+ACCAD	accad_bvh/Male1/Male1_A4_LookAround.bvh	479	30.0	16.0	1.0	1.0	1.0	1.6	0.1	Male1/Male1_A4_LookAround.bvh
+ACCAD	accad_bvh/Male1/Male1_A5_PickUpBox.bvh	142	30.0	4.7	1.0	0.74	1.01	0.72	0.4	Male1/Male1_A5_PickUpBox.bvh
+ACCAD	accad_bvh/Male1/Male1_A6_LiftBox.bvh	149	30.0	5.0	1.0	1.0	1.0	1.66	0.1	Male1/Male1_A6_LiftBox.bvh
+ACCAD	accad_bvh/Male1/Male1_A7_Crouch.bvh	180	30.0	6.0	1.0	0.33	1.0	0.79	0.4	Male1/Male1_A7_Crouch.bvh
+ACCAD	accad_bvh/Male1/Male1_A8_CrouchToLie.bvh	199	30.0	6.6	0.65	-0.04	-0.04	0.01	3.2	Male1/Male1_A8_CrouchToLie.bvh
+ACCAD	accad_bvh/Male1/Male1_A9_LieDown.bvh	249	30.0	8.3	1.0	1.0	1.02	-1.18	-0.2	Male1/Male1_A9_LieDown.bvh
+ACCAD	accad_bvh/Male1/Male1_B10_WalkTurnLeft45.bvh	223	30.0	7.4	1.0	0.96	1.02	1.61	6.6	Male1/Male1_B10_WalkTurnLeft45.bvh
+ACCAD	accad_bvh/Male1/Male1_B11_WalkTurnLeft135.bvh	231	30.0	7.7	1.01	0.96	1.0	1.6	6.7	Male1/Male1_B11_WalkTurnLeft135.bvh
+ACCAD	accad_bvh/Male1/Male1_B12_WalkTurnRight90.bvh	271	30.0	9.0	1.04	0.95	0.95	1.6	7.5	Male1/Male1_B12_WalkTurnRight90.bvh
+ACCAD	accad_bvh/Male1/Male1_B13_WalkTurnRight45.bvh	235	30.0	7.8	1.05	0.96	0.96	1.63	7.8	Male1/Male1_B13_WalkTurnRight45.bvh
+ACCAD	accad_bvh/Male1/Male1_B14_WalkTurnRight135.bvh	221	30.0	7.4	1.03	0.96	1.0	1.6	5.8	Male1/Male1_B14_WalkTurnRight135.bvh
+ACCAD	accad_bvh/Male1/Male1_B15_WalkTurnAround.bvh	306	30.0	10.2	1.0	0.96	0.96	1.61	7.8	Male1/Male1_B15_WalkTurnAround.bvh
+ACCAD	accad_bvh/Male1/Male1_B16_WalkTrunChange.bvh	315	30.0	10.5	1.0	0.96	1.0	1.62	6.5	Male1/Male1_B16_WalkTrunChange.bvh
+ACCAD	accad_bvh/Male1/Male1_B17_Walk2Hop2Walk.bvh	181	30.0	6.0	0.98	0.9	1.06	1.42	7.6	Male1/Male1_B17_Walk2Hop2Walk.bvh
+ACCAD	accad_bvh/Male1/Male1_B18_Walk2Leap2Walk.bvh	206	30.0	6.9	0.97	0.71	1.04	1.12	7.7	Male1/Male1_B18_Walk2Leap2Walk.bvh
+ACCAD	accad_bvh/Male1/Male1_B19_WalkToPickUpBox_Working.bvh	276	30.0	9.2	0.96	0.83	1.07	0.8	7.8	Male1/Male1_B19_WalkToPickUpBox_Working.bvh
+ACCAD	accad_bvh/Male1/Male1_B1_StandToWalk.bvh	286	30.0	9.5	1.0	0.96	1.01	1.61	7.0	Male1/Male1_B1_StandToWalk.bvh
+ACCAD	accad_bvh/Male1/Male1_B20_WalkWithBox.bvh	171	30.0	5.7	0.97	0.95	1.03	1.63	6.2	Male1/Male1_B20_WalkWithBox.bvh
+ACCAD	accad_bvh/Male1/Male1_B21_PutDownBoxToWalk.bvh	210	30.0	7.0	1.0	0.7	1.0	0.75	4.6	Male1/Male1_B21_PutDownBoxToWalk.bvh
+ACCAD	accad_bvh/Male1/Male1_B22_SideStepLeft.bvh	140	30.0	4.7	1.0	0.85	1.0	1.5	0.9	Male1/Male1_B22_SideStepLeft.bvh
+ACCAD	accad_bvh/Male1/Male1_B23_SideStepRight.bvh	108	30.0	3.6	1.01	0.89	1.0	1.54	0.9	Male1/Male1_B23_SideStepRight.bvh
+ACCAD	accad_bvh/Male1/Male1_B24_WalkToCrouch.bvh	256	30.0	8.5	0.99	0.33	0.33	0.86	5.5	Male1/Male1_B24_WalkToCrouch.bvh
+ACCAD	accad_bvh/Male1/Male1_B25_CrouchToWalk.bvh	261	30.0	8.7	0.32	0.32	0.96	0.87	6.7	Male1/Male1_B25_CrouchToWalk.bvh
+ACCAD	accad_bvh/Male1/Male1_B26_WalkToSkip.bvh	146	30.0	4.9	1.02	0.85	0.91	1.5	7.1	Male1/Male1_B26_WalkToSkip.bvh
+ACCAD	accad_bvh/Male1/Male1_B27_SkipToWalk.bvh	171	30.0	5.7	0.96	0.86	1.02	1.53	7.8	Male1/Male1_B27_SkipToWalk.bvh
+ACCAD	accad_bvh/Male1/Male1_B2_WalkToStand.bvh	227	30.0	7.6	1.03	0.96	1.0	1.62	6.0	Male1/Male1_B2_WalkToStand.bvh
+ACCAD	accad_bvh/Male1/Male1_B3_Walk.bvh	183	30.0	6.1	0.97	0.97	1.04	1.64	7.4	Male1/Male1_B3_Walk.bvh
+ACCAD	accad_bvh/Male1/Male1_B4_StandToWalkBack.bvh	357	30.0	11.9	1.07	0.96	0.96	1.59	7.6	Male1/Male1_B4_StandToWalkBack.bvh
+ACCAD	accad_bvh/Male1/Male1_B5_WalkBackToStand.bvh	242	30.0	8.1	0.97	0.96	1.06	1.62	5.7	Male1/Male1_B5_WalkBackToStand.bvh
+ACCAD	accad_bvh/Male1/Male1_B6_WalkBackwards.bvh	251	30.0	8.4	1.0	0.98	1.05	1.64	7.2	Male1/Male1_B6_WalkBackwards.bvh
+ACCAD	accad_bvh/Male1/Male1_B7_WalkBackTurnForward.bvh	238	30.0	7.9	1.04	0.95	0.95	1.58	6.8	Male1/Male1_B7_WalkBackTurnForward.bvh
+ACCAD	accad_bvh/Male1/Male1_B8_WalkBackToForward.bvh	384	30.0	12.8	0.96	0.94	0.94	1.57	10.5	Male1/Male1_B8_WalkBackToForward.bvh
+ACCAD	accad_bvh/Male1/Male1_B9_WalkToTurnLeft90.bvh	258	30.0	8.6	1.0	0.97	1.01	1.6	6.3	Male1/Male1_B9_WalkToTurnLeft90.bvh
+ACCAD	accad_bvh/Male1/Male1_C01_StandToRun.bvh	106	30.0	3.5	1.0	0.82	0.97	1.28	6.1	Male1/Male1_C01_StandToRun.bvh
+ACCAD	accad_bvh/Male1/Male1_C02_RunToStand.bvh	99	30.0	3.3	0.91	0.86	1.0	1.49	6.3	Male1/Male1_C02_RunToStand.bvh
+ACCAD	accad_bvh/Male1/Male1_C03_Run.bvh	46	30.0	1.5	0.99	0.95	1.04	1.62	7.7	Male1/Male1_C03_Run.bvh
+ACCAD	accad_bvh/Male1/Male1_C04_RunToWalk.bvh	121	30.0	4.0	0.87	0.87	1.01	1.51	7.4	Male1/Male1_C04_RunToWalk.bvh
+ACCAD	accad_bvh/Male1/Male1_C05_WalkToRun.bvh	81	30.0	2.7	1.06	0.87	0.89	1.4	7.2	Male1/Male1_C05_WalkToRun.bvh
+ACCAD	accad_bvh/Male1/Male1_C06_StandToRunBack.bvh	211	30.0	7.0	1.0	0.79	0.83	1.32	7.2	Male1/Male1_C06_StandToRunBack.bvh
+ACCAD	accad_bvh/Male1/Male1_C07_RunBack.bvh	76	30.0	2.5	1.0	0.91	0.99	1.5	8.0	Male1/Male1_C07_RunBack.bvh
+ACCAD	accad_bvh/Male1/Male1_C08_RunBackToStand.bvh	166	30.0	5.5	0.86	0.81	1.04	1.37	6.0	Male1/Male1_C08_RunBackToStand.bvh
+ACCAD	accad_bvh/Male1/Male1_C09_RunBackTurnRunForward.bvh	56	30.0	1.9	1.04	0.91	0.97	1.55	7.2	Male1/Male1_C09_RunBackTurnRunForward.bvh
+ACCAD	accad_bvh/Male1/Male1_C10_RunBackStopRunForward.bvh	145	30.0	4.8	0.91	0.84	0.97	1.33	11.5	Male1/Male1_C10_RunBackStopRunForward.bvh
+ACCAD	accad_bvh/Male1/Male1_C11_RunTurnLeft90.bvh	67	30.0	2.2	0.97	0.87	1.03	1.49	7.6	Male1/Male1_C11_RunTurnLeft90.bvh
+ACCAD	accad_bvh/Male1/Male1_C12_RunTurnLeft45.bvh	62	30.0	2.1	0.97	0.86	1.1	1.54	8.1	Male1/Male1_C12_RunTurnLeft45.bvh
+ACCAD	accad_bvh/Male1/Male1_C13_RunTurnLeft135.bvh	75	30.0	2.5	0.98	0.81	1.01	1.38	6.7	Male1/Male1_C13_RunTurnLeft135.bvh
+ACCAD	accad_bvh/Male1/Male1_C14_RunTurnRight90.bvh	70	30.0	2.3	1.08	0.79	0.96	1.44	7.3	Male1/Male1_C14_RunTurnRight90.bvh
+ACCAD	accad_bvh/Male1/Male1_C15_RunTurnRight45.bvh	52	30.0	1.7	1.03	0.89	1.01	1.51	6.8	Male1/Male1_C15_RunTurnRight45.bvh
+ACCAD	accad_bvh/Male1/Male1_C16_RunTurnRight135.bvh	72	30.0	2.4	0.97	0.81	0.98	1.39	7.6	Male1/Male1_C16_RunTurnRight135.bvh
+ACCAD	accad_bvh/Male1/Male1_C17_RunTurnAround.bvh	101	30.0	3.4	1.01	0.88	1.03	1.24	11.7	Male1/Male1_C17_RunTurnAround.bvh
+ACCAD	accad_bvh/Male1/Male1_C18_RunTurnChangeDirection.bvh	63	30.0	2.1	1.06	0.86	0.99	1.49	6.5	Male1/Male1_C18_RunTurnChangeDirection.bvh
+ACCAD	accad_bvh/Male1/Male1_C19_Run2Hop2Walk.bvh	114	30.0	3.8	0.89	0.86	0.97	1.49	7.4	Male1/Male1_C19_Run2Hop2Walk.bvh
+ACCAD	accad_bvh/Male1/Male1_C20_Run2Jump2Walk.bvh	105	30.0	3.5	0.89	0.68	1.01	1.2	7.1	Male1/Male1_C20_Run2Jump2Walk.bvh
+ACCAD	accad_bvh/Male1/Male1_C21_RunToPickupBox.bvh	59	30.0	2.0	0.96	0.78	0.95	1.02	7.3	Male1/Male1_C21_RunToPickupBox.bvh
+ACCAD	accad_bvh/Male1/Male1_C22_RunWithBox.bvh	36	30.0	1.2	0.95	0.94	1.03	1.59	6.8	Male1/Male1_C22_RunWithBox.bvh
+ACCAD	accad_bvh/Male1/Male1_C23_PutDownBoxToRun.bvh	111	30.0	3.7	1.0	0.8	0.87	0.88	6.0	Male1/Male1_C23_PutDownBoxToRun.bvh
+ACCAD	accad_bvh/Male1/Male1_C24_QuickSideStepLeft.bvh	90	30.0	3.0	1.01	0.72	1.01	1.2	1.7	Male1/Male1_C24_QuickSideStepLeft.bvh
+ACCAD	accad_bvh/Male1/Male1_C25_QuickSideStepRight.bvh	100	30.0	3.3	1.01	0.69	0.99	1.19	1.9	Male1/Male1_C25_QuickSideStepRight.bvh
+ACCAD	accad_bvh/Male1/Male1_C26_RunToCrouch.bvh	126	30.0	4.2	0.87	0.33	0.33	0.92	5.9	Male1/Male1_C26_RunToCrouch.bvh
+ACCAD	accad_bvh/Male1/Male1_C27_CrouchToRun.bvh	86	30.0	2.9	0.32	0.32	1.04	0.9	7.5	Male1/Male1_C27_CrouchToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_A10_LieToCrouch.bvh	138	30.0	4.6	0.11	0.11	0.88	0.09	1.7	Male2/Male2_A10_LieToCrouch.bvh
+ACCAD	accad_bvh/Male2/Male2_A11_Crawl.bvh	373	30.0	12.4	0.52	0.52	0.65	0.75	37.4	Male2/Male2_A11_Crawl.bvh
+ACCAD	accad_bvh/Male2/Male2_A12_CrawlBackwards.bvh	484	30.0	16.1	0.4	0.38	0.52	0.7	32.6	Male2/Male2_A12_CrawlBackwards.bvh
+ACCAD	accad_bvh/Male2/Male2_A13_Skip.bvh	412	120.0	3.4	1.09	0.84	1.11	1.52	8.2	Male2/Male2_A13_Skip.bvh
+ACCAD	accad_bvh/Male2/Male2_A14_StandToSkip.bvh	496	120.0	4.1	0.99	0.87	1.04	1.56	2.9	Male2/Male2_A14_StandToSkip.bvh
+ACCAD	accad_bvh/Male2/Male2_A15_SkipToStand.bvh	404	120.0	3.4	0.89	0.89	1.01	1.59	3.8	Male2/Male2_A15_SkipToStand.bvh
+ACCAD	accad_bvh/Male2/Male2_A1_Stand.bvh	115	30.0	3.8	1.0	1.0	1.0	1.7	0.0	Male2/Male2_A1_Stand.bvh
+ACCAD	accad_bvh/Male2/Male2_A2_Sway.bvh	1280	120.0	10.7	1.0	0.99	1.0	1.68	1.4	Male2/Male2_A2_Sway.bvh
+ACCAD	accad_bvh/Male2/Male2_A3_SwingArms.bvh	1279	120.0	10.7	1.0	0.99	1.0	1.65	1.2	Male2/Male2_A3_SwingArms.bvh
+ACCAD	accad_bvh/Male2/Male2_A4_LookAround.bvh	1926	120.0	16.0	1.0	1.0	1.0	1.66	0.2	Male2/Male2_A4_LookAround.bvh
+ACCAD	accad_bvh/Male2/Male2_A5_PickUpBox.bvh	718	120.0	6.0	1.0	0.35	1.0	0.71	0.4	Male2/Male2_A5_PickUpBox.bvh
+ACCAD	accad_bvh/Male2/Male2_A6_BoxLift.bvh	1331	120.0	11.1	0.99	0.99	0.99	1.69	0.1	Male2/Male2_A6_BoxLift.bvh
+ACCAD	accad_bvh/Male2/Male2_A7_Crouch.bvh	530	120.0	4.4	1.0	0.38	0.38	0.75	0.3	Male2/Male2_A7_Crouch.bvh
+ACCAD	accad_bvh/Male2/Male2_A8_CrouchToLie.bvh	173	30.0	5.8	0.94	0.13	0.8	0.15	1.2	Male2/Male2_A8_CrouchToLie.bvh
+ACCAD	accad_bvh/Male2/Male2_A9_Lie.bvh	94	30.0	3.1	1.01	0.96	1.06	0.93	-0.3	Male2/Male2_A9_Lie.bvh
+ACCAD	accad_bvh/Male2/Male2_B10_WalkTurnLeft45.bvh	149	30.0	5.0	1.01	0.92	0.94	1.6	5.7	Male2/Male2_B10_WalkTurnLeft45.bvh
+ACCAD	accad_bvh/Male2/Male2_B11_WalkTurnLeft135.bvh	167	30.0	5.6	1.02	0.94	0.97	1.63	6.7	Male2/Male2_B11_WalkTurnLeft135.bvh
+ACCAD	accad_bvh/Male2/Male2_B12_WalkTurnRight90.bvh	162	30.0	5.4	1.05	0.95	0.98	1.65	6.9	Male2/Male2_B12_WalkTurnRight90.bvh
+ACCAD	accad_bvh/Male2/Male2_B13_WalkTurnRight135.bvh	191	30.0	6.4	1.02	0.93	0.96	1.62	7.5	Male2/Male2_B13_WalkTurnRight135.bvh
+ACCAD	accad_bvh/Male2/Male2_B14_WalkTurnRight45.bvh	149	30.0	5.0	1.04	0.95	0.96	1.67	7.5	Male2/Male2_B14_WalkTurnRight45.bvh
+ACCAD	accad_bvh/Male2/Male2_B15_WalkTurnAround.bvh	207	30.0	6.9	1.01	0.9	1.0	1.58	7.6	Male2/Male2_B15_WalkTurnAround.bvh
+ACCAD	accad_bvh/Male2/Male2_B16_WalkTurnChange.bvh	216	30.0	7.2	0.97	0.91	0.97	1.6	8.3	Male2/Male2_B16_WalkTurnChange.bvh
+ACCAD	accad_bvh/Male2/Male2_B17_WalkToHopToWalk.bvh	113	30.0	3.8	0.95	0.93	1.03	1.63	6.5	Male2/Male2_B17_WalkToHopToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B18_WalkToLeapToWalk.bvh	125	30.0	4.2	0.98	0.75	1.06	1.34	8.4	Male2/Male2_B18_WalkToLeapToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B19_WalkToPickUpBox.bvh	165	30.0	5.5	0.95	0.49	0.98	0.87	4.7	Male2/Male2_B19_WalkToPickUpBox.bvh
+ACCAD	accad_bvh/Male2/Male2_B1_StandToWalk.bvh	435	120.0	3.6	1.01	0.91	0.95	1.6	3.2	Male2/Male2_B1_StandToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B20_WalkWithBox.bvh	138	30.0	4.6	0.94	0.94	1.03	1.65	7.5	Male2/Male2_B20_WalkWithBox.bvh
+ACCAD	accad_bvh/Male2/Male2_B21_PutDownBoxToWalk.bvh	163	30.0	5.4	1.0	0.41	0.99	0.75	4.9	Male2/Male2_B21_PutDownBoxToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B22_SideStepLeft.bvh	75	30.0	2.5	1.0	0.9	1.0	1.58	0.7	Male2/Male2_B22_SideStepLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_B23_SideStepRight.bvh	91	30.0	3.0	1.0	0.86	1.0	1.54	0.7	Male2/Male2_B23_SideStepRight.bvh
+ACCAD	accad_bvh/Male2/Male2_B24_WalkToCrouch.bvh	135	30.0	4.5	0.96	0.4	0.41	0.81	3.7	Male2/Male2_B24_WalkToCrouch.bvh
+ACCAD	accad_bvh/Male2/Male2_B25_CrouchToWalk.bvh	150	30.0	5.0	0.48	0.48	1.03	0.86	5.5	Male2/Male2_B25_CrouchToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B26_WalkToSkip.bvh	119	30.0	4.0	0.92	0.87	1.07	1.55	7.7	Male2/Male2_B26_WalkToSkip.bvh
+ACCAD	accad_bvh/Male2/Male2_B27_SkipToWalk.bvh	117	30.0	3.9	1.1	0.87	1.02	1.57	7.0	Male2/Male2_B27_SkipToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_B2_WalkToStand.bvh	437	120.0	3.6	0.97	0.92	1.0	1.61	3.7	Male2/Male2_B2_WalkToStand.bvh
+ACCAD	accad_bvh/Male2/Male2_B3_Walk.bvh	531	120.0	4.4	0.98	0.94	1.02	1.65	7.5	Male2/Male2_B3_Walk.bvh
+ACCAD	accad_bvh/Male2/Male2_B4_StandToWalkBackwards.bvh	553	120.0	4.6	1.01	0.92	0.97	1.6	4.7	Male2/Male2_B4_StandToWalkBackwards.bvh
+ACCAD	accad_bvh/Male2/Male2_B5_WalkBackwards.bvh	190	30.0	6.3	1.0	0.95	1.0	1.65	8.8	Male2/Male2_B5_WalkBackwards.bvh
+ACCAD	accad_bvh/Male2/Male2_B6_WalkBackwardsToStand.bvh	188	30.0	6.3	0.98	0.92	1.01	1.61	5.4	Male2/Male2_B6_WalkBackwardsToStand.bvh
+ACCAD	accad_bvh/Male2/Male2_B7_WalkBackwardsTurnForward.bvh	183	30.0	6.1	1.01	0.93	1.01	1.62	8.5	Male2/Male2_B7_WalkBackwardsTurnForward.bvh
+ACCAD	accad_bvh/Male2/Male2_B8_WalkBackwardsStopForward.bvh	193	30.0	6.4	0.99	0.91	1.0	1.59	8.3	Male2/Male2_B8_WalkBackwardsStopForward.bvh
+ACCAD	accad_bvh/Male2/Male2_B9_WalkTurnLeft90.bvh	152	30.0	5.1	1.02	0.93	1.0	1.62	5.9	Male2/Male2_B9_WalkTurnLeft90.bvh
+ACCAD	accad_bvh/Male2/Male2_C10_RunBackwardsStopRunForward.bvh	116	30.0	3.9	0.94	0.87	0.97	1.41	9.4	Male2/Male2_C10_RunBackwardsStopRunForward.bvh
+ACCAD	accad_bvh/Male2/Male2_C11_RunTurnLeft90.bvh	64	30.0	2.1	0.97	0.86	1.0	1.5	5.0	Male2/Male2_C11_RunTurnLeft90.bvh
+ACCAD	accad_bvh/Male2/Male2_C12_RunTurnLeft45.bvh	53	30.0	1.8	0.98	0.9	1.17	1.56	6.4	Male2/Male2_C12_RunTurnLeft45.bvh
+ACCAD	accad_bvh/Male2/Male2_C13_RunTurnLeft135.bvh	78	30.0	2.6	1.06	0.84	1.07	1.43	6.3	Male2/Male2_C13_RunTurnLeft135.bvh
+ACCAD	accad_bvh/Male2/Male2_C14_RunTurnRight90.bvh	75	30.0	2.5	1.02	0.84	1.03	1.44	6.5	Male2/Male2_C14_RunTurnRight90.bvh
+ACCAD	accad_bvh/Male2/Male2_C15_RunTurnRight45.bvh	76	30.0	2.5	1.0	0.83	0.97	1.41	7.7	Male2/Male2_C15_RunTurnRight45.bvh
+ACCAD	accad_bvh/Male2/Male2_C16_RunTurnAround.bvh	105	30.0	3.5	0.97	0.82	0.96	1.46	8.6	Male2/Male2_C16_RunTurnAround.bvh
+ACCAD	accad_bvh/Male2/Male2_C16_RunTurnRight135.bvh	79	30.0	2.6	1.0	0.82	1.11	1.46	6.4	Male2/Male2_C16_RunTurnRight135.bvh
+ACCAD	accad_bvh/Male2/Male2_C17_RunChangeDirection.bvh	77	30.0	2.6	0.95	0.84	1.08	1.49	8.0	Male2/Male2_C17_RunChangeDirection.bvh
+ACCAD	accad_bvh/Male2/Male2_C18_RunToHopToWalk.bvh	120	30.0	4.0	0.97	0.9	1.01	1.59	8.1	Male2/Male2_C18_RunToHopToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_C19_RunToJumpToWalk.bvh	77	30.0	2.6	0.86	0.73	1.04	1.29	6.8	Male2/Male2_C19_RunToJumpToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_C1_StandToRun.bvh	112	30.0	3.7	1.0	0.83	0.96	1.41	4.2	Male2/Male2_C1_StandToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_C20_RunToPickupBox.bvh	69	30.0	2.3	0.96	0.78	1.01	0.8	7.7	Male2/Male2_C20_RunToPickupBox.bvh
+ACCAD	accad_bvh/Male2/Male2_C22_RunWithBox.bvh	25	30.0	0.8	0.98	0.98	1.06	1.58	3.4	Male2/Male2_C22_RunWithBox.bvh
+ACCAD	accad_bvh/Male2/Male2_C23_PutDownBoxToRun.bvh	80	30.0	2.7	1.0	0.72	1.02	0.81	6.3	Male2/Male2_C23_PutDownBoxToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_C24_QuickSidestepLeft.bvh	61	30.0	2.0	1.0	0.78	0.99	1.39	1.1	Male2/Male2_C24_QuickSidestepLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_C25_QuickSidestepRight.bvh	61	30.0	2.0	1.01	0.79	1.0	1.41	1.0	Male2/Male2_C25_QuickSidestepRight.bvh
+ACCAD	accad_bvh/Male2/Male2_C26_RunToCrouch.bvh	60	30.0	2.0	1.0	0.44	0.44	0.93	3.8	Male2/Male2_C26_RunToCrouch.bvh
+ACCAD	accad_bvh/Male2/Male2_C27_CrouchToRun.bvh	60	30.0	2.0	0.51	0.5	1.01	0.89	3.8	Male2/Male2_C27_CrouchToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_C2_RunToStand.bvh	67	30.0	2.2	0.91	0.87	1.0	1.55	3.5	Male2/Male2_C2_RunToStand.bvh
+ACCAD	accad_bvh/Male2/Male2_C3_Run.bvh	58	30.0	1.9	0.98	0.96	1.06	1.66	7.5	Male2/Male2_C3_Run.bvh
+ACCAD	accad_bvh/Male2/Male2_C4_RunToWalk.bvh	100	30.0	3.3	0.94	0.91	0.98	1.61	6.5	Male2/Male2_C4_RunToWalk.bvh
+ACCAD	accad_bvh/Male2/Male2_C5_WalkToRun.bvh	88	30.0	2.9	0.94	0.91	1.12	1.47	7.9	Male2/Male2_C5_WalkToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_C6_StandToRunBackwards.bvh	164	30.0	5.5	0.97	0.84	0.9	1.47	4.4	Male2/Male2_C6_StandToRunBackwards.bvh
+ACCAD	accad_bvh/Male2/Male2_C7_RunBackwards.bvh	78	30.0	2.6	1.07	0.94	0.94	1.63	7.8	Male2/Male2_C7_RunBackwards.bvh
+ACCAD	accad_bvh/Male2/Male2_C8_RunBackwardsToStand.bvh	97	30.0	3.2	1.01	0.91	1.0	1.56	4.7	Male2/Male2_C8_RunBackwardsToStand.bvh
+ACCAD	accad_bvh/Male2/Male2_C9_RunBackwardsTurnRunForward.bvh	88	30.0	2.9	0.96	0.86	1.07	1.5	7.6	Male2/Male2_C9_RunBackwardsTurnRunForward.bvh
+ACCAD	accad_bvh/Male2/Male2_D10_Victory2.bvh	320	30.0	10.7	1.0	0.77	0.98	1.43	3.3	Male2/Male2_D10_Victory2.bvh
+ACCAD	accad_bvh/Male2/Male2_D11_ReadyToTaunt1ToReady.bvh	162	30.0	5.4	0.97	0.89	0.9	1.57	0.6	Male2/Male2_D11_ReadyToTaunt1ToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D12_ReadyToTaunt1ToReady.bvh	162	30.0	5.4	0.97	0.92	0.93	1.6	1.0	Male2/Male2_D12_ReadyToTaunt1ToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D13_CrouchToReady.bvh	113	30.0	3.8	0.46	0.46	0.96	0.79	0.5	Male2/Male2_D13_CrouchToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D14_ReadyToCrouch.bvh	100	30.0	3.3	1.0	0.41	0.41	0.78	0.3	Male2/Male2_D14_ReadyToCrouch.bvh
+ACCAD	accad_bvh/Male2/Male2_D15_SwitchStance.bvh	92	30.0	3.1	1.0	0.92	0.93	1.58	0.5	Male2/Male2_D15_SwitchStance.bvh
+ACCAD	accad_bvh/Male2/Male2_D16_SwitchStanceMore.bvh	147	30.0	4.9	0.97	0.93	1.01	1.61	0.7	Male2/Male2_D16_SwitchStanceMore.bvh
+ACCAD	accad_bvh/Male2/Male2_D1_StandToReady.bvh	89	30.0	3.0	1.0	0.91	0.91	1.57	0.4	Male2/Male2_D1_StandToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D2_WalkToReady.bvh	132	30.0	4.4	1.01	0.92	0.92	1.6	3.6	Male2/Male2_D2_WalkToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D3_RunToReady.bvh	71	30.0	2.4	1.02	0.87	0.93	1.57	3.5	Male2/Male2_D3_RunToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D4_ReadyToRelax.bvh	123	30.0	4.1	0.93	0.93	1.01	1.6	0.6	Male2/Male2_D4_ReadyToRelax.bvh
+ACCAD	accad_bvh/Male2/Male2_D5_ReadyToWalkAway.bvh	134	30.0	4.5	0.96	0.93	1.0	1.63	4.1	Male2/Male2_D5_ReadyToWalkAway.bvh
+ACCAD	accad_bvh/Male2/Male2_D6_ReadyToRun.bvh	78	30.0	2.6	1.0	0.91	1.08	1.51	5.6	Male2/Male2_D6_ReadyToRun.bvh
+ACCAD	accad_bvh/Male2/Male2_D7_WalkToBow.bvh	183	30.0	6.1	0.94	0.91	1.0	1.44	3.6	Male2/Male2_D7_WalkToBow.bvh
+ACCAD	accad_bvh/Male2/Male2_D8_BowToReady.bvh	129	30.0	4.3	1.0	0.93	0.94	1.4	0.4	Male2/Male2_D8_BowToReady.bvh
+ACCAD	accad_bvh/Male2/Male2_D9_Victory1.bvh	397	30.0	13.2	1.0	0.42	1.0	0.97	3.7	Male2/Male2_D9_Victory1.bvh
+ACCAD	accad_bvh/Male2/Male2_D9_WarmUpToReadyToWarmUp.bvh	261	30.0	8.7	1.0	0.95	0.95	1.6	1.8	Male2/Male2_D9_WarmUpToReadyToWarmUp.bvh
+ACCAD	accad_bvh/Male2/Male2_E10_BodyHookRight.bvh	72	30.0	2.4	0.99	0.91	1.0	1.56	0.8	Male2/Male2_E10_BodyHookRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E10_SideStepRight.bvh	59	30.0	2.0	1.0	0.92	0.95	1.6	0.8	Male2/Male2_E10_SideStepRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E11_BackfistLeft.bvh	71	30.0	2.4	0.94	0.93	0.96	1.65	1.0	Male2/Male2_E11_BackfistLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E11_BlockLeftHigh.bvh	82	30.0	2.7	1.0	0.9	0.95	1.58	0.6	Male2/Male2_E11_BlockLeftHigh.bvh
+ACCAD	accad_bvh/Male2/Male2_E12_BackfistRight.bvh	72	30.0	2.4	0.97	0.96	0.97	1.68	1.1	Male2/Male2_E12_BackfistRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E12_BlockLeftLow.bvh	75	30.0	2.5	1.0	0.9	0.95	1.55	1.3	Male2/Male2_E12_BlockLeftLow.bvh
+ACCAD	accad_bvh/Male2/Male2_E13_BlockRightHigh.bvh	94	30.0	3.1	0.99	0.97	0.98	1.64	0.5	Male2/Male2_E13_BlockRightHigh.bvh
+ACCAD	accad_bvh/Male2/Male2_E13_BodyCrossLeft.bvh	66	30.0	2.2	0.99	0.87	0.99	1.36	0.3	Male2/Male2_E13_BodyCrossLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E14_BlockRightLow.bvh	89	30.0	3.0	1.0	0.93	0.98	1.61	0.7	Male2/Male2_E14_BlockRightLow.bvh
+ACCAD	accad_bvh/Male2/Male2_E14_BodyCrossRight.bvh	74	30.0	2.5	1.0	0.91	0.99	1.41	0.4	Male2/Male2_E14_BodyCrossRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E15_BlockLeftMiddle.bvh	70	30.0	2.3	0.99	0.91	0.99	1.61	0.2	Male2/Male2_E15_BlockLeftMiddle.bvh
+ACCAD	accad_bvh/Male2/Male2_E15_BodyJabRight.bvh	52	30.0	1.7	1.0	0.94	1.0	1.53	0.7	Male2/Male2_E15_BodyJabRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E16_BlockRightMiddle.bvh	76	30.0	2.5	1.0	0.96	0.97	1.65	0.3	Male2/Male2_E16_BlockRightMiddle.bvh
+ACCAD	accad_bvh/Male2/Male2_E16_BodyJabLeft.bvh	77	30.0	2.6	1.0	0.97	1.0	1.59	0.5	Male2/Male2_E16_BodyJabLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E17_BlockMiddleHigh.bvh	77	30.0	2.6	1.0	0.94	0.98	1.64	0.9	Male2/Male2_E17_BlockMiddleHigh.bvh
+ACCAD	accad_bvh/Male2/Male2_E18_BlockMiddleLow.bvh	90	30.0	3.0	1.0	0.88	0.95	1.55	1.3	Male2/Male2_E18_BlockMiddleLow.bvh
+ACCAD	accad_bvh/Male2/Male2_E19_DodgeLeft.bvh	78	30.0	2.6	0.98	0.93	1.0	1.4	0.2	Male2/Male2_E19_DodgeLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E1_JabLeft.bvh	101	30.0	3.4	1.0	0.98	1.0	1.68	0.5	Male2/Male2_E1_JabLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E1_TurnAroundRight.bvh	431	30.0	14.4	1.0	0.95	0.98	1.63	2.2	Male2/Male2_E1_TurnAroundRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E20_DodgeRight.bvh	85	30.0	2.8	0.99	0.92	0.99	1.57	0.2	Male2/Male2_E20_DodgeRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E21_DuckLeft.bvh	83	30.0	2.8	1.0	0.77	0.99	1.22	0.8	Male2/Male2_E21_DuckLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E22_DuckRight.bvh	77	30.0	2.6	1.0	0.79	1.0	1.34	0.8	Male2/Male2_E22_DuckRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E2_JabRight.bvh	86	30.0	2.9	0.99	0.97	1.0	1.66	0.6	Male2/Male2_E2_JabRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E2_TurnAroundLeft.bvh	393	30.0	13.1	0.99	0.96	0.98	1.63	2.1	Male2/Male2_E2_TurnAroundLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E3_Advance.bvh	186	30.0	6.2	1.0	0.91	1.02	1.59	3.7	Male2/Male2_E3_Advance.bvh
+ACCAD	accad_bvh/Male2/Male2_E3_CrossLeft.bvh	99	30.0	3.3	1.0	0.92	0.99	1.52	0.5	Male2/Male2_E3_CrossLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E4_CrossRight.bvh	74	30.0	2.5	1.0	0.96	0.99	1.47	0.4	Male2/Male2_E4_CrossRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E4_QuickAdvance.bvh	113	30.0	3.8	1.0	0.88	0.97	1.57	4.1	Male2/Male2_E4_QuickAdvance.bvh
+ACCAD	accad_bvh/Male2/Male2_E5_HookLeft.bvh	83	30.0	2.8	1.0	0.93	1.0	1.53	0.5	Male2/Male2_E5_HookLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E5_Retreat.bvh	232	30.0	7.7	1.01	0.94	1.01	1.63	3.3	Male2/Male2_E5_Retreat.bvh
+ACCAD	accad_bvh/Male2/Male2_E6_HookRight.bvh	78	30.0	2.6	0.99	0.94	1.0	1.63	0.9	Male2/Male2_E6_HookRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E6_QuickRetreat.bvh	162	30.0	5.4	1.0	0.85	0.94	1.49	4.6	Male2/Male2_E6_QuickRetreat.bvh
+ACCAD	accad_bvh/Male2/Male2_E7_SuperFastAdvance.bvh	128	30.0	4.3	1.01	0.84	1.01	1.53	4.3	Male2/Male2_E7_SuperFastAdvance.bvh
+ACCAD	accad_bvh/Male2/Male2_E7_UppercutLeft.bvh	79	30.0	2.6	1.0	0.94	1.0	1.64	0.7	Male2/Male2_E7_UppercutLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E8_Bounce.bvh	227	30.0	7.6	0.98	0.91	0.94	1.59	2.4	Male2/Male2_E8_Bounce.bvh
+ACCAD	accad_bvh/Male2/Male2_E8_UppercutRight.bvh	75	30.0	2.5	1.0	0.88	0.96	1.58	0.9	Male2/Male2_E8_UppercutRight.bvh
+ACCAD	accad_bvh/Male2/Male2_E9_BodyHookLeft.bvh	83	30.0	2.8	1.0	0.86	1.0	1.51	0.6	Male2/Male2_E9_BodyHookLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_E9_SideStepLeft.bvh	69	30.0	2.3	1.0	0.9	0.97	1.5	0.8	Male2/Male2_E9_SideStepLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_Extended_1.bvh	603	30.0	20.1	1.0	0.86	0.94	1.48	8.7	Male2/Male2_Extended_1.bvh
+ACCAD	accad_bvh/Male2/Male2_Extended_2.bvh	533	30.0	17.8	0.93	0.87	1.03	1.56	8.8	Male2/Male2_Extended_2.bvh
+ACCAD	accad_bvh/Male2/Male2_Extended_3.bvh	1591	30.0	53.0	1.0	0.23	1.0	0.42	34.5	Male2/Male2_Extended_3.bvh
+ACCAD	accad_bvh/Male2/Male2_Form_1.bvh	556	30.0	18.5	1.01	0.78	0.88	1.44	5.9	Male2/Male2_Form_1.bvh
+ACCAD	accad_bvh/Male2/Male2_G10_RoundhouseLeadingLeft.bvh	79	30.0	2.6	0.88	0.86	0.87	1.37	0.8	Male2/Male2_G10_RoundhouseLeadingLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G11_RoundhouseLeadingRight.bvh	101	30.0	3.4	0.87	0.85	0.86	1.36	0.8	Male2/Male2_G11_RoundhouseLeadingRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G12_CrescentLeft.bvh	84	30.0	2.8	0.95	0.89	0.94	1.54	0.9	Male2/Male2_G12_CrescentLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G13_CrescentRight.bvh	79	30.0	2.6	0.97	0.91	0.95	1.55	0.8	Male2/Male2_G13_CrescentRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G14_RoundhouseBodyLeft.bvh	83	30.0	2.8	0.94	0.88	0.88	1.5	0.7	Male2/Male2_G14_RoundhouseBodyLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G15_RoundhouseBodyRight.bvh	83	30.0	2.8	0.94	0.89	0.9	1.53	0.6	Male2/Male2_G15_RoundhouseBodyRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G16_DoubleKick.bvh	120	30.0	4.0	0.88	0.85	0.87	1.31	1.0	Male2/Male2_G16_DoubleKick.bvh
+ACCAD	accad_bvh/Male2/Male2_G17_PushKickLeft.bvh	137	30.0	4.6	0.97	0.9	0.92	1.56	1.0	Male2/Male2_G17_PushKickLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G18_PushKickRight.bvh	88	30.0	2.9	0.96	0.89	0.98	1.6	1.0	Male2/Male2_G18_PushKickRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G19_ReverseSpinCrescentLeft.bvh	96	30.0	3.2	1.0	0.85	0.92	1.49	0.9	Male2/Male2_G19_ReverseSpinCrescentLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G1_SidekickLeadingLeft.bvh	85	30.0	2.8	0.9	0.87	0.87	1.37	1.0	Male2/Male2_G1_SidekickLeadingLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G20_ReverseSpinCrescentRight.bvh	86	30.0	2.9	0.94	0.89	0.9	1.5	0.9	Male2/Male2_G20_ReverseSpinCrescentRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G2_FrontKick.bvh	70	30.0	2.3	0.96	0.91	0.91	1.58	0.7	Male2/Male2_G2_FrontKick.bvh
+ACCAD	accad_bvh/Male2/Male2_G3_SidekickLeadingRight.bvh	60	30.0	2.0	0.88	0.86	0.88	1.32	0.8	Male2/Male2_G3_SidekickLeadingRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G4_SpinningBackKick.bvh	83	30.0	2.8	0.92	0.88	0.9	1.46	1.0	Male2/Male2_G4_SpinningBackKick.bvh
+ACCAD	accad_bvh/Male2/Male2_G5_BackKick.bvh	69	30.0	2.3	0.91	0.86	0.87	1.25	1.0	Male2/Male2_G5_BackKick.bvh
+ACCAD	accad_bvh/Male2/Male2_G6_AxeKick.bvh	88	30.0	2.9	0.96	0.92	0.97	1.56	1.0	Male2/Male2_G6_AxeKick.bvh
+ACCAD	accad_bvh/Male2/Male2_G7_Capoeira.bvh	72	30.0	2.4	0.97	0.87	0.92	0.67	1.3	Male2/Male2_G7_Capoeira.bvh
+ACCAD	accad_bvh/Male2/Male2_G8_RoundhouseLeft.bvh	78	30.0	2.6	0.91	0.86	0.87	1.46	0.7	Male2/Male2_G8_RoundhouseLeft.bvh
+ACCAD	accad_bvh/Male2/Male2_G9_RoundhouseRight.bvh	55	30.0	1.8	0.89	0.87	0.87	1.49	0.5	Male2/Male2_G9_RoundhouseRight.bvh
+ACCAD	accad_bvh/Male2/Male2_G9_RoundhouseRightT2.bvh	85	30.0	2.8	0.93	0.84	0.92	1.48	0.7	Male2/Male2_G9_RoundhouseRightT2.bvh

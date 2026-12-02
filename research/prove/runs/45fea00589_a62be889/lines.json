@@ -1,0 +1,1264 @@
+{
+ "level": "45fea00589",
+ "sim": "a62be889",
+ "programs": "a051",
+ "rounds": 14,
+ "tries": 179580,
+ "machine_s": 4192,
+ "skated_h": 129.85,
+ "different_lines": 19137,
+ "asked_for": 43,
+ "named_in_the_design": 10,
+ "gaps": 33,
+ "more_than_planned": true,
+ "by_obstacles": {
+  "3": 1070,
+  "4": 748,
+  "5": 568,
+  "6": 657,
+  "7": 682,
+  "8": 785,
+  "9": 957,
+  "10": 1174,
+  "11": 1423,
+  "12": 1563,
+  "13": 1582,
+  "14": 1446,
+  "15": 1386,
+  "16": 1293,
+  "17": 1038,
+  "18": 824,
+  "19": 620,
+  "20": 486,
+  "21": 355,
+  "22": 252,
+  "23": 155,
+  "24": 71,
+  "25": 2
+ },
+ "from_a_spawn": 4919,
+ "longest": {
+  "obstacles": 25,
+  "secs": 83.78,
+  "value": 190350,
+  "seq": [
+   "East Headwall",
+   "Basin North-east Corner",
+   "Basin North Wall",
+   "Basin Hip",
+   "Basin Shoulder",
+   "Gauge Pool",
+   "The Weighbridge",
+   "Upper Eight",
+   "Lower Eight",
+   "Transformer Pads",
+   "West Brick Bank",
+   "Plaza Parapet",
+   "Gauge Rail",
+   "Guide Wall",
+   "gap Off the Slip",
+   "Gate Pier",
+   "Basin South-east Corner",
+   "Walk Ledge North",
+   "Sluice Gates",
+   "Crest Sill",
+   "Training Wall",
+   "Landing Ledge",
+   "Viaduct Pier Four",
+   "Undercroft Dip Four",
+   "Stoplog Slab East"
+  ],
+  "tricks": [
+   "Backside 180 to Switch Frontside Smith Grind",
+   "Switch Ollie",
+   "Switch Frontside Boardslide",
+   "Switch Inward Heelflip to Switch Frontside Crooked Grind",
+   "Switch Ollie to Switch Frontside Nosegrind",
+   "Switch Inward Heelflip, Upper Eight",
+   "Switch Kickflip, Lower Eight",
+   "Switch Ollie",
+   "Switch Frontside Shove-It",
+   "Switch Inward Heelflip",
+   "Nose Manual",
+   "Switch Ollie",
+   "Nose Manual",
+   "Switch Laser Flip",
+   "Switch Backside 180 to Backside 50-50",
+   "Ollie",
+   "Hardflip",
+   "Backside Nosegrind",
+   "Ollie",
+   "Backside 50-50",
+   "Backside 180",
+   "Switch Frontside Shove-It, Off the Slip",
+   "Switch Melon",
+   "Switch Frontside 180",
+   "Frontside Boardslide",
+   "Wallride",
+   "Laser Flip",
+   "Mute",
+   "Backside Nosegrind",
+   "Frontside 360",
+   "Kickflip",
+   "360 Flip"
+  ],
+  "file": "lines_45fea00589_a62be889_va051_0of2_r2.json.gz",
+  "node": 5189
+ },
+ "dearest": {
+  "obstacles": 24,
+  "secs": 92.68,
+  "value": 219816,
+  "seq": [
+   "Outfall Corner",
+   "Outfall South Wall",
+   "River Parapet 2",
+   "River Parapet 3",
+   "River Parapet 4",
+   "West Drain",
+   "Viaduct Pier One",
+   "The Elbow",
+   "Wing Wall",
+   "Hall South Wall",
+   "Middle Draft Hubba West",
+   "Middle Draft Bank",
+   "Baffle 4",
+   "Viaduct Pier Four",
+   "Lane Ledge",
+   "Training Wall",
+   "Undercroft Passage",
+   "Baffle 6",
+   "East Drain",
+   "East Draft Hubba West",
+   "Number Three",
+   "Marble Two",
+   "Hall East Gable",
+   "Walk Ramp"
+  ],
+  "tricks": [
+   "Backside Nosegrind",
+   "Backside 180 to Switch Frontside Crooked Grind",
+   "Switch Inward Heelflip",
+   "Switch Frontside Smith Grind",
+   "Switch Ollie",
+   "Switch Frontside Boardslide",
+   "Switch Backside 180 Laser Flip",
+   "Inward Heelflip",
+   "Method",
+   "Kickflip Transfer",
+   "Hardflip",
+   "Wallride to Fakie",
+   "Nosegrab",
+   "Backside 180",
+   "Switch Backside Lipslide",
+   "Switch Heelflip",
+   "Switch Hardflip",
+   "Switch Backside 360",
+   "Switch Frontside Shove-It",
+   "Switch Backside Boardslide",
+   "Switch Pop Shove-It",
+   "Switch Backside 50-50",
+   "Frontside Shove-It",
+   "Laser Flip to Frontside 5-0",
+   "Frontside 180",
+   "Switch Pop Shove-It",
+   "Switch Backside Nosegrind",
+   "Switch Pop Shove-It",
+   "Switch Hardflip to Switch Backside Crooked Grind",
+   "Switch Ollie",
+   "Switch Hardflip",
+   "Switch Inward Heelflip to Switch Frontside Smith Grind",
+   "Switch Heelflip",
+   "Switch Frontside Nosegrind",
+   "Switch Inward Heelflip",
+   "Switch 360 Flip",
+   "Manual"
+  ],
+  "file": "lines_45fea00589_a62be889_va051_0of2_r5.json.gz",
+  "node": 6139
+ },
+ "median_secs": 48.94,
+ "by_how": {
+  "flat": [
+   15213,
+   10458
+  ],
+  "gap": [
+   7357,
+   3669
+  ],
+  "grind": [
+   38707,
+   18917
+  ],
+  "lip": [
+   14999,
+   5958
+  ],
+  "over": [
+   10450,
+   6116
+  ],
+  "pad": [
+   23977,
+   6505
+  ],
+  "slappy": [
+   489,
+   144
+  ],
+  "up": [
+   43734,
+   6763
+  ],
+  "wall": [
+   6274,
+   3613
+  ]
+ },
+ "kinds": {
+  "air": 88205,
+  "grind": 27553,
+  "manual": 8105,
+  "revert": 1164,
+  "wall": 3800
+ },
+ "tricks": 1603,
+ "gaps_landed": 25,
+ "gap_names": 25,
+ "gap_times": {
+  "Over the Weir": 2284,
+  "Flip Gap": 879,
+  "Off the Terrace": 528,
+  "Upper Eight": 332,
+  "Haul Road Drop": 264,
+  "Lower Eight": 199,
+  "Fish Steps One": 144,
+  "Fish Steps Four": 140,
+  "Fish Steps Six": 139,
+  "Balcony Sixteen": 127,
+  "Fish Steps Five": 120,
+  "Fish Steps Two": 120,
+  "Basin Seventeen": 119,
+  "Fish Steps Three": 103,
+  "Off the Sill": 98,
+  "Balcony Drop": 83,
+  "Off the Forecourt": 74,
+  "Parapet Drop": 70,
+  "Off the Slip": 68,
+  "Over the Pool": 65,
+  "Basin Hip Transfer": 56,
+  "Spout Gap": 53,
+  "Outfall Hip Transfer": 48,
+  "Elbow to the Steps": 36,
+  "Headwall Drop": 21
+ },
+ "obstacles": 182,
+ "obstacles_landed": 181,
+ "never_landed": [
+  {
+   "spot": 197,
+   "name": "Crates",
+   "kind": "pad",
+   "zone": "hall",
+   "ways": 0,
+   "tries": 0,
+   "why": "the program found no way onto it"
+  }
+ ],
+ "landed_but_in_no_line": [
+  {
+   "spot": 170,
+   "name": "Arch Bank East",
+   "kind": "bank",
+   "zone": "terrace",
+   "ways": 11,
+   "tries": 630,
+   "landed": 1,
+   "why": "landed 1 times, never in a line of three"
+  },
+  {
+   "spot": 66,
+   "name": "Control Balcony",
+   "kind": "ledge",
+   "zone": "hall",
+   "ways": 1,
+   "tries": 0,
+   "landed": 10,
+   "why": "landed 10 times, never in a line of three"
+  }
+ ],
+ "links": 3695,
+ "link_secs": {
+  "times": 39584,
+  "share_under_3": 0.5354688763136621,
+  "median_of_pairs": 3.71
+ },
+ "slow_to_leave": [
+  {
+   "spot": 89,
+   "name": "Undercroft Bank East",
+   "mean_s": 7.25,
+   "fastest_s": 4.67,
+   "next": 3,
+   "n": 3
+  },
+  {
+   "spot": 139,
+   "name": "River Parapet 6",
+   "mean_s": 6.74,
+   "fastest_s": 1.71,
+   "next": 12,
+   "n": 70
+  },
+  {
+   "spot": 175,
+   "name": "Landing Stage",
+   "mean_s": 5.74,
+   "fastest_s": 0.06,
+   "next": 22,
+   "n": 813
+  },
+  {
+   "spot": 174,
+   "name": "Hoist Plinth",
+   "mean_s": 5.13,
+   "fastest_s": 1.36,
+   "next": 19,
+   "n": 154
+  },
+  {
+   "spot": 121,
+   "name": "Landing Parapet",
+   "mean_s": 4.97,
+   "fastest_s": 0.0,
+   "next": 36,
+   "n": 693
+  },
+  {
+   "spot": 145,
+   "name": "Counting House",
+   "mean_s": 4.9,
+   "fastest_s": 2.22,
+   "next": 15,
+   "n": 159
+  },
+  {
+   "spot": 120,
+   "name": "Haul Parapet Bottom",
+   "mean_s": 4.84,
+   "fastest_s": 0.0,
+   "next": 34,
+   "n": 545
+  },
+  {
+   "spot": 61,
+   "name": "Generator Plinth",
+   "mean_s": 4.75,
+   "fastest_s": 1.5,
+   "next": 12,
+   "n": 33
+  },
+  {
+   "spot": 161,
+   "name": "Pool Wall West",
+   "mean_s": 4.71,
+   "fastest_s": 0.0,
+   "next": 19,
+   "n": 416
+  },
+  {
+   "spot": 165,
+   "name": "Plaza Parapet",
+   "mean_s": 4.69,
+   "fastest_s": 0.0,
+   "next": 24,
+   "n": 64
+  },
+  {
+   "spot": 93,
+   "name": "Walk Ramp",
+   "mean_s": 4.61,
+   "fastest_s": 0.06,
+   "next": 8,
+   "n": 48
+  },
+  {
+   "spot": 20000,
+   "name": "20000",
+   "mean_s": 4.58,
+   "fastest_s": 4.02,
+   "next": 3,
+   "n": 5
+  },
+  {
+   "spot": 78,
+   "name": "East Draft Bank",
+   "mean_s": 4.56,
+   "fastest_s": 0.07,
+   "next": 30,
+   "n": 79
+  },
+  {
+   "spot": 124,
+   "name": "Haul Kerb",
+   "mean_s": 4.5,
+   "fastest_s": 0.97,
+   "next": 24,
+   "n": 270
+  },
+  {
+   "spot": 140,
+   "name": "River Parapet 5",
+   "mean_s": 4.5,
+   "fastest_s": 0.57,
+   "next": 22,
+   "n": 88
+  },
+  {
+   "spot": 20006,
+   "name": "20006",
+   "mean_s": 4.37,
+   "fastest_s": 4.37,
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 144,
+   "name": "River Parapet 1",
+   "mean_s": 4.36,
+   "fastest_s": 0.57,
+   "next": 20,
+   "n": 131
+  },
+  {
+   "spot": 119,
+   "name": "Haul Parapet Middle",
+   "mean_s": 4.33,
+   "fastest_s": 0.0,
+   "next": 32,
+   "n": 990
+  },
+  {
+   "spot": 142,
+   "name": "River Parapet 3",
+   "mean_s": 4.33,
+   "fastest_s": 1.42,
+   "next": 24,
+   "n": 164
+  },
+  {
+   "spot": 10026,
+   "name": "gap Elbow to the Steps",
+   "mean_s": 4.28,
+   "fastest_s": 1.24,
+   "next": 2,
+   "n": 22
+  },
+  {
+   "spot": 99,
+   "name": "Baffle 1",
+   "mean_s": 4.24,
+   "fastest_s": 0.04,
+   "next": 42,
+   "n": 392
+  },
+  {
+   "spot": 195,
+   "name": "Road Barriers",
+   "mean_s": 4.22,
+   "fastest_s": 0.15,
+   "next": 9,
+   "n": 146
+  },
+  {
+   "spot": 2,
+   "name": "Gatehouse Wall",
+   "mean_s": 4.21,
+   "fastest_s": 0.1,
+   "next": 24,
+   "n": 96
+  },
+  {
+   "spot": 10022,
+   "name": "gap Headwall Drop",
+   "mean_s": 4.18,
+   "fastest_s": 2.17,
+   "next": 5,
+   "n": 12
+  },
+  {
+   "spot": 143,
+   "name": "River Parapet 2",
+   "mean_s": 4.18,
+   "fastest_s": 0.0,
+   "next": 24,
+   "n": 164
+  },
+  {
+   "spot": 29,
+   "name": "Basin South-west Corner",
+   "mean_s": 4.17,
+   "fastest_s": 0.87,
+   "next": 14,
+   "n": 43
+  },
+  {
+   "spot": 85,
+   "name": "Terrace Ledge Four",
+   "mean_s": 4.14,
+   "fastest_s": 0.0,
+   "next": 27,
+   "n": 86
+  },
+  {
+   "spot": 15,
+   "name": "East Brick Bank",
+   "mean_s": 4.1,
+   "fastest_s": 1.32,
+   "next": 22,
+   "n": 53
+  },
+  {
+   "spot": 97,
+   "name": "Viaduct Pier Four",
+   "mean_s": 4.09,
+   "fastest_s": 0.0,
+   "next": 55,
+   "n": 2397
+  },
+  {
+   "spot": 14,
+   "name": "West Brick Bank",
+   "mean_s": 4.08,
+   "fastest_s": 0.09,
+   "next": 26,
+   "n": 75
+  },
+  {
+   "spot": 141,
+   "name": "River Parapet 4",
+   "mean_s": 4.07,
+   "fastest_s": 0.0,
+   "next": 20,
+   "n": 140
+  },
+  {
+   "spot": 182,
+   "name": "Undercroft Passage",
+   "mean_s": 4.04,
+   "fastest_s": 2.53,
+   "next": 4,
+   "n": 8
+  },
+  {
+   "spot": 56,
+   "name": "Pit One Spout",
+   "mean_s": 4.0,
+   "fastest_s": 0.3,
+   "next": 21,
+   "n": 70
+  },
+  {
+   "spot": 172,
+   "name": "Stoplog Slab West",
+   "mean_s": 3.98,
+   "fastest_s": 0.37,
+   "next": 16,
+   "n": 78
+  },
+  {
+   "spot": 196,
+   "name": "Stoplogs",
+   "mean_s": 3.97,
+   "fastest_s": 0.0,
+   "next": 4,
+   "n": 14
+  },
+  {
+   "spot": 51,
+   "name": "Hall North Wall",
+   "mean_s": 3.93,
+   "fastest_s": 0.0,
+   "next": 33,
+   "n": 135
+  },
+  {
+   "spot": 176,
+   "name": "Gauge House",
+   "mean_s": 3.88,
+   "fastest_s": 1.91,
+   "next": 16,
+   "n": 114
+  },
+  {
+   "spot": 125,
+   "name": "Outfall North Wall",
+   "mean_s": 3.87,
+   "fastest_s": 0.0,
+   "next": 27,
+   "n": 218
+  },
+  {
+   "spot": 115,
+   "name": "Landing Ledge",
+   "mean_s": 3.83,
+   "fastest_s": 0.0,
+   "next": 28,
+   "n": 871
+  },
+  {
+   "spot": 117,
+   "name": "Sluice Gates",
+   "mean_s": 3.83,
+   "fastest_s": 0.1,
+   "next": 30,
+   "n": 651
+  },
+  {
+   "spot": 36,
+   "name": "Basin East Wall",
+   "mean_s": 3.81,
+   "fastest_s": 0.0,
+   "next": 26,
+   "n": 211
+  },
+  {
+   "spot": 55,
+   "name": "Pit One",
+   "mean_s": 3.81,
+   "fastest_s": 0.0,
+   "next": 22,
+   "n": 99
+  },
+  {
+   "spot": 23,
+   "name": "Gable Quarter",
+   "mean_s": 3.8,
+   "fastest_s": 0.84,
+   "next": 27,
+   "n": 201
+  },
+  {
+   "spot": 189,
+   "name": "Screens Quarter",
+   "mean_s": 3.78,
+   "fastest_s": 0.1,
+   "next": 24,
+   "n": 104
+  },
+  {
+   "spot": 67,
+   "name": "Roll-in",
+   "mean_s": 3.77,
+   "fastest_s": 2.79,
+   "next": 3,
+   "n": 4
+  },
+  {
+   "spot": 194,
+   "name": "Timber Stack",
+   "mean_s": 3.72,
+   "fastest_s": 1.34,
+   "next": 17,
+   "n": 149
+  },
+  {
+   "spot": 50,
+   "name": "Hall South Wall",
+   "mean_s": 3.72,
+   "fastest_s": 0.35,
+   "next": 32,
+   "n": 134
+  },
+  {
+   "spot": 112,
+   "name": "Flip Landing",
+   "mean_s": 3.66,
+   "fastest_s": 0.05,
+   "next": 22,
+   "n": 242
+  },
+  {
+   "spot": 11,
+   "name": "West Tree Planter",
+   "mean_s": 3.65,
+   "fastest_s": 1.04,
+   "next": 15,
+   "n": 33
+  },
+  {
+   "spot": 72,
+   "name": "West Draft Bank",
+   "mean_s": 3.62,
+   "fastest_s": 0.15,
+   "next": 20,
+   "n": 40
+  },
+  {
+   "spot": 128,
+   "name": "Outfall Corner",
+   "mean_s": 3.61,
+   "fastest_s": 0.0,
+   "next": 15,
+   "n": 67
+  },
+  {
+   "spot": 9,
+   "name": "West Bench",
+   "mean_s": 3.6,
+   "fastest_s": 0.27,
+   "next": 13,
+   "n": 31
+  },
+  {
+   "spot": 34,
+   "name": "Basin North Wall",
+   "mean_s": 3.56,
+   "fastest_s": 0.28,
+   "next": 26,
+   "n": 255
+  },
+  {
+   "spot": 68,
+   "name": "Balcony Sixteen",
+   "mean_s": 3.56,
+   "fastest_s": 0.28,
+   "next": 9,
+   "n": 25
+  },
+  {
+   "spot": 35,
+   "name": "Basin North-east Corner",
+   "mean_s": 3.55,
+   "fastest_s": 0.0,
+   "next": 20,
+   "n": 215
+  },
+  {
+   "spot": 111,
+   "name": "Flip Bucket",
+   "mean_s": 3.52,
+   "fastest_s": 0.0,
+   "next": 23,
+   "n": 234
+  },
+  {
+   "spot": 106,
+   "name": "The Elbow",
+   "mean_s": 3.51,
+   "fastest_s": 0.07,
+   "next": 26,
+   "n": 625
+  },
+  {
+   "spot": 37,
+   "name": "Basin South-east Corner",
+   "mean_s": 3.5,
+   "fastest_s": 0.0,
+   "next": 21,
+   "n": 118
+  },
+  {
+   "spot": 58,
+   "name": "Pit Two",
+   "mean_s": 3.44,
+   "fastest_s": 0.0,
+   "next": 31,
+   "n": 88
+  },
+  {
+   "spot": 116,
+   "name": "The Fan",
+   "mean_s": 3.42,
+   "fastest_s": 0.96,
+   "next": 22,
+   "n": 125
+  },
+  {
+   "spot": 47,
+   "name": "East Penstock",
+   "mean_s": 3.42,
+   "fastest_s": 0.04,
+   "next": 26,
+   "n": 86
+  },
+  {
+   "spot": 92,
+   "name": "Undercroft Ledge East",
+   "mean_s": 3.42,
+   "fastest_s": 0.28,
+   "next": 21,
+   "n": 104
+  },
+  {
+   "spot": 179,
+   "name": "Undercroft Dip Two",
+   "mean_s": 3.42,
+   "fastest_s": 0.0,
+   "next": 11,
+   "n": 28
+  },
+  {
+   "spot": 20,
+   "name": "Upper Handrail",
+   "mean_s": 3.38,
+   "fastest_s": 0.83,
+   "next": 16,
+   "n": 45
+  },
+  {
+   "spot": 129,
+   "name": "Outfall South Wall",
+   "mean_s": 3.35,
+   "fastest_s": 0.21,
+   "next": 22,
+   "n": 74
+  },
+  {
+   "spot": 135,
+   "name": "West Drain",
+   "mean_s": 3.35,
+   "fastest_s": 0.04,
+   "next": 13,
+   "n": 49
+  },
+  {
+   "spot": 186,
+   "name": "Rake Kerb",
+   "mean_s": 3.35,
+   "fastest_s": 0.46,
+   "next": 35,
+   "n": 321
+  },
+  {
+   "spot": 3,
+   "name": "Planter One",
+   "mean_s": 3.34,
+   "fastest_s": 0.33,
+   "next": 29,
+   "n": 238
+  },
+  {
+   "spot": 54,
+   "name": "The Headrace",
+   "mean_s": 3.31,
+   "fastest_s": 0.0,
+   "next": 23,
+   "n": 62
+  },
+  {
+   "spot": 24,
+   "name": "The Mosaic",
+   "mean_s": 3.3,
+   "fastest_s": 0.09,
+   "next": 35,
+   "n": 295
+  },
+  {
+   "spot": 25,
+   "name": "Transformer Pads",
+   "mean_s": 3.29,
+   "fastest_s": 0.0,
+   "next": 24,
+   "n": 141
+  },
+  {
+   "spot": 91,
+   "name": "Undercroft Ledge West",
+   "mean_s": 3.29,
+   "fastest_s": 0.94,
+   "next": 8,
+   "n": 48
+  },
+  {
+   "spot": 87,
+   "name": "Walk Ledge North",
+   "mean_s": 3.27,
+   "fastest_s": 0.0,
+   "next": 36,
+   "n": 853
+  },
+  {
+   "spot": 5,
+   "name": "Planter Two",
+   "mean_s": 3.26,
+   "fastest_s": 0.36,
+   "next": 26,
+   "n": 96
+  },
+  {
+   "spot": 22,
+   "name": "Retaining Bank",
+   "mean_s": 3.25,
+   "fastest_s": 1.66,
+   "next": 5,
+   "n": 10
+  },
+  {
+   "spot": 10,
+   "name": "East Bench",
+   "mean_s": 3.24,
+   "fastest_s": 0.82,
+   "next": 16,
+   "n": 61
+  },
+  {
+   "spot": 62,
+   "name": "Marble One",
+   "mean_s": 3.21,
+   "fastest_s": 1.03,
+   "next": 24,
+   "n": 199
+  },
+  {
+   "spot": 4,
+   "name": "The Weighbridge",
+   "mean_s": 3.2,
+   "fastest_s": 1.16,
+   "next": 39,
+   "n": 272
+  },
+  {
+   "spot": 6,
+   "name": "Gauge Rail",
+   "mean_s": 3.2,
+   "fastest_s": 0.41,
+   "next": 35,
+   "n": 268
+  },
+  {
+   "spot": 10024,
+   "name": "gap Parapet Drop",
+   "mean_s": 3.18,
+   "fastest_s": 2.37,
+   "next": 1,
+   "n": 2
+  },
+  {
+   "spot": 10011,
+   "name": "gap Balcony Drop",
+   "mean_s": 3.17,
+   "fastest_s": 1.91,
+   "next": 8,
+   "n": 20
+  },
+  {
+   "spot": 190,
+   "name": "Pool Ramp West",
+   "mean_s": 3.17,
+   "fastest_s": 0.04,
+   "next": 23,
+   "n": 74
+  },
+  {
+   "spot": 1,
+   "name": "The Wave",
+   "mean_s": 3.17,
+   "fastest_s": 1.5,
+   "next": 13,
+   "n": 21
+  },
+  {
+   "spot": 185,
+   "name": "Rack Wall",
+   "mean_s": 3.17,
+   "fastest_s": 1.59,
+   "next": 10,
+   "n": 32
+  },
+  {
+   "spot": 52,
+   "name": "Hall West Gable",
+   "mean_s": 3.16,
+   "fastest_s": 0.1,
+   "next": 11,
+   "n": 18
+  },
+  {
+   "spot": 63,
+   "name": "Marble Two",
+   "mean_s": 3.15,
+   "fastest_s": 0.0,
+   "next": 19,
+   "n": 88
+  },
+  {
+   "spot": 8,
+   "name": "Gauge Pool",
+   "mean_s": 3.15,
+   "fastest_s": 0.0,
+   "next": 36,
+   "n": 476
+  },
+  {
+   "spot": 132,
+   "name": "Levee Bank Two",
+   "mean_s": 3.14,
+   "fastest_s": 0.07,
+   "next": 20,
+   "n": 60
+  },
+  {
+   "spot": 94,
+   "name": "Viaduct Pier One",
+   "mean_s": 3.14,
+   "fastest_s": 0.0,
+   "next": 25,
+   "n": 963
+  },
+  {
+   "spot": 26,
+   "name": "Bus Rail",
+   "mean_s": 3.13,
+   "fastest_s": 0.08,
+   "next": 22,
+   "n": 127
+  },
+  {
+   "spot": 181,
+   "name": "Undercroft Dip Four",
+   "mean_s": 3.12,
+   "fastest_s": 0.0,
+   "next": 33,
+   "n": 167
+  },
+  {
+   "spot": 10015,
+   "name": "gap Spout Gap",
+   "mean_s": 3.1,
+   "fastest_s": 1.4,
+   "next": 7,
+   "n": 18
+  },
+  {
+   "spot": 126,
+   "name": "Outfall Hip",
+   "mean_s": 3.09,
+   "fastest_s": 1.27,
+   "next": 21,
+   "n": 96
+  },
+  {
+   "spot": 19,
+   "name": "East Hubba",
+   "mean_s": 3.09,
+   "fastest_s": 0.0,
+   "next": 31,
+   "n": 144
+  },
+  {
+   "spot": 48,
+   "name": "East Pipe Back",
+   "mean_s": 3.05,
+   "fastest_s": 0.07,
+   "next": 13,
+   "n": 22
+  },
+  {
+   "spot": 20012,
+   "name": "20012",
+   "mean_s": 3.03,
+   "fastest_s": 2.1,
+   "next": 2,
+   "n": 3
+  },
+  {
+   "spot": 12,
+   "name": "East Tree Planter",
+   "mean_s": 3.02,
+   "fastest_s": 0.07,
+   "next": 24,
+   "n": 86
+  },
+  {
+   "spot": 81,
+   "name": "East Wing Wall",
+   "mean_s": 3.0,
+   "fastest_s": 0.0,
+   "next": 29,
+   "n": 418
+  },
+  {
+   "spot": 20005,
+   "name": "20005",
+   "mean_s": 2.95,
+   "fastest_s": 2.73,
+   "next": 1,
+   "n": 2
+  },
+  {
+   "spot": 20009,
+   "name": "20009",
+   "mean_s": 2.8,
+   "fastest_s": 2.8,
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 20010,
+   "name": "20010",
+   "mean_s": 2.33,
+   "fastest_s": 2.33,
+   "next": 1,
+   "n": 1
+  }
+ ],
+ "nothing_after": [
+  {
+   "spot": 66,
+   "name": "Control Balcony",
+   "landed": 10
+  },
+  {
+   "spot": 169,
+   "name": "Arch Bank Middle",
+   "landed": 5
+  },
+  {
+   "spot": 10000,
+   "name": "gap Upper Eight",
+   "landed": 332
+  },
+  {
+   "spot": 10001,
+   "name": "gap Lower Eight",
+   "landed": 199
+  },
+  {
+   "spot": 10002,
+   "name": "gap Fish Steps One",
+   "landed": 144
+  },
+  {
+   "spot": 10003,
+   "name": "gap Fish Steps Two",
+   "landed": 120
+  },
+  {
+   "spot": 10004,
+   "name": "gap Fish Steps Three",
+   "landed": 103
+  },
+  {
+   "spot": 10005,
+   "name": "gap Fish Steps Four",
+   "landed": 140
+  },
+  {
+   "spot": 10006,
+   "name": "gap Fish Steps Five",
+   "landed": 120
+  },
+  {
+   "spot": 10007,
+   "name": "gap Fish Steps Six",
+   "landed": 139
+  },
+  {
+   "spot": 10009,
+   "name": "gap Basin Seventeen",
+   "landed": 119
+  },
+  {
+   "spot": 10010,
+   "name": "gap Balcony Sixteen",
+   "landed": 127
+  },
+  {
+   "spot": 10016,
+   "name": "gap Over the Weir",
+   "landed": 2284
+  },
+  {
+   "spot": 10017,
+   "name": "gap Over the Weir",
+   "landed": 2284
+  },
+  {
+   "spot": 10019,
+   "name": "gap Basin Hip Transfer",
+   "landed": 56
+  },
+  {
+   "spot": 10021,
+   "name": "gap Outfall Hip Transfer",
+   "landed": 48
+  },
+  {
+   "spot": 10023,
+   "name": "gap Headwall Drop",
+   "landed": 21
+  },
+  {
+   "spot": 10028,
+   "name": "gap Off the Terrace",
+   "landed": 528
+  },
+  {
+   "spot": 10029,
+   "name": "gap Off the Terrace",
+   "landed": 528
+  },
+  {
+   "spot": 10030,
+   "name": "gap Off the Terrace",
+   "landed": 528
+  },
+  {
+   "spot": 10032,
+   "name": "gap Haul Road Drop",
+   "landed": 264
+  }
+ ],
+ "one_or_two_after": [
+  {
+   "spot": 20005,
+   "name": "20005",
+   "next": 1,
+   "n": 2
+  },
+  {
+   "spot": 10024,
+   "name": "gap Parapet Drop",
+   "next": 1,
+   "n": 2
+  },
+  {
+   "spot": 193,
+   "name": "Pallets",
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 20010,
+   "name": "20010",
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 20006,
+   "name": "20006",
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 20009,
+   "name": "20009",
+   "next": 1,
+   "n": 1
+  },
+  {
+   "spot": 10026,
+   "name": "gap Elbow to the Steps",
+   "next": 2,
+   "n": 22
+  },
+  {
+   "spot": 20012,
+   "name": "20012",
+   "next": 2,
+   "n": 3
+  }
+ ]
+}

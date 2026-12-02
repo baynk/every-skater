@@ -1,0 +1,231 @@
+EVERY SKATER
+
+A disused waterworks in autumn, an hour before sunset. Everything in it runs
+downhill from the forebay to the tailrace, and one obstacle leads into the
+next. A run lasts two minutes. A line of tricks is worth its tricks times the
+number of different obstacles in it, and a fall loses it.
+
+Until 29 November 2026 the game was called Tailrace. What was saved under that
+name is still there. The tailrace of the station is a place in it and keeps
+its name.
+
+Before the first run
+
+1. Double-click Every-Skater.zip. The Finder unpacks it and puts Every Skater
+   beside it, 1.0 GB. Drag it to Applications, or leave it where it is.
+2. Double-click Every Skater. Nothing has to be installed first, and it asks
+   for no account and no network. If macOS says that it was not opened, see
+   below; that is to be done once.
+3. The first start takes longer than the later ones, because the graphics card
+   gets the game ready once. The line at the bottom stands still for part of
+   that time; the game has not hung. On a Mac that has never seen it, the
+   title came after 10 seconds and the place after 58; on one that knows its
+   pictures 3 and 9, the second start 3 and 8.
+4. The name comes first, for about three seconds or until the title is there;
+   any key or button ends it. Press Enter on a keyboard or A on a gamepad.
+   Before the first run a card shows the buttons, and the same key again
+   starts the run. Tab opens all the controls and tricks at any time; with a
+   gamepad they are in the pause (Menu).
+
+If macOS does not open it
+
+The app is signed on the Mac it was made on, and not notarized: Apple does
+that only for paid developer accounts. A copy that has never left that Mac
+carries no mark of a download, and a double-click opens it like any other app.
+
+A copy that came by a browser, by mail or by AirDrop carries that mark, and
+macOS stops it the first time. Go on only if you know who gave you the file.
+
+On macOS 15 and newer: double-click Every Skater once. macOS says “Every
+Skater” Not Opened. Press Done, not Move to Trash. Open System Settings (in
+the Apple menu), then Privacy & Security, and scroll down to Security. Beside
+the line about Every Skater press Open Anyway; the button is there for about
+an hour after the try. Press Open Anyway once more in the window that asks,
+and give the Mac's password or a fingerprint. From then on it opens by a
+double-click.
+
+On macOS 13 and 14: hold Control, click Every Skater, choose Open, and press
+Open in the window that asks. The way over System Settings works there, too.
+
+What it runs on
+
+- A Mac with macOS 13 or newer. The program is for Apple silicon and Intel. It
+  was built and tested on a Mac Studio with an M1 Max and, since 27 November,
+  on a MacBook Pro with an M3 Pro and macOS 26; nobody has started it on an
+  Intel Mac or on an older macOS. There is no build for Windows or Linux.
+- It is made to run at 60 pictures a second and more. On the MacBook Pro with
+  an M3 Pro two whole runs of the build before the help texts were put right
+  in full screen had 80.7 and 81.0 pictures a second: half of them took 12.5
+  ms or less, 99 of 100 no more than 14.4 ms, the longest 31.4 ms. (Of about
+  10,100 pictures 8 and 3 were drawn while the window could not be seen, so by
+  the tool's own rule it is no evidence. Rounds 3, 5 and 6 were measured in a
+  window of 1920 by 1080, with 96 pictures a second; this is the whole screen,
+  3024 by 1898.)
+- About 1.0 GB on the disk.
+- A keyboard, or a standard gamepad. Every key and button can be changed in
+  Settings.
+
+Where it keeps things, and how to remove it
+
+- Settings, best scores, lines that were kept and what was found lie in your
+  home folder, in Library/Application Support/Godot/app_userdata/Tailrace: the
+  folder has kept the game's first name, so that nothing is lost. (In the
+  Finder: Go, Go to Folder, then that path with ~/ before it.) A newer copy of
+  the game, and one that was still called Tailrace, finds them there. Nothing
+  is sent anywhere.
+- To remove the game, put Every Skater and the zip into the Trash. To remove
+  the scores and settings, put that folder Tailrace into the Trash, too; the
+  folders around it may belong to other games.
+- The game writes nothing else. macOS keeps its own cache of what the graphics
+  card was told, and clears it by itself.
+
+The keys
+
+Four buttons do the tricks and two turn. All of them are held and let go, and
+what they do depends on where he is: on the ground, in the air, over an edge,
+at a wall. He keeps his speed by himself and is steered with A and D or the
+left stick; hold S and he stops and stands until you push with W or Shift.
+With He pushes in Settings he can be told to push only when you do. Speed in
+Settings is Fast as the game comes; Usual is slower, nearer to how people
+skate, and leaves more time to line things up.
+
+The first trick is one button: hold Space, let go, and it is an ollie. With J
+in the air, let go of before the landing, it is a kickflip. A flip pressed a
+moment too early, just before the wheels are down, is kept and comes after the
+landing.
+
+To grind, hold Space and L beside an edge and let go of Space: he comes onto
+it by himself. Which grind it is, is the direction held with them; the
+lipslide's is for coming down. At an edge a line at the bottom says the keys
+for the next grind you have not done, and on the edge itself “now” stands
+while a jump would take it, or else what is missing, like closer, faster, or
+which way to turn. Both can be turned off in Settings (Grind help, Prompts);
+without the help he has to be steered onto the edge.
+
+A touch that leaves him on the board keeps the line and takes half of the time
+it has left; a second one within two seconds ends it, paid whole. A fall loses
+it. The first run teaches one thing at a time, first “Hold Shift: push”, then
+the jump, then “Beside an edge: Space, hold L”. Once, when a line has become
+worth something, the screen says when it is safe: “Ride on: when the bar is
+empty, the points are yours”. Tab has two pages: “How to do it”, and “Tricks
+you can do now” with the keys of every grind for an edge on the left and on
+the right.
+
+The camera rides about 1.9 m up and 4.2 m behind and looks about 9 degrees
+down, nearer than that only where there is no room; it follows slowly, stays
+behind him and has him in the middle, also while he grinds. V goes between two
+ways of it while skating, and Settings have its distance, height, lens and
+hand. Turning is Calm as it comes: while a key is held he turns by at most 75,
+then 88 degrees a second, a stick in proportion; Quick, also in Settings, is
+110 and 140, as it was in the build before. (A game started with --turn=quick
+or --turn=calm goes by that and does not keep it.)
+
+Songs: N plays the next one and B the one before, anywhere; with a gamepad the
+D-pad right and left while skating and in the pause, RB and LB on the pages.
+In Settings, Song is Shuffle or one of the ten songs, and Music order is
+Shuffle, Calm first or Loud first. No songs were added. Every key and button
+can be moved.
+
+- Pop: Space on the keyboard, A on a gamepad. Hold: crouch: the longer, the
+  higher. Rolls up kerbs, gains speed on ramps. Let go: jump.
+- Flip: J on the keyboard, X on a gamepad. Hold: in the air: the board turns
+  under you. Let go: catch it.
+- Grab: K on the keyboard, B on a gamepad. Hold: in the air: take hold of the
+  board. Let go: let go of it before you land.
+- Lock: L on the keyboard, Y on a gamepad. Hold: as you jump beside an edge:
+  you grind. On the flat: a manual. At a wall: you ride it. Let go: a manual
+  ends.
+- Turn: Q, E on the keyboard, LB, RB on a gamepad. Hold: in the air: spin.
+  With Pop: wind up for a 360. Rolling: slide; a tap turns you round. Let go:
+  straight again.
+- Steer: A, D on the keyboard, left stick on a gamepad.
+- Push harder: Shift on the keyboard, RT on a gamepad.
+- Brake: S on the keyboard, stick back on a gamepad.
+- Balance a grind: A, D on the keyboard, left stick on a gamepad.
+- Balance a manual: W, S on the keyboard, left stick on a gamepad.
+- Ride over a lip: W on the keyboard, stick forward on a gamepad.
+- Camera close or high: V on the keyboard, right stick on a gamepad.
+- Pause: Esc on the keyboard, Menu on a gamepad.
+- Start again: hold R on the keyboard, hold Back on a gamepad.
+- Practice: set a marker: F on the keyboard, D-pad up on a gamepad.
+- Practice: back to it: tap R on the keyboard, tap Back on a gamepad.
+- Skip a lesson: H on the keyboard, D-pad down on a gamepad.
+- Next song: N on the keyboard, D-pad right on a gamepad.
+- Song before: B on the keyboard, D-pad left on a gamepad.
+- Controls and tricks: Tab on the keyboard, in the pause on a gamepad.
+
+Let go of Pop at the edge. Held on, he jumps by himself: half the points, and
+no obstacle.
+
+How each is done (gamepad in brackets)
+
+- Grind: Beside an edge: Space (A), hold L (Y). Which grind: hold a direction
+  too, before you jump (Lipslide: coming down). On it, let go of the
+  direction: A and D balance, Space (A) jumps off.
+- Push: Hold W or Shift (RT).
+- Stop: Hold S until he stands. He stays there.
+- Jump: Hold Space (A), let go. Longer is higher. Up a ramp, let go of it at
+  the top: bigger air. Up a kerb, keep it held.
+- Flip: In the air, hold J (X). A direction picks which. Let go to catch it.
+- Grab: In the air, hold K (B). A direction picks which. Let go before you
+  land.
+- Manual: Hold L (Y) as you land. Balance with W and S.
+- Wallride: Ride at a wall on a slant, hold L (Y). Space (A) jumps off.
+- Lip trick: Push to a ramp; as you go up, hold L (Y). Space (A) drops back
+  in.
+- Spin: In the air, hold Q or E (LB, RB). For a 360: hold Space (A) and Q or E
+  (LB, RB) together, let go of Space (A), keep the other.
+- Turn round: Tap Q or E (LB, RB) as you roll: you go on backwards (fakie).
+
+Which keys make which trick
+
+- Flips. In the air, hold the keys. Let go: he catches it.
+    Kickflip: J
+    Heelflip: J + D
+    360 flip: J + S + A
+    Hardflip: J + W + A
+    Pop shove-it: J + S
+- Grabs. In the air, hold the keys. Let go before you land.
+    Indy: K
+    Melon: K + A
+    Method: K + S + D
+    Tail grab: K + S
+    Nose grab: K + W
+- Grinds. Beside an edge: hold Space + L + these, let go of Space
+    50-50: edge on your left nothing more, edge on your right nothing more
+    Nosegrind: edge on your left W, edge on your right W
+    5-0: edge on your left S, edge on your right S
+    Boardslide: edge on your left A, edge on your right D
+    Lipslide (coming down): edge on your left D, edge on your right A
+    Noseslide: edge on your left W + A, edge on your right W + D
+    Tailslide: edge on your left S + D, edge on your right S + A
+    Crooked grind: edge on your left W + D, edge on your right W + A
+    Smith (rail: Feeble): edge on your left S + A, edge on your right S + D
+- More.
+    Manual: As you land, hold L (Y)
+    Nose manual: As you land, hold L (Y) and W
+    Spin 180: In the air, hold Q (LB) (left) or E (RB) (right)
+    Spin 360: Hold Space (A) and Q or E (LB, RB) together, let go of Space (A)
+    Turn round: As you roll, tap Q or E (LB, RB)
+    Wallride: Ride at a wall on a slant, hold L (Y)
+    Lip trick: Push to a ramp; as you go up, hold L (Y)
+    Drop in: At the rim of a bowl: slow down, roll over it
+
+What a direction picks
+
+- Flip + direction. none: Kickflip; forward: Frontside Shove-It; forward and
+  right: Inward Heelflip; right: Heelflip; back and right: Laser Flip; back:
+  Pop Shove-It; back and left: 360 Flip; forward and left: Hardflip.
+- Grab + direction. none: Indy; forward: Nosegrab; forward and right: Mute;
+  back and right: Method; back: Tailgrab; back and left: Stalefish; left:
+  Melon; forward and left: Crail.
+- Lock + direction (for an edge on your right; mirrored for one on your left).
+  none: 50-50; forward: Nosegrind; forward and right: Noseslide; right:
+  Boardslide; back and right: Smith, Feeble; back: 5-0; back and left:
+  Tailslide; left: Lipslide; forward and left: Crooked.
+
+Whose work is in it
+
+The page Sources in the game (on the title), and the files CREDITS.txt and
+LICENSES.txt inside the app: hold Control, click Every Skater, Show Package
+Contents, Contents, Resources.

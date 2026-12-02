@@ -1,0 +1,40 @@
+# Frames in which the skater cannot be read, seen on strips (rows.py style, every 'step'-th picture). Found by eye on overview strips, so this is a list of examples, not a count.
+# kind: hidden = body not readable; partly = part of the body covered; washed = outline still readable through a flash or smoke; close = camera so close that the legs are out of the picture
+# clip|from|to|step|kind|what
+thps34-pc-a|1026|1032|2|hidden|white burst (snowman), only the head shows; washed out 1018-1024 and 1034-1036, clear at 1038
+thps34-pc-a|1249|1252|1|hidden|cyan pickup burst; partly 1248, 1253, 1254
+thps34-pc-a|1365|1368|1|hidden|cyan pickup burst; partly 1364, 1369, 1370
+thps34-pc-a|144|156|4|washed|gold goal flash
+thps34-pc-a|5511|5536|5|close|standing still in the bowl, legs out of the picture
+thps34-pc-b|1726|1729|1|hidden|pillar between camera and skater, black picture 1727-1729, camera past it at 1730
+thps34-pc-b|2205|2207|1|partly|ledge covers the legs, camera jumps in at 2208
+thps34-pc-b|2110|2140|5|partly|low wall covers the legs
+thps34-pc-b|6061|6069|1|washed|white smoke over the whole picture, gone in one frame at 6070
+thps34-pc-b|7789|7791|1|close|camera jumps to his back for three pictures (7788->7789) and out again (7791->7792)
+thps34-pc-b|7792|7798|2|hidden|edge of a ramp, only the cap shows; partly 7786-7788 and 7800-7804
+thps34-pc-b|8012|8023|1|close|camera jumps to his back (8011->8012)
+thps34-pc-b|8024|8024|1|hidden|camera inside a wooden floor for one picture (8023->8024->8025)
+thps34-pc-c|463|466|1|partly|cyan pickup burst
+thps34-pc-c|958|962|1|partly|cyan pickup burst
+thps34-pc-c|1401|1403|1|hidden|cyan pickup burst; partly 1399, 1400, 1404
+thps34-pc-c|1559|1563|1|hidden|edge of a ledge, at most the head shows
+thps34-pc-c|1878|1881|3|partly|cyan pickup burst
+thps34-pc-c|3006|3009|3|partly|cyan pickup burst
+thps34-pc-c|3105|3108|3|partly|cyan pickup burst
+thps34-pc-c|3310|3313|1|hidden|cyan pickup burst; partly 3309, 3314, 3315
+thps34-pc-c|3838|3847|3|partly|paint splash
+thps34-pc-c|3956|3957|1|hidden|cyan pickup burst; partly 3958-3961
+thps34-pc-c|4406|4409|3|partly|cyan pickup burst
+thps34-pc-c|4560|4564|1|close|camera jumps in (4559->4560)
+thps34-pc-c|7144|7147|1|partly|pillar covers half of him, camera jumps past it (7147->7148)
+thps12-pc-a|0|18|3|close|start of the film, his back fills the picture
+thps12-pc-a|80|92|2|partly|crate debris
+thps12-pc-a|2057|2062|1|partly|cyan pickup burst
+thps12-pc-a|2074|2088|3|hidden|gold goal flash and falling beams; partly 2071 and 2089-2095
+thps12-pc-a|2098|2098|3|hidden|planks
+thps12-pc-a|5218|5224|2|hidden|box debris and dust; partly 5214-5216 (then he bails)
+thps12-pc-a|8096|8104|4|washed|gold level-up flash
+thps12-pc-b|952|960|4|washed|gold flash
+thps12-pc-b|2007|2019|3|partly|glass shards
+thps12-pc-b|3768|3788|4|partly|glass shards
+thps12-pc-b|6104|6116|4|partly|glass shards and a pipe in front

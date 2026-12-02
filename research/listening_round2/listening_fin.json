@@ -1,0 +1,6521 @@
+{
+ "ours": "work/audio/r2/fin",
+ "before": "work/audio/r2/old3",
+ "library": [
+  "fs:21100354",
+  "fs:21100495",
+  "fs:Astounded",
+  "fs:Awesoman",
+  "fs:BlackNeon1234",
+  "fs:Bruno_Garcez",
+  "fs:CineBites",
+  "fs:DesignDean",
+  "fs:IENBA",
+  "fs:JakLocke",
+  "fs:MAJ061785",
+  "fs:MicheleFalleri",
+  "fs:Noise%20Cuisine",
+  "fs:PHetish",
+  "fs:Pfannkuchn",
+  "fs:Pixanaut",
+  "fs:SanChago",
+  "fs:SeanPorio",
+  "fs:Sheyvan",
+  "fs:Sirderf",
+  "fs:Soojay",
+  "fs:SpliceSound",
+  "fs:Suso_Ramallo",
+  "fs:ars4063",
+  "fs:bertlewis",
+  "fs:bspiller5",
+  "fs:cornodrig",
+  "fs:craigsmith",
+  "fs:deleted_user_2104797",
+  "fs:dreamstobecome",
+  "fs:ggc9",
+  "fs:jarrondesnudo",
+  "fs:jiserte",
+  "fs:jmdh",
+  "fs:joelcarrsound",
+  "fs:klankbeeld",
+  "fs:mbezzola",
+  "fs:murkertrer",
+  "fs:nolimitkid",
+  "fs:pblzr",
+  "fs:rokenjocu",
+  "fs:sonidistapo",
+  "fs:sons_pt",
+  "fs:sturmankin",
+  "fs:takeabeat",
+  "fs:temawas",
+  "fs:thorvandahl",
+  "fs:tjandrasounds",
+  "fs:unfa",
+  "fs:visionear",
+  "fs:watkinsonic"
+ ],
+ "rows": [
+  {
+   "id": "32fb09a890",
+   "side": "fall",
+   "name": "09_forecourt",
+   "t": 4.016666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.757,
+    0.185,
+    0.002,
+    0.057
+   ],
+   "held": [
+    0.681,
+    0.24,
+    0.003,
+    0.076
+   ]
+  },
+  {
+   "id": "65805df407",
+   "side": "lock on stone",
+   "name": "13_foot_of_the_haul_road",
+   "t": 20.7,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.039,
+    0.936,
+    0.014,
+    0.011
+   ],
+   "held": [
+    0.217,
+    0.746,
+    0.022,
+    0.015
+   ]
+  },
+  {
+   "id": "1df0cb8adc",
+   "side": "ours",
+   "name": "17_levee_path",
+   "t": 2.0,
+   "what": "4 pop, 3 flip, 2 land, 1 lock, 1 bail, 4 push, 1 bump",
+   "lufs": -28.3,
+   "p": [
+    0.942,
+    0.007,
+    0.001,
+    0.05
+   ],
+   "held": [
+    0.957,
+    0.008,
+    0.001,
+    0.033
+   ]
+  },
+  {
+   "id": "75537e9475",
+   "side": "ours, no music",
+   "name": "12_crest",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.91,
+    0.004,
+    0.001,
+    0.085
+   ],
+   "held": [
+    0.951,
+    0.003,
+    0.001,
+    0.045
+   ]
+  },
+  {
+   "id": "cf577eeb51",
+   "side": "tape",
+   "name": "raw-element-spain-2008.mp4 @175 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.992,
+    0.001,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.985,
+    0.002,
+    0.0,
+    0.013
+   ]
+  },
+  {
+   "id": "865db8f73a",
+   "side": "before",
+   "name": "run_12",
+   "t": 2.9,
+   "what": "p10: 3 pop, 2 flip, 3 land, 3 manual, 1 bail, 2 push",
+   "lufs": -27.8,
+   "p": [
+    0.7,
+    0.038,
+    0.003,
+    0.258
+   ],
+   "held": [
+    0.703,
+    0.057,
+    0.004,
+    0.235
+   ]
+  },
+  {
+   "id": "8d0ecd3193",
+   "side": "game",
+   "name": "p05: skater-xl-trailer.mp4 @40 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.006,
+    0.3,
+    0.003,
+    0.691
+   ],
+   "held": [
+    0.006,
+    0.992,
+    0.002
+   ]
+  },
+  {
+   "id": "a2ee010bd2",
+   "side": "land, flat",
+   "name": "03_basin_rim",
+   "t": 37.85,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.735,
+    0.171,
+    0.002,
+    0.092
+   ],
+   "held": [
+    0.599,
+    0.211,
+    0.003,
+    0.187
+   ]
+  },
+  {
+   "id": "b65c4f9703",
+   "side": "lock on metal",
+   "name": "12_crest",
+   "t": 3.9166666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.486,
+    0.45,
+    0.003,
+    0.061
+   ],
+   "held": [
+    0.407,
+    0.535,
+    0.004,
+    0.055
+   ]
+  },
+  {
+   "id": "d7dd0d1edb",
+   "side": "rolling: concrete / no music",
+   "name": "07_control_balcony",
+   "t": 22.166666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.005,
+    0.797,
+    0.196,
+    0.002
+   ],
+   "held": [
+    0.009,
+    0.746,
+    0.242,
+    0.003
+   ]
+  },
+  {
+   "id": "5bb4e97c34",
+   "side": "grind, coping / no music",
+   "name": "04_basin_floor",
+   "t": 22.666666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.914,
+    0.036,
+    0.002,
+    0.048
+   ],
+   "held": [
+    0.896,
+    0.049,
+    0.002,
+    0.053
+   ]
+  },
+  {
+   "id": "55fc7d7e68",
+   "side": "grind, coping",
+   "name": "03_basin_rim",
+   "t": 10.925,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.158,
+    0.831,
+    0.0,
+    0.011
+   ],
+   "held": [
+    0.332,
+    0.656,
+    0.0,
+    0.012
+   ]
+  },
+  {
+   "id": "b1766f0615",
+   "side": "ours, no music",
+   "name": "01_head_of_the_steps",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.987,
+    0.0,
+    0.0,
+    0.012
+   ],
+   "held": [
+    0.987,
+    0.001,
+    0.0,
+    0.012
+   ]
+  },
+  {
+   "id": "d8c2b0f6c4",
+   "side": "tape",
+   "name": "raw-mayhem-2021.mp4 @115 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.939,
+    0.02,
+    0.001,
+    0.041
+   ],
+   "held": [
+    0.586,
+    0.093,
+    0.002,
+    0.319
+   ]
+  },
+  {
+   "id": "d291999dca",
+   "side": "powerslide",
+   "name": "run_24",
+   "t": 45.03333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.186,
+    0.606,
+    0.004,
+    0.205
+   ],
+   "held": [
+    0.276,
+    0.497,
+    0.005,
+    0.221
+   ]
+  },
+  {
+   "id": "2352c605b1",
+   "side": "ours",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 2.0,
+   "what": "3 pop, 2 flip, 4 land, 1 lock, 1 grab, 4 push",
+   "lufs": -26.7,
+   "p": [
+    0.995,
+    0.001,
+    0.0,
+    0.004
+   ],
+   "held": [
+    0.997,
+    0.001,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "927b07fa02",
+   "side": "lock on stone",
+   "name": "05_west_door",
+   "t": 3.8333333333333335,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.49,
+    0.128,
+    0.003,
+    0.38
+   ],
+   "held": [
+    0.521,
+    0.163,
+    0.003,
+    0.313
+   ]
+  },
+  {
+   "id": "5ca16c2c62",
+   "side": "bump / no music",
+   "name": "run_21",
+   "t": 4.4,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.956,
+    0.022,
+    0.002,
+    0.02
+   ],
+   "held": [
+    0.891,
+    0.058,
+    0.004,
+    0.047
+   ]
+  },
+  {
+   "id": "50b299d4d9",
+   "side": "land, transition",
+   "name": "06_turbine_hall",
+   "t": 6.083333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.296,
+    0.515,
+    0.007,
+    0.181
+   ],
+   "held": [
+    0.279,
+    0.547,
+    0.009,
+    0.165
+   ]
+  },
+  {
+   "id": "c655cb7e55",
+   "side": "ours, no music",
+   "name": "04_basin_floor",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.982,
+    0.0,
+    0.0,
+    0.017
+   ],
+   "held": [
+    0.989,
+    0.0,
+    0.0,
+    0.011
+   ]
+  },
+  {
+   "id": "7d041be12e",
+   "side": "ours, no music",
+   "name": "07_control_balcony",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.966,
+    0.001,
+    0.001,
+    0.032
+   ],
+   "held": [
+    0.98,
+    0.001,
+    0.001,
+    0.018
+   ]
+  },
+  {
+   "id": "cf39a8067d",
+   "side": "rolling: concrete / no music",
+   "name": "10_outfall",
+   "t": 26.15,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.524,
+    0.435,
+    0.012,
+    0.029
+   ],
+   "held": [
+    0.543,
+    0.408,
+    0.014,
+    0.034
+   ]
+  },
+  {
+   "id": "cfde158f8f",
+   "side": "game",
+   "name": "p07: thps34-pc-b.mp4 @38 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.002,
+    0.096,
+    0.005,
+    0.898
+   ],
+   "held": [
+    0.022,
+    0.968,
+    0.01
+   ]
+  },
+  {
+   "id": "4b692e0fe4",
+   "side": "ours, no music",
+   "name": "04_basin_floor",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.986,
+    0.002,
+    0.001,
+    0.011
+   ],
+   "held": [
+    0.989,
+    0.002,
+    0.001,
+    0.008
+   ]
+  },
+  {
+   "id": "b47895bbcc",
+   "side": "ours, no music",
+   "name": "p00_pump_basin_south_west_corner",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.959,
+    0.002,
+    0.001,
+    0.038
+   ],
+   "held": [
+    0.967,
+    0.002,
+    0.002,
+    0.029
+   ]
+  },
+  {
+   "id": "ee86234df6",
+   "side": "ours, no music",
+   "name": "11_channel_west",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.939,
+    0.001,
+    0.001,
+    0.059
+   ],
+   "held": [
+    0.929,
+    0.002,
+    0.002,
+    0.067
+   ]
+  },
+  {
+   "id": "f31d3864fd",
+   "side": "game",
+   "name": "p06: thps34-pc-c.mp4 @31 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.001,
+    0.017,
+    0.002,
+    0.981
+   ],
+   "held": [
+    0.055,
+    0.924,
+    0.021
+   ]
+  },
+  {
+   "id": "785a27ad1d",
+   "side": "pop / no music",
+   "name": "17_levee_path",
+   "t": 15.3,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.729,
+    0.041,
+    0.048,
+    0.182
+   ],
+   "held": [
+    0.759,
+    0.047,
+    0.049,
+    0.146
+   ]
+  },
+  {
+   "id": "ba4de99767",
+   "side": "land, transition",
+   "name": "p04_pump_east_mouth",
+   "t": 2.6666666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.928,
+    0.012,
+    0.001,
+    0.059
+   ],
+   "held": [
+    0.97,
+    0.006,
+    0.0,
+    0.023
+   ]
+  },
+  {
+   "id": "5b329fb1f2",
+   "side": "ours, no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.978,
+    0.0,
+    0.0,
+    0.021
+   ],
+   "held": [
+    0.977,
+    0.001,
+    0.0,
+    0.022
+   ]
+  },
+  {
+   "id": "1fc9e8d33e",
+   "side": "grind, coping / no music",
+   "name": "10_outfall",
+   "t": 28.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.676,
+    0.312,
+    0.002,
+    0.01
+   ],
+   "held": [
+    0.899,
+    0.095,
+    0.001,
+    0.005
+   ]
+  },
+  {
+   "id": "3343a016e3",
+   "side": "catch",
+   "name": "15_foot_of_the_towpath",
+   "t": 30.983333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.095,
+    0.276,
+    0.002,
+    0.627
+   ],
+   "held": [
+    0.09,
+    0.234,
+    0.002,
+    0.674
+   ]
+  },
+  {
+   "id": "9edeb0a1ee",
+   "side": "lock on metal / no music",
+   "name": "03_basin_rim",
+   "t": 10.283333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.785,
+    0.081,
+    0.002,
+    0.132
+   ],
+   "held": [
+    0.921,
+    0.026,
+    0.001,
+    0.053
+   ]
+  },
+  {
+   "id": "7590fdcff2",
+   "side": "ours, no music",
+   "name": "03_basin_rim",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.998,
+    0.0,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.998,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "eaadefc9a7",
+   "side": "slide, stone / no music",
+   "name": "10_outfall",
+   "t": 12.383333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.774,
+    0.11,
+    0.002,
+    0.114
+   ],
+   "held": [
+    0.861,
+    0.071,
+    0.002,
+    0.067
+   ]
+  },
+  {
+   "id": "38facfa2b2",
+   "side": "ours",
+   "name": "06_turbine_hall",
+   "t": 2.0,
+   "what": "2 pop, 2 flip, 4 land, 5 push",
+   "lufs": -28.1,
+   "p": [
+    0.91,
+    0.002,
+    0.0,
+    0.088
+   ],
+   "held": [
+    0.863,
+    0.006,
+    0.001,
+    0.13
+   ]
+  },
+  {
+   "id": "2f7b86bc7b",
+   "side": "pop / no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 10.833333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.93,
+    0.042,
+    0.002,
+    0.027
+   ],
+   "held": [
+    0.951,
+    0.025,
+    0.001,
+    0.023
+   ]
+  },
+  {
+   "id": "55aaf3bd2a",
+   "side": "fall / no music",
+   "name": "17_levee_path",
+   "t": 9.666666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.01,
+    0.975,
+    0.009,
+    0.006
+   ],
+   "held": [
+    0.004,
+    0.978,
+    0.01,
+    0.008
+   ]
+  },
+  {
+   "id": "99df954863",
+   "side": "slide, stone",
+   "name": "run_12",
+   "t": 2.216666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.305,
+    0.57,
+    0.002,
+    0.122
+   ],
+   "held": [
+    0.505,
+    0.396,
+    0.002,
+    0.097
+   ]
+  },
+  {
+   "id": "0c72a74c79",
+   "side": "ours, no music",
+   "name": "12_crest",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.999,
+    0.0,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.999,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "318c131651",
+   "side": "ours, no music",
+   "name": "run_21",
+   "t": 93.4,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.988,
+    0.002,
+    0.001,
+    0.009
+   ],
+   "held": [
+    0.988,
+    0.002,
+    0.001,
+    0.008
+   ]
+  },
+  {
+   "id": "9df3c112c9",
+   "side": "push / no music",
+   "name": "09_forecourt",
+   "t": 6.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.846,
+    0.135,
+    0.001,
+    0.018
+   ],
+   "held": [
+    0.948,
+    0.044,
+    0.001,
+    0.007
+   ]
+  },
+  {
+   "id": "d648661e80",
+   "side": "rolling: brick / no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 43.93333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.004,
+    0.236,
+    0.583,
+    0.176
+   ],
+   "held": [
+    0.011,
+    0.16,
+    0.662,
+    0.167
+   ]
+  },
+  {
+   "id": "59c961165e",
+   "side": "ours",
+   "name": "13_foot_of_the_haul_road",
+   "t": 24.0,
+   "what": "3 pop, 3 flip, 5 land, 1 bail, 3 push",
+   "lufs": -27.6,
+   "p": [
+    0.917,
+    0.005,
+    0.001,
+    0.077
+   ],
+   "held": [
+    0.935,
+    0.005,
+    0.002,
+    0.058
+   ]
+  },
+  {
+   "id": "e6c067bf76",
+   "side": "ours, no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.994,
+    0.0,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.997,
+    0.0,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "87fe2571f1",
+   "side": "ours, no music",
+   "name": "01_head_of_the_steps",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.604,
+    0.001,
+    0.002,
+    0.393
+   ],
+   "held": [
+    0.599,
+    0.003,
+    0.003,
+    0.394
+   ]
+  },
+  {
+   "id": "121ceb86e7",
+   "side": "land, flat / no music",
+   "name": "00_start",
+   "t": 3.816666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.758,
+    0.013,
+    0.002,
+    0.227
+   ],
+   "held": [
+    0.803,
+    0.01,
+    0.002,
+    0.186
+   ]
+  },
+  {
+   "id": "85b85efe31",
+   "side": "ours, no music",
+   "name": "16_undercroft",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.908,
+    0.001,
+    0.001,
+    0.091
+   ],
+   "held": [
+    0.864,
+    0.003,
+    0.002,
+    0.131
+   ]
+  },
+  {
+   "id": "db08be3c0e",
+   "side": "ours",
+   "name": "p00_pump_basin_south_west_corner",
+   "t": 2.0,
+   "what": "2 pop, 3 land, 1 grab, 4 pump",
+   "lufs": -28.4,
+   "p": [
+    0.984,
+    0.002,
+    0.001,
+    0.014
+   ],
+   "held": [
+    0.989,
+    0.002,
+    0.001,
+    0.009
+   ]
+  },
+  {
+   "id": "da8219065b",
+   "side": "rolling: brick / no music",
+   "name": "00_start",
+   "t": 15.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.899,
+    0.018,
+    0.002,
+    0.081
+   ],
+   "held": [
+    0.911,
+    0.013,
+    0.002,
+    0.074
+   ]
+  },
+  {
+   "id": "ebd3454176",
+   "side": "rolling: brick",
+   "name": "15_foot_of_the_towpath",
+   "t": 43.93333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.004,
+    0.897,
+    0.013,
+    0.086
+   ],
+   "held": [
+    0.02,
+    0.794,
+    0.03,
+    0.156
+   ]
+  },
+  {
+   "id": "16b9dc9401",
+   "side": "fall / no music",
+   "name": "run_12",
+   "t": 2.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.906,
+    0.074,
+    0.001,
+    0.019
+   ],
+   "held": [
+    0.711,
+    0.236,
+    0.003,
+    0.051
+   ]
+  },
+  {
+   "id": "6b1ddfe51c",
+   "side": "bump",
+   "name": "run_03",
+   "t": 12.816666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.422,
+    0.048,
+    0.007,
+    0.523
+   ],
+   "held": [
+    0.667,
+    0.026,
+    0.006,
+    0.301
+   ]
+  },
+  {
+   "id": "732922b066",
+   "side": "ours",
+   "name": "10_outfall",
+   "t": 2.0,
+   "what": "4 pop, 3 flip, 3 land, 2 lock, 1 manual, 5 push",
+   "lufs": -27.2,
+   "p": [
+    0.989,
+    0.002,
+    0.0,
+    0.009
+   ],
+   "held": [
+    0.99,
+    0.003,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "cdec8b1ee4",
+   "side": "ours",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 24.0,
+   "what": "4 pop, 3 flip, 3 land, 1 lock, 4 push, 1 bump",
+   "lufs": -27.3,
+   "p": [
+    0.993,
+    0.001,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.99,
+    0.003,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "8bcb393075",
+   "side": "game",
+   "name": "p01: thps34-pc-c.mp4 @49 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.001,
+    0.095,
+    0.001,
+    0.903
+   ],
+   "held": [
+    0.01,
+    0.988,
+    0.001
+   ]
+  },
+  {
+   "id": "0e444428f7",
+   "side": "ours",
+   "name": "12_crest",
+   "t": 2.0,
+   "what": "5 pop, 2 flip, 3 land, 2 lock, 4 push",
+   "lufs": -27.7,
+   "p": [
+    0.874,
+    0.007,
+    0.001,
+    0.117
+   ],
+   "held": [
+    0.929,
+    0.005,
+    0.001,
+    0.065
+   ]
+  },
+  {
+   "id": "dcc0617cf0",
+   "side": "grind, stone",
+   "name": "08_terrace",
+   "t": 21.741666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.949,
+    0.047,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.943,
+    0.052,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "44aceeba30",
+   "side": "rolling: brick / no music",
+   "name": "run_21",
+   "t": 61.21666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.877,
+    0.119,
+    0.001,
+    0.004
+   ],
+   "held": [
+    0.836,
+    0.157,
+    0.002,
+    0.005
+   ]
+  },
+  {
+   "id": "80db4eebb4",
+   "side": "rolling: concrete / no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 37.833333333333336,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.134,
+    0.833,
+    0.008,
+    0.025
+   ],
+   "held": [
+    0.249,
+    0.717,
+    0.01,
+    0.024
+   ]
+  },
+  {
+   "id": "2473d6d0d8",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @130 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.0,
+    0.002,
+    0.0,
+    0.998
+   ],
+   "held": [
+    0.012,
+    0.981,
+    0.007
+   ]
+  },
+  {
+   "id": "674a8de7d9",
+   "side": "tape",
+   "name": "raw-hi8-late90s-b.mp4 @65 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.997,
+    0.001,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.994,
+    0.001,
+    0.0,
+    0.005
+   ]
+  },
+  {
+   "id": "2f0c5e03ac",
+   "side": "game",
+   "name": "p02: thps34-pc-c.mp4 @126 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.19,
+    0.005,
+    0.002,
+    0.803
+   ],
+   "held": [
+    0.977,
+    0.02,
+    0.003
+   ]
+  },
+  {
+   "id": "4c5ddde50a",
+   "side": "push",
+   "name": "09_forecourt",
+   "t": 6.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.432,
+    0.554,
+    0.001,
+    0.013
+   ],
+   "held": [
+    0.682,
+    0.308,
+    0.001,
+    0.009
+   ]
+  },
+  {
+   "id": "d5c07b5ecf",
+   "side": "ours",
+   "name": "p04_pump_east_mouth",
+   "t": 2.0,
+   "what": "2 pop, 3 land, 3 grab, 3 pump",
+   "lufs": -28.5,
+   "p": [
+    0.996,
+    0.002,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.998,
+    0.001,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "3918302e28",
+   "side": "ours, no music",
+   "name": "00_start",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.795,
+    0.0,
+    0.0,
+    0.204
+   ],
+   "held": [
+    0.763,
+    0.001,
+    0.001,
+    0.236
+   ]
+  },
+  {
+   "id": "ee7a61838f",
+   "side": "ours",
+   "name": "08_terrace",
+   "t": 24.0,
+   "what": "5 pop, 4 flip, 5 land, 1 lock, 1 manual, 4 push",
+   "lufs": -27.6,
+   "p": [
+    0.985,
+    0.001,
+    0.0,
+    0.014
+   ],
+   "held": [
+    0.987,
+    0.001,
+    0.0,
+    0.012
+   ]
+  },
+  {
+   "id": "16d62cf1ac",
+   "side": "grind, stone",
+   "name": "04_basin_floor",
+   "t": 33.28333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.278,
+    0.352,
+    0.009,
+    0.361
+   ],
+   "held": [
+    0.596,
+    0.192,
+    0.007,
+    0.205
+   ]
+  },
+  {
+   "id": "c994503ea0",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @10 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.007,
+    0.001,
+    0.0,
+    0.992
+   ],
+   "held": [
+    0.969,
+    0.03,
+    0.001
+   ]
+  },
+  {
+   "id": "973447c1d0",
+   "side": "slide, stone / no music",
+   "name": "run_03",
+   "t": 2.0666666666666664,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.349,
+    0.49,
+    0.004,
+    0.157
+   ],
+   "held": [
+    0.642,
+    0.268,
+    0.003,
+    0.087
+   ]
+  },
+  {
+   "id": "3ff0a7609a",
+   "side": "ours, no music",
+   "name": "p04_pump_east_mouth",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.997,
+    0.001,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.999,
+    0.001,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "6ea024b497",
+   "side": "slide, metal",
+   "name": "10_outfall",
+   "t": 37.78333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.47,
+    0.448,
+    0.001,
+    0.082
+   ],
+   "held": [
+    0.23,
+    0.676,
+    0.001,
+    0.093
+   ]
+  },
+  {
+   "id": "11cc8f8d58",
+   "side": "ours",
+   "name": "02_the_wave",
+   "t": 24.0,
+   "what": "3 pop, 2 flip, 4 land, 1 manual, 1 bail, 1 push",
+   "lufs": -27.9,
+   "p": [
+    0.99,
+    0.0,
+    0.0,
+    0.009
+   ],
+   "held": [
+    0.994,
+    0.0,
+    0.0,
+    0.005
+   ]
+  },
+  {
+   "id": "0931748c7e",
+   "side": "rolling: brick",
+   "name": "17_levee_path",
+   "t": 31.05,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.272,
+    0.548,
+    0.002,
+    0.178
+   ],
+   "held": [
+    0.335,
+    0.468,
+    0.003,
+    0.195
+   ]
+  },
+  {
+   "id": "14b20b356a",
+   "side": "ours, no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.985,
+    0.0,
+    0.0,
+    0.014
+   ],
+   "held": [
+    0.985,
+    0.0,
+    0.0,
+    0.015
+   ]
+  },
+  {
+   "id": "576024998b",
+   "side": "catch / no music",
+   "name": "00_start",
+   "t": 6.1,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.998,
+    0.001,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.996,
+    0.001,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "c9f8046a19",
+   "side": "ours, no music",
+   "name": "06_turbine_hall",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.996,
+    0.001,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.989,
+    0.004,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "044e30b626",
+   "side": "ours, no music",
+   "name": "05_west_door",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.979,
+    0.002,
+    0.0,
+    0.019
+   ],
+   "held": [
+    0.966,
+    0.004,
+    0.001,
+    0.029
+   ]
+  },
+  {
+   "id": "e4238ce0d6",
+   "side": "rolling: smooth",
+   "name": "12_crest",
+   "t": 42.8,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.788,
+    0.181,
+    0.002,
+    0.03
+   ],
+   "held": [
+    0.862,
+    0.116,
+    0.002,
+    0.02
+   ]
+  },
+  {
+   "id": "f9f4731043",
+   "side": "ours",
+   "name": "04_basin_floor",
+   "t": 24.0,
+   "what": "3 pop, 1 flip, 3 land, 2 lock, 3 push, 1 bump",
+   "lufs": -27.1,
+   "p": [
+    0.991,
+    0.0,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.992,
+    0.001,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "aca4ebf6a6",
+   "side": "ours",
+   "name": "16_undercroft",
+   "t": 24.0,
+   "what": "3 pop, 2 flip, 3 land, 1 manual, 3 push, 1 bump",
+   "lufs": -29.6,
+   "p": [
+    0.595,
+    0.053,
+    0.004,
+    0.348
+   ],
+   "held": [
+    0.717,
+    0.052,
+    0.004,
+    0.227
+   ]
+  },
+  {
+   "id": "3d2f0fde83",
+   "side": "ours",
+   "name": "10_outfall",
+   "t": 24.0,
+   "what": "6 pop, 3 flip, 5 land, 2 lock, 1 push",
+   "lufs": -27.2,
+   "p": [
+    0.991,
+    0.002,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.995,
+    0.001,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "d733865512",
+   "side": "push",
+   "name": "run_21",
+   "t": 54.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.378,
+    0.333,
+    0.003,
+    0.286
+   ],
+   "held": [
+    0.568,
+    0.209,
+    0.003,
+    0.22
+   ]
+  },
+  {
+   "id": "d83ffe6fdb",
+   "side": "slide, stone",
+   "name": "run_03",
+   "t": 2.0666666666666664,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.415,
+    0.53,
+    0.002,
+    0.053
+   ],
+   "held": [
+    0.753,
+    0.221,
+    0.002,
+    0.025
+   ]
+  },
+  {
+   "id": "a18f5e358f",
+   "side": "slide, stone",
+   "name": "10_outfall",
+   "t": 12.383333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.255,
+    0.55,
+    0.007,
+    0.189
+   ],
+   "held": [
+    0.508,
+    0.354,
+    0.006,
+    0.131
+   ]
+  },
+  {
+   "id": "259cbe7c06",
+   "side": "bump",
+   "name": "00_start",
+   "t": 8.3,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.647,
+    0.257,
+    0.004,
+    0.092
+   ],
+   "held": [
+    0.681,
+    0.22,
+    0.004,
+    0.095
+   ]
+  },
+  {
+   "id": "1dd5ed3200",
+   "side": "grind, coping",
+   "name": "run_12",
+   "t": 18.808333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.039,
+    0.854,
+    0.004,
+    0.103
+   ],
+   "held": [
+    0.105,
+    0.787,
+    0.006,
+    0.102
+   ]
+  },
+  {
+   "id": "fc67004ce3",
+   "side": "lock on stone / no music",
+   "name": "08_terrace",
+   "t": 26.066666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.869,
+    0.087,
+    0.001,
+    0.043
+   ],
+   "held": [
+    0.923,
+    0.05,
+    0.001,
+    0.027
+   ]
+  },
+  {
+   "id": "d959fd5cbe",
+   "side": "land, transition / no music",
+   "name": "16_undercroft",
+   "t": 6.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.578,
+    0.327,
+    0.028,
+    0.068
+   ],
+   "held": [
+    0.395,
+    0.481,
+    0.041,
+    0.083
+   ]
+  },
+  {
+   "id": "a44053b8c1",
+   "side": "pop / no music",
+   "name": "09_forecourt",
+   "t": 23.366666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.417,
+    0.009,
+    0.008,
+    0.566
+   ],
+   "held": [
+    0.748,
+    0.007,
+    0.006,
+    0.239
+   ]
+  },
+  {
+   "id": "0d521ad45f",
+   "side": "ours",
+   "name": "11_channel_west",
+   "t": 2.0,
+   "what": "3 pop, 2 flip, 4 land, 1 manual, 1 grab, 5 push",
+   "lufs": -27.6,
+   "p": [
+    0.992,
+    0.001,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.995,
+    0.001,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "dd69833448",
+   "side": "tape",
+   "name": "raw-hi8-late90s-a.mp4 @200 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.995,
+    0.0,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.989,
+    0.0,
+    0.0,
+    0.011
+   ]
+  },
+  {
+   "id": "1d916bd6ab",
+   "side": "catch / no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 30.983333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.262,
+    0.29,
+    0.002,
+    0.446
+   ],
+   "held": [
+    0.224,
+    0.296,
+    0.002,
+    0.478
+   ]
+  },
+  {
+   "id": "f81ab903d7",
+   "side": "ours",
+   "name": "run_03",
+   "t": 95.6,
+   "what": "p09: 4 pop, 3 flip, 4 land, 2 manual, 1 bail, 2 push",
+   "lufs": -26.8,
+   "p": [
+    0.956,
+    0.004,
+    0.0,
+    0.04
+   ],
+   "held": [
+    0.976,
+    0.003,
+    0.0,
+    0.021
+   ]
+  },
+  {
+   "id": "d5502322f2",
+   "side": "land, flat",
+   "name": "15_foot_of_the_towpath",
+   "t": 41.65,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.223,
+    0.24,
+    0.015,
+    0.523
+   ],
+   "held": [
+    0.152,
+    0.243,
+    0.017,
+    0.588
+   ]
+  },
+  {
+   "id": "e5aafffd5e",
+   "side": "grind, stone",
+   "name": "13_foot_of_the_haul_road",
+   "t": 15.908333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.588,
+    0.358,
+    0.004,
+    0.049
+   ],
+   "held": [
+    0.534,
+    0.403,
+    0.005,
+    0.058
+   ]
+  },
+  {
+   "id": "f657838c6e",
+   "side": "ours, no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.998,
+    0.001,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.996,
+    0.001,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "cb91c63130",
+   "side": "lock on stone / no music",
+   "name": "05_west_door",
+   "t": 3.8333333333333335,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.596,
+    0.142,
+    0.005,
+    0.257
+   ],
+   "held": [
+    0.645,
+    0.134,
+    0.005,
+    0.216
+   ]
+  },
+  {
+   "id": "3dc724e42c",
+   "side": "game",
+   "name": "p10: thps34-pc-b.mp4 @58 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.015,
+    0.06,
+    0.001,
+    0.923
+   ],
+   "held": [
+    0.229,
+    0.767,
+    0.004
+   ]
+  },
+  {
+   "id": "421298379f",
+   "side": "push / no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 14.149999999999999,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.987,
+    0.004,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.982,
+    0.006,
+    0.0,
+    0.011
+   ]
+  },
+  {
+   "id": "41b7d4f80b",
+   "side": "ours",
+   "name": "08_terrace",
+   "t": 2.0,
+   "what": "4 pop, 4 flip, 4 land, 2 manual, 1 bail, 2 push, 2 bump",
+   "lufs": -27.1,
+   "p": [
+    0.956,
+    0.0,
+    0.0,
+    0.043
+   ],
+   "held": [
+    0.957,
+    0.001,
+    0.0,
+    0.042
+   ]
+  },
+  {
+   "id": "49251bc5a9",
+   "side": "before",
+   "name": "run_03",
+   "t": 79.6,
+   "what": "p06: 1 pop, 3 land, 1 bail, 1 grab, 2 push",
+   "lufs": -27.6,
+   "p": [
+    0.764,
+    0.027,
+    0.001,
+    0.209
+   ],
+   "held": [
+    0.84,
+    0.023,
+    0.001,
+    0.136
+   ]
+  },
+  {
+   "id": "e399a95230",
+   "side": "pop",
+   "name": "09_forecourt",
+   "t": 23.366666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.429,
+    0.101,
+    0.003,
+    0.467
+   ],
+   "held": [
+    0.675,
+    0.067,
+    0.002,
+    0.255
+   ]
+  },
+  {
+   "id": "d328ddadea",
+   "side": "powerslide / no music",
+   "name": "run_24",
+   "t": 45.03333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.462,
+    0.141,
+    0.007,
+    0.39
+   ],
+   "held": [
+    0.612,
+    0.108,
+    0.007,
+    0.273
+   ]
+  },
+  {
+   "id": "5ce9275e1e",
+   "side": "grind, stone / no music",
+   "name": "08_terrace",
+   "t": 21.741666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.979,
+    0.019,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.977,
+    0.021,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "d299dd8c32",
+   "side": "pop / no music",
+   "name": "04_basin_floor",
+   "t": 42.166666666666664,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.422,
+    0.168,
+    0.008,
+    0.402
+   ],
+   "held": [
+    0.616,
+    0.099,
+    0.007,
+    0.278
+   ]
+  },
+  {
+   "id": "e863b3045d",
+   "side": "lock on stone",
+   "name": "15_foot_of_the_towpath",
+   "t": 27.716666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.673,
+    0.047,
+    0.001,
+    0.279
+   ],
+   "held": [
+    0.821,
+    0.033,
+    0.001,
+    0.145
+   ]
+  },
+  {
+   "id": "cb7ceb8b03",
+   "side": "ours, no music",
+   "name": "run_03",
+   "t": 95.6,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.901,
+    0.003,
+    0.001,
+    0.095
+   ],
+   "held": [
+    0.957,
+    0.002,
+    0.001,
+    0.04
+   ]
+  },
+  {
+   "id": "6d74618ec4",
+   "side": "land, flat",
+   "name": "run_12",
+   "t": 31.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.526,
+    0.069,
+    0.0,
+    0.405
+   ],
+   "held": [
+    0.28,
+    0.199,
+    0.001,
+    0.521
+   ]
+  },
+  {
+   "id": "79868f913c",
+   "side": "pop",
+   "name": "00_start",
+   "t": 1.5833333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.929,
+    0.053,
+    0.001,
+    0.018
+   ],
+   "held": [
+    0.951,
+    0.032,
+    0.001,
+    0.016
+   ]
+  },
+  {
+   "id": "ee83219519",
+   "side": "tape",
+   "name": "raw-hi8-late90s-a.mp4 @165 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.996,
+    0.0,
+    0.0,
+    0.004
+   ],
+   "held": [
+    0.984,
+    0.001,
+    0.0,
+    0.015
+   ]
+  },
+  {
+   "id": "3eac80b7d7",
+   "side": "land, flat",
+   "name": "00_start",
+   "t": 3.816666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.679,
+    0.131,
+    0.003,
+    0.188
+   ],
+   "held": [
+    0.797,
+    0.06,
+    0.002,
+    0.14
+   ]
+  },
+  {
+   "id": "6b4e31f321",
+   "side": "before",
+   "name": "run_03",
+   "t": 0.6,
+   "what": "p04: 5 pop, 2 flip, 4 land, 1 lock, 4 manual, 3 push",
+   "lufs": -25.8,
+   "p": [
+    0.228,
+    0.03,
+    0.001,
+    0.741
+   ],
+   "held": [
+    0.402,
+    0.038,
+    0.001,
+    0.559
+   ]
+  },
+  {
+   "id": "4bddaa8669",
+   "side": "lock on metal / no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 5.266666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.814,
+    0.18,
+    0.003,
+    0.003
+   ],
+   "held": [
+    0.819,
+    0.175,
+    0.003,
+    0.003
+   ]
+  },
+  {
+   "id": "02270877fc",
+   "side": "rolling: brick",
+   "name": "13_foot_of_the_haul_road",
+   "t": 17.85,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.449,
+    0.531,
+    0.002,
+    0.019
+   ],
+   "held": [
+    0.255,
+    0.716,
+    0.002,
+    0.026
+   ]
+  },
+  {
+   "id": "35990ab440",
+   "side": "before",
+   "name": "run_26",
+   "t": 9.6,
+   "what": "p02: 4 pop, 4 flip, 5 land, 7 push",
+   "lufs": -27.0,
+   "p": [
+    0.507,
+    0.046,
+    0.005,
+    0.441
+   ],
+   "held": [
+    0.711,
+    0.03,
+    0.004,
+    0.254
+   ]
+  },
+  {
+   "id": "2ce4e97c3f",
+   "side": "ours, no music",
+   "name": "08_terrace",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.993,
+    0.0,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.993,
+    0.001,
+    0.0,
+    0.006
+   ]
+  },
+  {
+   "id": "f1ee4b9820",
+   "side": "grind, metal",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 5.758333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.95,
+    0.034,
+    0.001,
+    0.014
+   ],
+   "held": [
+    0.922,
+    0.059,
+    0.001,
+    0.018
+   ]
+  },
+  {
+   "id": "a2800fe8b6",
+   "side": "rolling: smooth",
+   "name": "16_undercroft",
+   "t": 26.883333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.012,
+    0.973,
+    0.003,
+    0.011
+   ],
+   "held": [
+    0.022,
+    0.958,
+    0.004,
+    0.016
+   ]
+  },
+  {
+   "id": "063907a517",
+   "side": "rolling: smooth / no music",
+   "name": "16_undercroft",
+   "t": 26.883333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.024,
+    0.925,
+    0.032,
+    0.019
+   ],
+   "held": [
+    0.025,
+    0.911,
+    0.04,
+    0.024
+   ]
+  },
+  {
+   "id": "0b0a308b09",
+   "side": "grind, stone / no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 42.733333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.242,
+    0.675,
+    0.021,
+    0.061
+   ],
+   "held": [
+    0.698,
+    0.254,
+    0.014,
+    0.034
+   ]
+  },
+  {
+   "id": "40ef985f14",
+   "side": "ours, no music",
+   "name": "09_forecourt",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.984,
+    0.001,
+    0.0,
+    0.015
+   ],
+   "held": [
+    0.984,
+    0.001,
+    0.0,
+    0.014
+   ]
+  },
+  {
+   "id": "3f7a40555c",
+   "side": "ours, no music",
+   "name": "run_26",
+   "t": 24.2,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.989,
+    0.0,
+    0.0,
+    0.011
+   ],
+   "held": [
+    0.986,
+    0.001,
+    0.0,
+    0.013
+   ]
+  },
+  {
+   "id": "8f4473d985",
+   "side": "land, transition / no music",
+   "name": "p04_pump_east_mouth",
+   "t": 2.6666666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.937,
+    0.01,
+    0.002,
+    0.051
+   ],
+   "held": [
+    0.981,
+    0.004,
+    0.001,
+    0.014
+   ]
+  },
+  {
+   "id": "591017e91a",
+   "side": "grind, stone / no music",
+   "name": "17_levee_path",
+   "t": 20.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.245,
+    0.691,
+    0.004,
+    0.06
+   ],
+   "held": [
+    0.424,
+    0.516,
+    0.004,
+    0.056
+   ]
+  },
+  {
+   "id": "6e4e7dbe35",
+   "side": "lock on metal / no music",
+   "name": "00_start",
+   "t": 2.066666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.746,
+    0.2,
+    0.002,
+    0.052
+   ],
+   "held": [
+    0.774,
+    0.188,
+    0.002,
+    0.036
+   ]
+  },
+  {
+   "id": "f1528a422d",
+   "side": "lock on stone",
+   "name": "00_start",
+   "t": 41.06666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.63,
+    0.346,
+    0.002,
+    0.022
+   ],
+   "held": [
+    0.797,
+    0.187,
+    0.002,
+    0.014
+   ]
+  },
+  {
+   "id": "29533ae4ef",
+   "side": "fall",
+   "name": "01_head_of_the_steps",
+   "t": 42.4,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.756,
+    0.121,
+    0.001,
+    0.123
+   ],
+   "held": [
+    0.51,
+    0.287,
+    0.001,
+    0.202
+   ]
+  },
+  {
+   "id": "d0b754cfdd",
+   "side": "ours",
+   "name": "04_basin_floor",
+   "t": 2.0,
+   "what": "1 pop, 2 flip, 2 land, 2 push",
+   "lufs": -28.6,
+   "p": [
+    0.991,
+    0.003,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.994,
+    0.002,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "d268858fe5",
+   "side": "grind, coping / no music",
+   "name": "03_basin_rim",
+   "t": 10.925,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.863,
+    0.114,
+    0.0,
+    0.023
+   ],
+   "held": [
+    0.917,
+    0.069,
+    0.0,
+    0.014
+   ]
+  },
+  {
+   "id": "2185b5292e",
+   "side": "tape",
+   "name": "raw-element-spain-2008.mp4 @145 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.987,
+    0.0,
+    0.0,
+    0.012
+   ],
+   "held": [
+    0.985,
+    0.0,
+    0.0,
+    0.014
+   ]
+  },
+  {
+   "id": "2127357b36",
+   "side": "bump",
+   "name": "09_forecourt",
+   "t": 31.416666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.744,
+    0.211,
+    0.001,
+    0.044
+   ],
+   "held": [
+    0.569,
+    0.357,
+    0.002,
+    0.071
+   ]
+  },
+  {
+   "id": "78dd2b3123",
+   "side": "ours, no music",
+   "name": "17_levee_path",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.842,
+    0.006,
+    0.003,
+    0.149
+   ],
+   "held": [
+    0.87,
+    0.009,
+    0.004,
+    0.117
+   ]
+  },
+  {
+   "id": "d681871563",
+   "side": "game",
+   "name": "thrasher-ps1.mp4 @0 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.002,
+    0.002,
+    0.002,
+    0.994
+   ],
+   "held": [
+    0.28,
+    0.618,
+    0.102
+   ]
+  },
+  {
+   "id": "69898b4f1c",
+   "side": "ours",
+   "name": "05_west_door",
+   "t": 24.0,
+   "what": "4 pop, 3 flip, 7 land, 1 grab, 5 push",
+   "lufs": -26.3,
+   "p": [
+    0.946,
+    0.002,
+    0.0,
+    0.052
+   ],
+   "held": [
+    0.919,
+    0.004,
+    0.0,
+    0.076
+   ]
+  },
+  {
+   "id": "27bafbe1a2",
+   "side": "rolling: brick / no music",
+   "name": "17_levee_path",
+   "t": 31.05,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.379,
+    0.388,
+    0.006,
+    0.227
+   ],
+   "held": [
+    0.481,
+    0.295,
+    0.007,
+    0.218
+   ]
+  },
+  {
+   "id": "458582476e",
+   "side": "ours",
+   "name": "run_12",
+   "t": 2.9,
+   "what": "p10: 3 pop, 2 flip, 3 land, 3 manual, 1 bail, 2 push",
+   "lufs": -28.5,
+   "p": [
+    0.984,
+    0.004,
+    0.0,
+    0.012
+   ],
+   "held": [
+    0.975,
+    0.009,
+    0.0,
+    0.015
+   ]
+  },
+  {
+   "id": "2766ae2087",
+   "side": "grind, coping",
+   "name": "10_outfall",
+   "t": 28.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.289,
+    0.707,
+    0.001,
+    0.003
+   ],
+   "held": [
+    0.723,
+    0.273,
+    0.001,
+    0.003
+   ]
+  },
+  {
+   "id": "3d392c5ec1",
+   "side": "catch / no music",
+   "name": "04_basin_floor",
+   "t": 5.083333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.858,
+    0.055,
+    0.005,
+    0.082
+   ],
+   "held": [
+    0.933,
+    0.027,
+    0.003,
+    0.037
+   ]
+  },
+  {
+   "id": "3f2ec45e96",
+   "side": "push",
+   "name": "13_foot_of_the_haul_road",
+   "t": 14.149999999999999,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.437,
+    0.386,
+    0.01,
+    0.167
+   ],
+   "held": [
+    0.481,
+    0.321,
+    0.012,
+    0.186
+   ]
+  },
+  {
+   "id": "6ae6a3a0a8",
+   "side": "land, transition",
+   "name": "16_undercroft",
+   "t": 6.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.65,
+    0.223,
+    0.003,
+    0.123
+   ],
+   "held": [
+    0.406,
+    0.406,
+    0.005,
+    0.183
+   ]
+  },
+  {
+   "id": "17c20f4676",
+   "side": "ours",
+   "name": "07_control_balcony",
+   "t": 2.0,
+   "what": "4 pop, 2 flip, 3 land, 1 lock, 1 push, 1 bump",
+   "lufs": -26.9,
+   "p": [
+    0.965,
+    0.008,
+    0.0,
+    0.027
+   ],
+   "held": [
+    0.943,
+    0.015,
+    0.001,
+    0.041
+   ]
+  },
+  {
+   "id": "0c6a9e848f",
+   "side": "land, flat",
+   "name": "08_terrace",
+   "t": 12.35,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.994,
+    0.003,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.982,
+    0.011,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "fabc79665a",
+   "side": "grind, metal / no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 5.758333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.991,
+    0.005,
+    0.001,
+    0.004
+   ],
+   "held": [
+    0.99,
+    0.006,
+    0.001,
+    0.004
+   ]
+  },
+  {
+   "id": "4e9bbe7aa0",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @20 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.054,
+    0.0,
+    0.0,
+    0.946
+   ],
+   "held": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "b4249f9554",
+   "side": "grind, stone",
+   "name": "17_levee_path",
+   "t": 20.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.486,
+    0.37,
+    0.003,
+    0.142
+   ],
+   "held": [
+    0.758,
+    0.173,
+    0.002,
+    0.067
+   ]
+  },
+  {
+   "id": "8be0c29b0f",
+   "side": "catch / no music",
+   "name": "run_12",
+   "t": 15.783333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.108,
+    0.66,
+    0.008,
+    0.224
+   ],
+   "held": [
+    0.102,
+    0.64,
+    0.01,
+    0.247
+   ]
+  },
+  {
+   "id": "b263c98691",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @140 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.002,
+    0.001,
+    0.0,
+    0.997
+   ],
+   "held": [
+    0.947,
+    0.052,
+    0.001
+   ]
+  },
+  {
+   "id": "bb48853745",
+   "side": "lock on stone / no music",
+   "name": "00_start",
+   "t": 41.06666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.456,
+    0.484,
+    0.01,
+    0.05
+   ],
+   "held": [
+    0.749,
+    0.213,
+    0.008,
+    0.03
+   ]
+  },
+  {
+   "id": "654699a4a0",
+   "side": "game",
+   "name": "thps34-pc-a.mp4 @40 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.003,
+    0.002,
+    0.0,
+    0.995
+   ],
+   "held": [
+    0.712,
+    0.284,
+    0.004
+   ]
+  },
+  {
+   "id": "3263f43399",
+   "side": "push / no music",
+   "name": "04_basin_floor",
+   "t": 42.233333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.353,
+    0.144,
+    0.022,
+    0.481
+   ],
+   "held": [
+    0.601,
+    0.086,
+    0.019,
+    0.294
+   ]
+  },
+  {
+   "id": "991c34272a",
+   "side": "tape",
+   "name": "raw-mayhem-2021.mp4 @175 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.97,
+    0.001,
+    0.0,
+    0.029
+   ],
+   "held": [
+    0.909,
+    0.001,
+    0.0,
+    0.09
+   ]
+  },
+  {
+   "id": "6e010bf4fa",
+   "side": "lock on metal",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 5.266666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.404,
+    0.562,
+    0.003,
+    0.032
+   ],
+   "held": [
+    0.462,
+    0.504,
+    0.003,
+    0.031
+   ]
+  },
+  {
+   "id": "5b6f4df341",
+   "side": "land, flat / no music",
+   "name": "11_channel_west",
+   "t": 27.25,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.467,
+    0.03,
+    0.038,
+    0.465
+   ],
+   "held": [
+    0.634,
+    0.031,
+    0.037,
+    0.299
+   ]
+  },
+  {
+   "id": "9783f0344c",
+   "side": "rolling: smooth",
+   "name": "run_03",
+   "t": 40.8,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.024,
+    0.652,
+    0.063,
+    0.261
+   ],
+   "held": [
+    0.025,
+    0.681,
+    0.064,
+    0.229
+   ]
+  },
+  {
+   "id": "927221b53c",
+   "side": "land, transition / no music",
+   "name": "run_03",
+   "t": 52.15,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.886,
+    0.112,
+    0.001,
+    0.001
+   ],
+   "held": [
+    0.598,
+    0.397,
+    0.002,
+    0.003
+   ]
+  },
+  {
+   "id": "c7c027de67",
+   "side": "catch",
+   "name": "11_channel_west",
+   "t": 34.21666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.718,
+    0.059,
+    0.002,
+    0.221
+   ],
+   "held": [
+    0.651,
+    0.083,
+    0.002,
+    0.264
+   ]
+  },
+  {
+   "id": "d3fb4185ad",
+   "side": "ours, no music",
+   "name": "03_basin_rim",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.913,
+    0.004,
+    0.006,
+    0.077
+   ],
+   "held": [
+    0.935,
+    0.005,
+    0.007,
+    0.053
+   ]
+  },
+  {
+   "id": "a2ac561c28",
+   "side": "slide, stone",
+   "name": "05_west_door",
+   "t": 4.583333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.008,
+    0.957,
+    0.001,
+    0.034
+   ],
+   "held": [
+    0.055,
+    0.889,
+    0.003,
+    0.053
+   ]
+  },
+  {
+   "id": "576c6b56c9",
+   "side": "ours, no music",
+   "name": "run_26",
+   "t": 9.6,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.868,
+    0.002,
+    0.001,
+    0.13
+   ],
+   "held": [
+    0.93,
+    0.001,
+    0.001,
+    0.067
+   ]
+  },
+  {
+   "id": "e073d9825b",
+   "side": "game",
+   "name": "p04: thps34-pc-a.mp4 @58 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.12,
+    0.014,
+    0.001,
+    0.866
+   ],
+   "held": [
+    0.842,
+    0.156,
+    0.002
+   ]
+  },
+  {
+   "id": "2e8b764260",
+   "side": "ours, no music",
+   "name": "10_outfall",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.993,
+    0.0,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.994,
+    0.0,
+    0.0,
+    0.005
+   ]
+  },
+  {
+   "id": "3d1f4bcddf",
+   "side": "lock on stone",
+   "name": "08_terrace",
+   "t": 26.066666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.608,
+    0.312,
+    0.001,
+    0.08
+   ],
+   "held": [
+    0.771,
+    0.164,
+    0.001,
+    0.064
+   ]
+  },
+  {
+   "id": "1cf080c111",
+   "side": "before",
+   "name": "run_24",
+   "t": 50.3,
+   "what": "p08: 5 pop, 3 flip, 4 land, 1 lock, 1 manual, 5 push, 1 bump",
+   "lufs": -24.8,
+   "p": [
+    0.282,
+    0.084,
+    0.004,
+    0.63
+   ],
+   "held": [
+    0.431,
+    0.086,
+    0.004,
+    0.479
+   ]
+  },
+  {
+   "id": "e96a4a260f",
+   "side": "fall",
+   "name": "run_24",
+   "t": 27.483333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.959,
+    0.033,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.878,
+    0.097,
+    0.001,
+    0.023
+   ]
+  },
+  {
+   "id": "96672c94ed",
+   "side": "slide, metal / no music",
+   "name": "00_start",
+   "t": 2.816666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.648,
+    0.316,
+    0.002,
+    0.033
+   ],
+   "held": [
+    0.681,
+    0.287,
+    0.002,
+    0.03
+   ]
+  },
+  {
+   "id": "b70ebc5e2a",
+   "side": "pop",
+   "name": "04_basin_floor",
+   "t": 42.166666666666664,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.26,
+    0.479,
+    0.009,
+    0.252
+   ],
+   "held": [
+    0.41,
+    0.358,
+    0.01,
+    0.221
+   ]
+  },
+  {
+   "id": "0478a68ca8",
+   "side": "grind, stone / no music",
+   "name": "04_basin_floor",
+   "t": 33.28333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.471,
+    0.167,
+    0.023,
+    0.338
+   ],
+   "held": [
+    0.775,
+    0.078,
+    0.013,
+    0.135
+   ]
+  },
+  {
+   "id": "007610c11b",
+   "side": "rolling: concrete",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 37.833333333333336,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.235,
+    0.679,
+    0.004,
+    0.081
+   ],
+   "held": [
+    0.408,
+    0.522,
+    0.005,
+    0.065
+   ]
+  },
+  {
+   "id": "f9e8cf8cca",
+   "side": "rolling: smooth",
+   "name": "02_the_wave",
+   "t": 26.516666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.111,
+    0.881,
+    0.002,
+    0.006
+   ],
+   "held": [
+    0.039,
+    0.952,
+    0.002,
+    0.007
+   ]
+  },
+  {
+   "id": "a2a7d53c2b",
+   "side": "slide, stone / no music",
+   "name": "05_west_door",
+   "t": 4.583333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.013,
+    0.958,
+    0.003,
+    0.026
+   ],
+   "held": [
+    0.078,
+    0.878,
+    0.005,
+    0.039
+   ]
+  },
+  {
+   "id": "d009ff9207",
+   "side": "push",
+   "name": "00_start",
+   "t": 5.1000000000000005,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.57,
+    0.029,
+    0.001,
+    0.4
+   ],
+   "held": [
+    0.569,
+    0.028,
+    0.001,
+    0.401
+   ]
+  },
+  {
+   "id": "cf198220c9",
+   "side": "lock on metal / no music",
+   "name": "12_crest",
+   "t": 3.9166666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.494,
+    0.355,
+    0.019,
+    0.132
+   ],
+   "held": [
+    0.705,
+    0.21,
+    0.014,
+    0.072
+   ]
+  },
+  {
+   "id": "a4eddee0ca",
+   "side": "grind, metal / no music",
+   "name": "08_terrace",
+   "t": 18.691666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.91,
+    0.09,
+    0.0,
+    0.0
+   ],
+   "held": [
+    0.846,
+    0.153,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d83aa5cf1f",
+   "side": "bump / no music",
+   "name": "00_start",
+   "t": 8.3,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.968,
+    0.028,
+    0.0,
+    0.004
+   ],
+   "held": [
+    0.943,
+    0.049,
+    0.001,
+    0.008
+   ]
+  },
+  {
+   "id": "ce54f1a559",
+   "side": "fall",
+   "name": "run_21",
+   "t": 42.28333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.982,
+    0.011,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.982,
+    0.012,
+    0.0,
+    0.006
+   ]
+  },
+  {
+   "id": "6349d5e035",
+   "side": "slide, metal",
+   "name": "00_start",
+   "t": 2.816666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.468,
+    0.478,
+    0.002,
+    0.052
+   ],
+   "held": [
+    0.459,
+    0.489,
+    0.002,
+    0.05
+   ]
+  },
+  {
+   "id": "6124361daf",
+   "side": "game",
+   "name": "p09: thps12-pc-a.mp4 @45 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.004,
+    0.003,
+    0.0,
+    0.993
+   ],
+   "held": [
+    0.641,
+    0.353,
+    0.006
+   ]
+  },
+  {
+   "id": "1057621a15",
+   "side": "lock on stone / no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 20.7,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.574,
+    0.416,
+    0.005,
+    0.005
+   ],
+   "held": [
+    0.791,
+    0.201,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "id": "0106668e55",
+   "side": "lock on stone / no music",
+   "name": "17_levee_path",
+   "t": 44.05,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.834,
+    0.12,
+    0.009,
+    0.036
+   ],
+   "held": [
+    0.921,
+    0.056,
+    0.005,
+    0.018
+   ]
+  },
+  {
+   "id": "8e12e57b2f",
+   "side": "rolling: concrete / no music",
+   "name": "06_turbine_hall",
+   "t": 39.68333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.035,
+    0.394,
+    0.361,
+    0.21
+   ],
+   "held": [
+    0.039,
+    0.352,
+    0.378,
+    0.231
+   ]
+  },
+  {
+   "id": "c23fdd9350",
+   "side": "ours",
+   "name": "15_foot_of_the_towpath",
+   "t": 2.0,
+   "what": "5 pop, 3 flip, 3 land, 2 lock, 6 push",
+   "lufs": -28.2,
+   "p": [
+    0.942,
+    0.001,
+    0.0,
+    0.057
+   ],
+   "held": [
+    0.913,
+    0.002,
+    0.001,
+    0.084
+   ]
+  },
+  {
+   "id": "ca23001ecb",
+   "side": "ours",
+   "name": "02_the_wave",
+   "t": 2.0,
+   "what": "4 pop, 4 flip, 4 land, 1 manual, 5 push, 1 bump",
+   "lufs": -28.8,
+   "p": [
+    0.981,
+    0.0,
+    0.0,
+    0.019
+   ],
+   "held": [
+    0.976,
+    0.001,
+    0.0,
+    0.023
+   ]
+  },
+  {
+   "id": "abaa69a669",
+   "side": "land, transition",
+   "name": "run_03",
+   "t": 52.15,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.632,
+    0.365,
+    0.001,
+    0.002
+   ],
+   "held": [
+    0.154,
+    0.842,
+    0.001,
+    0.004
+   ]
+  },
+  {
+   "id": "623f5975a4",
+   "side": "tape",
+   "name": "raw-hi8-late90s-a.mp4 @120 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.995,
+    0.0,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.99,
+    0.0,
+    0.0,
+    0.01
+   ]
+  },
+  {
+   "id": "eb60dbcf4d",
+   "side": "pop / no music",
+   "name": "run_12",
+   "t": 39.95,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.888,
+    0.006,
+    0.003,
+    0.103
+   ],
+   "held": [
+    0.849,
+    0.01,
+    0.005,
+    0.136
+   ]
+  },
+  {
+   "id": "9aadb457c8",
+   "side": "rolling: concrete",
+   "name": "07_control_balcony",
+   "t": 22.166666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.004,
+    0.984,
+    0.009,
+    0.003
+   ],
+   "held": [
+    0.014,
+    0.967,
+    0.014,
+    0.005
+   ]
+  },
+  {
+   "id": "fc6aff0138",
+   "side": "ours",
+   "name": "03_basin_rim",
+   "t": 2.0,
+   "what": "3 pop, 1 flip, 3 land, 1 lock, 1 manual, 3 push",
+   "lufs": -28.1,
+   "p": [
+    0.989,
+    0.005,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.995,
+    0.002,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "28592cddae",
+   "side": "rolling: brick / no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 17.85,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.547,
+    0.444,
+    0.001,
+    0.008
+   ],
+   "held": [
+    0.327,
+    0.659,
+    0.002,
+    0.012
+   ]
+  },
+  {
+   "id": "63eeff18dc",
+   "side": "ours, no music",
+   "name": "10_outfall",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.993,
+    0.0,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.993,
+    0.001,
+    0.0,
+    0.006
+   ]
+  },
+  {
+   "id": "e33cd7b6f4",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @160 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.0,
+    0.0,
+    0.0,
+    0.999
+   ],
+   "held": [
+    0.734,
+    0.264,
+    0.002
+   ]
+  },
+  {
+   "id": "ec0b0726e2",
+   "side": "land, transition / no music",
+   "name": "p00_pump_basin_south_west_corner",
+   "t": 25.116666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.894,
+    0.093,
+    0.006,
+    0.007
+   ],
+   "held": [
+    0.953,
+    0.039,
+    0.004,
+    0.004
+   ]
+  },
+  {
+   "id": "fa7bc35f60",
+   "side": "land, flat",
+   "name": "11_channel_west",
+   "t": 27.25,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.882,
+    0.023,
+    0.003,
+    0.091
+   ],
+   "held": [
+    0.915,
+    0.022,
+    0.003,
+    0.06
+   ]
+  },
+  {
+   "id": "a8b8ffd115",
+   "side": "rolling: concrete / no music",
+   "name": "02_the_wave",
+   "t": 17.166666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.969,
+    0.006,
+    0.0,
+    0.024
+   ],
+   "held": [
+    0.955,
+    0.01,
+    0.0,
+    0.034
+   ]
+  },
+  {
+   "id": "a9303dab91",
+   "side": "ours",
+   "name": "09_forecourt",
+   "t": 24.0,
+   "what": "1 pop, 1 flip, 5 land, 2 manual, 5 push, 1 bump",
+   "lufs": -28.3,
+   "p": [
+    0.99,
+    0.002,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.985,
+    0.004,
+    0.0,
+    0.01
+   ]
+  },
+  {
+   "id": "6f4c0d2ba4",
+   "side": "rolling: concrete",
+   "name": "17_levee_path",
+   "t": 35.55,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.28,
+    0.34,
+    0.02,
+    0.359
+   ],
+   "held": [
+    0.287,
+    0.373,
+    0.023,
+    0.317
+   ]
+  },
+  {
+   "id": "5c7b35dbae",
+   "side": "ours",
+   "name": "05_west_door",
+   "t": 2.0,
+   "what": "3 pop, 2 flip, 3 land, 1 lock, 2 manual, 5 push, 1 bump",
+   "lufs": -26.7,
+   "p": [
+    0.975,
+    0.002,
+    0.0,
+    0.023
+   ],
+   "held": [
+    0.96,
+    0.005,
+    0.0,
+    0.034
+   ]
+  },
+  {
+   "id": "ef7997e235",
+   "side": "ours, no music",
+   "name": "11_channel_west",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.993,
+    0.0,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.996,
+    0.0,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "59651b35ae",
+   "side": "ours",
+   "name": "run_03",
+   "t": 0.6,
+   "what": "p04: 5 pop, 2 flip, 4 land, 1 lock, 4 manual, 3 push",
+   "lufs": -27.9,
+   "p": [
+    0.926,
+    0.004,
+    0.001,
+    0.07
+   ],
+   "held": [
+    0.916,
+    0.008,
+    0.001,
+    0.075
+   ]
+  },
+  {
+   "id": "e63ce7ae77",
+   "side": "rolling: smooth / no music",
+   "name": "run_03",
+   "t": 40.8,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.114,
+    0.555,
+    0.281,
+    0.05
+   ],
+   "held": [
+    0.09,
+    0.567,
+    0.286,
+    0.056
+   ]
+  },
+  {
+   "id": "87437d3d5b",
+   "side": "land, flat / no music",
+   "name": "08_terrace",
+   "t": 12.35,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.997,
+    0.001,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.993,
+    0.002,
+    0.0,
+    0.005
+   ]
+  },
+  {
+   "id": "0c11f8f4b8",
+   "side": "ours, no music",
+   "name": "run_03",
+   "t": 0.6,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.961,
+    0.002,
+    0.002,
+    0.036
+   ],
+   "held": [
+    0.965,
+    0.002,
+    0.002,
+    0.031
+   ]
+  },
+  {
+   "id": "a166a18168",
+   "side": "bump / no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 1.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.921,
+    0.007,
+    0.001,
+    0.072
+   ],
+   "held": [
+    0.949,
+    0.004,
+    0.001,
+    0.046
+   ]
+  },
+  {
+   "id": "291fd42242",
+   "side": "tape",
+   "name": "raw-hi8-late90s-b.mp4 @0 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.976,
+    0.018,
+    0.0,
+    0.006
+   ],
+   "held": [
+    0.69,
+    0.254,
+    0.002,
+    0.055
+   ]
+  },
+  {
+   "id": "4ce88f8157",
+   "side": "land, flat / no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 41.65,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.489,
+    0.199,
+    0.033,
+    0.28
+   ],
+   "held": [
+    0.548,
+    0.165,
+    0.035,
+    0.252
+   ]
+  },
+  {
+   "id": "3a05016d4b",
+   "side": "ours",
+   "name": "17_levee_path",
+   "t": 24.0,
+   "what": "2 pop, 2 flip, 5 land, 1 grab, 4 push",
+   "lufs": -26.7,
+   "p": [
+    0.995,
+    0.001,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.996,
+    0.001,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "804c5bb5bc",
+   "side": "bump / no music",
+   "name": "09_forecourt",
+   "t": 31.416666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.963,
+    0.011,
+    0.0,
+    0.026
+   ],
+   "held": [
+    0.87,
+    0.044,
+    0.001,
+    0.085
+   ]
+  },
+  {
+   "id": "785afdd771",
+   "side": "ours, no music",
+   "name": "09_forecourt",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.998,
+    0.0,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.999,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "393f0e72ed",
+   "side": "ours",
+   "name": "run_24",
+   "t": 50.3,
+   "what": "p08: 5 pop, 3 flip, 4 land, 1 lock, 1 manual, 5 push, 1 bump",
+   "lufs": -28.5,
+   "p": [
+    0.708,
+    0.022,
+    0.002,
+    0.268
+   ],
+   "held": [
+    0.804,
+    0.019,
+    0.003,
+    0.174
+   ]
+  },
+  {
+   "id": "908c00f073",
+   "side": "grind, stone",
+   "name": "02_the_wave",
+   "t": 21.48333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.732,
+    0.193,
+    0.021,
+    0.053
+   ],
+   "held": [
+    0.944,
+    0.037,
+    0.006,
+    0.013
+   ]
+  },
+  {
+   "id": "f657c765d4",
+   "side": "lock on stone",
+   "name": "17_levee_path",
+   "t": 44.05,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.314,
+    0.321,
+    0.017,
+    0.348
+   ],
+   "held": [
+    0.692,
+    0.117,
+    0.011,
+    0.18
+   ]
+  },
+  {
+   "id": "79a76e2ae2",
+   "side": "ours, no music",
+   "name": "run_12",
+   "t": 2.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.992,
+    0.001,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.992,
+    0.002,
+    0.0,
+    0.006
+   ]
+  },
+  {
+   "id": "76eba50991",
+   "side": "ours, no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.979,
+    0.0,
+    0.0,
+    0.02
+   ],
+   "held": [
+    0.985,
+    0.0,
+    0.0,
+    0.015
+   ]
+  },
+  {
+   "id": "cb6c8c8bb6",
+   "side": "ours, no music",
+   "name": "05_west_door",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.893,
+    0.001,
+    0.001,
+    0.105
+   ],
+   "held": [
+    0.865,
+    0.002,
+    0.001,
+    0.133
+   ]
+  },
+  {
+   "id": "3c833f51df",
+   "side": "rolling: smooth",
+   "name": "03_basin_rim",
+   "t": 19.533333333333335,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.628,
+    0.316,
+    0.007,
+    0.049
+   ],
+   "held": [
+    0.597,
+    0.336,
+    0.008,
+    0.059
+   ]
+  },
+  {
+   "id": "65f0d2f644",
+   "side": "ours, no music",
+   "name": "02_the_wave",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.982,
+    0.0,
+    0.0,
+    0.018
+   ],
+   "held": [
+    0.973,
+    0.001,
+    0.0,
+    0.026
+   ]
+  },
+  {
+   "id": "cad7ae9454",
+   "side": "ours, no music",
+   "name": "p02_pump_basin_north_wall",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.696,
+    0.026,
+    0.011,
+    0.267
+   ],
+   "held": [
+    0.786,
+    0.028,
+    0.012,
+    0.174
+   ]
+  },
+  {
+   "id": "4417eea498",
+   "side": "fall / no music",
+   "name": "run_21",
+   "t": 42.28333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.992,
+    0.005,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.991,
+    0.006,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "929e99e350",
+   "side": "catch",
+   "name": "run_12",
+   "t": 15.783333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.264,
+    0.631,
+    0.002,
+    0.103
+   ],
+   "held": [
+    0.252,
+    0.631,
+    0.003,
+    0.115
+   ]
+  },
+  {
+   "id": "501842c06d",
+   "side": "rolling: granite",
+   "name": "02_the_wave",
+   "t": 31.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.663,
+    0.329,
+    0.002,
+    0.006
+   ],
+   "held": [
+    0.556,
+    0.435,
+    0.003,
+    0.006
+   ]
+  },
+  {
+   "id": "82a038eaad",
+   "side": "fall / no music",
+   "name": "01_head_of_the_steps",
+   "t": 42.4,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.855,
+    0.05,
+    0.001,
+    0.094
+   ],
+   "held": [
+    0.654,
+    0.144,
+    0.002,
+    0.2
+   ]
+  },
+  {
+   "id": "52f4f1bb42",
+   "side": "pop",
+   "name": "17_levee_path",
+   "t": 15.3,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.945,
+    0.024,
+    0.007,
+    0.024
+   ],
+   "held": [
+    0.941,
+    0.027,
+    0.008,
+    0.024
+   ]
+  },
+  {
+   "id": "9d357639e4",
+   "side": "ours, no music",
+   "name": "06_turbine_hall",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.983,
+    0.0,
+    0.001,
+    0.016
+   ],
+   "held": [
+    0.976,
+    0.001,
+    0.001,
+    0.022
+   ]
+  },
+  {
+   "id": "80afd2d864",
+   "side": "rolling: brick",
+   "name": "00_start",
+   "t": 15.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.268,
+    0.198,
+    0.004,
+    0.529
+   ],
+   "held": [
+    0.46,
+    0.132,
+    0.005,
+    0.403
+   ]
+  },
+  {
+   "id": "441eb65915",
+   "side": "catch",
+   "name": "08_terrace",
+   "t": 4.266666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.878,
+    0.022,
+    0.001,
+    0.099
+   ],
+   "held": [
+    0.886,
+    0.028,
+    0.001,
+    0.086
+   ]
+  },
+  {
+   "id": "672b87a6c3",
+   "side": "rolling: smooth / no music",
+   "name": "12_crest",
+   "t": 42.8,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.585,
+    0.358,
+    0.004,
+    0.053
+   ],
+   "held": [
+    0.859,
+    0.115,
+    0.003,
+    0.024
+   ]
+  },
+  {
+   "id": "6bddc77b44",
+   "side": "tape",
+   "name": "raw-hi8-late90s-a.mp4 @0 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.918,
+    0.022,
+    0.001,
+    0.059
+   ],
+   "held": [
+    0.592,
+    0.105,
+    0.002,
+    0.301
+   ]
+  },
+  {
+   "id": "1c5cc6060b",
+   "side": "fall",
+   "name": "run_12",
+   "t": 2.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.921,
+    0.055,
+    0.001,
+    0.023
+   ],
+   "held": [
+    0.781,
+    0.161,
+    0.003,
+    0.055
+   ]
+  },
+  {
+   "id": "c91ce939a6",
+   "side": "fall",
+   "name": "17_levee_path",
+   "t": 9.666666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.022,
+    0.962,
+    0.005,
+    0.011
+   ],
+   "held": [
+    0.012,
+    0.968,
+    0.006,
+    0.014
+   ]
+  },
+  {
+   "id": "6eb93e744e",
+   "side": "ours",
+   "name": "run_21",
+   "t": 93.4,
+   "what": "p03: 1 bail, 8 push",
+   "lufs": -28.1,
+   "p": [
+    0.917,
+    0.034,
+    0.001,
+    0.049
+   ],
+   "held": [
+    0.896,
+    0.047,
+    0.001,
+    0.056
+   ]
+  },
+  {
+   "id": "0a551914e0",
+   "side": "game",
+   "name": "skate3-x360-360p.mp4 @0 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.01,
+    0.0,
+    0.0,
+    0.99
+   ],
+   "held": [
+    0.998,
+    0.001,
+    0.001
+   ]
+  },
+  {
+   "id": "204bc2e81c",
+   "side": "bump / no music",
+   "name": "04_basin_floor",
+   "t": 24.816666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.996,
+    0.002,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.993,
+    0.004,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "c2487fec94",
+   "side": "ours",
+   "name": "15_foot_of_the_towpath",
+   "t": 24.0,
+   "what": "4 pop, 2 flip, 4 land, 2 lock, 2 push, 1 bump",
+   "lufs": -27.6,
+   "p": [
+    0.958,
+    0.001,
+    0.0,
+    0.041
+   ],
+   "held": [
+    0.975,
+    0.001,
+    0.0,
+    0.024
+   ]
+  },
+  {
+   "id": "c5ab2bc8cd",
+   "side": "push / no music",
+   "name": "run_21",
+   "t": 54.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.775,
+    0.053,
+    0.002,
+    0.171
+   ],
+   "held": [
+    0.847,
+    0.032,
+    0.002,
+    0.12
+   ]
+  },
+  {
+   "id": "151039f74a",
+   "side": "ours",
+   "name": "07_control_balcony",
+   "t": 24.0,
+   "what": "1 flip, 2 land, 6 push",
+   "lufs": -29.0,
+   "p": [
+    0.994,
+    0.002,
+    0.0,
+    0.004
+   ],
+   "held": [
+    0.995,
+    0.002,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "05cb7e8bf7",
+   "side": "ours",
+   "name": "12_crest",
+   "t": 24.0,
+   "what": "2 pop, 2 flip, 4 land, 3 push",
+   "lufs": -28.1,
+   "p": [
+    0.998,
+    0.001,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.998,
+    0.001,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "8f55bcbcc7",
+   "side": "lock on metal / no music",
+   "name": "08_terrace",
+   "t": 18.1,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.974,
+    0.024,
+    0.001,
+    0.002
+   ],
+   "held": [
+    0.912,
+    0.082,
+    0.001,
+    0.005
+   ]
+  },
+  {
+   "id": "7e4dd65767",
+   "side": "ours",
+   "name": "11_channel_west",
+   "t": 24.0,
+   "what": "5 pop, 3 flip, 5 land, 1 manual, 1 grab, 4 push, 1 bump",
+   "lufs": -28.6,
+   "p": [
+    0.982,
+    0.001,
+    0.0,
+    0.017
+   ],
+   "held": [
+    0.98,
+    0.002,
+    0.0,
+    0.017
+   ]
+  },
+  {
+   "id": "d4390cc3d4",
+   "side": "grind, stone / no music",
+   "name": "02_the_wave",
+   "t": 21.48333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.91,
+    0.044,
+    0.005,
+    0.041
+   ],
+   "held": [
+    0.956,
+    0.021,
+    0.003,
+    0.02
+   ]
+  },
+  {
+   "id": "288442564b",
+   "side": "fall / no music",
+   "name": "09_forecourt",
+   "t": 4.016666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.863,
+    0.107,
+    0.002,
+    0.028
+   ],
+   "held": [
+    0.849,
+    0.118,
+    0.002,
+    0.03
+   ]
+  },
+  {
+   "id": "accff8b6f5",
+   "side": "game",
+   "name": "p08: thps34-pc-b.mp4 @49 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.017,
+    0.01,
+    0.0,
+    0.973
+   ],
+   "held": [
+    0.764,
+    0.234,
+    0.002
+   ]
+  },
+  {
+   "id": "d5fd2abf2e",
+   "side": "rolling: smooth",
+   "name": "04_basin_floor",
+   "t": 26.416666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.144,
+    0.794,
+    0.002,
+    0.06
+   ],
+   "held": [
+    0.476,
+    0.47,
+    0.002,
+    0.051
+   ]
+  },
+  {
+   "id": "1b28fb8b55",
+   "side": "bump / no music",
+   "name": "run_03",
+   "t": 12.816666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.701,
+    0.026,
+    0.004,
+    0.269
+   ],
+   "held": [
+    0.828,
+    0.014,
+    0.003,
+    0.155
+   ]
+  },
+  {
+   "id": "4e70ff6237",
+   "side": "rolling: concrete / no music",
+   "name": "17_levee_path",
+   "t": 35.55,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.544,
+    0.149,
+    0.071,
+    0.236
+   ],
+   "held": [
+    0.484,
+    0.187,
+    0.084,
+    0.244
+   ]
+  },
+  {
+   "id": "7eff3a7453",
+   "side": "ours",
+   "name": "run_26",
+   "t": 24.2,
+   "what": "p05: 3 pop, 3 flip, 2 land, 2 bail, 5 push, 2 bump",
+   "lufs": -28.2,
+   "p": [
+    0.92,
+    0.006,
+    0.0,
+    0.073
+   ],
+   "held": [
+    0.932,
+    0.007,
+    0.001,
+    0.06
+   ]
+  },
+  {
+   "id": "7329582ab1",
+   "side": "rolling: concrete",
+   "name": "10_outfall",
+   "t": 26.15,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.221,
+    0.774,
+    0.002,
+    0.003
+   ],
+   "held": [
+    0.233,
+    0.76,
+    0.002,
+    0.005
+   ]
+  },
+  {
+   "id": "1694c71582",
+   "side": "rolling: smooth / no music",
+   "name": "03_basin_rim",
+   "t": 19.533333333333335,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.44,
+    0.048,
+    0.02,
+    0.492
+   ],
+   "held": [
+    0.528,
+    0.051,
+    0.021,
+    0.399
+   ]
+  },
+  {
+   "id": "4a9d41f4e7",
+   "side": "catch / no music",
+   "name": "11_channel_west",
+   "t": 34.21666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.847,
+    0.032,
+    0.002,
+    0.119
+   ],
+   "held": [
+    0.788,
+    0.066,
+    0.003,
+    0.143
+   ]
+  },
+  {
+   "id": "385fc2aa95",
+   "side": "tape",
+   "name": "raw-hi8-late90s-b.mp4 @30 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.981,
+    0.003,
+    0.0,
+    0.016
+   ],
+   "held": [
+    0.917,
+    0.013,
+    0.0,
+    0.069
+   ]
+  },
+  {
+   "id": "55a6ea8892",
+   "side": "ours",
+   "name": "01_head_of_the_steps",
+   "t": 2.0,
+   "what": "3 pop, 3 flip, 4 land, 4 push, 1 pump",
+   "lufs": -27.1,
+   "p": [
+    0.979,
+    0.001,
+    0.0,
+    0.02
+   ],
+   "held": [
+    0.972,
+    0.002,
+    0.0,
+    0.026
+   ]
+  },
+  {
+   "id": "7d77f0e2b4",
+   "side": "before",
+   "name": "run_21",
+   "t": 93.4,
+   "what": "p03: 1 bail, 8 push",
+   "lufs": -23.7,
+   "p": [
+    0.507,
+    0.059,
+    0.001,
+    0.434
+   ],
+   "held": [
+    0.603,
+    0.059,
+    0.001,
+    0.337
+   ]
+  },
+  {
+   "id": "f7a598f9e3",
+   "side": "bump",
+   "name": "run_21",
+   "t": 4.4,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.867,
+    0.092,
+    0.002,
+    0.039
+   ],
+   "held": [
+    0.771,
+    0.164,
+    0.004,
+    0.062
+   ]
+  },
+  {
+   "id": "a652965a59",
+   "side": "ours, no music",
+   "name": "run_21",
+   "t": 103.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.97,
+    0.003,
+    0.002,
+    0.025
+   ],
+   "held": [
+    0.971,
+    0.004,
+    0.002,
+    0.023
+   ]
+  },
+  {
+   "id": "d3595edaa1",
+   "side": "push / no music",
+   "name": "run_03",
+   "t": 16.116666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.368,
+    0.258,
+    0.001,
+    0.373
+   ],
+   "held": [
+    0.441,
+    0.258,
+    0.001,
+    0.3
+   ]
+  },
+  {
+   "id": "d6147f642d",
+   "side": "land, transition / no music",
+   "name": "06_turbine_hall",
+   "t": 6.083333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.858,
+    0.122,
+    0.004,
+    0.016
+   ],
+   "held": [
+    0.58,
+    0.377,
+    0.009,
+    0.035
+   ]
+  },
+  {
+   "id": "aaa5fbcbef",
+   "side": "grind, coping / no music",
+   "name": "run_12",
+   "t": 18.808333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.283,
+    0.565,
+    0.022,
+    0.13
+   ],
+   "held": [
+    0.662,
+    0.252,
+    0.016,
+    0.07
+   ]
+  },
+  {
+   "id": "1a9da92ed3",
+   "side": "tape",
+   "name": "raw-mayhem-2021.mp4 @60 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.932,
+    0.0,
+    0.001,
+    0.068
+   ],
+   "held": [
+    0.614,
+    0.001,
+    0.001,
+    0.384
+   ]
+  },
+  {
+   "id": "084ba73722",
+   "side": "ours, no music",
+   "name": "07_control_balcony",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.994,
+    0.001,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.986,
+    0.002,
+    0.0,
+    0.012
+   ]
+  },
+  {
+   "id": "70c8e2cead",
+   "side": "ours",
+   "name": "run_21",
+   "t": 103.0,
+   "what": "p07: 1 bail, 7 push",
+   "lufs": -28.5,
+   "p": [
+    0.885,
+    0.084,
+    0.002,
+    0.029
+   ],
+   "held": [
+    0.942,
+    0.04,
+    0.002,
+    0.016
+   ]
+  },
+  {
+   "id": "5cedf2fbad",
+   "side": "land, transition / no music",
+   "name": "01_head_of_the_steps",
+   "t": 7.883333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.914,
+    0.072,
+    0.002,
+    0.012
+   ],
+   "held": [
+    0.749,
+    0.219,
+    0.004,
+    0.027
+   ]
+  },
+  {
+   "id": "99b58f8b60",
+   "side": "fall / no music",
+   "name": "run_24",
+   "t": 27.483333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.927,
+    0.047,
+    0.001,
+    0.025
+   ],
+   "held": [
+    0.764,
+    0.152,
+    0.002,
+    0.082
+   ]
+  },
+  {
+   "id": "8642208326",
+   "side": "ours",
+   "name": "run_26",
+   "t": 9.6,
+   "what": "p02: 4 pop, 4 flip, 5 land, 7 push",
+   "lufs": -27.7,
+   "p": [
+    0.72,
+    0.077,
+    0.008,
+    0.195
+   ],
+   "held": [
+    0.835,
+    0.049,
+    0.007,
+    0.109
+   ]
+  },
+  {
+   "id": "442e9fae07",
+   "side": "lock on metal / no music",
+   "name": "10_outfall",
+   "t": 27.7,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.956,
+    0.03,
+    0.002,
+    0.012
+   ],
+   "held": [
+    0.967,
+    0.024,
+    0.001,
+    0.008
+   ]
+  },
+  {
+   "id": "5677a3b434",
+   "side": "land, transition",
+   "name": "p00_pump_basin_south_west_corner",
+   "t": 25.116666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.98,
+    0.016,
+    0.001,
+    0.003
+   ],
+   "held": [
+    0.985,
+    0.012,
+    0.001,
+    0.002
+   ]
+  },
+  {
+   "id": "91923db6ae",
+   "side": "lock on metal",
+   "name": "03_basin_rim",
+   "t": 10.283333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.497,
+    0.356,
+    0.004,
+    0.143
+   ],
+   "held": [
+    0.825,
+    0.105,
+    0.002,
+    0.067
+   ]
+  },
+  {
+   "id": "130682e839",
+   "side": "land, flat / no music",
+   "name": "run_12",
+   "t": 31.9,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.902,
+    0.047,
+    0.001,
+    0.051
+   ],
+   "held": [
+    0.767,
+    0.135,
+    0.001,
+    0.096
+   ]
+  },
+  {
+   "id": "e795e29cc7",
+   "side": "lock on metal",
+   "name": "08_terrace",
+   "t": 18.1,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.925,
+    0.074,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.737,
+    0.261,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "8aaebf526f",
+   "side": "grind, stone",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 42.733333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.063,
+    0.912,
+    0.006,
+    0.019
+   ],
+   "held": [
+    0.422,
+    0.551,
+    0.008,
+    0.019
+   ]
+  },
+  {
+   "id": "1d92e808ea",
+   "side": "land, flat / no music",
+   "name": "03_basin_rim",
+   "t": 37.85,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.736,
+    0.056,
+    0.004,
+    0.203
+   ],
+   "held": [
+    0.468,
+    0.096,
+    0.008,
+    0.427
+   ]
+  },
+  {
+   "id": "194fccc2a3",
+   "side": "ours, no music",
+   "name": "00_start",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.997,
+    0.0,
+    0.0,
+    0.003
+   ],
+   "held": [
+    0.996,
+    0.0,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "898571619a",
+   "side": "lock on metal",
+   "name": "00_start",
+   "t": 2.066666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.267,
+    0.559,
+    0.002,
+    0.172
+   ],
+   "held": [
+    0.34,
+    0.534,
+    0.002,
+    0.123
+   ]
+  },
+  {
+   "id": "a29608ed55",
+   "side": "slide, metal / no music",
+   "name": "10_outfall",
+   "t": 37.78333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.525,
+    0.134,
+    0.001,
+    0.34
+   ],
+   "held": [
+    0.241,
+    0.314,
+    0.002,
+    0.443
+   ]
+  },
+  {
+   "id": "cb6bfdf23d",
+   "side": "ours, no music",
+   "name": "08_terrace",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.943,
+    0.0,
+    0.0,
+    0.057
+   ],
+   "held": [
+    0.951,
+    0.001,
+    0.0,
+    0.048
+   ]
+  },
+  {
+   "id": "0f4c160b90",
+   "side": "tape",
+   "name": "raw-hi8-late90s-a.mp4 @100 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.992,
+    0.0,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.973,
+    0.0,
+    0.0,
+    0.027
+   ]
+  },
+  {
+   "id": "afe2549ffb",
+   "side": "ours",
+   "name": "p02_pump_basin_north_wall",
+   "t": 2.0,
+   "what": "3 pop, 2 land, 1 grab, 3 pump",
+   "lufs": -30.0,
+   "p": [
+    0.874,
+    0.018,
+    0.004,
+    0.104
+   ],
+   "held": [
+    0.923,
+    0.016,
+    0.004,
+    0.057
+   ]
+  },
+  {
+   "id": "ee02a10719",
+   "side": "rolling: smooth / no music",
+   "name": "02_the_wave",
+   "t": 26.516666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.369,
+    0.575,
+    0.037,
+    0.019
+   ],
+   "held": [
+    0.235,
+    0.69,
+    0.045,
+    0.031
+   ]
+  },
+  {
+   "id": "329bcb6479",
+   "side": "bump",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 1.45,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.332,
+    0.039,
+    0.005,
+    0.624
+   ],
+   "held": [
+    0.5,
+    0.032,
+    0.005,
+    0.463
+   ]
+  },
+  {
+   "id": "57b0232901",
+   "side": "push",
+   "name": "04_basin_floor",
+   "t": 42.233333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.193,
+    0.542,
+    0.015,
+    0.249
+   ],
+   "held": [
+    0.377,
+    0.375,
+    0.018,
+    0.23
+   ]
+  },
+  {
+   "id": "46b0f0ccda",
+   "side": "ours, no music",
+   "name": "02_the_wave",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.99,
+    0.0,
+    0.0,
+    0.01
+   ],
+   "held": [
+    0.993,
+    0.0,
+    0.0,
+    0.006
+   ]
+  },
+  {
+   "id": "5a2217da78",
+   "side": "pop",
+   "name": "run_12",
+   "t": 39.95,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.632,
+    0.012,
+    0.001,
+    0.355
+   ],
+   "held": [
+    0.412,
+    0.043,
+    0.001,
+    0.544
+   ]
+  },
+  {
+   "id": "e1eeaa766c",
+   "side": "catch",
+   "name": "04_basin_floor",
+   "t": 5.083333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.433,
+    0.37,
+    0.003,
+    0.194
+   ],
+   "held": [
+    0.727,
+    0.173,
+    0.003,
+    0.098
+   ]
+  },
+  {
+   "id": "6eadda0e1c",
+   "side": "before",
+   "name": "run_03",
+   "t": 95.6,
+   "what": "p09: 4 pop, 3 flip, 4 land, 2 manual, 1 bail, 2 push",
+   "lufs": -25.4,
+   "p": [
+    0.733,
+    0.016,
+    0.001,
+    0.25
+   ],
+   "held": [
+    0.827,
+    0.015,
+    0.001,
+    0.157
+   ]
+  },
+  {
+   "id": "ea20fdd896",
+   "side": "rolling: granite / no music",
+   "name": "02_the_wave",
+   "t": 31.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.883,
+    0.108,
+    0.001,
+    0.008
+   ],
+   "held": [
+    0.701,
+    0.281,
+    0.002,
+    0.016
+   ]
+  },
+  {
+   "id": "381540e459",
+   "side": "before",
+   "name": "run_21",
+   "t": 103.0,
+   "what": "p07: 1 bail, 7 push",
+   "lufs": -23.3,
+   "p": [
+    0.693,
+    0.131,
+    0.002,
+    0.175
+   ],
+   "held": [
+    0.791,
+    0.095,
+    0.002,
+    0.113
+   ]
+  },
+  {
+   "id": "598ebd9d84",
+   "side": "rolling: concrete",
+   "name": "02_the_wave",
+   "t": 17.166666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.966,
+    0.013,
+    0.0,
+    0.021
+   ],
+   "held": [
+    0.939,
+    0.026,
+    0.0,
+    0.035
+   ]
+  },
+  {
+   "id": "f258d7fcf4",
+   "side": "before",
+   "name": "run_12",
+   "t": 36.6,
+   "what": "p01: 6 pop, 3 flip, 7 land, 5 manual, 3 push",
+   "lufs": -24.4,
+   "p": [
+    0.366,
+    0.295,
+    0.014,
+    0.325
+   ],
+   "held": [
+    0.457,
+    0.246,
+    0.015,
+    0.281
+   ]
+  },
+  {
+   "id": "6d3bea7c1a",
+   "side": "lock on metal",
+   "name": "10_outfall",
+   "t": 27.7,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.618,
+    0.263,
+    0.004,
+    0.115
+   ],
+   "held": [
+    0.719,
+    0.203,
+    0.004,
+    0.075
+   ]
+  },
+  {
+   "id": "5ff1a6c77f",
+   "side": "pop",
+   "name": "13_foot_of_the_haul_road",
+   "t": 10.833333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.804,
+    0.131,
+    0.003,
+    0.062
+   ],
+   "held": [
+    0.847,
+    0.093,
+    0.003,
+    0.056
+   ]
+  },
+  {
+   "id": "e32a9d98b0",
+   "side": "ours, no music",
+   "name": "run_12",
+   "t": 36.6,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.926,
+    0.001,
+    0.0,
+    0.073
+   ],
+   "held": [
+    0.932,
+    0.001,
+    0.0,
+    0.067
+   ]
+  },
+  {
+   "id": "a88c47cf05",
+   "side": "ours",
+   "name": "run_12",
+   "t": 36.6,
+   "what": "p01: 6 pop, 3 flip, 7 land, 5 manual, 3 push",
+   "lufs": -28.0,
+   "p": [
+    0.804,
+    0.022,
+    0.001,
+    0.173
+   ],
+   "held": [
+    0.666,
+    0.056,
+    0.002,
+    0.275
+   ]
+  },
+  {
+   "id": "26c5b86346",
+   "side": "grind, coping",
+   "name": "04_basin_floor",
+   "t": 22.666666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.685,
+    0.114,
+    0.003,
+    0.198
+   ],
+   "held": [
+    0.616,
+    0.168,
+    0.004,
+    0.212
+   ]
+  },
+  {
+   "id": "d1fff99378",
+   "side": "before",
+   "name": "run_26",
+   "t": 24.2,
+   "what": "p05: 3 pop, 3 flip, 2 land, 2 bail, 5 push, 2 bump",
+   "lufs": -25.3,
+   "p": [
+    0.331,
+    0.018,
+    0.001,
+    0.65
+   ],
+   "held": [
+    0.617,
+    0.013,
+    0.001,
+    0.369
+   ]
+  },
+  {
+   "id": "e99e144bfc",
+   "side": "ours",
+   "name": "00_start",
+   "t": 24.0,
+   "what": "1 flip, 4 land, 7 push",
+   "lufs": -28.6,
+   "p": [
+    0.797,
+    0.001,
+    0.0,
+    0.202
+   ],
+   "held": [
+    0.808,
+    0.001,
+    0.0,
+    0.191
+   ]
+  },
+  {
+   "id": "f288cbfdb4",
+   "side": "ours",
+   "name": "00_start",
+   "t": 2.0,
+   "what": "4 pop, 3 flip, 5 land, 1 lock, 1 manual, 3 push, 1 bump",
+   "lufs": -27.0,
+   "p": [
+    0.991,
+    0.0,
+    0.0,
+    0.008
+   ],
+   "held": [
+    0.99,
+    0.001,
+    0.0,
+    0.009
+   ]
+  },
+  {
+   "id": "a7ad2cca38",
+   "side": "ours, no music",
+   "name": "16_undercroft",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.331,
+    0.004,
+    0.004,
+    0.66
+   ],
+   "held": [
+    0.363,
+    0.011,
+    0.008,
+    0.618
+   ]
+  },
+  {
+   "id": "ad0e2b926d",
+   "side": "ours",
+   "name": "16_undercroft",
+   "t": 2.0,
+   "what": "4 pop, 4 flip, 5 land, 4 push, 1 pump",
+   "lufs": -26.7,
+   "p": [
+    0.934,
+    0.005,
+    0.0,
+    0.061
+   ],
+   "held": [
+    0.923,
+    0.008,
+    0.001,
+    0.068
+   ]
+  },
+  {
+   "id": "4ecf60c78a",
+   "side": "lock on stone / no music",
+   "name": "15_foot_of_the_towpath",
+   "t": 27.716666666666665,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.94,
+    0.034,
+    0.001,
+    0.024
+   ],
+   "held": [
+    0.965,
+    0.022,
+    0.001,
+    0.013
+   ]
+  },
+  {
+   "id": "bc141f4922",
+   "side": "ours, no music",
+   "name": "17_levee_path",
+   "t": 24.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.988,
+    0.001,
+    0.0,
+    0.011
+   ],
+   "held": [
+    0.991,
+    0.001,
+    0.0,
+    0.008
+   ]
+  },
+  {
+   "id": "98653842f5",
+   "side": "ours",
+   "name": "09_forecourt",
+   "t": 2.0,
+   "what": "2 pop, 2 flip, 2 land, 1 lock, 1 manual, 1 bail, 4 push",
+   "lufs": -27.5,
+   "p": [
+    0.997,
+    0.001,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.998,
+    0.001,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "5745b731f3",
+   "side": "ours, no music",
+   "name": "run_03",
+   "t": 79.6,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.98,
+    0.002,
+    0.001,
+    0.018
+   ],
+   "held": [
+    0.987,
+    0.001,
+    0.001,
+    0.011
+   ]
+  },
+  {
+   "id": "ed5a7246e1",
+   "side": "catch / no music",
+   "name": "08_terrace",
+   "t": 4.266666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.917,
+    0.005,
+    0.001,
+    0.077
+   ],
+   "held": [
+    0.917,
+    0.007,
+    0.001,
+    0.075
+   ]
+  },
+  {
+   "id": "0ffd834e01",
+   "side": "ours, no music",
+   "name": "run_24",
+   "t": 50.3,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.679,
+    0.002,
+    0.001,
+    0.318
+   ],
+   "held": [
+    0.802,
+    0.003,
+    0.002,
+    0.193
+   ]
+  },
+  {
+   "id": "3c8039e77f",
+   "side": "pop / no music",
+   "name": "00_start",
+   "t": 1.5833333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.981,
+    0.017,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.986,
+    0.012,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "cf825db6a5",
+   "side": "bump",
+   "name": "04_basin_floor",
+   "t": 24.816666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.989,
+    0.006,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.987,
+    0.006,
+    0.0,
+    0.007
+   ]
+  },
+  {
+   "id": "cc11249aec",
+   "side": "game",
+   "name": "p03: thps34-pc-b.mp4 @137 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.003,
+    0.028,
+    0.001,
+    0.967
+   ],
+   "held": [
+    0.138,
+    0.855,
+    0.007
+   ]
+  },
+  {
+   "id": "62de7cb81c",
+   "side": "ours",
+   "name": "01_head_of_the_steps",
+   "t": 24.0,
+   "what": "5 pop, 4 flip, 5 land, 2 lock, 4 push, 1 bump",
+   "lufs": -28.0,
+   "p": [
+    0.851,
+    0.001,
+    0.0,
+    0.148
+   ],
+   "held": [
+    0.798,
+    0.003,
+    0.001,
+    0.198
+   ]
+  },
+  {
+   "id": "2f1aa683a4",
+   "side": "slide, stone / no music",
+   "name": "run_12",
+   "t": 2.216666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.486,
+    0.381,
+    0.003,
+    0.13
+   ],
+   "held": [
+    0.62,
+    0.291,
+    0.002,
+    0.086
+   ]
+  },
+  {
+   "id": "1ff865e258",
+   "side": "rolling: smooth / no music",
+   "name": "04_basin_floor",
+   "t": 26.416666666666668,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.063,
+    0.878,
+    0.002,
+    0.056
+   ],
+   "held": [
+    0.3,
+    0.635,
+    0.004,
+    0.062
+   ]
+  },
+  {
+   "id": "819878dec9",
+   "side": "ours",
+   "name": "13_foot_of_the_haul_road",
+   "t": 2.0,
+   "what": "5 pop, 4 flip, 3 land, 1 lock, 1 manual, 6 push, 3 bump",
+   "lufs": -27.8,
+   "p": [
+    0.959,
+    0.002,
+    0.001,
+    0.037
+   ],
+   "held": [
+    0.974,
+    0.002,
+    0.001,
+    0.024
+   ]
+  },
+  {
+   "id": "33a76497c3",
+   "side": "rolling: concrete",
+   "name": "06_turbine_hall",
+   "t": 39.68333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.027,
+    0.93,
+    0.013,
+    0.031
+   ],
+   "held": [
+    0.028,
+    0.921,
+    0.015,
+    0.037
+   ]
+  },
+  {
+   "id": "24e9444ba8",
+   "side": "catch",
+   "name": "00_start",
+   "t": 6.1,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.984,
+    0.009,
+    0.0,
+    0.007
+   ],
+   "held": [
+    0.981,
+    0.009,
+    0.0,
+    0.01
+   ]
+  },
+  {
+   "id": "bdc764490a",
+   "side": "tape",
+   "name": "raw-element-spain-2008.mp4 @0 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.999,
+    0.0,
+    0.0,
+    0.001
+   ],
+   "held": [
+    0.998,
+    0.0,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "bda135b669",
+   "side": "land, transition",
+   "name": "01_head_of_the_steps",
+   "t": 7.883333333333334,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.547,
+    0.387,
+    0.0,
+    0.065
+   ],
+   "held": [
+    0.183,
+    0.742,
+    0.001,
+    0.074
+   ]
+  },
+  {
+   "id": "674b656957",
+   "side": "push",
+   "name": "run_03",
+   "t": 16.116666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.218,
+    0.29,
+    0.001,
+    0.491
+   ],
+   "held": [
+    0.123,
+    0.388,
+    0.001,
+    0.489
+   ]
+  },
+  {
+   "id": "9b0549b1b4",
+   "side": "ours, no music",
+   "name": "14_head_of_the_fish_ladder",
+   "t": 2.0,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.998,
+    0.0,
+    0.0,
+    0.002
+   ],
+   "held": [
+    0.998,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  {
+   "id": "8e74b6c77e",
+   "side": "ours",
+   "name": "run_03",
+   "t": 79.6,
+   "what": "p06: 1 pop, 3 land, 1 bail, 1 grab, 2 push",
+   "lufs": -28.8,
+   "p": [
+    0.99,
+    0.005,
+    0.0,
+    0.005
+   ],
+   "held": [
+    0.994,
+    0.003,
+    0.0,
+    0.003
+   ]
+  },
+  {
+   "id": "02db4f5774",
+   "side": "ours",
+   "name": "06_turbine_hall",
+   "t": 24.0,
+   "what": "5 pop, 2 flip, 4 land, 1 lock, 3 push",
+   "lufs": -27.8,
+   "p": [
+    0.934,
+    0.0,
+    0.0,
+    0.065
+   ],
+   "held": [
+    0.927,
+    0.001,
+    0.0,
+    0.071
+   ]
+  },
+  {
+   "id": "4f4b964ee7",
+   "side": "tape",
+   "name": "raw-element-spain-2008.mp4 @125 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.988,
+    0.002,
+    0.0,
+    0.01
+   ],
+   "held": [
+    0.981,
+    0.003,
+    0.0,
+    0.015
+   ]
+  },
+  {
+   "id": "6b08d210af",
+   "side": "rolling: brick",
+   "name": "run_21",
+   "t": 61.21666666666667,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.78,
+    0.201,
+    0.003,
+    0.016
+   ],
+   "held": [
+    0.669,
+    0.302,
+    0.005,
+    0.024
+   ]
+  },
+  {
+   "id": "9a14244cef",
+   "side": "ours",
+   "name": "03_basin_rim",
+   "t": 24.0,
+   "what": "4 pop, 3 flip, 3 land, 2 manual, 3 push, 1 bump",
+   "lufs": -30.2,
+   "p": [
+    0.868,
+    0.097,
+    0.005,
+    0.029
+   ],
+   "held": [
+    0.915,
+    0.065,
+    0.004,
+    0.016
+   ]
+  },
+  {
+   "id": "2a08edc182",
+   "side": "grind, stone / no music",
+   "name": "13_foot_of_the_haul_road",
+   "t": 15.908333333333333,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.735,
+    0.208,
+    0.003,
+    0.053
+   ],
+   "held": [
+    0.638,
+    0.284,
+    0.004,
+    0.073
+   ]
+  },
+  {
+   "id": "59eee52c9e",
+   "side": "push / no music",
+   "name": "00_start",
+   "t": 5.1000000000000005,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.853,
+    0.016,
+    0.001,
+    0.13
+   ],
+   "held": [
+    0.819,
+    0.017,
+    0.002,
+    0.163
+   ]
+  },
+  {
+   "id": "8ccafb9645",
+   "side": "tape",
+   "name": "raw-mayhem-2021.mp4 @40 s",
+   "t": null,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.97,
+    0.0,
+    0.001,
+    0.029
+   ],
+   "held": [
+    0.791,
+    0.001,
+    0.002,
+    0.205
+   ]
+  },
+  {
+   "id": "3783f467f4",
+   "side": "grind, metal",
+   "name": "08_terrace",
+   "t": 18.691666666666666,
+   "what": "",
+   "lufs": null,
+   "p": [
+    0.894,
+    0.105,
+    0.0,
+    0.0
+   ],
+   "held": [
+    0.85,
+    0.15,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

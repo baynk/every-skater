@@ -1,0 +1,32 @@
+{
+  "failed": [
+    "yaw rate 99%: 190 deg/s (130)",
+    "camera jerks 16.4 a minute (6)",
+    "skater fills 29% of the frame height (33: more than the games' 28-29)"
+  ],
+  "result": {
+    "air_frames": 4132,
+    "camera_in_solid": 0.000313774709758393,
+    "distance": 3.41173219680786,
+    "feet_in": 0.989880765610292,
+    "frames": 12748,
+    "head_in": 1.0,
+    "height": 0.947116613388062,
+    "jerks_per_min": 16.3790398493881,
+    "landing_in_frame": 0.953049370764763,
+    "line_of_sight": 0.999764668967681,
+    "longest_unseen_at": [
+      2.64352416992188,
+      -1.92371559143066,
+      39.0110626220703
+    ],
+    "longest_unseen_s": 0.6,
+    "picture_height_rolling": 0.287186473608017,
+    "pitch_p99": 12.3758754730225,
+    "roll_max": 0.0,
+    "seen": 0.989880765610292,
+    "yaw_max": 417.808258056641,
+    "yaw_p95": 111.927658081055,
+    "yaw_p99": 189.984085083008
+  }
+}

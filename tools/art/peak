@@ -1,0 +1,11 @@
+#!/bin/zsh
+# peak CMD ...: runs it and writes down how much memory it took at most (macOS: peak memory footprint) and how long: $ART_WORK/log/peaks.txt
+cd "${0:A:h}/../.."
+O=${ART_WORK:-$PWD/work/art}/log/peaks.txt
+mkdir -p ${O:h}
+T=$(mktemp -t peak)
+/usr/bin/time -l -o $T "$@"
+R=$?
+awk -v c="${(j: :)@}" -v d="$(date '+%d %H:%M:%S')" '/real/ {s=$1} /maximum resident/ {r=$1} /peak memory footprint/ {f=$1} END {printf "%s  peak %6d MB  resident %6d MB  %7.1f s  %s\n", d, f/1048576, r/1048576, s, substr(c, 1, 150)}' $T >> $O
+rm -f $T
+exit $R

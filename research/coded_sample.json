@@ -1,0 +1,439 @@
+{
+ "codebook": {
+  "BAIL": "bails too easy, unfair or unexplained; ragdoll silly",
+  "BAIL_SOFT": "bails have no weight or consequence: glitch rewind, no scrapes, no impact",
+  "RECOV": "time lost after a bail; respawn or restart slow",
+  "LAND": "landings wrong: glued on, auto-corrected, impossible or unpredictable",
+  "GRIND_SNAP": "pulled into a grind or stall that was not wanted, or from a distance",
+  "GRIND_DROP": "will not lock, falls off, or sticks on the rail",
+  "GRIND": "grinds bad, floating over the rail, or no more detail",
+  "VERT": "ramps, vert, bowls, transfers or launch behave wrongly or are missing",
+  "FLOAT": "floaty, weightless, gravity or board weight wrong",
+  "SPEED": "too fast or slow, momentum inconsistent",
+  "PHYS": "physics janky or broken, no more detail",
+  "STUCK": "collision, clutter, seams or invisible things stop you",
+  "ANIM": "animation, body, feet or board look wrong",
+  "INPUT": "inputs lag, are missed or misread; tricks come out wrong",
+  "CTRL_HARD": "controls too complex, unintuitive or badly taught",
+  "HARD": "difficulty spikes, memorisation, no room to learn",
+  "SHALLOW": "too easy, shallow or assisted",
+  "CAM": "camera",
+  "SCORE": "scoring, combos, specials, leaderboards, exploits",
+  "MANUAL": "manuals, reverts or linking",
+  "LEVEL": "level layout, size, density, dead areas",
+  "GOALS": "goals, challenges, missions, collecting",
+  "TIMER": "time limit",
+  "TONE": "dialogue, corporate, sanitised, wrong culture, branding",
+  "LOOKS": "graphics, art style, lighting",
+  "SOUND": "sound effects",
+  "MUSIC": "music",
+  "PERF": "frame rate, stutter, crash, optimisation",
+  "UI": "menus, HUD, prompts",
+  "ONLINE": "online requirement, DRM, servers, launcher",
+  "MONEY": "microtransactions, price, live service",
+  "CONTENT": "too little content, missing features or modes, abandoned",
+  "AIART": "AI-generated art",
+  "BUG": "bugs, no more detail"
+ },
+ "seed": 20261125,
+ "samples": {
+  "A": {
+   "thps12": {
+    "n": 40,
+    "codes": {
+     "ONLINE": 22,
+     "BAIL_SOFT": 1,
+     "CONTENT": 3,
+     "GOALS": 5,
+     "LOOKS": 3,
+     "TONE": 1,
+     "UI": 1,
+     "TIMER": 2,
+     "BUG": 8,
+     "PHYS": 1,
+     "MUSIC": 2,
+     "MONEY": 1,
+     "PERF": 1,
+     "FLOAT": 1,
+     "GRIND_SNAP": 1,
+     "SCORE": 1,
+     "SPEED": 1
+    }
+   },
+   "thps34": {
+    "n": 40,
+    "codes": {
+     "CONTENT": 23,
+     "GOALS": 18,
+     "RECOV": 2,
+     "MONEY": 10,
+     "TONE": 10,
+     "LOOKS": 4,
+     "STUCK": 2,
+     "VERT": 4,
+     "LEVEL": 5,
+     "MUSIC": 8,
+     "TIMER": 10,
+     "BUG": 4,
+     "PERF": 3,
+     "ONLINE": 2,
+     "INPUT": 1,
+     "MANUAL": 1,
+     "SCORE": 1,
+     "AIART": 8,
+     "SHALLOW": 1,
+     "UI": 1
+    }
+   },
+   "session": {
+    "n": 40,
+    "codes": {
+     "CONTENT": 19,
+     "LEVEL": 7,
+     "MONEY": 15,
+     "BUG": 9,
+     "CAM": 2,
+     "CTRL_HARD": 10,
+     "ANIM": 6,
+     "BAIL": 4,
+     "INPUT": 5,
+     "MUSIC": 2,
+     "PHYS": 6,
+     "STUCK": 2,
+     "UI": 1,
+     "GOALS": 6,
+     "RECOV": 1,
+     "VERT": 3,
+     "PERF": 4,
+     "SCORE": 1
+    }
+   },
+   "skaterxl": {
+    "n": 40,
+    "codes": {
+     "CONTENT": 34,
+     "MONEY": 11,
+     "PHYS": 4,
+     "SPEED": 1,
+     "VERT": 2,
+     "PERF": 1,
+     "FLOAT": 8,
+     "BUG": 6,
+     "BAIL": 2,
+     "LEVEL": 2,
+     "ANIM": 2,
+     "GOALS": 1,
+     "STUCK": 1,
+     "UI": 1
+    }
+   },
+   "skate": {
+    "n": 40,
+    "codes": {
+     "CONTENT": 16,
+     "GOALS": 7,
+     "LOOKS": 10,
+     "TONE": 14,
+     "LEVEL": 8,
+     "MONEY": 19,
+     "UI": 3,
+     "BUG": 8,
+     "SHALLOW": 2,
+     "VERT": 2,
+     "ONLINE": 11,
+     "PERF": 5,
+     "RECOV": 1,
+     "BAIL_SOFT": 1,
+     "PHYS": 1,
+     "CTRL_HARD": 1,
+     "INPUT": 1,
+     "STUCK": 1,
+     "MUSIC": 1,
+     "SPEED": 2,
+     "BAIL": 1
+    }
+   },
+   "olliolliworld": {
+    "n": 40,
+    "codes": {
+     "HARD": 15,
+     "SCORE": 5,
+     "ONLINE": 5,
+     "SPEED": 7,
+     "UI": 2,
+     "PHYS": 2,
+     "BUG": 5,
+     "CTRL_HARD": 8,
+     "GOALS": 4,
+     "CONTENT": 1,
+     "LEVEL": 8,
+     "MONEY": 5,
+     "RECOV": 3,
+     "TONE": 4,
+     "SHALLOW": 12,
+     "MANUAL": 1,
+     "VERT": 1,
+     "LOOKS": 1,
+     "BAIL": 1,
+     "ANIM": 1,
+     "INPUT": 1,
+     "CAM": 1
+    }
+   }
+  },
+  "B": {
+   "thps12": {
+    "n": 22,
+    "codes": {
+     "BAIL_SOFT": 2,
+     "INPUT": 1,
+     "MANUAL": 1,
+     "CAM": 1,
+     "PHYS": 2,
+     "BUG": 1,
+     "FLOAT": 1,
+     "GRIND_SNAP": 1,
+     "SCORE": 1,
+     "SPEED": 2,
+     "LEVEL": 1,
+     "STUCK": 1,
+     "TIMER": 2,
+     "TONE": 1,
+     "VERT": 1
+    }
+   },
+   "thps34": {
+    "n": 40,
+    "codes": {
+     "RECOV": 4,
+     "TIMER": 4,
+     "PHYS": 5,
+     "ANIM": 3,
+     "INPUT": 4,
+     "MANUAL": 3,
+     "PERF": 3,
+     "SPEED": 3,
+     "STUCK": 8,
+     "BAIL": 5,
+     "LEVEL": 7,
+     "LOOKS": 1,
+     "TONE": 4,
+     "VERT": 13,
+     "UI": 3,
+     "SCORE": 3,
+     "GRIND_DROP": 1,
+     "CAM": 2
+    }
+   },
+   "session": {
+    "n": 40,
+    "codes": {
+     "PHYS": 8,
+     "ANIM": 14,
+     "CAM": 3,
+     "PERF": 2,
+     "BUG": 1,
+     "BAIL": 9,
+     "RECOV": 2,
+     "INPUT": 8,
+     "LEVEL": 4,
+     "LOOKS": 2,
+     "STUCK": 5,
+     "GRIND": 5,
+     "VERT": 5,
+     "FLOAT": 2,
+     "CTRL_HARD": 13,
+     "SPEED": 3,
+     "SCORE": 2,
+     "UI": 2,
+     "MUSIC": 1
+    }
+   },
+   "skaterxl": {
+    "n": 40,
+    "codes": {
+     "FLOAT": 10,
+     "CAM": 3,
+     "PHYS": 13,
+     "RECOV": 2,
+     "GRIND": 2,
+     "STUCK": 4,
+     "ANIM": 6,
+     "CTRL_HARD": 5,
+     "VERT": 7,
+     "GRIND_DROP": 3,
+     "INPUT": 1,
+     "LEVEL": 5,
+     "LAND": 1,
+     "SOUND": 1,
+     "BAIL": 1,
+     "GRIND_SNAP": 1,
+     "SPEED": 1
+    }
+   },
+   "skate": {
+    "n": 40,
+    "codes": {
+     "LOOKS": 3,
+     "ANIM": 3,
+     "GRIND_SNAP": 3,
+     "INPUT": 5,
+     "PHYS": 4,
+     "FLOAT": 2,
+     "GRIND_DROP": 2,
+     "TONE": 10,
+     "BAIL": 4,
+     "LEVEL": 3,
+     "VERT": 3,
+     "PERF": 3,
+     "STUCK": 1,
+     "RECOV": 1
+    }
+   },
+   "olliolliworld": {
+    "n": 12,
+    "codes": {
+     "MANUAL": 1,
+     "LEVEL": 6,
+     "SHALLOW": 2,
+     "HARD": 5,
+     "RECOV": 2,
+     "SPEED": 6,
+     "CTRL_HARD": 1,
+     "VERT": 1,
+     "CAM": 1,
+     "SCORE": 2,
+     "STUCK": 1
+    }
+   }
+  }
+ },
+ "groups": {
+  "physics, no detail": {
+   "thps": 7,
+   "sims": 25,
+   "all": 32,
+   "unique_A_or_B": 44
+  },
+  "ramps and vert": {
+   "thps": 14,
+   "sims": 15,
+   "all": 30,
+   "unique_A_or_B": 36
+  },
+  "bails": {
+   "thps": 11,
+   "sims": 16,
+   "all": 29,
+   "unique_A_or_B": 41
+  },
+  "animation": {
+   "thps": 3,
+   "sims": 23,
+   "all": 26,
+   "unique_A_or_B": 34
+  },
+  "level layout and density": {
+   "thps": 8,
+   "sims": 12,
+   "all": 26,
+   "unique_A_or_B": 52
+  },
+  "controls hard to learn": {
+   "thps": 0,
+   "sims": 18,
+   "all": 23,
+   "unique_A_or_B": 50
+  },
+  "inputs missed or misread": {
+   "thps": 6,
+   "sims": 14,
+   "all": 21,
+   "unique_A_or_B": 28
+  },
+  "stopped by clutter or collision": {
+   "thps": 9,
+   "sims": 10,
+   "all": 20,
+   "unique_A_or_B": 24
+  },
+  "tone and looks": {
+   "thps": 5,
+   "sims": 15,
+   "all": 20,
+   "unique_A_or_B": 62
+  },
+  "grinds": {
+   "thps": 2,
+   "sims": 16,
+   "all": 18,
+   "unique_A_or_B": 18
+  },
+  "weightless board": {
+   "thps": 1,
+   "sims": 14,
+   "all": 15,
+   "unique_A_or_B": 21
+  },
+  "speed and momentum": {
+   "thps": 5,
+   "sims": 4,
+   "all": 15,
+   "unique_A_or_B": 21
+  },
+  "camera": {
+   "thps": 3,
+   "sims": 6,
+   "all": 10,
+   "unique_A_or_B": 12
+  },
+  "scoring and combos": {
+   "thps": 4,
+   "sims": 2,
+   "all": 8,
+   "unique_A_or_B": 12
+  },
+  "performance": {
+   "thps": 3,
+   "sims": 5,
+   "all": 8,
+   "unique_A_or_B": 21
+  },
+  "timer": {
+   "thps": 6,
+   "sims": 0,
+   "all": 6,
+   "unique_A_or_B": 18
+  },
+  "menus and HUD": {
+   "thps": 3,
+   "sims": 2,
+   "all": 5,
+   "unique_A_or_B": 14
+  },
+  "shallow": {
+   "thps": 0,
+   "sims": 0,
+   "all": 2,
+   "unique_A_or_B": 15
+  },
+  "music": {
+   "thps": 0,
+   "sims": 1,
+   "all": 1,
+   "unique_A_or_B": 14
+  },
+  "sound effects": {
+   "thps": 0,
+   "sims": 1,
+   "all": 1,
+   "unique_A_or_B": 1
+  },
+  "goals": {
+   "thps": 0,
+   "sims": 0,
+   "all": 0,
+   "unique_A_or_B": 41
+  }
+ }
+}

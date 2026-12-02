@@ -1,0 +1,414 @@
+{
+ "what": "Which of the 53 goals are met by the tapes that met them before, played open loop on the simulation with the quick jumps",
+ "simulation": "as of Nov 26 16:28 (file sums in 'of'): the quick jumps and wound-up spins before 68326be",
+ "how": "godot --headless --path work/snap/screens -s res://tests/goals_try.gd -- --again ABS.jsonl.gz --secs 1400 --out ABS.json",
+ "met": [
+  "basin_air",
+  "basin_hip",
+  "basin_stairs",
+  "basin_walls",
+  "channel_weir",
+  "elbow_grab",
+  "elbow_steps",
+  "hall_air",
+  "hall_balcony",
+  "hall_spout",
+  "haul_drop",
+  "mix",
+  "out_hip",
+  "out_stage",
+  "pipe_through",
+  "plaza_into",
+  "set_flip",
+  "spill_flip",
+  "spill_wall",
+  "switch_4",
+  "terrace_flip",
+  "zones_4"
+ ],
+ "not_met": [
+  "channel_baffles",
+  "channel_piers",
+  "channel_pipe",
+  "clean",
+  "court_line",
+  "court_manual",
+  "court_rail",
+  "differ_10",
+  "fish_rail",
+  "fish_steps",
+  "fish_walls",
+  "hall_marble",
+  "haul_grinds",
+  "haul_long",
+  "line_15k",
+  "line_5k",
+  "link_basin",
+  "link_river",
+  "out_spans",
+  "pipe_drop",
+  "places_11",
+  "places_5",
+  "places_8",
+  "plaza_manual",
+  "plaza_rail",
+  "run_30k",
+  "set_both",
+  "set_hubba",
+  "spill_ledges",
+  "terrace_hubba",
+  "terrace_under"
+ ],
+ "of": {
+  "game/goals.gd": "259265506dde925506f42730289c7ba3",
+  "level/meta.json": "c6982d2a27a9a1e28b67f190659d5537",
+  "score/line_score.gd": "459e77287838e6fb01c9fd31745ab6c5",
+  "sim/skater_sim.gd": "5d4d91fd814396180b0d22355d651383"
+ },
+ "looked_for_again": {
+  "how": "... goals_try.gd --only <the 31> --tries 60 --chain 1 --seed 21; stopped at 17:41 on request, after 18 of them",
+  "met": [
+   "plaza_rail",
+   "plaza_manual",
+   "set_both",
+   "set_hubba",
+   "court_manual",
+   "court_rail",
+   "court_line",
+   "hall_marble",
+   "terrace_hubba",
+   "terrace_under",
+   "channel_piers",
+   "channel_pipe",
+   "channel_baffles",
+   "spill_ledges",
+   "haul_grinds",
+   "haul_long",
+   "out_spans"
+  ],
+  "not_met": [
+   "pipe_drop"
+  ],
+  "tapes": "research/ui/goals_met_air_a.jsonl.gz"
+ },
+ "goals": {
+  "basin_air": {
+   "by": "tape ui/bowl_tape.json",
+   "played": 1,
+   "secs": 12.72,
+   "tapes": 1
+  },
+  "basin_hip": {
+   "by": "try 15: lip Basin Shoulder",
+   "played": 1,
+   "secs": 5.89,
+   "tapes": 1
+  },
+  "basin_stairs": {
+   "by": "try 1: gap gap Basin Seventeen",
+   "played": 1,
+   "secs": 5.03,
+   "tapes": 4
+  },
+  "basin_walls": {
+   "by": "line 29>43>28>51",
+   "played": 1,
+   "secs": 12.74,
+   "tapes": 3
+  },
+  "channel_baffles": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "channel_piers": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "channel_pipe": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "channel_weir": {
+   "by": "try 1: gap gap Over the Weir",
+   "played": 1,
+   "secs": 5.07,
+   "tapes": 7
+  },
+  "clean": {
+   "by": "",
+   "played": 5,
+   "secs": 0.0,
+   "tapes": 5
+  },
+  "court_line": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "court_manual": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "court_rail": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "differ_10": {
+   "by": "",
+   "played": 7,
+   "secs": 0.0,
+   "tapes": 7
+  },
+  "elbow_grab": {
+   "by": "try 1: up The Elbow",
+   "played": 1,
+   "secs": 5.74,
+   "tapes": 1
+  },
+  "elbow_steps": {
+   "by": "try 26: one move after another",
+   "played": 1,
+   "secs": 4.78,
+   "tapes": 2
+  },
+  "fish_rail": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "fish_steps": {
+   "by": "",
+   "played": 5,
+   "secs": 0.0,
+   "tapes": 5
+  },
+  "fish_walls": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "hall_air": {
+   "by": "try 12: up Pit Two",
+   "played": 1,
+   "secs": 5.27,
+   "tapes": 1
+  },
+  "hall_balcony": {
+   "by": "try 4: one move after another",
+   "played": 1,
+   "secs": 5.41,
+   "tapes": 1
+  },
+  "hall_marble": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "hall_spout": {
+   "by": "try 15: up Pit One Spout",
+   "played": 1,
+   "secs": 5.65,
+   "tapes": 1
+  },
+  "haul_drop": {
+   "by": "try 18: gap gap Haul Road Drop",
+   "played": 1,
+   "secs": 5.65,
+   "tapes": 2
+  },
+  "haul_grinds": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "haul_long": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "line_15k": {
+   "by": "",
+   "played": 5,
+   "secs": 0.0,
+   "tapes": 5
+  },
+  "line_5k": {
+   "by": "",
+   "played": 16,
+   "secs": 0.0,
+   "tapes": 16
+  },
+  "link_basin": {
+   "by": "",
+   "played": 3,
+   "secs": 0.0,
+   "tapes": 3
+  },
+  "link_river": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "mix": {
+   "by": "line 162>175>106",
+   "played": 1,
+   "secs": 12.41,
+   "tapes": 10
+  },
+  "out_hip": {
+   "by": "try 26: up gap Outfall Hip Transfer",
+   "played": 1,
+   "secs": 5.74,
+   "tapes": 2
+  },
+  "out_spans": {
+   "by": "",
+   "played": 3,
+   "secs": 0.0,
+   "tapes": 3
+  },
+  "out_stage": {
+   "by": "try 3: one move after another",
+   "played": 1,
+   "secs": 8.65,
+   "tapes": 5
+  },
+  "pipe_drop": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "pipe_through": {
+   "by": "try 14: one move after another",
+   "played": 1,
+   "secs": 15.58,
+   "tapes": 5
+  },
+  "places_11": {
+   "by": "",
+   "played": 3,
+   "secs": 0.0,
+   "tapes": 3
+  },
+  "places_5": {
+   "by": "",
+   "played": 14,
+   "secs": 0.0,
+   "tapes": 14
+  },
+  "places_8": {
+   "by": "",
+   "played": 4,
+   "secs": 0.0,
+   "tapes": 4
+  },
+  "plaza_into": {
+   "by": "try 1: grind Planter Two",
+   "played": 1,
+   "secs": 6.48,
+   "tapes": 6
+  },
+  "plaza_manual": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "plaza_rail": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "run_30k": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "set_both": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "set_flip": {
+   "by": "try 1: gap gap Upper Eight",
+   "played": 1,
+   "secs": 5.46,
+   "tapes": 2
+  },
+  "set_hubba": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "spill_flip": {
+   "by": "try 1: up Flip Bucket",
+   "played": 1,
+   "secs": 4.42,
+   "tapes": 2
+  },
+  "spill_ledges": {
+   "by": "",
+   "played": 3,
+   "secs": 0.0,
+   "tapes": 3
+  },
+  "spill_wall": {
+   "by": "try 1: wall Sluice Gates",
+   "played": 1,
+   "secs": 6.23,
+   "tapes": 4
+  },
+  "switch_4": {
+   "by": "line 140>141>143>144, by place",
+   "played": 2,
+   "secs": 23.52,
+   "tapes": 9
+  },
+  "terrace_flip": {
+   "by": "try 1: gap gap Off the Terrace",
+   "played": 1,
+   "secs": 5.13,
+   "tapes": 3
+  },
+  "terrace_hubba": {
+   "by": "",
+   "played": 2,
+   "secs": 0.0,
+   "tapes": 2
+  },
+  "terrace_under": {
+   "by": "",
+   "played": 1,
+   "secs": 0.0,
+   "tapes": 1
+  },
+  "zones_4": {
+   "by": "line 23>27>10013>96>129>115, by plan",
+   "played": 2,
+   "secs": 31.63,
+   "tapes": 4
+  }
+ }
+}

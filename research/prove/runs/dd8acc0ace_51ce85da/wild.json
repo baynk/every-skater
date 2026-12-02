@@ -1,0 +1,2331 @@
+{
+ "level": "dd8acc0ace",
+ "sim": "51ce85da",
+ "programs": "7eed",
+ "runs": 200,
+ "asked": 200,
+ "complete": true,
+ "hours": 6.660067129629629,
+ "ticks": 2877149,
+ "cells": 9347,
+ "floor": 9560,
+ "errors": 0,
+ "seen": {
+  "AIR": 937707,
+  "BAIL": 151527,
+  "GRIND": 45508,
+  "RIDE": 1732836,
+  "WALL": 9571,
+  "aim": 1501,
+  "air": 14802,
+  "bail": 2057,
+  "brush": 2005,
+  "bump": 4260,
+  "catch": 2384,
+  "clip": 501,
+  "drop_in": 59,
+  "fakie": 1712,
+  "fell again": 112,
+  "flick_ready": 1110,
+  "flip": 2975,
+  "flip_more": 96,
+  "fps120": 1039770,
+  "fps30": 994696,
+  "fps60": 842683,
+  "grab": 2225,
+  "grab_end": 1876,
+  "grind_end": 1051,
+  "knock": 128,
+  "land": 11900,
+  "load": 6876,
+  "lock": 1072,
+  "manual": 4242,
+  "manual_end": 3961,
+  "meant": 139,
+  "missed": 1220,
+  "pop": 13053,
+  "pop_start": 9512,
+  "push": 6553,
+  "respawn": 2012,
+  "revert": 67,
+  "revert_end": 38,
+  "roll_off": 1198,
+  "slide": 285,
+  "slide_end": 519,
+  "stand": 2695,
+  "stand_end": 2669,
+  "stumble": 1082,
+  "ticks of LOCK up beside a wall": 29040,
+  "ups beside a wall": 344,
+  "wall": 319,
+  "wall_end": 317,
+  "hop": 134,
+  "respawn far": 153,
+  "grind_on": 32,
+  "no_pop": 149,
+  "pump": 38,
+  "step": 135,
+  "flip_off": 1
+ },
+ "events": {
+  "went through: hips": 1,
+  "put back: not free to stand": 1
+ },
+ "told": {
+  "went through: 1.6 m": 7
+ },
+ "places": [
+  {
+   "check": "went through: hips",
+   "object": "hall/Hall Drums",
+   "at": [
+    43.253,
+    3.437,
+    2.66
+   ],
+   "n": 1,
+   "example": {
+    "at": [
+     43.253,
+     3.437,
+     2.66
+    ],
+    "at_hit": [
+     42.592,
+     3.48,
+     2.661
+    ],
+    "check": "went through: hips",
+    "episode": {
+     "fps": 30,
+     "fwd": [
+      0.672,
+      0.0,
+      -0.741
+     ],
+     "kind": "air",
+     "pos": [
+      21.868,
+      5.398,
+      14.26
+     ],
+     "seed": 22377,
+     "ticks": 1202,
+     "up": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "vel": [
+      5.995,
+      0.0,
+      -6.611
+     ]
+    },
+    "events": "bump",
+    "hit": "hall/Hall Drums",
+    "is": "AIR",
+    "moved": 0.033,
+    "n": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "recent": [
+     "1142 brush,bump",
+     "1149 land",
+     "1169 pop_start",
+     "1172 pop,air",
+     "1202 bump"
+    ],
+    "start": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAAAwAAAGFpcgAEAAAAAwAAAHBvcwAJAAAAafGuQSXArED8J2RBBAAAAAIAAAB1cAAACQAAAAAAAAAAAIA/AAAAAAQAAAADAAAAZndkAAkAAACw+Ss/AAAAAOuhPb8EAAAAAwAAAHZlbAAJAAAAHti/QAAAAACWitPAFQAAAAQAAABzZWVkAgAAAGlXAAAVAAAAAwAAAGZwcwACAAAAHgAAABUAAAAFAAAAdGlja3MAAAACAAAAsgQAAA==",
+    "tape": "H4sIAAAAAAAAE9XVvytFYRzH8XMGdVzXf/AM12A0miznDrcuGWQwsDD4OYhiE1/KrzIIIRFRuoPBr5AkyWDEoMyeP8T29Vb3yXNyj6jX9O17zud5ns55vlZytpw3uJU6tQ490ABGcimrK8t6Kb9fK93g6vHxmfUGJRiDvORUpc7BpV4CNQ730Aav8AQncASdUIAXGIR32IUWmIZnaJRQWck7RB6KKfDJctVroBqaHVrAlZsB1l1Zn/ZgRzJqSyK1AWuSUcsSqSUbqkWYhzkQm1ejMAi9Nlb9NlB9KeD7BxyGYBgmYQ0O4AiO4dTG6swG6tjGqmQDtW9CtQ2bJq/O4cKE6soU1bWJ1A3cwgoYaIIRWIVDOIFLYO4dPMCjhMom1Abt0AFd0COBGoBh4L06ATMwC3OwILESmEpInAKoVP17X9fWDJFDUfncscb8P+6ZlRQ/aVc9Bp+Z+Bf4/MIB+MzWyqzNQNJ+Y2odstAK2Qrxyf2eNVXKOBUS4rNp7D1ltuoHCg6unuwv+AAr55mGFg4AAA==",
+    "tick": 1202,
+    "up": [
+     -0.826,
+     0.564,
+     0.0
+    ],
+    "v": [
+     1.067,
+     1.152,
+     -1.451
+    ],
+    "was": "AIR",
+    "run": 53,
+    "seed": 100056
+   },
+   "runs": 1
+  },
+  {
+   "check": "put back: not free to stand",
+   "object": "",
+   "at": [
+    -30.64,
+    2.6,
+    1.827
+   ],
+   "n": 1,
+   "example": {
+    "all": [
+     "not free to stand"
+    ],
+    "at": [
+     -30.64,
+     2.6,
+     1.827
+    ],
+    "check": "put back: not free to stand",
+    "episode": {
+     "fps": 120,
+     "fwd": [
+      0.026,
+      0.0,
+      1.0
+     ],
+     "kind": "marker",
+     "pos": [
+      -30.74,
+      2.6,
+      1.827
+     ],
+     "seed": 50855,
+     "speed": 3.0,
+     "ticks": 1,
+     "up": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "vel": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "events": "",
+    "far": false,
+    "is": "RIDE",
+    "recent": [],
+    "start": "GwAAAAkAAAAEAAAABAAAAGtpbmQEAAAABgAAAG1hcmtlcgAABAAAAAMAAABwb3MACQAAAB7s9cFmZiZA7NPpPwQAAAADAAAAZndkAAkAAADO99Q8AAAAANrpfz8EAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAAB2ZWwACQAAAAAAAAAAAAAAAAAAAAQAAAAFAAAAc3BlZWQAAAADAAAAAABAQBUAAAAEAAAAc2VlZAIAAACnxgAAFQAAAAMAAABmcHMAAgAAAHgAAAAVAAAABQAAAHRpY2tzAAAAAgAAAAEAAAA=",
+    "tape": "H4sIAAAAAAAAE3vSwAgAswkuHQMAAAA=",
+    "tick": 0,
+    "up": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "v": [
+     0.078,
+     0.0,
+     2.999
+    ],
+    "was": "RIDE",
+    "run": 162,
+    "seed": 100165
+   },
+   "runs": 1
+  },
+  {
+   "check": "went through: 1.6 m",
+   "object": "terrace/Undercroft wall",
+   "at": [
+    46.882,
+    0.4,
+    8.317
+   ],
+   "n": 6,
+   "example": {
+    "at": [
+     46.882,
+     0.4,
+     8.317
+    ],
+    "at_hit": [
+     46.926,
+     2.0,
+     8.292
+    ],
+    "check": "went through: 1.6 m",
+    "episode": {
+     "fps": 120,
+     "fwd": [
+      0.743,
+      -0.056,
+      0.667
+     ],
+     "kind": "ride",
+     "pos": [
+      62.188,
+      3.537,
+      -28.604
+     ],
+     "seed": 7920,
+     "ticks": 2105,
+     "up": [
+      0.0,
+      0.996,
+      0.084
+     ],
+     "vel": [
+      5.203,
+      -0.395,
+      4.666
+     ]
+    },
+    "events": "",
+    "hit": "terrace/Undercroft wall",
+    "is": "RIDE",
+    "moved": 0.051,
+    "n": [
+     0.0,
+     -0.957,
+     -0.291
+    ],
+    "recent": [
+     "1954 push"
+    ],
+    "start": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABAAAAHJpZGUEAAAAAwAAAHBvcwAJAAAAAMB4QtZfYkDk1eTBBAAAAAIAAAB1cAAACQAAAKIUyjFQFn8/BsysPQQAAAADAAAAZndkAAkAAADVRT4/uTRnveynKj8EAAAAAwAAAHZlbAAJAAAAGn2mQCJOyr7uUpVAFQAAAAQAAABzZWVkAgAAAPAeAAAVAAAAAwAAAGZwcwACAAAAeAAAABUAAAAFAAAAdGlja3MAAAACAAAAOQgAAA==",
+    "tape": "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",
+    "tick": 2105,
+    "up": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "v": [
+     -5.373,
+     0.0,
+     3.053
+    ],
+    "was": "RIDE",
+    "run": 96,
+    "seed": 100099
+   },
+   "runs": 4
+  },
+  {
+   "check": "went through: 1.6 m",
+   "object": "haulroad/Road Barriers",
+   "at": [
+    66.998,
+    1.03,
+    13.398
+   ],
+   "n": 1,
+   "example": {
+    "at": [
+     66.998,
+     1.03,
+     13.398
+    ],
+    "at_hit": [
+     65.398,
+     1.065,
+     13.4
+    ],
+    "check": "went through: 1.6 m",
+    "episode": {
+     "fps": 60,
+     "fwd": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "kind": "air",
+     "pos": [
+      60.662,
+      4.304,
+      -9.264
+     ],
+     "seed": 38783,
+     "ticks": 1605,
+     "up": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "vel": [
+      9.667,
+      0.0,
+      0.0
+     ]
+    },
+    "events": "",
+    "hit": "haulroad/Road Barriers",
+    "is": "WALL",
+    "moved": 0.037,
+    "n": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "recent": [
+     "1563 pop_start",
+     "1566 pop,air",
+     "1583 wall"
+    ],
+    "start": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAAAwAAAGFpcgAEAAAAAwAAAHBvcwAJAAAAZKZyQiK+iUAEORTBBAAAAAIAAAB1cAAACQAAAAAAAAAAAIA/AAAAAAQAAAADAAAAZndkAAkAAAAAAIA/AAAAgAAAAAAEAAAAAwAAAHZlbAAJAAAAvKwaQQAAAIAAAAAAFQAAAAQAAABzZWVkAgAAAH+XAAAVAAAAAwAAAGZwcwACAAAAPAAAABUAAAAFAAAAdGlja3MAAAACAAAARQYAAA==",
+    "tape": "H4sIAAAAAAAAE+3VzUtUURjHcYUR7oBFixYtbpsCcTSD3swSM0lxJmt6X7StCKxAijJ7fzK1tBcjKrXszRcoMxPJStMMeiFsFW3aFXT/kJ75jk1HZ646qQkifBbn/u45556Hc+89jljOv/MaJjLP1FouCeoX+vERO9CAHuxFFrrwBCkoQDp24gPqUIu32IDwbAPYhf0oQRsqcQ3H0IgOHMI3VEuiGhR/xGfxqk8SUO/Fr96JpfrQPwF9Ud6g19CD13iFbrxAFzrxHB14Jl7VjqdiqTa0iF89dPLUPdxxElWdk4fEEepdNIwhAVZc6g11UW4b7CH+UZl9YrcXYhFSJKDSsFSspaH32a8yxVKroqyMsmLcoseG58w0rMYarEU2crAOueKNWC9WRD4Kxa8C2CSWCmIrthiC4lNFKEAOlmEx7GHSDb5RhfukIXVUaRGOpI6QAp8Uqww5qJYjU4pVNnLFpzZIsSrERjmggtgmqaoIuchA9NOHrcrxGVLj4sQpPKpyEvgMoaQCghOOT5VgD7ZjPdJhx+BS5rC9Hn1/R6qaNj7D37wcp3AY+7ATeViCeCudiD+fQFaEwHHRiPt2SFDK1CM0o0UWYLdqRpMElD3Eq+6hUfzqLkptS4X/HidlgTot81Q5anBb5qtWO+SlhAziJ5wxeJCk7CnjSIEhyYmdhFeSD88MlW8IJ5sxB5sMyf+BLZ5Jkm8PK23WlPuB7/iKL/iAAfSiG51ox2O0ogkP0Ig7qMMt3MQNXEctruIKLqMG1biEi4YqVBoqDBdclLs4Pw4yTc7BbI8nibe/WzIznJ1UZ2LwRJx2ccrFySHJ6gTKDMdRimM4iiOQWRP2f87HWIIhDmTuSA6ichtm0gXzrisbQ5fJvwHBdTjOzxIAAA==",
+    "tick": 1605,
+    "up": [
+     -1.0,
+     0.022,
+     -0.002
+    ],
+    "v": [
+     0.0,
+     0.67,
+     -4.567
+    ],
+    "was": "WALL",
+    "run": 47,
+    "seed": 100050
+   },
+   "runs": 1
+  }
+ ],
+ "falls": {
+  "programs": "18d6",
+  "complete": true,
+  "patches": 55545,
+  "all_patches": 55545,
+  "falls": 90348,
+  "by": {
+   "flung": 40558,
+   "off an edge": 2780,
+   "riding": 30194,
+   "riding steep": 13476,
+   "riding vert": 3340
+  },
+  "skips": {
+   "a wall": 11346,
+   "no room to be flung from": 10509,
+   "no room to ride": 720,
+   "nobody gets there": 22179,
+   "over the border from high up": 82
+  },
+  "ticks": 20836390,
+  "errors": 0,
+  "events": {
+   "out of the place": 1,
+   "got up: outside the place": 20
+  },
+  "faults": [
+   {
+    "check": "out of the place",
+    "object": "fishladder/Works Van",
+    "n": 1,
+    "kinds": {
+     "flung": 1
+    },
+    "examples": [
+     {
+      "at": [
+       -52.245,
+       10.94,
+       -46.482
+      ],
+      "check": "out of the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAO8uRsIpXMFAjek+wgQAAAADAAAAdmVsAAkAAADVc0HAZrUaQberBMEEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAKdar74AAAAAg4RwvwQAAAAEAAAAc2VlZAIAAACzpgAABAAAAAQAAABpbnRvCQAAAAAAAIAAAACAAACAvwQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "is": "BAIL",
+      "ny": 0.0,
+      "over": 1.04,
+      "patch": 41323,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.342,
+        0.0,
+        -0.94
+       ],
+       "into": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -49.546,
+        6.043,
+        -47.728
+       ],
+       "seed": 42675,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -3.023,
+        9.669,
+        -8.292
+       ]
+      },
+      "tick": 132,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -0.158,
+       0.276,
+       0.921
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "plaza/Gatehouse",
+    "n": 7,
+    "kinds": {
+     "flung": 6,
+     "riding steep": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       1.949,
+       4.452,
+       -59.125
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAIFg4j5W1WdBAFBLwgQAAAADAAAAdmVsAAkAAABS+4rAd6CSQEuOWcAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAADKYSb8AAAAAmMgdvwQAAAAEAAAAc2VlZAIAAADvlgAABAAAAAQAAABpbnRvCQAAAAAAgL8AAACAAAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": 9.49,
+      "patch": 17416,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.787,
+        0.0,
+        -0.616
+       ],
+       "into": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        0.442,
+        14.49,
+        -50.828
+       ],
+       "seed": 38639,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -4.343,
+        4.582,
+        -3.399
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.89,
+       0.0,
+       -1.479
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       3.072,
+       4.877,
+       -67.212
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAOKV8T6rKkZBZfZSwgQAAAADAAAAdmVsAAkAAAA+0RHB5IArQHUk5MAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAPShSb8AAAAAH7wdvwQAAAAEAAAAc2VlZAIAAAAUwgAABAAAAAQAAABpbnRvCQAAAAAAgL8AAACAAAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": Infinity,
+      "patch": 17421,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.788,
+        0.0,
+        -0.616
+       ],
+       "into": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        0.472,
+        12.385,
+        -52.741
+       ],
+       "seed": 49684,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -9.114,
+        2.68,
+        -7.129
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.89,
+       0.0,
+       -1.479
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       2.91,
+       4.4,
+       -58.05
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAABMWwz539zFBZfZSwgQAAAADAAAAdmVsAAkAAAAsXiPBJ5LpP6q/TcAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAL8udL8AAAAAocOZvgQAAAAEAAAAc2VlZAIAAADZagAABAAAAAQAAABpbnRvCQAAAAAAgL8AAACAAAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": Infinity,
+      "patch": 17407,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.954,
+        0.0,
+        -0.3
+       ],
+       "into": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        0.381,
+        11.123,
+        -52.741
+       ],
+       "seed": 27353,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -10.21,
+        1.825,
+        -3.215
+       ]
+      },
+      "tick": 314,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -2.289,
+       0.0,
+       -0.721
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "spillway/Sluice Gates",
+    "n": 4,
+    "kinds": {
+     "flung": 3,
+     "riding": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       58.754,
+       4.4,
+       -53.862
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAM3MX0LdHRBBEtpOwgQAAAADAAAAdmVsAAkAAABdoq4+4Z6nQH9amcAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAAhlkT0AAAAApFp/vwQAAAAEAAAAc2VlZAIAAADURAAABAAAAAQAAABpbnRvCQAAAAAAAAAAAAAAAAAAAAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": 4.01,
+      "patch": 43618,
+      "start": {
+       "early": false,
+       "fwd": [
+        0.071,
+        0.0,
+        -0.997
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        55.95,
+        9.007,
+        -51.713
+       ],
+       "seed": 17620,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        0.341,
+        5.238,
+        -4.792
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       0.17,
+       0.0,
+       -2.394
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       43.81,
+       4.854,
+       -67.143
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAAxNOEIQEQtByY9VwgQAAAADAAAAdmVsAAkAAAC/w9xAW7XxQGb3wsAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAACfiPz8AAAAA0HUpvwQAAAAEAAAAc2VlZAIAAACM1AAABAAAAAQAAABpbnRvCQAAAAAAgD8AAACAAAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": 3.69,
+      "patch": 24052,
+      "start": {
+       "early": false,
+       "fwd": [
+        0.75,
+        0.0,
+        -0.662
+       ],
+       "into": [
+        1.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        46.075,
+        8.692,
+        -53.39
+       ],
+       "seed": 54412,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        6.899,
+        7.553,
+        -6.093
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       1.799,
+       0.0,
+       -1.589
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       44.374,
+       4.807,
+       -66.274
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABgAAAHJpZGluZwAABAAAAAMAAABwb3MACQAAAAAAPELNzBxBkx9VwgQAAAADAAAAdmVsAAkAAAChzsq/AAAAAM/t+sAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAKHOSr4AAAAAz+16vwQAAAAEAAAAc2VlZAIAAAAZzAAABAAAAAQAAABpbnRvCQAAAAAAAAAAAAAAAAAAAAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 1.0,
+      "over": 4.8,
+      "patch": 24057,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.198,
+        0.0,
+        -0.98
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "riding",
+       "pos": [
+        47.0,
+        9.8,
+        -53.281
+       ],
+       "seed": 52249,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -1.584,
+        0.0,
+        -7.842
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -0.475,
+       0.0,
+       -2.352
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "bounds/Boundary coping",
+    "n": 3,
+    "kinds": {
+     "riding steep": 1,
+     "flung": 2
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -54.036,
+       4.559,
+       -52.523
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAADAAAAHJpZGluZyBzdGVlcAQAAAADAAAAcG9zAAkAAADdHU7CVlUaQQEARsIEAAAAAwAAAHZlbAAJAAAArl5CwBC4mEDzBLXABAAAAAIAAAB1cAAACQAAAC76Vz+zcAk/AAAAAAQAAAADAAAAZndkAAkAAACuXsK+ELgYP/MENb8EAAAABAAAAHNlZWQCAAAAAqcAAAQAAAAEAAAAaW50bwkAAAAAAAAAAAAAAAAAAAAEAAAABQAAAGVhcmx5AAAAAQAAAAAAAAA=",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.537,
+      "over": Infinity,
+      "patch": 49084,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.38,
+        0.597,
+        -0.707
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "riding steep",
+       "pos": [
+        -51.529,
+        9.646,
+        -49.5
+       ],
+       "seed": 42754,
+       "up": [
+        0.844,
+        0.537,
+        0.0
+       ],
+       "vel": [
+        -3.037,
+        4.772,
+        -5.657
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.116,
+       0.0,
+       -2.125
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -54.964,
+       4.077,
+       -30.634
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAI6gTMK9dxpBVVV3wQQAAAADAAAAdmVsAAkAAACUkw3BKTZWQKOMz8AEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAB15Tr8AAAAA8VcXvwQAAAAEAAAAc2VlZAIAAAB5EgAABAAAAAQAAABpbnRvCQAAABxNa7+xr8m+AAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.394,
+      "over": 5.75,
+      "patch": 48882,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.807,
+        0.0,
+        -0.591
+       ],
+       "into": [
+        -0.919,
+        -0.394,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -51.157,
+        9.654,
+        -15.458
+       ],
+       "seed": 4729,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -8.849,
+        3.347,
+        -6.486
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.936,
+       0.0,
+       -1.419
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -58.754,
+       1.76,
+       8.601
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAANR0TMKT7hlBq6q4wAQAAAADAAAAdmVsAAkAAABaYzrB/+auQBqgrUAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAACwQaL8AAAAARSzYPgQAAAAEAAAAc2VlZAIAAABAmgAABAAAAAQAAABpbnRvCQAAAAAAAAAAAAAAAAAAAAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.394,
+      "over": 6.55,
+      "patch": 48904,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.906,
+        0.0,
+        0.422
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -51.114,
+        9.621,
+        -5.771
+       ],
+       "seed": 39488,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -11.649,
+        5.466,
+        5.426
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -2.176,
+       0.0,
+       1.013
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "bounds/Boundary screen",
+    "n": 3,
+    "kinds": {
+     "flung": 2,
+     "riding steep": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -59.693,
+       0.63,
+       26.392
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAJP5TMJFUzxBAIDaQQQAAAADAAAAdmVsAAkAAACqHE/BtCJXvw3hwr4EAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAALDjf78AAAAAisbwvAQAAAAEAAAAc2VlZAIAAACxBgAABAAAAAQAAABpbnRvCQAAANrMTL+ImRm/AAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.6,
+      "over": 10.94,
+      "patch": 55339,
+      "start": {
+       "early": false,
+       "fwd": [
+        -1.0,
+        0.0,
+        -0.029
+       ],
+       "into": [
+        -0.8,
+        -0.6,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -51.244,
+        11.77,
+        27.313
+       ],
+       "seed": 1713,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -12.944,
+        -0.84,
+        -0.381
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -2.39,
+       0.0,
+       -0.216
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -57.868,
+       1.341,
+       15.365
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAADAAAAHJpZGluZyBzdGVlcAQAAAADAAAAcG9zAAkAAADNTE7CZ2Y+QQAA50EEAAAAAwAAAHZlbAAJAAAACzlZwMzQkEDzBLXABAAAAAIAAAB1cAAACQAAANrMTD+ImRk/AAAAAAQAAAADAAAAZndkAAkAAAALOdm+zNAQP/MENb8EAAAABAAAAHNlZWQCAAAAbc0AAAQAAAAEAAAAaW50bwkAAAAAAAAAAAAAAAAAAAAEAAAABQAAAGVhcmx5AAAAAQAAAAAAAAA=",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.6,
+      "over": 10.2,
+      "patch": 55340,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.424,
+        0.566,
+        -0.707
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "riding steep",
+       "pos": [
+        -51.575,
+        11.9,
+        28.875
+       ],
+       "seed": 52589,
+       "up": [
+        0.8,
+        0.6,
+        0.0
+       ],
+       "vel": [
+        -3.394,
+        4.525,
+        -5.657
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.235,
+       0.0,
+       -2.058
+      ],
+      "was": "BAIL"
+     },
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -57.349,
+       0.702,
+       23.81
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAABK0TMLJIz1BAIDBQQQAAAADAAAAdmVsAAkAAAC5f/HAHEGGP9adkr8EAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAPAZfb8AAAAAFakZvgQAAAAEAAAAc2VlZAIAAAA1xQAABAAAAAQAAABpbnRvCQAAANrMTL+ImRm/AAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.6,
+      "over": 11.42,
+      "patch": 55336,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.989,
+        0.0,
+        -0.15
+       ],
+       "into": [
+        -0.8,
+        -0.6,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -51.176,
+        11.821,
+        24.188
+       ],
+       "seed": 50485,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -7.547,
+        1.049,
+        -1.145
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -2.373,
+       0.0,
+       -0.36
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "bounds/Boundary wall",
+    "n": 1,
+    "kinds": {
+     "flung": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -55.02,
+       4.602,
+       -47.237
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAKu6QcLNDOpAeyBGwgQAAAADAAAAdmVsAAkAAABlCfDAjHf7QA3j7cAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAO7UNb8AAAAACTQ0vwQAAAAEAAAAc2VlZAIAAABiJgAABAAAAAQAAABpbnRvCQAAAAAAAIAAAACAAACAvwQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": Infinity,
+      "patch": 27361,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.71,
+        0.0,
+        -0.704
+       ],
+       "into": [
+        0.0,
+        0.0,
+        -1.0
+       ],
+       "kind": "flung",
+       "pos": [
+        -48.432,
+        7.314,
+        -49.532
+       ],
+       "seed": 9826,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -7.501,
+        7.858,
+        -7.434
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.705,
+       0.0,
+       -1.689
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "plaza/Gatehouse eaves",
+    "n": 1,
+    "kinds": {
+     "flung": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       1.806,
+       4.687,
+       -63.301
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABQAAAGZsdW5nAAAABAAAAAMAAABwb3MACQAAAPfi7T6wBW9Bq6pawgQAAAADAAAAdmVsAAkAAAA/hbHAj4vavmbRnsAEAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAABmd2QACQAAAFjKPr8AAAAAmbAqvwQAAAAEAAAAc2VlZAIAAADFUgAABAAAAAQAAABpbnRvCQAAAAAAgL8AAACAAAAAgAQAAAAFAAAAZWFybHkAAAABAAAAAAAAAA==",
+      "far": false,
+      "is": "RIDE",
+      "ny": 0.0,
+      "over": Infinity,
+      "patch": 48712,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.745,
+        0.0,
+        -0.667
+       ],
+       "into": [
+        -1.0,
+        0.0,
+        0.0
+       ],
+       "kind": "flung",
+       "pos": [
+        0.465,
+        14.939,
+        -54.667
+       ],
+       "seed": 21189,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -5.548,
+        -0.427,
+        -4.963
+       ]
+      },
+      "tick": 315,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.789,
+       0.0,
+       -1.6
+      ],
+      "was": "BAIL"
+     }
+    ]
+   },
+   {
+    "check": "got up: outside the place",
+    "object": "plaza/Tree",
+    "n": 1,
+    "kinds": {
+     "riding vert": 1
+    },
+    "examples": [
+     {
+      "all": [
+       "outside the place"
+      ],
+      "at": [
+       -42.401,
+       4.516,
+       -60.285
+      ],
+      "check": "got up: outside the place",
+      "events": "",
+      "exact": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAACwAAAHJpZGluZyB2ZXJ0AAQAAAADAAAAcG9zAAkAAAA4yv/B+TkdQWB3JsIEAAAAAwAAAHZlbAAJAAAA8tCHwEmrB0FrV+vABAAAAAIAAAB1cAAACQAAANifWD8/jxm9eRQIvwQAAAADAAAAZndkAAkAAACXFrW+YOQ0P/HkHL8EAAAABAAAAHNlZWQCAAAAjEMAAAQAAAAEAAAAaW50bwkAAAAAAAAAAAAAAAAAAAAEAAAABQAAAGVhcmx5AAAAAQAAAAAAAAA=",
+      "far": false,
+      "is": "RIDE",
+      "ny": -0.037,
+      "over": 4.26,
+      "patch": 45960,
+      "start": {
+       "early": false,
+       "fwd": [
+        -0.354,
+        0.707,
+        -0.613
+       ],
+       "into": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "kind": "riding vert",
+       "pos": [
+        -31.974,
+        9.827,
+        -41.617
+       ],
+       "seed": 17292,
+       "up": [
+        0.846,
+        -0.037,
+        -0.532
+       ],
+       "vel": [
+        -4.244,
+        8.479,
+        -7.354
+       ]
+      },
+      "tick": 314,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "v": [
+       -1.2,
+       0.0,
+       -2.079
+      ],
+      "was": "BAIL"
+     }
+    ]
+   }
+  ]
+ },
+ "walls": {
+  "programs": "1de9",
+  "complete": true,
+  "patches": 25543,
+  "tried": 7362,
+  "slots": 201,
+  "runs": 19777,
+  "by": {
+   "along": 7618,
+   "at": 7651,
+   "from the ground": 4508,
+   "in a slot": 1902
+  },
+  "got_on": {
+   "plant": 3378,
+   "ride": 2866
+  },
+  "ends": {
+   "blocked": 177,
+   "end": 1007,
+   "ground": 584,
+   "plant": 2532,
+   "pop": 1927
+  },
+  "skips": {
+   "higher than anybody gets": 2534,
+   "no floor to come from": 147,
+   "no room to come from": 2160,
+   "nobody gets there": 13084,
+   "over nothing": 2002,
+   "too narrow for a board": 69,
+   "over the border from high up": 2
+  },
+  "ticks": 2386611,
+  "errors": 0,
+  "events": {},
+  "faults": []
+ },
+ "session": {
+  "programs": "7aba",
+  "complete": true,
+  "runs": 120,
+  "asked": 120,
+  "ticks": 1726318,
+  "pictures": 127620,
+  "body": [
+   "hero"
+  ],
+  "falls": {
+   "n": 1091,
+   "by_himself": 527,
+   "pop": 459,
+   "waited": 0,
+   "cut": 105,
+   "far": 72,
+   "longest": 5.26666666666672
+  },
+  "down": {
+   "middle": 1.9,
+   "most_of_them": 4.2
+  },
+  "off": {
+   "middle": 0.1,
+   "most_of_them": 1.9
+  },
+  "why": {
+   "Board still turning": 122,
+   "Caught the ledge": 71,
+   "Clipped the hubba": 10,
+   "Hit the ledge": 29,
+   "Hit the rail": 18,
+   "Hit the wall": 137,
+   "Still holding the board": 90,
+   "Fell off the coping": 7,
+   "Landed before the catch": 155,
+   "Landed sideways": 160,
+   "Clipped the ramp": 6,
+   "Fell off the ledge": 48,
+   "In the river": 31,
+   "Hit the hubba": 18,
+   "Hit the ramp": 10,
+   "Looped out of the manual": 25,
+   "Caught the hubba": 23,
+   "Clipped the ledge": 32,
+   "Caught the steps": 16,
+   "Came down on the stairs": 7,
+   "Hung up on the rail": 11,
+   "Caught the rail": 2,
+   "Hit the block": 5,
+   "Caught the block": 5,
+   "Fell off the rail": 4,
+   "Clipped the edge": 7,
+   "Hung up on the ledge": 10,
+   "Clipped the block": 6,
+   "Hit the pipe": 1,
+   "Hit the post": 5,
+   "Too far to flat": 9,
+   "Hung up on the hubba": 2,
+   "Caught the ramp": 3,
+   "Caught in the tree": 1,
+   "Caught the bank": 2,
+   "Clipped the wall": 1,
+   "Clipped the steps": 1,
+   "Fell down the stairs": 1
+  },
+  "far_by": {
+   "in the water": 32,
+   "nothing under him": 14,
+   "no room": 9,
+   "on a slope": 17
+  },
+  "far_at": [
+   [
+    -19.3,
+    -3.6,
+    44.1,
+    "in the water"
+   ],
+   [
+    55.79,
+    -3.6,
+    48.32,
+    "in the water"
+   ],
+   [
+    -21.74,
+    -3.6,
+    41.03,
+    "in the water"
+   ],
+   [
+    30.95,
+    -3.6,
+    42.71,
+    "in the water"
+   ],
+   [
+    49.18,
+    -0.58,
+    39.64,
+    "nothing under him"
+   ],
+   [
+    -5.31,
+    -3.6,
+    39.31,
+    "in the water"
+   ],
+   [
+    6.84,
+    3.65,
+    -16.06,
+    "no room"
+   ],
+   [
+    -48.32,
+    -3.6,
+    37.89,
+    "in the water"
+   ],
+   [
+    42.63,
+    2.6,
+    3.14,
+    "no room"
+   ],
+   [
+    -7.57,
+    -0.36,
+    10.66,
+    "on a slope"
+   ],
+   [
+    -7.98,
+    3.98,
+    -21.7,
+    "on a slope"
+   ],
+   [
+    49.26,
+    -3.6,
+    41.82,
+    "in the water"
+   ],
+   [
+    -18.19,
+    -3.6,
+    49.57,
+    "in the water"
+   ],
+   [
+    -19.48,
+    1.43,
+    10.43,
+    "on a slope"
+   ],
+   [
+    37.41,
+    3.24,
+    -48.6,
+    "on a slope"
+   ],
+   [
+    12.33,
+    3.74,
+    -41.97,
+    "on a slope"
+   ],
+   [
+    12.97,
+    4.76,
+    4.73,
+    "nothing under him"
+   ],
+   [
+    58.08,
+    -3.6,
+    45.43,
+    "in the water"
+   ],
+   [
+    -44.06,
+    -3.6,
+    44.61,
+    "in the water"
+   ],
+   [
+    22.91,
+    -3.6,
+    46.89,
+    "in the water"
+   ],
+   [
+    49.46,
+    4.02,
+    -43.03,
+    "on a slope"
+   ],
+   [
+    -32.9,
+    -3.6,
+    48.33,
+    "in the water"
+   ],
+   [
+    -8.52,
+    -3.6,
+    43.17,
+    "in the water"
+   ],
+   [
+    -9.17,
+    -3.6,
+    43.95,
+    "in the water"
+   ],
+   [
+    -23.99,
+    -1.6,
+    42.42,
+    "nothing under him"
+   ],
+   [
+    64.46,
+    -3.6,
+    46.12,
+    "in the water"
+   ],
+   [
+    7.1,
+    -0.53,
+    47.41,
+    "nothing under him"
+   ],
+   [
+    59.44,
+    1.16,
+    -34.25,
+    "on a slope"
+   ],
+   [
+    59.35,
+    3.64,
+    -41.87,
+    "on a slope"
+   ],
+   [
+    12.85,
+    3.62,
+    -39.07,
+    "no room"
+   ],
+   [
+    13.16,
+    3.47,
+    -40.14,
+    "no room"
+   ],
+   [
+    54.05,
+    1.35,
+    -34.82,
+    "on a slope"
+   ],
+   [
+    -41.27,
+    4.2,
+    -30.98,
+    "no room"
+   ],
+   [
+    44.92,
+    4.01,
+    -15.68,
+    "on a slope"
+   ],
+   [
+    1.32,
+    -0.48,
+    11.13,
+    "no room"
+   ],
+   [
+    48.03,
+    3.27,
+    -28.0,
+    "nothing under him"
+   ],
+   [
+    45.32,
+    3.94,
+    -15.29,
+    "on a slope"
+   ],
+   [
+    16.81,
+    -0.67,
+    40.5,
+    "nothing under him"
+   ],
+   [
+    50.84,
+    2.67,
+    -38.88,
+    "on a slope"
+   ],
+   [
+    -6.98,
+    -0.48,
+    11.14,
+    "no room"
+   ],
+   [
+    2.28,
+    -3.6,
+    46.63,
+    "in the water"
+   ],
+   [
+    19.17,
+    -3.6,
+    55.42,
+    "in the water"
+   ],
+   [
+    44.45,
+    -1.27,
+    40.4,
+    "nothing under him"
+   ],
+   [
+    12.52,
+    3.78,
+    -39.5,
+    "no room"
+   ],
+   [
+    39.97,
+    -0.68,
+    40.2,
+    "nothing under him"
+   ],
+   [
+    16.67,
+    -3.6,
+    44.45,
+    "in the water"
+   ],
+   [
+    69.64,
+    -3.6,
+    47.13,
+    "in the water"
+   ],
+   [
+    47.43,
+    -3.6,
+    43.75,
+    "in the water"
+   ],
+   [
+    15.09,
+    -3.6,
+    38.68,
+    "in the water"
+   ],
+   [
+    66.27,
+    -3.6,
+    38.37,
+    "in the water"
+   ],
+   [
+    -35.7,
+    -3.6,
+    49.81,
+    "in the water"
+   ],
+   [
+    -34.83,
+    -3.6,
+    42.13,
+    "in the water"
+   ],
+   [
+    3.99,
+    -3.6,
+    39.1,
+    "in the water"
+   ],
+   [
+    1.01,
+    -0.39,
+    10.72,
+    "on a slope"
+   ],
+   [
+    49.27,
+    -3.6,
+    52.84,
+    "in the water"
+   ],
+   [
+    48.8,
+    -3.6,
+    44.05,
+    "in the water"
+   ],
+   [
+    48.52,
+    1.64,
+    0.87,
+    "on a slope"
+   ],
+   [
+    2.37,
+    4.88,
+    4.88,
+    "nothing under him"
+   ],
+   [
+    59.65,
+    -1.61,
+    43.43,
+    "nothing under him"
+   ],
+   [
+    -7.32,
+    -0.41,
+    11.51,
+    "on a slope"
+   ]
+  ],
+  "events": {},
+  "told": {
+   "went through: 1.6 m": 5
+  },
+  "places": [
+   {
+    "check": "went through: 1.6 m",
+    "object": "terrace/Undercroft wall",
+    "at": [
+     46.715,
+     0.4,
+     5.699
+    ],
+    "n": 5,
+    "example": {
+     "at": [
+      46.715,
+      0.4,
+      5.699
+     ],
+     "at_hit": [
+      46.721,
+      2.0,
+      5.708
+     ],
+     "check": "went through: 1.6 m",
+     "downs": [],
+     "episode": {
+      "fps": 30,
+      "fwd": [
+       -0.888,
+       0.0,
+       -0.461
+      ],
+      "kind": "ride",
+      "pos": [
+       56.682,
+       0.401,
+       18.404
+      ],
+      "seed": 11657,
+      "ticks": 404,
+      "up": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "vel": [
+       -4.438,
+       0.0,
+       -2.303
+      ]
+     },
+     "events": "",
+     "hit": "terrace/Undercroft wall",
+     "is": "RIDE",
+     "moved": 0.039,
+     "n": [
+      0.0,
+      -0.957,
+      0.291
+     ],
+     "recent": [
+      "360 land,manual"
+     ],
+     "start": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABAAAAHJpZGUEAAAAAwAAAHBvcwAJAAAAmbpiQt9PzT68O5NBBAAAAAIAAAB1cAAACQAAAAAAAAAAAIA/AAAAgAQAAAADAAAAZndkAAkAAACmOWO/AAAAACXW674EAAAAAwAAAHZlbAAJAAAACASOwAAAAADXZRPAFQAAAAQAAABzZWVkAgAAAIktAAAVAAAAAwAAAGZwcwACAAAAHgAAABUAAAAFAAAAdGlja3MAAAACAAAAlAEAAA==",
+     "tape": "H4sIAAAAAAAAE83QPQrCUBAE4LxCSGHIBXIYUwgpjDmSY/wXRRFvYGFjo40HsLMwl8hBrJw3DwwJBEH4qmHYXbaAV3y8xBM9eiCmm7iLKzp0EWcEdEKfShGJozggpSEC2oud2IoNUlojoxVCWiKjBUKR0VyVIUUIapWVuj9WvzdS5cCC5fZ9YWjk8L9CA+MWciQ0gy8SYfMpEmFETBOHoRyxMEJzj9w7/0ubn7sSUZU36TSZb70BW6qFPbwEAAA=",
+     "tick": 404,
+     "up": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "v": [
+      -2.651,
+      0.0,
+      -3.86
+     ],
+     "was": "RIDE",
+     "run": 105,
+     "seed": 100108
+    },
+    "runs": 3
+   }
+  ],
+  "errors": 0
+ },
+ "stand": {
+  "programs": "b994",
+  "complete": true,
+  "asked": 300,
+  "places": 300,
+  "skipped": 0,
+  "stood": 294,
+  "got_away": 293,
+  "by": {
+   "corner": 90,
+   "kerb foot": 30,
+   "kerb top": 30,
+   "open": 30,
+   "wall": 120
+  },
+  "fps": {
+   "30": 100,
+   "60": 100,
+   "120": 100
+  },
+  "told": {
+   "cannot turn right round": 2
+  },
+  "moved_most": 0.399690181016922,
+  "yaw_least": 0.0,
+  "events": {
+   "cannot turn on the spot": 12,
+   "did not come to stand": 6,
+   "fell": 1,
+   "fell in turn 1": 1
+  },
+  "faults": [
+   {
+    "check": "cannot turn on the spot",
+    "kind": "wall",
+    "n": 6,
+    "fps": {
+     "120": 2,
+     "30": 2,
+     "60": 2
+    },
+    "example": {
+     "tick": 1094,
+     "phase": "turn 1",
+     "pos": [
+      -38.724,
+      0.547,
+      12.329
+     ],
+     "yaw": 48.7,
+     "i": 155,
+     "fps": 120,
+     "hands": "PUSH",
+     "start": {
+      "first": -1,
+      "fps": 120,
+      "fwd": [
+       -0.853610873222351,
+       0.0,
+       -0.520911157131195
+      ],
+      "pos": [
+       -38.7749977111816,
+       0.546666622161865,
+       12.3495111465454
+      ],
+      "seed": 54451,
+      "speed": 0.508364796638489
+     }
+    }
+   },
+   {
+    "check": "cannot turn on the spot",
+    "kind": "corner",
+    "n": 4,
+    "fps": {
+     "30": 2,
+     "120": 1,
+     "60": 1
+    },
+    "example": {
+     "tick": 1134,
+     "phase": "turn 1",
+     "pos": [
+      -3.917,
+      8.2,
+      -11.21
+     ],
+     "yaw": 27.4,
+     "i": 192,
+     "fps": 30,
+     "hands": "W",
+     "start": {
+      "first": -1,
+      "fps": 30,
+      "fwd": [
+       0.997108519077301,
+       0.0,
+       -0.075991079211235
+      ],
+      "pos": [
+       -3.95087742805481,
+       8.19999599456787,
+       -11.0900774002075
+      ],
+      "seed": 5445,
+      "speed": 0.955798208713531
+     }
+    }
+   },
+   {
+    "check": "did not come to stand",
+    "kind": "kerb foot",
+    "n": 3,
+    "fps": {
+     "60": 2,
+     "30": 1
+    },
+    "example": {
+     "tick": 482,
+     "phase": "brake",
+     "i": 226,
+     "fps": 60,
+     "hands": "PUSH",
+     "start": {
+      "first": 1,
+      "fps": 60,
+      "fwd": [
+       -0.536789178848267,
+       0.0,
+       0.843716442584991
+      ],
+      "pos": [
+       54.1966018676758,
+       0.399999976158142,
+       -17.2260856628418
+      ],
+      "seed": 12248,
+      "speed": 0.966596007347107
+     }
+    }
+   },
+   {
+    "check": "cannot turn on the spot",
+    "kind": "kerb foot",
+    "n": 2,
+    "fps": {
+     "120": 1,
+     "30": 1
+    },
+    "example": {
+     "tick": 1121,
+     "phase": "turn 1",
+     "pos": [
+      -40.475,
+      2.307,
+      -5.988
+     ],
+     "yaw": 60.3,
+     "i": 56,
+     "fps": 120,
+     "hands": "W",
+     "start": {
+      "first": -1,
+      "fps": 120,
+      "fwd": [
+       0.737091302871704,
+       0.0,
+       0.675793170928955
+      ],
+      "pos": [
+       -40.6578025817871,
+       2.30666661262512,
+       -5.98989629745483
+      ],
+      "seed": 10831,
+      "speed": 0.583756983280182
+     }
+    }
+   },
+   {
+    "check": "did not come to stand",
+    "kind": "kerb top",
+    "n": 2,
+    "fps": {
+     "60": 1,
+     "120": 1
+    },
+    "example": {
+     "tick": 482,
+     "phase": "brake",
+     "i": 127,
+     "fps": 60,
+     "hands": "PUSH",
+     "start": {
+      "first": 1,
+      "fps": 60,
+      "fwd": [
+       -0.907406210899353,
+       0.0,
+       -0.420254677534103
+      ],
+      "pos": [
+       -8.39324378967285,
+       5.75,
+       -42.8208084106445
+      ],
+      "seed": 55536,
+      "speed": 0.826380014419556
+     }
+    }
+   },
+   {
+    "check": "fell",
+    "kind": "kerb foot",
+    "n": 1,
+    "fps": {
+     "30": 1
+    },
+    "example": {
+     "tick": 286,
+     "phase": "turn 1",
+     "pos": [
+      -39.631,
+      4.52,
+      -32.129
+     ],
+     "why": "Wedged in",
+     "i": 186,
+     "fps": 30,
+     "hands": "W",
+     "start": {
+      "first": 1,
+      "fps": 30,
+      "fwd": [
+       0.836178004741669,
+       0.0,
+       0.548458158969879
+      ],
+      "pos": [
+       -39.794807434082,
+       4.51999950408936,
+       -32.1513633728027
+      ],
+      "seed": 51067,
+      "speed": 1.04108929634094
+     }
+    }
+   },
+   {
+    "check": "fell in turn 1",
+    "kind": "kerb foot",
+    "n": 1,
+    "fps": {
+     "30": 1
+    },
+    "example": {
+     "tick": 286,
+     "phase": "brake",
+     "i": 186,
+     "fps": 30,
+     "hands": "W",
+     "start": {
+      "first": 1,
+      "fps": 30,
+      "fwd": [
+       0.836178004741669,
+       0.0,
+       0.548458158969879
+      ],
+      "pos": [
+       -39.794807434082,
+       4.51999950408936,
+       -32.1513633728027
+      ],
+      "seed": 51067,
+      "speed": 1.04108929634094
+     }
+    }
+   },
+   {
+    "check": "did not come to stand",
+    "kind": "wall",
+    "n": 1,
+    "fps": {
+     "60": 1
+    },
+    "example": {
+     "tick": 482,
+     "phase": "brake",
+     "i": 151,
+     "fps": 60,
+     "hands": "PUSH",
+     "start": {
+      "first": 1,
+      "fps": 60,
+      "fwd": [
+       0.989322245121002,
+       0.0,
+       -0.145744621753693
+      ],
+      "pos": [
+       -35.3286437988281,
+       1.70000004768372,
+       30.5014343261719
+      ],
+      "seed": 17560,
+      "speed": 0.954644024372101
+     }
+    }
+   }
+  ],
+  "errors": 0
+ }
+}

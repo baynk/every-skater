@@ -1,0 +1,91 @@
+{
+ "level": "9319856f59",
+ "sim": "455206a3",
+ "times": 4,
+ "places": [
+  {
+   "kind": "hangs there",
+   "at": [
+    -36.99,
+    3.39,
+    -13.2
+   ],
+   "n": 3,
+   "example": {
+    "at": [
+     -36.99,
+     3.39,
+     -13.2
+    ],
+    "key": "mash with LOCK held|9|0",
+    "kind": "hangs there",
+    "start": {
+     "dir": [
+      -0.9909,
+      0.0,
+      0.1348
+     ],
+     "id": "forecourt",
+     "name": "Forecourt",
+     "pos": [
+      -11.9863,
+      2.6,
+      -8.0093
+     ],
+     "speed": 4.6,
+     "zone": "forecourt"
+    },
+    "state": "AIR",
+    "tape": "H4sIAAAAAAAAE63cwY3rMAwE0GvcgwpKLq6JNbkmFbLKcYF5hwECzDHfK0vUcDik/8xrInbGnozZn4i13hEzwifiWRmzr4g974zzCgn3+kQMsOYV8ZylJmh/9mQ8845Yc0XM2dIInO89n4i1XxE6931eIUK/X+8IrWevK+IW9idCcTXrFcH1IK4UJ9qfe78j9vknCWsy7rPUBMWJ9r+F7+kVMfsdca8MxS3vF9Ceo37P5x/qSND6eb7gScWJ1qP3WjtjDnUk7BOKCc/KEP/cX6oJ0Pq1D2sy9llqgu6j4yFD78V8xP3MPKD7cn9DMYDnjvPSeszzuhcZ61BNAp9TxrPO8Zkrgu+L+BH/K1+Lf6g3lC+klwTwufhH+yOd85yrnUC+Ap+QP8UPyF++1xniDeWv5xxlgs5F+6ZzET883xQWsL4pIEDnot+LB6QfpK/avO+8mXU++Q33kXoSvH2fUE/wvbsi9Hu9l/ctQ/mUeoD5FPsMfaV7zboA8Sa9zbpP96vkDertEyoJqhOZF+o8Cz0jPi/1np7DOJSeYd0tZB2r9Yv3eB/1d1EvtPtf13EtkI/8Xp2ucFzl/KvnyK9giac6Qv6DQAsl87z4sPVJmAfBYzqvVt/KX9JztJ/2l/L7tv6YeE/5RfpB91TPN992OoE+j+KNV6m77/Q/6Yd08WyegQ/5lb4BjGflEfi91BvlPqvetK7u8rLin/qcAJ+UfhH9Fvq02DrlC+lG1YnQga0+dBxmftP7kgrEz/LPofdU39HXOiVzQusHKp/ab8l1rqFQFC+BB8DnrivhX8mHoW+D/AUov7R5h/Fc7o/+LvUbebL0qfTK9FUyFIfiK+sEofTb5f+z74bzZWlwRWgfmL8UDzhH3QvvZ66P/HdLPUOfs4sr+4Sd78H7y7o4+5yKN91H6UbxT30u7Bdkn1+8bd2lc8n5S/HJe4r6hX0N6FjzcPYbPW/QPd98Lt7IeU11vfikvY/0T9jXQD2C86LPDP1P30l1qHxp/L6tp+jny/9h/zGDPiHWyT4d9o1Av0PPd5wA+4pw/Ct+0OeijiqB8yIfqs+1Mtwv09wF8pegeQbpIsyrWIeIx+AX0ddCvdyeL/127Jv6LJpLAVo+pI5VP0Kvhnwk0Fcp9b/Xo/2UPlQqVDwoZaAuK30M+yoYvUAc1vXjj3SseTv7TvQBSj3PfFfq9vq8sD+17yfppfmBfUW4b1jOycgnMcXhfbu6hn1k9o+wfs0zcC4FUF1c8rP2gXUZ6hT74S/MAape01yBkM9XekO6kXq1nU8r+xqctyzzo/tr8vfk62Z+Y3xSz8OvKP2W9j62dYHvdce39BnURxAfAvaNce6a82x1PvNCrhPlD0jny+enz4m/K/3meEAcYt/sz3T51/ku86Tvqer0jP73pW/JeMa8qN4L50j9qTkoXSXuf6kH5FdwnhMUyv4yUjZ9WtUjGYoH5X320dR3LufKrB/ye9EX4pwhdCPmK8RL9KXB/21fm/MA7FshdYJ/mBcU52UdqjzVzkcx73D+oVu/7yN8vNIfkC/NeQbEWz//hq1jPzf7BuIN1+ldXcl8x3wE/7PkDemQdv2eW8b8lfpi+v6r1I32M7v5B89LdzrB/eXMk9o3+gnsF+Tn9+vHvtH3Rjyoj6++APx/zVn57+q7wm4ewHyeQZ+WdRP4jd+N6nvDLk/1Phvihz6Y+nHa/47n7fdmeM4tfzfB7wVafVjyP+eaSl+i/b3j8zf3ov1e6VffqfH75fIc2zkNz4doRK2rC+o+e9n3bH1Of7eu+gXzIeSx/Jx6LqvkSeuu3/jJv5ujxtyj6mjN+ZdzKcrX/n8JOv1j/xPfBXBuWfofeRz86X5xBs9XehV9dvZP9d0f7wt8AMbbP/wBCk9SOW9FAAA=",
+    "tick": 5925,
+    "v": [
+     0.0,
+     -1.87,
+     0.0
+    ]
+   }
+  },
+  {
+   "kind": "under water",
+   "at": [
+    40.68,
+    -3.6,
+    39.27
+   ],
+   "n": 1,
+   "example": {
+    "at": [
+     40.68,
+     -3.6,
+     39.27
+    ],
+    "key": "mash turns and grabs|17|0",
+    "kind": "under water",
+    "start": {
+     "dir": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "id": "levee_path",
+     "name": "Levee path",
+     "pos": [
+      50.0137,
+      3.2,
+      35.3907
+     ],
+     "speed": 4.6,
+     "zone": "outfall"
+    },
+    "state": "RIDE",
+    "tape": "H4sIAAAAAAAAE43QsQnDMABEUQvi3inSXRNw9lCRAWxwoTLa5MbRYDeIiwzwBa//8OVdbEHWjuQXGukofqPmH1I6Gr5QUpH8QC1fNPPH2SYcaKiipCD7iZQN2SsaKcwfNNNquSacKGLDB2o+kVyZOnIW5vJ3A/AX73ZlBAAA",
+    "tick": 375,
+    "v": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ ]
+}

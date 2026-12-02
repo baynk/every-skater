@@ -1,0 +1,1229 @@
+[
+ {
+  "name": "s_headworks",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "gap Off the Slip",
+    "by": 8,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "Basin East Wall",
+    "by": 13,
+    "worth": 1.8,
+    "give_up": 3
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 29,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 36,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 46,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 52,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 62,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 70,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 77,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 83,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 91,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Pipe Bridge",
+    "by": 98,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 107,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 117,
+    "worth": 2.4,
+    "not_before": 110,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_steps",
+  "start": "Head of the steps",
+  "goals": [
+   {
+    "spot": "gap Upper Eight",
+    "by": 3.5,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Lower Handrail",
+    "by": 8,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Bus Rail",
+    "by": 17,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 26,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 35,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 46,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 56,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 66,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 74,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 86,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 95,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "The Weir",
+    "by": 104,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 110,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_wave",
+  "start": "The Wave",
+  "goals": [
+   {
+    "kind": "air",
+    "spot": "Gauge Pool",
+    "by": 8,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Over the Pool",
+    "by": 14,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 24,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Basin East Wall",
+    "by": 32,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gate Pier",
+    "by": 38,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Overflow Sill",
+    "by": 48,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Walk Ledge North",
+    "by": 56,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 66,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 74,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 88,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 97,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Pipe Bridge",
+    "by": 104,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_rim",
+  "start": "Basin rim",
+  "goals": [
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 7,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Basin North-east Corner",
+    "by": 13,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "Basin East Wall",
+    "by": 19,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "spot": "Intake Nose",
+    "by": 28,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 42,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Number Three",
+    "by": 50,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Marble One",
+    "by": 64,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 78,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Bus Rail",
+    "by": 86,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 93,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 102,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_door",
+  "start": "West door",
+  "goals": [
+   {
+    "kind": "grind",
+    "spot": "Marble One",
+    "by": 6,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 14,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "The Headrace",
+    "by": 24,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 32,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 40,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Crane Rail",
+    "by": 48,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Walk Ledge South",
+    "by": 60,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "East Draft Hubba East",
+    "by": 70,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 80,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 102,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 117,
+    "worth": 2.4,
+    "not_before": 110,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_crest",
+  "start": "Crest",
+  "goals": [
+   {
+    "kind": "wall",
+    "spot": "Sluice Gates",
+    "by": 6,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 10,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 17,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 25,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 33,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 43,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Baffle 4",
+    "by": 50,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 60,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Pipe Bridge",
+    "by": 70,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 80,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "spot": "Forecourt Bank West",
+    "by": 90,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Bus Rail",
+    "by": 98,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 108,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_ladder",
+  "start": "Head of the fish ladder",
+  "goals": [
+   {
+    "secs": 1.5,
+    "kind": "grind",
+    "spot": "Eel Rail",
+    "by": 8,
+    "worth": 2.0,
+    "give_up": 5
+   },
+   {
+    "spot": "Fish Steps Six",
+    "by": 18,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Landing Stage",
+    "by": 28,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 38,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 48,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "spot": "Forecourt Bank West",
+    "by": 57,
+    "give_up": 5
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 64,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 70,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 78,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 87,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 96,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 105,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_balcony",
+  "start": "Control balcony",
+  "goals": [
+   {
+    "kind": "grind",
+    "spot": "Balcony Handrail",
+    "by": 4.5,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 12,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Headrace",
+    "by": 22,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 30,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 38,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Undercroft Ledge East",
+    "by": 50,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Middle Draft Hubba West",
+    "by": 58,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 68,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 77,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Outfall Corner",
+    "by": 87,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 95,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Landing Parapet",
+    "by": 104,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Outfall South Wall",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_outfall",
+  "start": "Outfall",
+  "goals": [
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 8,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 16,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 26,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 35,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 43,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 50,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Pipe Bridge",
+    "by": 57,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 66,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 75,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Landing Stage",
+    "by": 85,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "River Parapet 2",
+    "by": 98,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Levee Bank Three",
+    "by": 106,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 110,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_undercroft",
+  "start": "Undercroft",
+  "goals": [
+   {
+    "kind": "grind",
+    "spot": "Undercroft Ledge East",
+    "by": 6,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Stoplogs",
+    "by": 14,
+    "give_up": 5
+   },
+   {
+    "spot": "West Draft Bank",
+    "by": 22,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Terrace Ledge One",
+    "by": 29,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 37,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 43,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 52,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "West Mouth",
+    "by": 61,
+    "give_up": 5
+   },
+   {
+    "secs": 1.1,
+    "kind": "air",
+    "spot": "Basin North Wall",
+    "by": 70,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gate Pier",
+    "by": 77,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Basin East Wall",
+    "by": 84,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Walk Ledge North",
+    "by": 98,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 110,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Training Wall",
+    "by": 117,
+    "worth": 1.6,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_towpath",
+  "start": "Foot of the towpath",
+  "goals": [
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Landing Stage",
+    "by": 8,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 17,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 27,
+    "worth": 1.8,
+    "give_up": 5
+   },
+   {
+    "spot": "Forecourt Bank West",
+    "by": 36,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Bus Rail",
+    "by": 44,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 50,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 58,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 67,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 75,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Crane Rail",
+    "by": 92,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 102,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 109,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "s_levee",
+  "start": "Levee path",
+  "goals": [
+   {
+    "kind": "air",
+    "spot": "Outfall South Wall",
+    "by": 8,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.1,
+    "kind": "air",
+    "spot": "Outfall Corner",
+    "by": 15,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 23,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "Landing Parapet",
+    "by": 34,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 46,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "kind": "grind",
+    "spot": "East Draft Hubba East",
+    "by": 56,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 66,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 74,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 83,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 94,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 103,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 110,
+    "give_up": 5
+   }
+  ],
+  "ban": [
+   "Retaining Bank"
+  ]
+ }
+]

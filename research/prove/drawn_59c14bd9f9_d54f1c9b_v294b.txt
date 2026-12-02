@@ -1,0 +1,20 @@
+SEEN AND SOLID  level 59c14bd9f9, picture d54f1c9b: 363721 solid triangles, 5411499 drawn (of every placed model the nearest of its kinds); 300 s
+within reach of somebody who rides (at most 2 m over ground that can be rolled to, not inside anything):
+solid and not drawn within 5 cm (an invisible wall): 846157 points looked at; things: 3
+  plaza/Lamp post                                  5.009 m2 in 6 places, up to 0.33 m off; e.g. at [-34.57, 5.45, -44.46], -0.24 to 1.77 m over the ground
+  plaza/Tree                                       3.413 m2 in 6 places, up to 0.21 m off; e.g. at [-30.91, 4.8, -41.29], -0.18 to 1.96 m over the ground
+  hall/Window                                      0.128 m2 in 1 places, up to 0.11 m off; e.g. at [17.55, 7.62, -19.7], 1.92 to 2.00 m over the ground
+drawn and nothing solid within 5.6 cm (ridden through): 163294 points looked at (and 100688 of what gives way: plants, stains, water, light); things: 12
+  tree [tree_bark]                                11.306 m2 in 12 places, up to 0.70 m off; e.g. at [3.15, 6.99, -38.28], 0.11 to 2.01 m over the ground
+  x_skin_land_0 [land]                             4.319 m2 in 6 places, up to 0.35 m off; e.g. at [66.65, 1.34, 9.34], 0.77 to 0.95 m over the ground
+  x_skin_land_-1 [land]                            4.128 m2 in 6 places, up to 0.34 m off; e.g. at [66.68, 2.26, -5.2], 0.15 to 0.23 m over the ground
+  x_dress_-1 [copper_bar]                          3.630 m2 in 5 places, up to 0.18 m off; e.g. at [17.01, 6.77, -19.23], 1.16 to 1.85 m over the ground
+  x_dress_4095 [copper_bar]                        3.379 m2 in 5 places, up to 0.18 m off; e.g. at [31.89, 6.79, -19.23], 1.16 to 2.00 m over the ground
+  street_lamp_iron [p_street_lamp_iron]            2.301 m2 in 7 places, up to 0.24 m off; e.g. at [-20.11, 6.19, -40.79], -0.29 to 1.56 m over the ground
+  x_skin_land_-4096 [land]                         1.064 m2 in 1 places, up to 0.24 m off; e.g. at [-51.2, 0.63, 22.02], 0.08 to 0.28 m over the ground
+  x_dress_4095 [porcelain]                         0.579 m2 in 5 places, up to 0.17 m off; e.g. at [27.5, 6.81, -19.23], 1.15 to 1.76 m over the ground
+  x_dress_-1 [porcelain]                           0.565 m2 in 5 places, up to 0.17 m off; e.g. at [15.5, 6.81, -19.23], 1.15 to 1.76 m over the ground
+  x_dress_8193 [stone_wall]                        0.160 m2 in 1 places, up to 0.06 m off; e.g. at [66.96, 4.89, 37.07], 0.39 to 1.25 m over the ground
+  x_dress_-12287 [stone_wall]                      0.097 m2 in 1 places, up to 0.06 m off; e.g. at [-51.46, 5.54, 37.09], 0.47 to 1.90 m over the ground
+  x_dress_4095 [machine_green]                     0.074 m2 in 2 places, up to 0.08 m off; e.g. at [40.07, 5.08, -13.37], 2.00 to 2.02 m over the ground
+lines that can be ground: 255, looked at in 8011 points; half of them within 0.2 cm of something drawn, 95 in 100 within 0.5 cm, all within 0.7 cm; more than 2.5 cm off: 0

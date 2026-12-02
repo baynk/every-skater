@@ -1,0 +1,104 @@
+aporee_73187_85468 # Marseille Friche, close to skaters
+aporee_73186_85461 # Marseille Friche, close to skaters
+aporee_73184_85458 # Marseille Friche, skaters and trains
+aporee_73188_85469
+aporee_73189_85470
+aporee_73185_85459
+aporee_72308_84439 # MACBA skaters CAVRO BP4025
+aporee_57670_66007 # MACBA skaters CAVRO
+aporee_60269_69222 # Calais skatepark Schoeps
+aporee_60113_69047 # Calais skatepark Schoeps ORTF
+aporee_56912_65096 # Montreal skatepark EM272
+aporee_63818_73567 # Vologda Yama
+aporee_57028_65229 # Rotterdam kids reverberant
+aporee_62808_72256 # Mar Bella
+aporee_65687_75871 # Brussels DPA4060
+aporee_55854_63827 # Elsene
+aporee_59817_68672 # Berlin ICC underpass
+aporee_55538_63481 # Toulouse H6
+aporee_47855_54381 # Hanoi H6
+aporee_68766_79763 # Lima
+aporee_62830_72283 # CCSF
+aporee_20743_24073 # Michigan Ave on board
+aporee_16676_19377 # Boulder on board
+aporee_51037_58248 # Linz wooden
+aporee_45097_51236 # Stadtwald Koeln half pipe
+aporee_73979_86529 # Gdansk
+aporee_37981_43454 # Dulwich Hill
+aporee_43303_49338 # Raanana
+aporee_53883_61602 # Cluj
+aporee_65356_75494 # Alvik
+aporee_17274_20113 # Park Spoor Noord
+aporee_17276_20115 # Stadspark
+aporee_45101_51241 # Tribeca
+aporee_41099_46896 # Brussels
+aporee_10512_12505 # Stvanice
+aporee_49377_56281 # Oulu
+aporee_10645_12639 # Oslo
+aporee_36757_42119 # Nova Gorica
+aporee_36770_42132 # Nova Gorica
+aporee_40084_45783 # Colorado Springs
+aporee_40090_45789 # Colorado Springs
+aporee_7557_9302 # The Level
+aporee_60335_69293 # Braunschweig
+aporee_30257_34826 # Saint-Nazaire
+aporee_53508_61161 # Zipaquira
+aporee_59789_68637 # Monheim
+aporee_31912_36643 # Lisbon skaters
+aporee_29863_34344 # Poznan binaural
+aporee_13002_15229 # Binckhorst skater kid
+aporee_56529_64658 # Brighton Level
+aporee_56530_64659 # Brighton Level
+aporee_35173_40414 # Poble-sec
+aporee_43937_49999 # Copenhagen
+aporee_13582_15838 # Koeln Deutz
+aporee_17495_20372 # South Bank
+aporee_20080_23386 # Taipei City Hospital
+aporee_13082_15312 # Den Haag
+aporee_3031_4102 # Domplatte
+aporee_17120_19930 # Brussels Felicity Ford
+aporee_17121_19931 # Trains contact mics
+aporee_17501_20378 # MACBA binaural
+aporee_22381_25971 # Poznan empty pool
+aporee_44322_50406 # Poznan courtyard
+aporee_8465_10253 # Porto Batalha
+aporee_42854_48855 # An der Ostbahn
+aporee_1455_1996 # Kiasma
+aporee_10528_12521 # Casa da Musica
+aporee_38401_43906 # Melaka factory
+aporee_29268_33682 # Tempelhof
+aporee_33203_38175 # bandstand
+aporee_52347_59755 # Tempelhof
+aporee_44349_50436 # Vitra
+aporee_7269_8993 # Lisbon
+aporee_48556_55267 # Berlin Buch
+aporee_58437_67055 # Chambery
+aporee_26010_30083 # Tempelhof
+aporee_26010_52872 # Tempelhof
+aporee_12347_14443 # Gleisdreieck
+aporee_4184_5545 # Sao Paulo under concrete roof
+aporee_37232_42647 # Rende Park skating rink
+aporee_33281_38269 # Zoobruecke
+aporee_33697_38767 # Freedom Plaza
+aporee_72308_84439
+aporee_17381_20227 # Wanhua
+aporee_1418_1946 # Domplatte
+aporee_10255_12207 # Holme skate ramp
+aporee_37260_42678 # Warschauerstr uni mic
+aporee_1030_1486 # half pipe
+aporee_12990_15216 # Creteil
+aporee_18967_22003 # Chiayi
+aporee_60982_70106 # Bogatell
+aporee_9109_10974 # MACBA
+aporee_1930_2761 # Lippstadt
+aporee_11141_13160 # Zakopane
+aporee_5873_7358 # columbiadamm
+aporee_2537_3527 # Lohmuehlenplatz
+aporee_70458_82144 # trains Chapelle skatepark
+aporee_50697_57818 # Weimar station with skater
+aporee_57028_65229
+aporee_61001_70126 # MACBA late evening
+aporee_38545_44056 # child and skateboard
+SkateParkPollancreda
+CostaneraSkatePark
+RegistroSBB090Inauguracin11SkateparkPBlicoDeBahBaBlanca

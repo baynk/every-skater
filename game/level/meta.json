@@ -1,0 +1,6207 @@
+{
+ "spawns": [
+  {
+   "id": "start",
+   "name": "Headworks",
+   "zone": "plaza",
+   "pos": [
+    -33.9863,
+    5.0,
+    -36.9593
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "head_of_the_steps",
+   "name": "Head of the steps",
+   "zone": "plaza",
+   "pos": [
+    -21.9863,
+    5.0,
+    -33.0093
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "the_wave",
+   "name": "The Wave",
+   "zone": "plaza",
+   "pos": [
+    -33.9863,
+    5.0,
+    -47.6093
+   ],
+   "dir": [
+    1.0,
+    0.0,
+    -0.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "basin_rim",
+   "name": "Basin rim",
+   "zone": "basin",
+   "pos": [
+    29.0137,
+    5.0,
+    -53.4093
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "basin_floor",
+   "name": "Basin floor",
+   "zone": "basin",
+   "pos": [
+    17.0137,
+    2.4,
+    -42.5093
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "west_door",
+   "name": "West door",
+   "zone": "forecourt",
+   "pos": [
+    -9.9863,
+    2.6,
+    0.5907
+   ],
+   "dir": [
+    0.9511,
+    0.0,
+    -0.309
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "turbine_hall",
+   "name": "Turbine hall",
+   "zone": "hall",
+   "pos": [
+    8.0137,
+    2.6,
+    -2.0093
+   ],
+   "dir": [
+    0.829,
+    0.0,
+    -0.5592
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "control_balcony",
+   "name": "Control balcony",
+   "zone": "hall",
+   "pos": [
+    -2.4863,
+    5.0,
+    -18.6093
+   ],
+   "dir": [
+    0.2756,
+    0.0,
+    0.9613
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "terrace",
+   "name": "Terrace",
+   "zone": "terrace",
+   "pos": [
+    17.0137,
+    2.6,
+    6.5907
+   ],
+   "dir": [
+    -0.0698,
+    0.0,
+    0.9976
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "forecourt",
+   "name": "Forecourt",
+   "zone": "forecourt",
+   "pos": [
+    -16.9863,
+    2.6,
+    -6.5093
+   ],
+   "dir": [
+    -0.9954,
+    0.0,
+    0.0958
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "outfall",
+   "name": "Outfall",
+   "zone": "channel",
+   "pos": [
+    55.0137,
+    0.4,
+    28.6907
+   ],
+   "dir": [
+    -0.9336,
+    0.0,
+    0.3584
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "channel_west",
+   "name": "Channel west",
+   "zone": "channel",
+   "pos": [
+    -43.9863,
+    0.4,
+    26.8907
+   ],
+   "dir": [
+    0.9563,
+    0.0,
+    0.2924
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "crest",
+   "name": "Crest",
+   "zone": "spillway",
+   "pos": [
+    56.0137,
+    5.0,
+    -51.0093
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "foot_of_the_haul_road",
+   "name": "Foot of the haul road",
+   "zone": "haulroad",
+   "pos": [
+    62.2137,
+    0.4,
+    10.4907
+   ],
+   "dir": [
+    -0.4067,
+    0.0,
+    0.9135
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "head_of_the_fish_ladder",
+   "name": "Head of the fish ladder",
+   "zone": "fishladder",
+   "pos": [
+    -39.2063,
+    5.0,
+    -44.0093
+   ],
+   "dir": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "foot_of_the_towpath",
+   "name": "Foot of the towpath",
+   "zone": "fishladder",
+   "pos": [
+    -48.9863,
+    0.4,
+    23.4907
+   ],
+   "dir": [
+    0.887,
+    0.0,
+    0.4617
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "undercroft",
+   "name": "Undercroft",
+   "zone": "terrace",
+   "pos": [
+    24.8137,
+    -0.6,
+    2.5907
+   ],
+   "dir": [
+    0.0175,
+    0.0,
+    0.9998
+   ],
+   "speed": 4.6
+  },
+  {
+   "id": "levee_path",
+   "name": "Levee path",
+   "zone": "outfall",
+   "pos": [
+    50.0137,
+    3.2,
+    34.5907
+   ],
+   "dir": [
+    -0.342,
+    0.0,
+    -0.9397
+   ],
+   "speed": 4.6
+  }
+ ],
+ "water": [
+  {
+   "name": "River",
+   "level": -2.2,
+   "min": [
+    -75.0,
+    37.0
+   ],
+   "max": [
+    90.0,
+    95.0
+   ],
+   "area": [
+    [
+     -75.0,
+     37.0
+    ],
+    [
+     90.0,
+     37.0
+    ],
+    [
+     90.0,
+     95.0
+    ],
+    [
+     -75.0,
+     95.0
+    ]
+   ]
+  }
+ ],
+ "lines": {},
+ "zones": [
+  {
+   "name": "plaza",
+   "display": "Headworks plaza",
+   "min": [
+    -36.0,
+    2.5,
+    -58.0
+   ],
+   "max": [
+    10.0,
+    18.5,
+    -20.0
+   ],
+   "area": [
+    [
+     -36.0,
+     -24.0
+    ],
+    [
+     -4.0,
+     -24.0
+    ],
+    [
+     -4.0,
+     -20.0
+    ],
+    [
+     10.0,
+     -20.0
+    ],
+    [
+     10.0,
+     -55.0
+    ],
+    [
+     0.0,
+     -55.0
+    ],
+    [
+     0.0,
+     -50.4
+    ],
+    [
+     -36.0,
+     -50.4
+    ]
+   ],
+   "reverb": "yard",
+   "box": [
+    [
+     -36.0,
+     4.0,
+     -55.0
+    ],
+    [
+     10.0,
+     16.0,
+     -20.0
+    ]
+   ]
+  },
+  {
+   "name": "doubleset",
+   "display": "Double set",
+   "min": [
+    -36.0,
+    2.25,
+    -25.0
+   ],
+   "max": [
+    -4.0,
+    5.55,
+    -10.232
+   ],
+   "area": [
+    [
+     -36.0,
+     -11.24
+    ],
+    [
+     -4.0,
+     -11.24
+    ],
+    [
+     -4.0,
+     -24.0
+    ],
+    [
+     -36.0,
+     -24.0
+    ]
+   ],
+   "reverb": "yard",
+   "box": [
+    [
+     -36.0,
+     2.0,
+     -24.0
+    ],
+    [
+     -4.0,
+     12.0,
+     -11.24
+    ]
+   ]
+  },
+  {
+   "name": "forecourt",
+   "display": "Forecourt",
+   "min": [
+    -37.0,
+    -0.65,
+    -13.1
+   ],
+   "max": [
+    -3.98,
+    4.4,
+    15.6
+   ],
+   "area": [
+    [
+     -37.0,
+     8.0
+    ],
+    [
+     -4.0,
+     8.0
+    ],
+    [
+     -4.0,
+     -11.24
+    ],
+    [
+     -37.0,
+     -11.24
+    ]
+   ],
+   "reverb": "yard",
+   "box": [
+    [
+     -37.0,
+     1.8,
+     -11.24
+    ],
+    [
+     -4.0,
+     12.0,
+     8.0
+    ]
+   ]
+  },
+  {
+   "name": "basin",
+   "display": "Forebay basin",
+   "min": [
+    6.5,
+    2.05,
+    -55.0
+   ],
+   "max": [
+    47.0,
+    5.7,
+    -20.0
+   ],
+   "area": [
+    [
+     10.0,
+     -27.0
+    ],
+    [
+     44.0,
+     -27.0
+    ],
+    [
+     44.0,
+     -22.0
+    ],
+    [
+     47.0,
+     -22.0
+    ],
+    [
+     47.0,
+     -55.0
+    ],
+    [
+     10.0,
+     -55.0
+    ]
+   ],
+   "reverb": "bowl",
+   "box": [
+    [
+     10.0,
+     2.0,
+     -55.0
+    ],
+    [
+     47.0,
+     12.0,
+     -22.0
+    ]
+   ]
+  },
+  {
+   "name": "penstocks",
+   "display": "Penstocks",
+   "min": [
+    12.4,
+    2.4,
+    -27.0
+   ],
+   "max": [
+    33.6,
+    5.9,
+    -20.0
+   ],
+   "area": [
+    [
+     10.0,
+     -20.0
+    ],
+    [
+     44.0,
+     -20.0
+    ],
+    [
+     44.0,
+     -27.0
+    ],
+    [
+     10.0,
+     -27.0
+    ]
+   ],
+   "reverb": "pipe",
+   "box": [
+    [
+     10.0,
+     2.0,
+     -27.0
+    ],
+    [
+     44.0,
+     5.2,
+     -20.0
+    ]
+   ]
+  },
+  {
+   "name": "hall",
+   "display": "Turbine hall",
+   "min": [
+    -4.0,
+    -0.6,
+    -20.0
+   ],
+   "max": [
+    44.0,
+    17.3,
+    4.0
+   ],
+   "area": [
+    [
+     -4.0,
+     4.0
+    ],
+    [
+     44.0,
+     4.0
+    ],
+    [
+     44.0,
+     -20.0
+    ],
+    [
+     -4.0,
+     -20.0
+    ]
+   ],
+   "reverb": "hall",
+   "box": [
+    [
+     -4.0,
+     -0.4,
+     -20.0
+    ],
+    [
+     44.0,
+     17.5,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "terrace",
+   "display": "Terrace and undercroft",
+   "min": [
+    -8.0,
+    -0.66,
+    -47.0
+   ],
+   "max": [
+    47.0,
+    5.45,
+    16.0
+   ],
+   "area": [
+    [
+     -8.0,
+     10.0
+    ],
+    [
+     47.0,
+     10.0
+    ],
+    [
+     47.0,
+     -22.0
+    ],
+    [
+     44.0,
+     -22.0
+    ],
+    [
+     44.0,
+     4.0
+    ],
+    [
+     -8.0,
+     4.0
+    ]
+   ],
+   "reverb": "open",
+   "box": [
+    [
+     -8.0,
+     2.2,
+     -22.0
+    ],
+    [
+     47.0,
+     8.0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "name": "channel",
+   "display": "Tailrace channel",
+   "min": [
+    -51.5,
+    0.35,
+    8.939
+   ],
+   "max": [
+    67.0,
+    12.7,
+    30.475
+   ],
+   "area": [
+    [
+     -51.5,
+     28.07
+    ],
+    [
+     60.0,
+     28.07
+    ],
+    [
+     60.0,
+     10.0
+    ],
+    [
+     -8.0,
+     10.0
+    ],
+    [
+     -8.0,
+     8.0
+    ],
+    [
+     -36.0,
+     8.0
+    ],
+    [
+     -36.0,
+     20.0
+    ],
+    [
+     -51.5,
+     20.0
+    ]
+   ],
+   "reverb": "channel",
+   "box": [
+    [
+     -51.5,
+     -0.8,
+     8.0
+    ],
+    [
+     60.0,
+     12.0,
+     28.07
+    ]
+   ]
+  },
+  {
+   "name": "elbow",
+   "display": "The Elbow",
+   "min": [
+    -37.0,
+    0.34,
+    8.0
+   ],
+   "max": [
+    -8.0,
+    2.6,
+    20.0
+   ],
+   "area": [
+    [
+     -36.0,
+     20.0
+    ],
+    [
+     -33.0,
+     20.0
+    ],
+    [
+     -33.0,
+     15.5
+    ],
+    [
+     -29.0,
+     12.9
+    ],
+    [
+     -8.0,
+     12.9
+    ],
+    [
+     -8.0,
+     8.0
+    ],
+    [
+     -36.0,
+     8.0
+    ]
+   ],
+   "reverb": "channel",
+   "box": [
+    [
+     -36.0,
+     -0.4,
+     8.0
+    ],
+    [
+     -8.0,
+     8.0,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "spillway",
+   "display": "Spillway",
+   "min": [
+    46.55,
+    -1.1,
+    -53.5
+   ],
+   "max": [
+    67.0,
+    9.8,
+    10.0
+   ],
+   "area": [
+    [
+     47.0,
+     10.0
+    ],
+    [
+     60.0,
+     10.0
+    ],
+    [
+     60.0,
+     -46.4
+    ],
+    [
+     67.0,
+     -46.4
+    ],
+    [
+     67.0,
+     -52.2
+    ],
+    [
+     47.0,
+     -52.2
+    ]
+   ],
+   "reverb": "channel",
+   "box": [
+    [
+     47.0,
+     -0.8,
+     -52.2
+    ],
+    [
+     67.0,
+     12.0,
+     10.0
+    ]
+   ]
+  },
+  {
+   "name": "haulroad",
+   "display": "Haul road",
+   "min": [
+    60.0,
+    -0.739,
+    -47.0
+   ],
+   "max": [
+    67.0,
+    5.95,
+    13.4
+   ],
+   "area": [
+    [
+     60.0,
+     14.3
+    ],
+    [
+     67.0,
+     14.3
+    ],
+    [
+     67.0,
+     -46.4
+    ],
+    [
+     60.0,
+     -46.4
+    ]
+   ],
+   "reverb": "open",
+   "box": [
+    [
+     60.0,
+     -0.4,
+     -46.4
+    ],
+    [
+     67.0,
+     12.0,
+     14.3
+    ]
+   ]
+  },
+  {
+   "name": "outfall",
+   "display": "Outfall and levee",
+   "min": [
+    -51.5,
+    -3.8,
+    14.525
+   ],
+   "max": [
+    67.0,
+    3.7,
+    37.0
+   ],
+   "area": [
+    [
+     -51.5,
+     37.0
+    ],
+    [
+     67.0,
+     37.0
+    ],
+    [
+     67.0,
+     14.3
+    ],
+    [
+     60.0,
+     14.3
+    ],
+    [
+     60.0,
+     28.07
+    ],
+    [
+     -51.5,
+     28.07
+    ]
+   ],
+   "reverb": "channel",
+   "box": [
+    [
+     -51.5,
+     -0.4,
+     14.3
+    ],
+    [
+     67.0,
+     12.0,
+     37.0
+    ]
+   ]
+  },
+  {
+   "name": "fishladder",
+   "display": "Fish ladder",
+   "min": [
+    -51.5,
+    -0.1,
+    -50.15
+   ],
+   "max": [
+    -35.93,
+    7.8,
+    20.765
+   ],
+   "area": [
+    [
+     -51.5,
+     20.0
+    ],
+    [
+     -36.0,
+     20.0
+    ],
+    [
+     -36.0,
+     -50.0
+    ],
+    [
+     -51.5,
+     -50.0
+    ]
+   ],
+   "reverb": "yard",
+   "box": [
+    [
+     -51.5,
+     -0.4,
+     -50.0
+    ],
+    [
+     -36.0,
+     12.0,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "bounds",
+   "display": "Boundaries",
+   "min": [
+    -123.941,
+    -4.1,
+    -130.468
+   ],
+   "max": [
+    136.911,
+    55.046,
+    98.5
+   ],
+   "area": [],
+   "reverb": "open"
+  }
+ ],
+ "gaps": [
+  {
+   "name": "Upper Eight",
+   "from_box": [
+    [
+     -23.5,
+     4.8,
+     -27.0
+    ],
+    [
+     -14.5,
+     6.6,
+     -23.9
+    ]
+   ],
+   "to_box": [
+    [
+     -23.5,
+     3.6,
+     -21.72
+    ],
+    [
+     -14.5,
+     5.0,
+     -13.62
+    ]
+   ],
+   "group": 16
+  },
+  {
+   "name": "Lower Eight",
+   "from_box": [
+    [
+     -23.5,
+     3.6,
+     -16.62
+    ],
+    [
+     -14.5,
+     5.4,
+     -13.52
+    ]
+   ],
+   "to_box": [
+    [
+     -26.5,
+     2.4,
+     -11.34
+    ],
+    [
+     -11.5,
+     3.8,
+     -1.0
+    ]
+   ],
+   "group": 17
+  },
+  {
+   "name": "Fish Steps One",
+   "from_box": [
+    [
+     -41.8,
+     4.8,
+     -36.0
+    ],
+    [
+     -37.0,
+     6.6,
+     -32.9
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     4.0,
+     -31.66
+    ],
+    [
+     -37.0,
+     5.4,
+     -24.56
+    ]
+   ],
+   "group": 146
+  },
+  {
+   "name": "Fish Steps Two",
+   "from_box": [
+    [
+     -41.8,
+     4.0,
+     -27.2
+    ],
+    [
+     -37.0,
+     5.8,
+     -24.1
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     3.2,
+     -22.86
+    ],
+    [
+     -37.0,
+     4.6,
+     -15.76
+    ]
+   ],
+   "group": 147
+  },
+  {
+   "name": "Fish Steps Three",
+   "from_box": [
+    [
+     -41.8,
+     3.2,
+     -18.4
+    ],
+    [
+     -37.0,
+     5.0,
+     -15.3
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     2.4,
+     -14.06
+    ],
+    [
+     -37.0,
+     3.8,
+     -6.96
+    ]
+   ],
+   "group": 148
+  },
+  {
+   "name": "Fish Steps Four",
+   "from_box": [
+    [
+     -41.8,
+     2.4,
+     -9.6
+    ],
+    [
+     -37.0,
+     4.2,
+     -6.5
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     1.667,
+     -5.26
+    ],
+    [
+     -37.0,
+     3.067,
+     1.84
+    ]
+   ],
+   "group": 149
+  },
+  {
+   "name": "Fish Steps Five",
+   "from_box": [
+    [
+     -41.8,
+     1.667,
+     -0.8
+    ],
+    [
+     -37.0,
+     3.467,
+     2.3
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     0.933,
+     3.54
+    ],
+    [
+     -37.0,
+     2.333,
+     10.64
+    ]
+   ],
+   "group": 150
+  },
+  {
+   "name": "Fish Steps Six",
+   "from_box": [
+    [
+     -41.8,
+     0.933,
+     8.0
+    ],
+    [
+     -37.0,
+     2.733,
+     11.1
+    ]
+   ],
+   "to_box": [
+    [
+     -41.8,
+     0.2,
+     12.34
+    ],
+    [
+     -37.0,
+     1.6,
+     19.44
+    ]
+   ],
+   "group": 151
+  },
+  {
+   "name": "Off the Slip",
+   "from_box": [
+    [
+     6.6,
+     4.8,
+     -37.5
+    ],
+    [
+     8.4,
+     6.6,
+     -34.6
+    ]
+   ],
+   "to_box": [
+    [
+     14.8,
+     2.2,
+     -38.6
+    ],
+    [
+     24.0,
+     3.6,
+     -33.5
+    ]
+   ]
+  },
+  {
+   "name": "Basin Seventeen",
+   "from_box": [
+    [
+     6.5,
+     4.8,
+     -40.6
+    ],
+    [
+     10.1,
+     6.6,
+     -38.0
+    ]
+   ],
+   "to_box": [
+    [
+     14.6,
+     2.2,
+     -43.5
+    ],
+    [
+     24.5,
+     3.6,
+     -34.0
+    ]
+   ],
+   "group": 40
+  },
+  {
+   "name": "Balcony Sixteen",
+   "from_box": [
+    [
+     0.5,
+     4.8,
+     -16.5
+    ],
+    [
+     4.1,
+     6.6,
+     -13.0
+    ]
+   ],
+   "to_box": [
+    [
+     8.2,
+     2.4,
+     -19.4
+    ],
+    [
+     16.5,
+     3.8,
+     -8.5
+    ]
+   ],
+   "group": 68
+  },
+  {
+   "name": "Balcony Drop",
+   "from_box": [
+    [
+     1.0,
+     4.8,
+     -13.0
+    ],
+    [
+     4.1,
+     6.6,
+     -10.8
+    ]
+   ],
+   "to_box": [
+    [
+     1.0,
+     2.4,
+     -12.9
+    ],
+    [
+     14.0,
+     3.8,
+     -2.5
+    ]
+   ]
+  },
+  {
+   "name": "Over the Pool",
+   "from_box": [
+    [
+     -1.7,
+     4.9,
+     -46.3
+    ],
+    [
+     0.6,
+     6.6,
+     -41.6
+    ]
+   ],
+   "to_box": [
+    [
+     6.1,
+     4.9,
+     -47.0
+    ],
+    [
+     10.0,
+     6.0,
+     -41.5
+    ]
+   ]
+  },
+  {
+   "name": "Off the Sill",
+   "from_box": [
+    [
+     52.6,
+     4.572,
+     -46.5
+    ],
+    [
+     59.4,
+     6.672,
+     -43.0
+    ]
+   ],
+   "to_box": [
+    [
+     52.5,
+     0.2,
+     -36.2
+    ],
+    [
+     60.0,
+     4.0,
+     -26.0
+    ]
+   ]
+  },
+  {
+   "name": "Flip Gap",
+   "from_group": 111,
+   "to_group": 112,
+   "to_box": [
+    [
+     52.0,
+     0.2,
+     1.1
+    ],
+    [
+     61.2,
+     2.9,
+     12.0
+    ]
+   ]
+  },
+  {
+   "name": "Spout Gap",
+   "from_group": 56,
+   "to_box": [
+    [
+     4.0,
+     2.4,
+     -2.6
+    ],
+    [
+     30.0,
+     3.4,
+     9.8
+    ]
+   ]
+  },
+  {
+   "name": "Over the Weir",
+   "from_box": [
+    [
+     12.15,
+     0.2,
+     17.2
+    ],
+    [
+     17.0,
+     1.8,
+     25.4
+    ]
+   ],
+   "to_box": [
+    [
+     1.5,
+     0.2,
+     16.2
+    ],
+    [
+     10.75,
+     1.6,
+     26.5
+    ]
+   ],
+   "group": 98,
+   "over": 98
+  },
+  {
+   "name": "Over the Weir",
+   "from_box": [
+    [
+     5.0,
+     0.2,
+     17.2
+    ],
+    [
+     9.85,
+     1.8,
+     25.4
+    ]
+   ],
+   "to_box": [
+    [
+     11.25,
+     0.2,
+     16.2
+    ],
+    [
+     20.5,
+     1.6,
+     26.5
+    ]
+   ],
+   "group": 98,
+   "over": 98
+  },
+  {
+   "name": "Basin Hip Transfer",
+   "from_group": 32,
+   "to_group": 33,
+   "to_box": [
+    [
+     22.2,
+     2.2,
+     -51.0
+    ],
+    [
+     34.0,
+     4.9,
+     -44.0
+    ]
+   ],
+   "steep": true
+  },
+  {
+   "name": "Basin Hip Transfer",
+   "from_group": 33,
+   "to_group": 32,
+   "to_box": [
+    [
+     13.0,
+     2.2,
+     -47.2
+    ],
+    [
+     21.2,
+     4.9,
+     -40.0
+    ]
+   ],
+   "steep": true
+  },
+  {
+   "name": "Outfall Hip Transfer",
+   "from_group": 125,
+   "to_group": 127,
+   "to_box": [
+    [
+     50.0,
+     0.2,
+     15.9
+    ],
+    [
+     59.4,
+     3.1,
+     24.0
+    ]
+   ],
+   "steep": true
+  },
+  {
+   "name": "Outfall Hip Transfer",
+   "from_group": 127,
+   "to_group": 125,
+   "to_box": [
+    [
+     56.0,
+     0.2,
+     8.0
+    ],
+    [
+     66.0,
+     3.1,
+     16.9
+    ]
+   ],
+   "steep": true
+  },
+  {
+   "name": "Headwall Drop",
+   "from_group": 46,
+   "to_box": [
+    [
+     10.5,
+     2.2,
+     -38.0
+    ],
+    [
+     23.5,
+     4.6,
+     -27.0
+    ]
+   ]
+  },
+  {
+   "name": "Headwall Drop",
+   "from_group": 49,
+   "to_box": [
+    [
+     22.5,
+     2.2,
+     -38.0
+    ],
+    [
+     35.5,
+     4.6,
+     -27.0
+    ]
+   ]
+  },
+  {
+   "name": "Parapet Drop",
+   "from_box": [
+    [
+     -37.0,
+     4.8,
+     -33.4
+    ],
+    [
+     -35.0,
+     6.6,
+     -24.0
+    ]
+   ],
+   "to_box": [
+    [
+     -51.4,
+     -0.2,
+     -33.4
+    ],
+    [
+     -37.0,
+     4.6,
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "Off the Forecourt",
+   "from_box": [
+    [
+     -24.0,
+     2.4,
+     5.0
+    ],
+    [
+     -8.6,
+     4.2,
+     8.1
+    ]
+   ],
+   "to_box": [
+    [
+     -28.0,
+     -0.9,
+     14.9
+    ],
+    [
+     -5.6,
+     1.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "name": "Elbow to the Steps",
+   "from_group": 109,
+   "to_box": [
+    [
+     -51.4,
+     -0.2,
+     -3.0
+    ],
+    [
+     -37.02,
+     2.2,
+     20.4
+    ]
+   ]
+  },
+  {
+   "name": "Off the Terrace",
+   "from_box": [
+    [
+     -7.4,
+     2.4,
+     7.0
+    ],
+    [
+     8.2,
+     4.2,
+     10.1
+    ]
+   ],
+   "to_box": [
+    [
+     -12.4,
+     -0.9,
+     10.3
+    ],
+    [
+     13.2,
+     1.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "name": "Off the Terrace",
+   "from_box": [
+    [
+     8.2,
+     2.4,
+     7.0
+    ],
+    [
+     20.2,
+     4.2,
+     10.1
+    ]
+   ],
+   "to_box": [
+    [
+     3.2,
+     -0.9,
+     10.3
+    ],
+    [
+     25.2,
+     1.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "name": "Off the Terrace",
+   "from_box": [
+    [
+     20.2,
+     2.4,
+     7.0
+    ],
+    [
+     32.2,
+     4.2,
+     10.1
+    ]
+   ],
+   "to_box": [
+    [
+     15.2,
+     -0.9,
+     10.3
+    ],
+    [
+     37.2,
+     1.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "name": "Off the Terrace",
+   "from_box": [
+    [
+     32.2,
+     2.4,
+     7.0
+    ],
+    [
+     47.0,
+     4.2,
+     10.1
+    ]
+   ],
+   "to_box": [
+    [
+     27.2,
+     -0.9,
+     10.3
+    ],
+    [
+     52.0,
+     1.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "name": "Haul Road Drop",
+   "from_box": [
+    [
+     60.0,
+     3.6,
+     -43.2
+    ],
+    [
+     67.0,
+     6.6,
+     -41.6
+    ]
+   ],
+   "to_group": 110,
+   "to_box": [
+    [
+     47.0,
+     0.2,
+     -43.0
+    ],
+    [
+     60.0,
+     5.2,
+     -24.0
+    ]
+   ]
+  },
+  {
+   "name": "Haul Road Drop",
+   "from_box": [
+    [
+     60.0,
+     1.4,
+     -17.0
+    ],
+    [
+     67.0,
+     4.0,
+     -13.0
+    ]
+   ],
+   "to_box": [
+    [
+     47.0,
+     0.2,
+     -29.4
+    ],
+    [
+     60.0,
+     1.9,
+     -3.9
+    ]
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "pos": [
+    -25.206,
+    5.2,
+    -35.007
+   ],
+   "v": 0,
+   "s": 0.6145,
+   "a": 1.3963
+  },
+  {
+   "pos": [
+    -26.481,
+    5.2,
+    -26.625
+   ],
+   "v": 1,
+   "s": 0.6399,
+   "a": 5.7596
+  },
+  {
+   "pos": [
+    -11.503,
+    5.2,
+    -26.62
+   ],
+   "v": 2,
+   "s": 0.5851,
+   "a": 2.0944
+  },
+  {
+   "pos": [
+    -30.949,
+    4.8,
+    -41.223
+   ],
+   "v": 2,
+   "s": 0.6995,
+   "a": 1.4734
+  },
+  {
+   "pos": [
+    -8.842,
+    4.8,
+    -30.624
+   ],
+   "v": 1,
+   "s": 0.6911,
+   "a": 1.7957
+  },
+  {
+   "pos": [
+    1.0,
+    4.8,
+    -30.4
+   ],
+   "v": 0,
+   "s": 0.7089,
+   "a": 5.0763
+  }
+ ],
+ "props": [
+  {
+   "name": "Pallets",
+   "kind": "pallets",
+   "shape": "box",
+   "pos": [
+    -35.2,
+    2.6,
+    -7.5
+   ],
+   "yaw": 0,
+   "size": [
+    1.2,
+    0.43,
+    0.8
+   ]
+  },
+  {
+   "name": "Yard Drum One",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    -5.438,
+    2.6,
+    -4.688
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Yard Drum Two",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    -4.862,
+    2.6,
+    -4.688
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Yard Drum Three",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    -5.438,
+    2.6,
+    -4.112
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Yard Drum Four",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    -4.862,
+    2.6,
+    -4.112
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Cable Drum",
+   "kind": "cable_drum",
+   "shape": "cyl",
+   "pos": [
+    -34.6,
+    2.6,
+    6.9
+   ],
+   "yaw": 0,
+   "size": [
+    1.0,
+    1.8,
+    1.8
+   ],
+   "axis": "x"
+  },
+  {
+   "name": "Timber Stack",
+   "kind": "timber",
+   "shape": "box",
+   "pos": [
+    16.0,
+    5.0,
+    -54.45
+   ],
+   "yaw": 90,
+   "size": [
+    1.1,
+    0.7,
+    3.6
+   ]
+  },
+  {
+   "name": "Works Hut",
+   "kind": "hut",
+   "shape": "box",
+   "pos": [
+    1.2,
+    5.0,
+    -53.0
+   ],
+   "yaw": 0,
+   "size": [
+    2.4,
+    2.6,
+    4.0
+   ]
+  },
+  {
+   "name": "Barrier One",
+   "kind": "barrier",
+   "shape": "box",
+   "pos": [
+    65.2,
+    0.4,
+    8.4
+   ],
+   "yaw": 90,
+   "size": [
+    2.0,
+    0.82,
+    0.6
+   ]
+  },
+  {
+   "name": "Barrier Two",
+   "kind": "barrier",
+   "shape": "box",
+   "pos": [
+    65.2,
+    0.4,
+    10.4
+   ],
+   "yaw": 90,
+   "size": [
+    2.0,
+    0.82,
+    0.6
+   ]
+  },
+  {
+   "name": "Barrier Three",
+   "kind": "barrier",
+   "shape": "box",
+   "pos": [
+    65.2,
+    0.4,
+    12.4
+   ],
+   "yaw": 90,
+   "size": [
+    2.0,
+    0.82,
+    0.6
+   ]
+  },
+  {
+   "name": "Pipe One",
+   "kind": "pipes",
+   "shape": "cyl",
+   "pos": [
+    -50.6,
+    5.0,
+    -45.0
+   ],
+   "yaw": 0,
+   "size": [
+    1.8,
+    1.0,
+    1.0
+   ],
+   "axis": "x"
+  },
+  {
+   "name": "Pipe Two",
+   "kind": "pipes",
+   "shape": "cyl",
+   "pos": [
+    -50.6,
+    5.0,
+    -46.0
+   ],
+   "yaw": 0,
+   "size": [
+    1.8,
+    1.0,
+    1.0
+   ],
+   "axis": "x"
+  },
+  {
+   "name": "Pipe Three",
+   "kind": "pipes",
+   "shape": "cyl",
+   "pos": [
+    -50.6,
+    5.866,
+    -45.5
+   ],
+   "yaw": 0,
+   "size": [
+    1.8,
+    1.0,
+    1.0
+   ],
+   "axis": "x"
+  },
+  {
+   "name": "Stoplogs",
+   "kind": "stoplogs",
+   "shape": "box",
+   "pos": [
+    -7.2,
+    -0.6,
+    5.4
+   ],
+   "yaw": 0,
+   "size": [
+    0.6,
+    0.44,
+    3.0
+   ]
+  },
+  {
+   "name": "Bin West",
+   "kind": "bin",
+   "shape": "cyl",
+   "pos": [
+    -31.9,
+    5.0,
+    -32.4
+   ],
+   "yaw": 0,
+   "size": [
+    0.5,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "name": "Bin East",
+   "kind": "bin",
+   "shape": "cyl",
+   "pos": [
+    6.2,
+    5.0,
+    -30.6
+   ],
+   "yaw": 0,
+   "size": [
+    0.5,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "name": "Works Van",
+   "kind": "van",
+   "shape": "box",
+   "pos": [
+    -49.2,
+    5.0,
+    -49.05
+   ],
+   "yaw": 0,
+   "size": [
+    4.6,
+    2.1,
+    1.9
+   ]
+  },
+  {
+   "name": "Crates",
+   "kind": "crates",
+   "shape": "box",
+   "pos": [
+    42.6,
+    2.6,
+    -18.2
+   ],
+   "yaw": 0,
+   "size": [
+    1.8,
+    0.43,
+    0.9
+   ]
+  },
+  {
+   "name": "Hall Drum One",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    42.012,
+    2.6,
+    2.5663
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Hall Drum Two",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    42.588,
+    2.6,
+    2.5663
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Hall Drum Three",
+   "kind": "drums",
+   "shape": "cyl",
+   "pos": [
+    42.3,
+    2.6,
+    2.0674
+   ],
+   "yaw": 0,
+   "size": [
+    0.58,
+    0.88,
+    0.58
+   ]
+  },
+  {
+   "name": "Switch Cabinet",
+   "kind": "cabinet",
+   "shape": "box",
+   "pos": [
+    34.4,
+    2.6,
+    -19.175
+   ],
+   "yaw": 0,
+   "size": [
+    1.2,
+    1.6,
+    0.45
+   ]
+  }
+ ],
+ "volumes": [
+  {
+   "zone": "penstocks",
+   "name": "West penstock",
+   "reverb": "pipe",
+   "box": [
+    [
+     15.3,
+     2.0,
+     -27.0
+    ],
+    [
+     18.7,
+     5.6,
+     -20.0
+    ]
+   ]
+  },
+  {
+   "zone": "penstocks",
+   "name": "East penstock",
+   "reverb": "pipe",
+   "box": [
+    [
+     27.3,
+     2.0,
+     -27.0
+    ],
+    [
+     30.7,
+     5.6,
+     -20.0
+    ]
+   ]
+  },
+  {
+   "zone": "terrace",
+   "name": "Undercroft",
+   "reverb": "tunnel",
+   "box": [
+    [
+     -7.5,
+     -1.0,
+     0.5
+    ],
+    [
+     47.0,
+     2.25,
+     9.5
+    ]
+   ]
+  },
+  {
+   "zone": "hall",
+   "name": "Draft trench",
+   "reverb": "tunnel",
+   "box": [
+    [
+     25.5,
+     -1.0,
+     -4.4
+    ],
+    [
+     32.5,
+     2.25,
+     0.5
+    ]
+   ]
+  },
+  {
+   "zone": "hall",
+   "name": "Turbine hall",
+   "reverb": "hall",
+   "box": [
+    [
+     -4.0,
+     -0.4,
+     -20.0
+    ],
+    [
+     44.0,
+     17.6,
+     4.0
+    ]
+   ]
+  }
+ ],
+ "title_cams": [
+  {
+   "pos": [
+    -31.0,
+    7.4,
+    -28.5
+   ],
+   "to": [
+    -24.0,
+    6.9,
+    -30.0
+   ],
+   "look": [
+    -8.0,
+    4.8,
+    -43.0
+   ],
+   "look_to": [
+    -3.0,
+    4.8,
+    -43.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  },
+  {
+   "pos": [
+    12.5,
+    3.7,
+    -36.0
+   ],
+   "to": [
+    18.0,
+    4.0,
+    -35.0
+   ],
+   "look": [
+    33.0,
+    3.0,
+    -45.0
+   ],
+   "look_to": [
+    36.0,
+    3.0,
+    -42.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  },
+  {
+   "pos": [
+    1.5,
+    4.2,
+    1.0
+   ],
+   "to": [
+    6.5,
+    4.2,
+    1.6
+   ],
+   "look": [
+    29.0,
+    3.2,
+    -9.0
+   ],
+   "look_to": [
+    31.0,
+    3.2,
+    -8.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  },
+  {
+   "pos": [
+    -22.0,
+    1.6,
+    18.5
+   ],
+   "to": [
+    -15.0,
+    1.7,
+    17.0
+   ],
+   "look": [
+    18.0,
+    1.8,
+    20.5
+   ],
+   "look_to": [
+    22.0,
+    1.9,
+    20.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  },
+  {
+   "pos": [
+    54.5,
+    2.2,
+    12.5
+   ],
+   "to": [
+    53.0,
+    2.0,
+    15.0
+   ],
+   "look": [
+    54.5,
+    3.2,
+    -30.0
+   ],
+   "look_to": [
+    54.5,
+    3.2,
+    -32.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  },
+  {
+   "pos": [
+    -45.5,
+    1.5,
+    25.0
+   ],
+   "to": [
+    -44.5,
+    1.6,
+    22.5
+   ],
+   "look": [
+    -39.5,
+    3.0,
+    -10.0
+   ],
+   "look_to": [
+    -39.5,
+    3.2,
+    -14.0
+   ],
+   "secs": 12.0,
+   "fov": 48.0
+  }
+ ],
+ "groups": {
+  "1": {
+   "name": "The Wave",
+   "zone": "plaza",
+   "kind": "bank"
+  },
+  "2": {
+   "name": "Gatehouse Wall",
+   "zone": "plaza",
+   "kind": "wall"
+  },
+  "3": {
+   "name": "Planter One",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "4": {
+   "name": "The Weighbridge",
+   "zone": "plaza",
+   "kind": "pad"
+  },
+  "5": {
+   "name": "Planter Two",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "184": {
+   "name": "Guide Wall",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "185": {
+   "name": "Rack Wall",
+   "zone": "plaza",
+   "kind": "wall"
+  },
+  "186": {
+   "name": "Rake Kerb",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "6": {
+   "name": "Gauge Rail",
+   "zone": "plaza",
+   "kind": "rail"
+  },
+  "7": {
+   "name": "Valve Cap",
+   "zone": "plaza",
+   "kind": "bank"
+  },
+  "8": {
+   "name": "Gauge Pool",
+   "zone": "plaza",
+   "kind": "bowl"
+  },
+  "190": {
+   "name": "Pool Ramp West",
+   "zone": "plaza",
+   "kind": "kicker"
+  },
+  "191": {
+   "name": "Pool Ramp East",
+   "zone": "plaza",
+   "kind": "bank"
+  },
+  "9": {
+   "name": "West Bench",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "10": {
+   "name": "East Bench",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "11": {
+   "name": "West Tree Planter",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "12": {
+   "name": "East Tree Planter",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "13": {
+   "name": "Corner Parapet",
+   "zone": "plaza",
+   "kind": "ledge"
+  },
+  "14": {
+   "name": "West Brick Bank",
+   "zone": "doubleset",
+   "kind": "bank"
+  },
+  "15": {
+   "name": "East Brick Bank",
+   "zone": "doubleset",
+   "kind": "bank"
+  },
+  "16": {
+   "name": "Upper Eight",
+   "zone": "doubleset",
+   "kind": "stairs"
+  },
+  "17": {
+   "name": "Lower Eight",
+   "zone": "doubleset",
+   "kind": "stairs"
+  },
+  "18": {
+   "name": "West Hubba",
+   "zone": "doubleset",
+   "kind": "hubba"
+  },
+  "19": {
+   "name": "East Hubba",
+   "zone": "doubleset",
+   "kind": "hubba"
+  },
+  "20": {
+   "name": "Upper Handrail",
+   "zone": "doubleset",
+   "kind": "rail"
+  },
+  "21": {
+   "name": "Lower Handrail",
+   "zone": "doubleset",
+   "kind": "rail"
+  },
+  "22": {
+   "name": "Retaining Bank",
+   "zone": "forecourt",
+   "kind": "bank"
+  },
+  "23": {
+   "name": "Gable Quarter",
+   "zone": "forecourt",
+   "kind": "quarter"
+  },
+  "24": {
+   "name": "The Mosaic",
+   "zone": "forecourt",
+   "kind": "ledge"
+  },
+  "25": {
+   "name": "Transformer Pads",
+   "zone": "forecourt",
+   "kind": "pad"
+  },
+  "26": {
+   "name": "Bus Rail",
+   "zone": "forecourt",
+   "kind": "rail"
+  },
+  "27": {
+   "name": "Wing Wall",
+   "zone": "forecourt",
+   "kind": "hubba"
+  },
+  "28": {
+   "name": "West Mouth",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "29": {
+   "name": "Basin South-west Corner",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "30": {
+   "name": "The Slip",
+   "zone": "basin",
+   "kind": "bank"
+  },
+  "31": {
+   "name": "Basin North-west Corner",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "32": {
+   "name": "Basin Shoulder",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "33": {
+   "name": "Basin Hip",
+   "zone": "basin",
+   "kind": "hip"
+  },
+  "34": {
+   "name": "Basin North Wall",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "35": {
+   "name": "Basin North-east Corner",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "36": {
+   "name": "Basin East Wall",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "37": {
+   "name": "Basin South-east Corner",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "38": {
+   "name": "East Mouth",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "187": {
+   "name": "Overflow Sill",
+   "zone": "basin",
+   "kind": "bank"
+  },
+  "39": {
+   "name": "Intake Nose",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "40": {
+   "name": "Basin Stairs",
+   "zone": "basin",
+   "kind": "stairs"
+  },
+  "41": {
+   "name": "Basin Hubba South",
+   "zone": "basin",
+   "kind": "hubba"
+  },
+  "42": {
+   "name": "Basin Hubba North",
+   "zone": "basin",
+   "kind": "hubba"
+  },
+  "43": {
+   "name": "Gate Pier",
+   "zone": "basin",
+   "kind": "quarter"
+  },
+  "44": {
+   "name": "West Penstock",
+   "zone": "penstocks",
+   "kind": "pipe"
+  },
+  "45": {
+   "name": "West Pipe Back",
+   "zone": "penstocks",
+   "kind": "bump"
+  },
+  "46": {
+   "name": "West Headwall",
+   "zone": "penstocks",
+   "kind": "ledge"
+  },
+  "47": {
+   "name": "East Penstock",
+   "zone": "penstocks",
+   "kind": "pipe"
+  },
+  "48": {
+   "name": "East Pipe Back",
+   "zone": "penstocks",
+   "kind": "bump"
+  },
+  "49": {
+   "name": "East Headwall",
+   "zone": "penstocks",
+   "kind": "ledge"
+  },
+  "50": {
+   "name": "Hall South Wall",
+   "zone": "hall",
+   "kind": "wall"
+  },
+  "51": {
+   "name": "Hall North Wall",
+   "zone": "hall",
+   "kind": "wall"
+  },
+  "52": {
+   "name": "Hall West Gable",
+   "zone": "hall",
+   "kind": "wall"
+  },
+  "53": {
+   "name": "Hall East Gable",
+   "zone": "hall",
+   "kind": "wall"
+  },
+  "54": {
+   "name": "The Headrace",
+   "zone": "hall",
+   "kind": "hip"
+  },
+  "55": {
+   "name": "Pit One",
+   "zone": "hall",
+   "kind": "bowl"
+  },
+  "56": {
+   "name": "Pit One Spout",
+   "zone": "hall",
+   "kind": "kicker"
+  },
+  "57": {
+   "name": "Draft Trench West",
+   "zone": "hall",
+   "kind": "quarter"
+  },
+  "58": {
+   "name": "Pit Two",
+   "zone": "hall",
+   "kind": "bowl"
+  },
+  "59": {
+   "name": "Draft Trench East",
+   "zone": "hall",
+   "kind": "quarter"
+  },
+  "177": {
+   "name": "Draft Trench",
+   "zone": "hall",
+   "kind": "bank"
+  },
+  "60": {
+   "name": "Number Three",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "61": {
+   "name": "Generator Plinth",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "62": {
+   "name": "Marble One",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "63": {
+   "name": "Marble Two",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "64": {
+   "name": "Crane Rail",
+   "zone": "hall",
+   "kind": "rail"
+  },
+  "65": {
+   "name": "Bus Gallery",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "66": {
+   "name": "Control Balcony",
+   "zone": "hall",
+   "kind": "ledge"
+  },
+  "67": {
+   "name": "Roll-in",
+   "zone": "hall",
+   "kind": "bank"
+  },
+  "68": {
+   "name": "Balcony Sixteen",
+   "zone": "hall",
+   "kind": "stairs"
+  },
+  "69": {
+   "name": "Balcony Hubba",
+   "zone": "hall",
+   "kind": "hubba"
+  },
+  "70": {
+   "name": "Balcony Wall Hubba",
+   "zone": "hall",
+   "kind": "hubba"
+  },
+  "71": {
+   "name": "Balcony Handrail",
+   "zone": "hall",
+   "kind": "rail"
+  },
+  "72": {
+   "name": "West Draft Bank",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "73": {
+   "name": "West Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "74": {
+   "name": "West Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "75": {
+   "name": "Middle Draft Bank",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "76": {
+   "name": "Middle Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "77": {
+   "name": "Middle Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "78": {
+   "name": "East Draft Bank",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "79": {
+   "name": "East Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "80": {
+   "name": "East Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "81": {
+   "name": "East Wing Wall",
+   "zone": "terrace",
+   "kind": "hubba"
+  },
+  "82": {
+   "name": "Terrace Ledge One",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "83": {
+   "name": "Terrace Ledge Two",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "84": {
+   "name": "Terrace Ledge Three",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "85": {
+   "name": "Terrace Ledge Four",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "86": {
+   "name": "Walk Ledge South",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "87": {
+   "name": "Walk Ledge North",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "178": {
+   "name": "Undercroft Dip One",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "168": {
+   "name": "Arch Bank West",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "169": {
+   "name": "Arch Bank Middle",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "179": {
+   "name": "Undercroft Dip Two",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "180": {
+   "name": "Undercroft Dip Three",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "181": {
+   "name": "Undercroft Dip Four",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "170": {
+   "name": "Arch Bank East",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "182": {
+   "name": "Undercroft Passage",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "88": {
+   "name": "Undercroft Bank West",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "89": {
+   "name": "Undercroft Bank East",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "90": {
+   "name": "The Turnaround",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "91": {
+   "name": "Undercroft Ledge West",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "92": {
+   "name": "Undercroft Ledge East",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "172": {
+   "name": "Stoplog Slab West",
+   "zone": "terrace",
+   "kind": "pad"
+  },
+  "173": {
+   "name": "Stoplog Slab East",
+   "zone": "terrace",
+   "kind": "pad"
+  },
+  "93": {
+   "name": "Walk Ramp",
+   "zone": "terrace",
+   "kind": "bank"
+  },
+  "94": {
+   "name": "Viaduct Pier One",
+   "zone": "channel",
+   "kind": "quarter"
+  },
+  "95": {
+   "name": "Viaduct Pier Two",
+   "zone": "channel",
+   "kind": "quarter"
+  },
+  "96": {
+   "name": "Viaduct Pier Three",
+   "zone": "channel",
+   "kind": "quarter"
+  },
+  "97": {
+   "name": "Viaduct Pier Four",
+   "zone": "channel",
+   "kind": "quarter"
+  },
+  "98": {
+   "name": "The Weir",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "99": {
+   "name": "Baffle 1",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "100": {
+   "name": "Baffle 2",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "101": {
+   "name": "Baffle 3",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "102": {
+   "name": "Baffle 4",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "103": {
+   "name": "Baffle 5",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "104": {
+   "name": "Baffle 6",
+   "zone": "channel",
+   "kind": "ledge"
+  },
+  "105": {
+   "name": "Pipe Bridge",
+   "zone": "channel",
+   "kind": "rail"
+  },
+  "106": {
+   "name": "The Elbow",
+   "zone": "elbow",
+   "kind": "quarter"
+  },
+  "107": {
+   "name": "Forecourt Bank West",
+   "zone": "elbow",
+   "kind": "bank"
+  },
+  "108": {
+   "name": "Forecourt Bank East",
+   "zone": "elbow",
+   "kind": "bank"
+  },
+  "109": {
+   "name": "Elbow Deck",
+   "zone": "elbow",
+   "kind": "ledge"
+  },
+  "110": {
+   "name": "Spillway Chute",
+   "zone": "spillway",
+   "kind": "bank"
+  },
+  "111": {
+   "name": "Flip Bucket",
+   "zone": "spillway",
+   "kind": "kicker"
+  },
+  "112": {
+   "name": "Flip Landing",
+   "zone": "spillway",
+   "kind": "bank"
+  },
+  "113": {
+   "name": "Training Wall",
+   "zone": "spillway",
+   "kind": "ledge"
+  },
+  "114": {
+   "name": "Lane Ledge",
+   "zone": "spillway",
+   "kind": "ledge"
+  },
+  "115": {
+   "name": "Landing Ledge",
+   "zone": "spillway",
+   "kind": "ledge"
+  },
+  "116": {
+   "name": "The Fan",
+   "zone": "spillway",
+   "kind": "bank"
+  },
+  "174": {
+   "name": "Hoist Plinth",
+   "zone": "spillway",
+   "kind": "pad"
+  },
+  "117": {
+   "name": "Sluice Gates",
+   "zone": "spillway",
+   "kind": "wall"
+  },
+  "188": {
+   "name": "Crest Sill",
+   "zone": "spillway",
+   "kind": "ledge"
+  },
+  "119": {
+   "name": "Haul Parapet Middle",
+   "zone": "haulroad",
+   "kind": "ledge"
+  },
+  "120": {
+   "name": "Haul Parapet Bottom",
+   "zone": "haulroad",
+   "kind": "ledge"
+  },
+  "121": {
+   "name": "Landing Parapet",
+   "zone": "haulroad",
+   "kind": "ledge"
+  },
+  "122": {
+   "name": "Upper Haul Gap",
+   "zone": "haulroad",
+   "kind": "gap"
+  },
+  "123": {
+   "name": "Lower Haul Gap",
+   "zone": "haulroad",
+   "kind": "gap"
+  },
+  "124": {
+   "name": "Haul Kerb",
+   "zone": "haulroad",
+   "kind": "ledge"
+  },
+  "125": {
+   "name": "Outfall North Wall",
+   "zone": "outfall",
+   "kind": "quarter"
+  },
+  "126": {
+   "name": "Outfall Hip",
+   "zone": "outfall",
+   "kind": "hip"
+  },
+  "127": {
+   "name": "Outfall East Wall",
+   "zone": "outfall",
+   "kind": "quarter"
+  },
+  "128": {
+   "name": "Outfall Corner",
+   "zone": "outfall",
+   "kind": "quarter"
+  },
+  "129": {
+   "name": "Outfall South Wall",
+   "zone": "outfall",
+   "kind": "quarter"
+  },
+  "130": {
+   "name": "Levee Bank One",
+   "zone": "outfall",
+   "kind": "bank"
+  },
+  "131": {
+   "name": "East Drain",
+   "zone": "outfall",
+   "kind": "hip"
+  },
+  "132": {
+   "name": "Levee Bank Two",
+   "zone": "outfall",
+   "kind": "bank"
+  },
+  "133": {
+   "name": "Levee Bank Three",
+   "zone": "outfall",
+   "kind": "bank"
+  },
+  "134": {
+   "name": "Levee Bank Four",
+   "zone": "outfall",
+   "kind": "bank"
+  },
+  "135": {
+   "name": "West Drain",
+   "zone": "outfall",
+   "kind": "hip"
+  },
+  "136": {
+   "name": "Levee Bank Five",
+   "zone": "outfall",
+   "kind": "bank"
+  },
+  "175": {
+   "name": "Landing Stage",
+   "zone": "outfall",
+   "kind": "quarter"
+  },
+  "139": {
+   "name": "River Parapet 6",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "140": {
+   "name": "River Parapet 5",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "141": {
+   "name": "River Parapet 4",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "142": {
+   "name": "River Parapet 3",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "143": {
+   "name": "River Parapet 2",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "144": {
+   "name": "River Parapet 1",
+   "zone": "outfall",
+   "kind": "ledge"
+  },
+  "176": {
+   "name": "Gauge House",
+   "zone": "outfall",
+   "kind": "pad"
+  },
+  "145": {
+   "name": "Counting House",
+   "zone": "fishladder",
+   "kind": "pad"
+  },
+  "189": {
+   "name": "Screens Quarter",
+   "zone": "fishladder",
+   "kind": "quarter"
+  },
+  "146": {
+   "name": "Fish Steps One",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "147": {
+   "name": "Fish Steps Two",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "148": {
+   "name": "Fish Steps Three",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "149": {
+   "name": "Fish Steps Four",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "150": {
+   "name": "Fish Steps Five",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "151": {
+   "name": "Fish Steps Six",
+   "zone": "fishladder",
+   "kind": "stairs"
+  },
+  "152": {
+   "name": "Eel Rail",
+   "zone": "fishladder",
+   "kind": "rail"
+  },
+  "183": {
+   "name": "Fish Pool Weirs",
+   "zone": "fishladder",
+   "kind": "bump"
+  },
+  "161": {
+   "name": "Pool Wall West",
+   "zone": "fishladder",
+   "kind": "ledge"
+  },
+  "162": {
+   "name": "Pool Wall East",
+   "zone": "fishladder",
+   "kind": "ledge"
+  },
+  "163": {
+   "name": "Towpath Kerb",
+   "zone": "fishladder",
+   "kind": "ledge"
+  },
+  "165": {
+   "name": "Plaza Parapet",
+   "zone": "fishladder",
+   "kind": "ledge"
+  },
+  "166": {
+   "name": "Retaining Wall Ledge",
+   "zone": "fishladder",
+   "kind": "ledge"
+  },
+  "193": {
+   "name": "Pallets",
+   "zone": "forecourt",
+   "kind": "pad"
+  },
+  "194": {
+   "name": "Timber Stack",
+   "zone": "basin",
+   "kind": "ledge"
+  },
+  "195": {
+   "name": "Road Barriers",
+   "zone": "haulroad",
+   "kind": "ledge"
+  },
+  "196": {
+   "name": "Stoplogs",
+   "zone": "terrace",
+   "kind": "ledge"
+  },
+  "197": {
+   "name": "Crates",
+   "zone": "hall",
+   "kind": "pad"
+  }
+ },
+ "spots": [
+  {
+   "group": 1,
+   "name": "The Wave",
+   "zone": "plaza",
+   "kind": "bank",
+   "pos": [
+    -18.027,
+    5.665,
+    -48.086
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 2,
+   "name": "Gatehouse Wall",
+   "zone": "plaza",
+   "kind": "wall",
+   "pos": [
+    -18.7,
+    7.54,
+    -50.233
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 3,
+   "name": "Planter One",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -26.217,
+    5.41,
+    -34.717
+   ],
+   "edges": 4,
+   "length": 17.8
+  },
+  {
+   "group": 4,
+   "name": "The Weighbridge",
+   "zone": "plaza",
+   "kind": "pad",
+   "pos": [
+    -11.2,
+    5.18,
+    -36.033
+   ],
+   "edges": 2,
+   "length": 12.09
+  },
+  {
+   "group": 5,
+   "name": "Planter Two",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    1.383,
+    5.46,
+    -34.017
+   ],
+   "edges": 4,
+   "length": 16.0
+  },
+  {
+   "group": 184,
+   "name": "Guide Wall",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    0.219,
+    5.42,
+    -38.615
+   ],
+   "edges": 2,
+   "length": 33.74
+  },
+  {
+   "group": 185,
+   "name": "Rack Wall",
+   "zone": "plaza",
+   "kind": "wall",
+   "pos": [
+    -23.667,
+    7.4,
+    -40.05
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 186,
+   "name": "Rake Kerb",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -19.283,
+    5.42,
+    -38.533
+   ],
+   "edges": 2,
+   "length": 16.34
+  },
+  {
+   "group": 6,
+   "name": "Gauge Rail",
+   "zone": "plaza",
+   "kind": "rail",
+   "pos": [
+    -19.687,
+    5.357,
+    -43.493
+   ],
+   "edges": 1,
+   "length": 7.88
+  },
+  {
+   "group": 7,
+   "name": "Valve Cap",
+   "zone": "plaza",
+   "kind": "bank",
+   "pos": [
+    -7.2,
+    5.75,
+    -42.3
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 8,
+   "name": "Gauge Pool",
+   "zone": "plaza",
+   "kind": "bowl",
+   "pos": [
+    2.951,
+    4.65,
+    -43.378
+   ],
+   "edges": 3,
+   "length": 29.95
+  },
+  {
+   "group": 190,
+   "name": "Pool Ramp West",
+   "zone": "plaza",
+   "kind": "kicker",
+   "pos": [
+    -0.816,
+    5.159,
+    -43.882
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 191,
+   "name": "Pool Ramp East",
+   "zone": "plaza",
+   "kind": "bank",
+   "pos": [
+    6.688,
+    5.25,
+    -44.037
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 9,
+   "name": "West Bench",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -31.85,
+    5.42,
+    -29.8
+   ],
+   "edges": 2,
+   "length": 2.5
+  },
+  {
+   "group": 10,
+   "name": "East Bench",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    5.5,
+    5.42,
+    -28.8
+   ],
+   "edges": 2,
+   "length": 4.8
+  },
+  {
+   "group": 11,
+   "name": "West Tree Planter",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -26.783,
+    5.41,
+    -26.317
+   ],
+   "edges": 4,
+   "length": 9.6
+  },
+  {
+   "group": 12,
+   "name": "East Tree Planter",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -11.783,
+    5.41,
+    -26.317
+   ],
+   "edges": 4,
+   "length": 9.6
+  },
+  {
+   "group": 13,
+   "name": "Corner Parapet",
+   "zone": "plaza",
+   "kind": "ledge",
+   "pos": [
+    -4.267,
+    5.45,
+    -22.8
+   ],
+   "edges": 2,
+   "length": 4.8
+  },
+  {
+   "group": 14,
+   "name": "West Brick Bank",
+   "zone": "doubleset",
+   "kind": "bank",
+   "pos": [
+    -28.0,
+    3.103,
+    -19.642
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 15,
+   "name": "East Brick Bank",
+   "zone": "doubleset",
+   "kind": "bank",
+   "pos": [
+    -7.333,
+    3.103,
+    -19.642
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 16,
+   "name": "Upper Eight",
+   "zone": "doubleset",
+   "kind": "stairs",
+   "pos": [
+    -17.5,
+    4.55,
+    -23.093
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 17,
+   "name": "Lower Eight",
+   "zone": "doubleset",
+   "kind": "stairs",
+   "pos": [
+    -17.5,
+    3.35,
+    -12.713
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 18,
+   "name": "West Hubba",
+   "zone": "doubleset",
+   "kind": "hubba",
+   "pos": [
+    -23.833,
+    4.22,
+    -18.727
+   ],
+   "edges": 4,
+   "length": 31.41
+  },
+  {
+   "group": 19,
+   "name": "East Hubba",
+   "zone": "doubleset",
+   "kind": "hubba",
+   "pos": [
+    -14.333,
+    4.22,
+    -18.727
+   ],
+   "edges": 4,
+   "length": 31.41
+  },
+  {
+   "group": 20,
+   "name": "Upper Handrail",
+   "zone": "doubleset",
+   "kind": "rail",
+   "pos": [
+    -19.007,
+    4.709,
+    -22.171
+   ],
+   "edges": 1,
+   "length": 3.94
+  },
+  {
+   "group": 21,
+   "name": "Lower Handrail",
+   "zone": "doubleset",
+   "kind": "rail",
+   "pos": [
+    -19.007,
+    3.509,
+    -11.791
+   ],
+   "edges": 1,
+   "length": 3.94
+  },
+  {
+   "group": 22,
+   "name": "Retaining Bank",
+   "zone": "forecourt",
+   "kind": "bank",
+   "pos": [
+    -35.168,
+    3.368,
+    -2.0
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 23,
+   "name": "Gable Quarter",
+   "zone": "forecourt",
+   "kind": "quarter",
+   "pos": [
+    -5.36,
+    3.441,
+    -8.033
+   ],
+   "edges": 1,
+   "length": 7.0
+  },
+  {
+   "group": 24,
+   "name": "The Mosaic",
+   "zone": "forecourt",
+   "kind": "ledge",
+   "pos": [
+    -19.533,
+    3.1,
+    1.033
+   ],
+   "edges": 4,
+   "length": 12.8
+  },
+  {
+   "group": 25,
+   "name": "Transformer Pads",
+   "zone": "forecourt",
+   "kind": "pad",
+   "pos": [
+    -26.243,
+    3.05,
+    0.027
+   ],
+   "edges": 10,
+   "length": 26.3
+  },
+  {
+   "group": 26,
+   "name": "Bus Rail",
+   "zone": "forecourt",
+   "kind": "rail",
+   "pos": [
+    -30.593,
+    2.997,
+    -1.447
+   ],
+   "edges": 1,
+   "length": 7.48
+  },
+  {
+   "group": 27,
+   "name": "Wing Wall",
+   "zone": "forecourt",
+   "kind": "hubba",
+   "pos": [
+    -8.133,
+    1.553,
+    10.94
+   ],
+   "edges": 3,
+   "length": 18.28
+  },
+  {
+   "group": 28,
+   "name": "West Mouth",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    17.337,
+    2.4,
+    -29.256
+   ],
+   "edges": 2,
+   "length": 2.82
+  },
+  {
+   "group": 29,
+   "name": "Basin South-west Corner",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    11.675,
+    3.208,
+    -30.562
+   ],
+   "edges": 1,
+   "length": 5.45
+  },
+  {
+   "group": 30,
+   "name": "The Slip",
+   "zone": "basin",
+   "kind": "bank",
+   "pos": [
+    11.746,
+    3.579,
+    -35.246
+   ],
+   "edges": 1,
+   "length": 1.98
+  },
+  {
+   "group": 31,
+   "name": "Basin North-west Corner",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    12.941,
+    3.841,
+    -43.737
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 32,
+   "name": "Basin Shoulder",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    18.156,
+    3.328,
+    -45.346
+   ],
+   "edges": 1,
+   "length": 3.44
+  },
+  {
+   "group": 33,
+   "name": "Basin Hip",
+   "zone": "basin",
+   "kind": "hip",
+   "pos": [
+    23.204,
+    2.952,
+    -47.882
+   ],
+   "edges": 1,
+   "length": 6.28
+  },
+  {
+   "group": 34,
+   "name": "Basin North Wall",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    30.033,
+    3.082,
+    -49.981
+   ],
+   "edges": 1,
+   "length": 8.1
+  },
+  {
+   "group": 35,
+   "name": "Basin North-east Corner",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    37.068,
+    2.839,
+    -48.214
+   ],
+   "edges": 1,
+   "length": 10.28
+  },
+  {
+   "group": 36,
+   "name": "Basin East Wall",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    38.86,
+    2.805,
+    -41.5
+   ],
+   "edges": 1,
+   "length": 9.0
+  },
+  {
+   "group": 37,
+   "name": "Basin South-east Corner",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    36.689,
+    2.761,
+    -31.595
+   ],
+   "edges": 1,
+   "length": 11.2
+  },
+  {
+   "group": 38,
+   "name": "East Mouth",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    29.337,
+    2.4,
+    -29.256
+   ],
+   "edges": 2,
+   "length": 2.92
+  },
+  {
+   "group": 187,
+   "name": "Overflow Sill",
+   "zone": "basin",
+   "kind": "bank",
+   "pos": [
+    42.024,
+    4.342,
+    -38.5
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 39,
+   "name": "Intake Nose",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    23.833,
+    3.048,
+    -30.059
+   ],
+   "edges": 1,
+   "length": 5.0
+  },
+  {
+   "group": 40,
+   "name": "Basin Stairs",
+   "zone": "basin",
+   "kind": "stairs",
+   "pos": [
+    12.347,
+    3.776,
+    -38.867
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 41,
+   "name": "Basin Hubba South",
+   "zone": "basin",
+   "kind": "hubba",
+   "pos": [
+    13.547,
+    3.725,
+    -37.833
+   ],
+   "edges": 2,
+   "length": 15.86
+  },
+  {
+   "group": 42,
+   "name": "Basin Hubba North",
+   "zone": "basin",
+   "kind": "hubba",
+   "pos": [
+    13.547,
+    3.725,
+    -40.933
+   ],
+   "edges": 3,
+   "length": 16.36
+  },
+  {
+   "group": 43,
+   "name": "Gate Pier",
+   "zone": "basin",
+   "kind": "quarter",
+   "pos": [
+    29.667,
+    3.363,
+    -38.69
+   ],
+   "edges": 1,
+   "length": 17.83
+  },
+  {
+   "group": 44,
+   "name": "West Penstock",
+   "zone": "penstocks",
+   "kind": "pipe",
+   "pos": [
+    17.035,
+    2.475,
+    -23.733
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 45,
+   "name": "West Pipe Back",
+   "zone": "penstocks",
+   "kind": "bump",
+   "pos": [
+    16.976,
+    5.557,
+    -23.118
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 46,
+   "name": "West Headwall",
+   "zone": "penstocks",
+   "kind": "ledge",
+   "pos": [
+    16.417,
+    5.9,
+    -26.8
+   ],
+   "edges": 4,
+   "length": 17.05
+  },
+  {
+   "group": 47,
+   "name": "East Penstock",
+   "zone": "penstocks",
+   "kind": "pipe",
+   "pos": [
+    29.035,
+    2.475,
+    -23.733
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 48,
+   "name": "East Pipe Back",
+   "zone": "penstocks",
+   "kind": "bump",
+   "pos": [
+    28.976,
+    5.557,
+    -23.118
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 49,
+   "name": "East Headwall",
+   "zone": "penstocks",
+   "kind": "ledge",
+   "pos": [
+    29.583,
+    5.9,
+    -26.6
+   ],
+   "edges": 4,
+   "length": 17.05
+  },
+  {
+   "group": 50,
+   "name": "Hall South Wall",
+   "zone": "hall",
+   "kind": "wall",
+   "pos": [
+    17.533,
+    8.4,
+    3.8
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 51,
+   "name": "Hall North Wall",
+   "zone": "hall",
+   "kind": "wall",
+   "pos": [
+    22.467,
+    7.4,
+    -19.8
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 52,
+   "name": "Hall West Gable",
+   "zone": "hall",
+   "kind": "wall",
+   "pos": [
+    -3.6,
+    8.2,
+    -7.133
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 53,
+   "name": "Hall East Gable",
+   "zone": "hall",
+   "kind": "wall",
+   "pos": [
+    43.6,
+    8.2,
+    -6.867
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 54,
+   "name": "The Headrace",
+   "zone": "hall",
+   "kind": "hip",
+   "pos": [
+    17.433,
+    1.636,
+    -14.874
+   ],
+   "edges": 4,
+   "length": 8.08
+  },
+  {
+   "group": 55,
+   "name": "Pit One",
+   "zone": "hall",
+   "kind": "bowl",
+   "pos": [
+    17.18,
+    1.05,
+    -9.9
+   ],
+   "edges": 2,
+   "length": 16.8
+  },
+  {
+   "group": 56,
+   "name": "Pit One Spout",
+   "zone": "hall",
+   "kind": "kicker",
+   "pos": [
+    16.958,
+    1.655,
+    -5.41
+   ],
+   "edges": 1,
+   "length": 6.18
+  },
+  {
+   "group": 57,
+   "name": "Draft Trench West",
+   "zone": "hall",
+   "kind": "quarter",
+   "pos": [
+    26.741,
+    0.792,
+    -4.233
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 58,
+   "name": "Pit Two",
+   "zone": "hall",
+   "kind": "bowl",
+   "pos": [
+    28.403,
+    0.4,
+    -9.55
+   ],
+   "edges": 1,
+   "length": 30.17
+  },
+  {
+   "group": 59,
+   "name": "Draft Trench East",
+   "zone": "hall",
+   "kind": "quarter",
+   "pos": [
+    31.259,
+    0.792,
+    -4.233
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 177,
+   "name": "Draft Trench",
+   "zone": "hall",
+   "kind": "bank",
+   "pos": [
+    29.7,
+    -0.249,
+    -2.118
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 60,
+   "name": "Number Three",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    23.731,
+    3.08,
+    -2.655
+   ],
+   "edges": 1,
+   "length": 13.82
+  },
+  {
+   "group": 61,
+   "name": "Generator Plinth",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    39.956,
+    3.08,
+    -14.384
+   ],
+   "edges": 1,
+   "length": 13.82
+  },
+  {
+   "group": 62,
+   "name": "Marble One",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    9.167,
+    3.02,
+    -0.933
+   ],
+   "edges": 4,
+   "length": 18.6
+  },
+  {
+   "group": 63,
+   "name": "Marble Two",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    37.0,
+    3.02,
+    -0.667
+   ],
+   "edges": 4,
+   "length": 16.6
+  },
+  {
+   "group": 64,
+   "name": "Crane Rail",
+   "zone": "hall",
+   "kind": "rail",
+   "pos": [
+    21.517,
+    2.822,
+    1.485
+   ],
+   "edges": 1,
+   "length": 7.5
+  },
+  {
+   "group": 65,
+   "name": "Bus Gallery",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    22.467,
+    3.3,
+    -17.933
+   ],
+   "edges": 1,
+   "length": 7.55
+  },
+  {
+   "group": 66,
+   "name": "Control Balcony",
+   "zone": "hall",
+   "kind": "ledge",
+   "pos": [
+    -1.05,
+    5.0,
+    -15.967
+   ],
+   "edges": 1,
+   "length": 3.0
+  },
+  {
+   "group": 67,
+   "name": "Roll-in",
+   "zone": "hall",
+   "kind": "bank",
+   "pos": [
+    -0.467,
+    3.733,
+    -10.378
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 68,
+   "name": "Balcony Sixteen",
+   "zone": "hall",
+   "kind": "stairs",
+   "pos": [
+    6.133,
+    3.95,
+    -15.333
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 69,
+   "name": "Balcony Hubba",
+   "zone": "hall",
+   "kind": "hubba",
+   "pos": [
+    5.65,
+    4.647,
+    -12.733
+   ],
+   "edges": 2,
+   "length": 14.33
+  },
+  {
+   "group": 70,
+   "name": "Balcony Wall Hubba",
+   "zone": "hall",
+   "kind": "hubba",
+   "pos": [
+    5.65,
+    4.647,
+    -16.633
+   ],
+   "edges": 2,
+   "length": 14.33
+  },
+  {
+   "group": 71,
+   "name": "Balcony Handrail",
+   "zone": "hall",
+   "kind": "rail",
+   "pos": [
+    7.269,
+    4.001,
+    -14.743
+   ],
+   "edges": 1,
+   "length": 6.4
+  },
+  {
+   "group": 72,
+   "name": "West Draft Bank",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    6.0,
+    1.258,
+    12.645
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 73,
+   "name": "West Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    1.867,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 74,
+   "name": "West Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    8.267,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 75,
+   "name": "Middle Draft Bank",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    18.0,
+    1.258,
+    12.645
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 76,
+   "name": "Middle Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    13.867,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 77,
+   "name": "Middle Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    20.267,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 78,
+   "name": "East Draft Bank",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    30.0,
+    1.258,
+    12.645
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 79,
+   "name": "East Draft Hubba West",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    25.867,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 80,
+   "name": "East Draft Hubba East",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    32.267,
+    1.583,
+    12.86
+   ],
+   "edges": 3,
+   "length": 15.08
+  },
+  {
+   "group": 81,
+   "name": "East Wing Wall",
+   "zone": "terrace",
+   "kind": "hubba",
+   "pos": [
+    46.867,
+    1.417,
+    13.148
+   ],
+   "edges": 2,
+   "length": 10.98
+  },
+  {
+   "group": 82,
+   "name": "Terrace Ledge One",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    -1.333,
+    3.05,
+    9.733
+   ],
+   "edges": 2,
+   "length": 17.6
+  },
+  {
+   "group": 83,
+   "name": "Terrace Ledge Two",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    10.133,
+    3.05,
+    9.867
+   ],
+   "edges": 2,
+   "length": 10.4
+  },
+  {
+   "group": 84,
+   "name": "Terrace Ledge Three",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    22.133,
+    3.05,
+    9.867
+   ],
+   "edges": 2,
+   "length": 10.4
+  },
+  {
+   "group": 85,
+   "name": "Terrace Ledge Four",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    37.133,
+    3.05,
+    9.867
+   ],
+   "edges": 2,
+   "length": 28.4
+  },
+  {
+   "group": 86,
+   "name": "Walk Ledge South",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    46.733,
+    3.05,
+    6.833
+   ],
+   "edges": 2,
+   "length": 18.6
+  },
+  {
+   "group": 87,
+   "name": "Walk Ledge North",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    46.733,
+    5.396,
+    -21.796
+   ],
+   "edges": 2,
+   "length": 86.79
+  },
+  {
+   "group": 178,
+   "name": "Undercroft Dip One",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    -2.931,
+    -0.199,
+    12.351
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 168,
+   "name": "Arch Bank West",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    -6.804,
+    -0.38,
+    10.65
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 169,
+   "name": "Arch Bank Middle",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    0.617,
+    -0.411,
+    10.65
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 179,
+   "name": "Undercroft Dip Two",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    11.867,
+    -0.199,
+    12.351
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 180,
+   "name": "Undercroft Dip Three",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    23.867,
+    -0.199,
+    12.351
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 181,
+   "name": "Undercroft Dip Four",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    39.802,
+    -0.199,
+    12.351
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 170,
+   "name": "Arch Bank East",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    44.981,
+    -0.373,
+    10.682
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 182,
+   "name": "Undercroft Passage",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    45.308,
+    0.028,
+    7.833
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 88,
+   "name": "Undercroft Bank West",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    12.833,
+    -0.079,
+    1.47
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 89,
+   "name": "Undercroft Bank East",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    40.667,
+    -0.079,
+    1.47
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 90,
+   "name": "The Turnaround",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    27.873,
+    -0.079,
+    8.53
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 91,
+   "name": "Undercroft Ledge West",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    3.333,
+    -0.2,
+    7.5
+   ],
+   "edges": 2,
+   "length": 14.0
+  },
+  {
+   "group": 92,
+   "name": "Undercroft Ledge East",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    18.267,
+    -0.2,
+    7.3
+   ],
+   "edges": 2,
+   "length": 14.0
+  },
+  {
+   "group": 172,
+   "name": "Stoplog Slab West",
+   "zone": "terrace",
+   "kind": "pad",
+   "pos": [
+    10.227,
+    -0.44,
+    3.84
+   ],
+   "edges": 4,
+   "length": 8.6
+  },
+  {
+   "group": 173,
+   "name": "Stoplog Slab East",
+   "zone": "terrace",
+   "kind": "pad",
+   "pos": [
+    29.24,
+    -0.44,
+    3.993
+   ],
+   "edges": 2,
+   "length": 6.53
+  },
+  {
+   "group": 93,
+   "name": "Walk Ramp",
+   "zone": "terrace",
+   "kind": "bank",
+   "pos": [
+    46.0,
+    3.441,
+    -12.456
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 94,
+   "name": "Viaduct Pier One",
+   "zone": "channel",
+   "kind": "quarter",
+   "pos": [
+    -24.617,
+    1.9,
+    20.0
+   ],
+   "edges": 1,
+   "length": 11.4
+  },
+  {
+   "group": 95,
+   "name": "Viaduct Pier Two",
+   "zone": "channel",
+   "kind": "quarter",
+   "pos": [
+    -1.5,
+    1.9,
+    20.883
+   ],
+   "edges": 1,
+   "length": 11.4
+  },
+  {
+   "group": 96,
+   "name": "Viaduct Pier Three",
+   "zone": "channel",
+   "kind": "quarter",
+   "pos": [
+    22.617,
+    1.9,
+    21.0
+   ],
+   "edges": 1,
+   "length": 11.4
+  },
+  {
+   "group": 97,
+   "name": "Viaduct Pier Four",
+   "zone": "channel",
+   "kind": "quarter",
+   "pos": [
+    46.5,
+    1.9,
+    20.883
+   ],
+   "edges": 1,
+   "length": 11.4
+  },
+  {
+   "group": 98,
+   "name": "The Weir",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    10.917,
+    0.85,
+    22.667
+   ],
+   "edges": 4,
+   "length": 17.4
+  },
+  {
+   "group": 99,
+   "name": "Baffle 1",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    36.783,
+    0.9,
+    18.217
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 100,
+   "name": "Baffle 2",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    36.783,
+    0.9,
+    21.517
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 101,
+   "name": "Baffle 3",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    36.783,
+    0.9,
+    24.817
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 102,
+   "name": "Baffle 4",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    33.283,
+    0.9,
+    19.517
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 103,
+   "name": "Baffle 5",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    33.283,
+    0.9,
+    22.867
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 104,
+   "name": "Baffle 6",
+   "zone": "channel",
+   "kind": "ledge",
+   "pos": [
+    33.283,
+    0.9,
+    26.217
+   ],
+   "edges": 4,
+   "length": 5.2
+  },
+  {
+   "group": 105,
+   "name": "Pipe Bridge",
+   "zone": "channel",
+   "kind": "rail",
+   "pos": [
+    -14.05,
+    0.74,
+    21.55
+   ],
+   "edges": 1,
+   "length": 9.0
+  },
+  {
+   "group": 106,
+   "name": "The Elbow",
+   "zone": "elbow",
+   "kind": "quarter",
+   "pos": [
+    -32.463,
+    0.401,
+    11.992
+   ],
+   "edges": 1,
+   "length": 20.43
+  },
+  {
+   "group": 107,
+   "name": "Forecourt Bank West",
+   "zone": "elbow",
+   "kind": "bank",
+   "pos": [
+    -19.0,
+    1.513,
+    10.285
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 108,
+   "name": "Forecourt Bank East",
+   "zone": "elbow",
+   "kind": "bank",
+   "pos": [
+    -12.667,
+    1.451,
+    10.392
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 109,
+   "name": "Elbow Deck",
+   "zone": "elbow",
+   "kind": "ledge",
+   "pos": [
+    -36.667,
+    2.6,
+    16.724
+   ],
+   "edges": 2,
+   "length": 10.76
+  },
+  {
+   "group": 110,
+   "name": "Spillway Chute",
+   "zone": "spillway",
+   "kind": "bank",
+   "pos": [
+    50.467,
+    2.096,
+    -37.114
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 111,
+   "name": "Flip Bucket",
+   "zone": "spillway",
+   "kind": "kicker",
+   "pos": [
+    54.933,
+    0.843,
+    -5.745
+   ],
+   "edges": 2,
+   "length": 9.51
+  },
+  {
+   "group": 112,
+   "name": "Flip Landing",
+   "zone": "spillway",
+   "kind": "bank",
+   "pos": [
+    57.367,
+    1.804,
+    2.427
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 113,
+   "name": "Training Wall",
+   "zone": "spillway",
+   "kind": "ledge",
+   "pos": [
+    52.133,
+    1.003,
+    -32.133
+   ],
+   "edges": 2,
+   "length": 61.66
+  },
+  {
+   "group": 114,
+   "name": "Lane Ledge",
+   "zone": "spillway",
+   "kind": "ledge",
+   "pos": [
+    52.133,
+    0.85,
+    -9.267
+   ],
+   "edges": 2,
+   "length": 16.47
+  },
+  {
+   "group": 115,
+   "name": "Landing Ledge",
+   "zone": "spillway",
+   "kind": "ledge",
+   "pos": [
+    52.133,
+    1.78,
+    3.261
+   ],
+   "edges": 2,
+   "length": 19.86
+  },
+  {
+   "group": 116,
+   "name": "The Fan",
+   "zone": "spillway",
+   "kind": "bank",
+   "pos": [
+    49.095,
+    1.232,
+    -2.367
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 174,
+   "name": "Hoist Plinth",
+   "zone": "spillway",
+   "kind": "pad",
+   "pos": [
+    61.933,
+    5.18,
+    -48.267
+   ],
+   "edges": 2,
+   "length": 5.33
+  },
+  {
+   "group": 117,
+   "name": "Sluice Gates",
+   "zone": "spillway",
+   "kind": "wall",
+   "pos": [
+    55.55,
+    9.8,
+    -53.062
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 188,
+   "name": "Crest Sill",
+   "zone": "spillway",
+   "kind": "ledge",
+   "pos": [
+    57.433,
+    4.895,
+    -44.658
+   ],
+   "edges": 1,
+   "length": 4.9
+  },
+  {
+   "group": 119,
+   "name": "Haul Parapet Middle",
+   "zone": "haulroad",
+   "kind": "ledge",
+   "pos": [
+    60.667,
+    4.058,
+    -29.333
+   ],
+   "edges": 3,
+   "length": 49.62
+  },
+  {
+   "group": 120,
+   "name": "Haul Parapet Bottom",
+   "zone": "haulroad",
+   "kind": "ledge",
+   "pos": [
+    60.333,
+    2.139,
+    -6.667
+   ],
+   "edges": 2,
+   "length": 25.94
+  },
+  {
+   "group": 121,
+   "name": "Landing Parapet",
+   "zone": "haulroad",
+   "kind": "ledge",
+   "pos": [
+    60.667,
+    1.367,
+    4.422
+   ],
+   "edges": 3,
+   "length": 23.03
+  },
+  {
+   "group": 122,
+   "name": "Upper Haul Gap",
+   "zone": "haulroad",
+   "kind": "gap",
+   "pos": [
+    60.106,
+    4.58,
+    -41.573
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 123,
+   "name": "Lower Haul Gap",
+   "zone": "haulroad",
+   "kind": "gap",
+   "pos": [
+    60.427,
+    2.441,
+    -15.667
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 124,
+   "name": "Haul Kerb",
+   "zone": "haulroad",
+   "kind": "ledge",
+   "pos": [
+    66.7,
+    3.115,
+    -18.667
+   ],
+   "edges": 1,
+   "length": 48.04
+  },
+  {
+   "group": 125,
+   "name": "Outfall North Wall",
+   "zone": "outfall",
+   "kind": "quarter",
+   "pos": [
+    63.201,
+    0.974,
+    16.439
+   ],
+   "edges": 1,
+   "length": 4.4
+  },
+  {
+   "group": 126,
+   "name": "Outfall Hip",
+   "zone": "outfall",
+   "kind": "hip",
+   "pos": [
+    59.281,
+    0.837,
+    16.797
+   ],
+   "edges": 1,
+   "length": 0.94
+  },
+  {
+   "group": 127,
+   "name": "Outfall East Wall",
+   "zone": "outfall",
+   "kind": "quarter",
+   "pos": [
+    58.991,
+    1.017,
+    23.5
+   ],
+   "edges": 1,
+   "length": 8.37
+  },
+  {
+   "group": 128,
+   "name": "Outfall Corner",
+   "zone": "outfall",
+   "kind": "quarter",
+   "pos": [
+    56.831,
+    0.749,
+    30.285
+   ],
+   "edges": 1,
+   "length": 10.83
+  },
+  {
+   "group": 129,
+   "name": "Outfall South Wall",
+   "zone": "outfall",
+   "kind": "quarter",
+   "pos": [
+    47.497,
+    1.402,
+    31.487
+   ],
+   "edges": 1,
+   "length": 5.37
+  },
+  {
+   "group": 130,
+   "name": "Levee Bank One",
+   "zone": "outfall",
+   "kind": "bank",
+   "pos": [
+    38.687,
+    1.789,
+    30.741
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 131,
+   "name": "East Drain",
+   "zone": "outfall",
+   "kind": "hip",
+   "pos": [
+    28.822,
+    1.576,
+    31.292
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 132,
+   "name": "Levee Bank Two",
+   "zone": "outfall",
+   "kind": "bank",
+   "pos": [
+    18.81,
+    1.789,
+    30.741
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 133,
+   "name": "Levee Bank Three",
+   "zone": "outfall",
+   "kind": "bank",
+   "pos": [
+    7.81,
+    1.789,
+    30.741
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 134,
+   "name": "Levee Bank Four",
+   "zone": "outfall",
+   "kind": "bank",
+   "pos": [
+    -4.762,
+    1.789,
+    30.741
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 135,
+   "name": "West Drain",
+   "zone": "outfall",
+   "kind": "hip",
+   "pos": [
+    -16.178,
+    1.576,
+    31.292
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 136,
+   "name": "Levee Bank Five",
+   "zone": "outfall",
+   "kind": "bank",
+   "pos": [
+    -27.5,
+    1.789,
+    30.741
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 175,
+   "name": "Landing Stage",
+   "zone": "outfall",
+   "kind": "quarter",
+   "pos": [
+    -42.417,
+    1.705,
+    30.346
+   ],
+   "edges": 1,
+   "length": 11.71
+  },
+  {
+   "group": 139,
+   "name": "River Parapet 6",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    -36.0,
+    3.7,
+    36.733
+   ],
+   "edges": 2,
+   "length": 25.5
+  },
+  {
+   "group": 140,
+   "name": "River Parapet 5",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    -25.167,
+    3.7,
+    36.867
+   ],
+   "edges": 2,
+   "length": 39.5
+  },
+  {
+   "group": 141,
+   "name": "River Parapet 4",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    -5.417,
+    3.7,
+    36.867
+   ],
+   "edges": 2,
+   "length": 39.5
+  },
+  {
+   "group": 142,
+   "name": "River Parapet 3",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    14.333,
+    3.7,
+    36.867
+   ],
+   "edges": 2,
+   "length": 39.5
+  },
+  {
+   "group": 143,
+   "name": "River Parapet 2",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    34.083,
+    3.7,
+    36.867
+   ],
+   "edges": 2,
+   "length": 39.5
+  },
+  {
+   "group": 144,
+   "name": "River Parapet 1",
+   "zone": "outfall",
+   "kind": "ledge",
+   "pos": [
+    55.75,
+    3.7,
+    36.733
+   ],
+   "edges": 2,
+   "length": 25.5
+  },
+  {
+   "group": 176,
+   "name": "Gauge House",
+   "zone": "outfall",
+   "kind": "pad",
+   "pos": [
+    63.333,
+    3.38,
+    29.1
+   ],
+   "edges": 4,
+   "length": 13.2
+  },
+  {
+   "group": 145,
+   "name": "Counting House",
+   "zone": "fishladder",
+   "kind": "pad",
+   "pos": [
+    -43.25,
+    5.3,
+    -42.417
+   ],
+   "edges": 4,
+   "length": 16.0
+  },
+  {
+   "group": 189,
+   "name": "Screens Quarter",
+   "zone": "fishladder",
+   "kind": "quarter",
+   "pos": [
+    -43.238,
+    5.938,
+    -37.067
+   ],
+   "edges": 1,
+   "length": 4.4
+  },
+  {
+   "group": 146,
+   "name": "Fish Steps One",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    4.68,
+    -32.4
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 147,
+   "name": "Fish Steps Two",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    3.88,
+    -23.6
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 148,
+   "name": "Fish Steps Three",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    3.08,
+    -14.8
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 149,
+   "name": "Fish Steps Four",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    2.307,
+    -6.0
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 150,
+   "name": "Fish Steps Five",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    1.573,
+    2.8
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 151,
+   "name": "Fish Steps Six",
+   "zone": "fishladder",
+   "kind": "stairs",
+   "pos": [
+    -38.667,
+    0.84,
+    11.6
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 152,
+   "name": "Eel Rail",
+   "zone": "fishladder",
+   "kind": "rail",
+   "pos": [
+    -39.493,
+    3.097,
+    -11.309
+   ],
+   "edges": 1,
+   "length": 50.94
+  },
+  {
+   "group": 183,
+   "name": "Fish Pool Weirs",
+   "zone": "fishladder",
+   "kind": "bump",
+   "pos": [
+    -44.507,
+    2.772,
+    -7.238
+   ],
+   "edges": 0,
+   "length": 0
+  },
+  {
+   "group": 161,
+   "name": "Pool Wall West",
+   "zone": "fishladder",
+   "kind": "ledge",
+   "pos": [
+    -47.067,
+    3.061,
+    -5.667
+   ],
+   "edges": 2,
+   "length": 107.53
+  },
+  {
+   "group": 162,
+   "name": "Pool Wall East",
+   "zone": "fishladder",
+   "kind": "ledge",
+   "pos": [
+    -42.067,
+    3.061,
+    -5.667
+   ],
+   "edges": 2,
+   "length": 107.53
+  },
+  {
+   "group": 163,
+   "name": "Towpath Kerb",
+   "zone": "fishladder",
+   "kind": "ledge",
+   "pos": [
+    -51.333,
+    2.981,
+    -5.667
+   ],
+   "edges": 1,
+   "length": 53.96
+  },
+  {
+   "group": 165,
+   "name": "Plaza Parapet",
+   "zone": "fishladder",
+   "kind": "ledge",
+   "pos": [
+    -36.667,
+    4.967,
+    -23.0
+   ],
+   "edges": 4,
+   "length": 44.21
+  },
+  {
+   "group": 166,
+   "name": "Retaining Wall Ledge",
+   "zone": "fishladder",
+   "kind": "ledge",
+   "pos": [
+    -36.333,
+    4.2,
+    1.933
+   ],
+   "edges": 3,
+   "length": 34.67
+  },
+  {
+   "group": 193,
+   "name": "Pallets",
+   "zone": "forecourt",
+   "kind": "pad",
+   "pos": [
+    -35.4,
+    3.03,
+    -7.367
+   ],
+   "edges": 2,
+   "length": 2.4
+  },
+  {
+   "group": 194,
+   "name": "Timber Stack",
+   "zone": "basin",
+   "kind": "ledge",
+   "pos": [
+    16.6,
+    5.7,
+    -54.633
+   ],
+   "edges": 1,
+   "length": 3.6
+  },
+  {
+   "group": 195,
+   "name": "Road Barriers",
+   "zone": "haulroad",
+   "kind": "ledge",
+   "pos": [
+    65.3,
+    1.22,
+    10.067
+   ],
+   "edges": 2,
+   "length": 12.0
+  },
+  {
+   "group": 196,
+   "name": "Stoplogs",
+   "zone": "terrace",
+   "kind": "ledge",
+   "pos": [
+    -7.1,
+    -0.16,
+    4.9
+   ],
+   "edges": 1,
+   "length": 3.0
+  },
+  {
+   "group": 197,
+   "name": "Crates",
+   "zone": "hall",
+   "kind": "pad",
+   "pos": [
+    42.3,
+    3.03,
+    -18.05
+   ],
+   "edges": 0,
+   "length": 0
+  }
+ ],
+ "sun": {
+  "azimuth": 232.0,
+  "elevation": 23.0
+ },
+ "materials": {
+  "brick_paving": {
+   "surf": "brick",
+   "color": [
+    0.34,
+    0.17,
+    0.13
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "brick_bank": {
+   "surf": "brick",
+   "color": [
+    0.36,
+    0.19,
+    0.15
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "brick_wall": {
+   "surf": "brick",
+   "color": [
+    0.38,
+    0.2,
+    0.15
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0
+  },
+  "brick_infill": {
+   "surf": "brick",
+   "color": [
+    0.36,
+    0.08,
+    0.06
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0
+  },
+  "brick_sett": {
+   "surf": "brick",
+   "color": [
+    0.3,
+    0.22,
+    0.19
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "granite": {
+   "surf": "granite",
+   "color": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0
+  },
+  "granite_nosing": {
+   "surf": "granite",
+   "color": [
+    0.33,
+    0.33,
+    0.34
+   ],
+   "roughness": 0.65,
+   "metallic": 0.0
+  },
+  "granite_ashlar": {
+   "surf": "granite",
+   "color": [
+    0.45,
+    0.43,
+    0.39
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "granite_rust": {
+   "surf": "granite",
+   "color": [
+    0.43,
+    0.41,
+    0.37
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0
+  },
+  "conc_smooth": {
+   "surf": "smooth",
+   "color": [
+    0.5,
+    0.5,
+    0.49
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0
+  },
+  "conc_slab": {
+   "surf": "smooth",
+   "color": [
+    0.46,
+    0.45,
+    0.43
+   ],
+   "roughness": 0.65,
+   "metallic": 0.0
+  },
+  "conc_worn": {
+   "surf": "concrete",
+   "color": [
+    0.42,
+    0.41,
+    0.38
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  },
+  "conc_pale": {
+   "surf": "concrete",
+   "color": [
+    0.58,
+    0.56,
+    0.52
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  },
+  "conc_board": {
+   "surf": "concrete",
+   "color": [
+    0.38,
+    0.36,
+    0.33
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "conc_wall": {
+   "surf": "concrete",
+   "color": [
+    0.44,
+    0.43,
+    0.4
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0
+  },
+  "plinth_white": {
+   "surf": "concrete",
+   "color": [
+    0.74,
+    0.73,
+    0.7
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  },
+  "steel_brown": {
+   "surf": "steel",
+   "color": [
+    0.31,
+    0.22,
+    0.17
+   ],
+   "roughness": 0.6,
+   "metallic": 0.2
+  },
+  "steel_dark": {
+   "surf": "steel",
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "roughness": 0.45,
+   "metallic": 0.6
+  },
+  "steel_rivet": {
+   "surf": "steel",
+   "color": [
+    0.23,
+    0.21,
+    0.2
+   ],
+   "roughness": 0.5,
+   "metallic": 0.5
+  },
+  "steel_coping": {
+   "surf": "steel",
+   "color": [
+    0.3,
+    0.28,
+    0.26
+   ],
+   "roughness": 0.35,
+   "metallic": 0.8
+  },
+  "steel_nosing": {
+   "surf": "steel",
+   "color": [
+    0.13,
+    0.12,
+    0.12
+   ],
+   "roughness": 0.4,
+   "metallic": 0.7
+  },
+  "iron": {
+   "surf": "steel",
+   "color": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "roughness": 0.6,
+   "metallic": 0.4
+  },
+  "tile_floor": {
+   "surf": "tile",
+   "color": [
+    0.48,
+    0.45,
+    0.39
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0
+  },
+  "tile_cream": {
+   "surf": "tile",
+   "color": [
+    0.66,
+    0.61,
+    0.5
+   ],
+   "roughness": 0.35,
+   "metallic": 0.0
+  },
+  "tile_green": {
+   "surf": "tile",
+   "color": [
+    0.14,
+    0.27,
+    0.2
+   ],
+   "roughness": 0.35,
+   "metallic": 0.0
+  },
+  "mosaic": {
+   "surf": "tile",
+   "color": [
+    0.3,
+    0.36,
+    0.48
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0
+  },
+  "marble": {
+   "surf": "granite",
+   "color": [
+    0.66,
+    0.64,
+    0.6
+   ],
+   "roughness": 0.35,
+   "metallic": 0.0
+  },
+  "plaster": {
+   "surf": "concrete",
+   "color": [
+    0.6,
+    0.57,
+    0.49
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0
+  },
+  "timber": {
+   "surf": "wood",
+   "color": [
+    0.3,
+    0.2,
+    0.12
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  },
+  "leaves": {
+   "surf": "leaves",
+   "color": [
+    0.4,
+    0.24,
+    0.09
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "gravel": {
+   "surf": "gravel",
+   "color": [
+    0.44,
+    0.41,
+    0.36
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "grass": {
+   "surf": "grass",
+   "color": [
+    0.22,
+    0.27,
+    0.12
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "stone_wall": {
+   "surf": "rough",
+   "color": [
+    0.36,
+    0.34,
+    0.31
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "slate": {
+   "surf": "rough",
+   "color": [
+    0.2,
+    0.21,
+    0.24
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0
+  },
+  "glass": {
+   "surf": "smooth",
+   "color": [
+    0.2,
+    0.25,
+    0.27
+   ],
+   "roughness": 0.15,
+   "metallic": 0.0
+  },
+  "ivy": {
+   "surf": "leaves",
+   "color": [
+    0.13,
+    0.2,
+    0.08
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "bark": {
+   "surf": "wood",
+   "color": [
+    0.17,
+    0.13,
+    0.1
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "machine_green": {
+   "surf": "steel",
+   "color": [
+    0.13,
+    0.22,
+    0.18
+   ],
+   "roughness": 0.5,
+   "metallic": 0.3
+  },
+  "copper": {
+   "surf": "steel",
+   "color": [
+    0.45,
+    0.25,
+    0.15
+   ],
+   "roughness": 0.45,
+   "metallic": 0.7
+  },
+  "river_bed": {
+   "surf": "rough",
+   "color": [
+    0.16,
+    0.16,
+    0.13
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0
+  },
+  "water": {
+   "surf": "smooth",
+   "color": [
+    0.1,
+    0.14,
+    0.14
+   ],
+   "roughness": 0.08,
+   "metallic": 0.0
+  },
+  "lamp_glass": {
+   "surf": "smooth",
+   "color": [
+    0.8,
+    0.78,
+    0.7
+   ],
+   "roughness": 0.2,
+   "metallic": 0.0
+  },
+  "prop": {
+   "surf": "wood",
+   "color": [
+    0.42,
+    0.33,
+    0.2
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0
+  }
+ }
+}

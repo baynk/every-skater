@@ -1,0 +1,122 @@
+JITTER  31 lines (31 of them cover every obstacle that is in one), as they are on their tapes: 31
+every press and release moved by up to 0.1 s on its own, 20 times a line; the line lands = nobody falls or stumbles, all its obstacles in one line
+  the middle line lands in 35.0% by place (hands that press when they get there), 30.0% by the clock, steering and balance corrected, 10.0% as on the tape
+  of all plays: 43.5%, 33.1%, 20.6%; lines that land in more than half of their plays: 9 of 31 (29%) by place, 7 of 31 (23%) by the clock
+  the same tricks by the same names: 38.2%, 31.6%, 20.5%; tricks landed in order before the first that was not: 54.7%, 47.9%, 38.7%
+everything shifted together, the line lands: -0.10 s: 35.5%, 32.3%, 12.9%; -0.05 s: 54.8%, 45.2%, 22.6%; +0.05 s: 51.6%, 41.9%, 19.4%; +0.10 s: 25.8%, 35.5%, 22.6%
+the same 31 lines practised (every press moved to the middle of its window first), by place: the middle line lands in 55.0%, of all plays 50.8%, 16 of 31 lines in more than half of their plays; same tricks 47.9%; at up to 0.05 s the line lands in 67.7%
+the ten that land least often, and what went wrong first (by place; tick of the line's tape on the average, where he was, what; on the way to which trick):
+  46>13>19                     0 of 20 by place, 0 of 20 by the clock
+       6 times  tick   220  RIDE   no flip or spin into a grind: he landed beside it or on it and did not lock (late)   (Ollie to Frontside 50-50, trick 1 of 3)
+       5 times  tick   220  AIR    no flip or spin into a grind: he landed beside it or on it and did not lock (late)   (Ollie to Frontside 50-50, trick 1 of 3)
+       3 times  tick   586  AIR    no spin: he jumped and landed, and it did not count as that one   (Backside 180, trick 2 of 3)
+  17>23>25>22                  1 of 20 by place, 0 of 20 by the clock
+       4 times  tick  1256  RIDE   fell: Hit the rail   (Laser Flip, trick 6 of 6)
+       2 times  tick   548  AIR    fell: Clipped the ramp   (Ollie, trick 2 of 6)
+       2 times  tick  1204  RIDE   fell: Caught the rail   (Laser Flip, trick 6 of 6)
+  3>184>29                     1 of 20 by place, 1 of 20 by the clock
+       4 times  tick  1076  AIR    no flip or spin into a grind: he had not jumped, or not come down   (Frontside 180 to Switch Frontside Smith Grind, trick 5 of 6)
+       3 times  tick  1055  AIR    fell: Board still turning   (Frontside 180 to Switch Frontside Smith Grind, trick 5 of 6)
+       3 times  tick  1136  AIR    fell: Hit the ramp   (Switch Frontside 180 Laser Flip, trick 6 of 6)
+  3>4>5                        1 of 20 by place, 2 of 20 by the clock
+       5 times  tick   896  AIR    no grind: he had not jumped, or not come down   (Frontside Crooked Grind, trick 6 of 7)
+       3 times  tick   557  AIR    no grind: he had not jumped, or not come down   (Backside 50-50, trick 4 of 7)
+       2 times  tick   947  RIDE   no grind: he landed beside it or on it and did not lock   (Frontside Crooked Grind, trick 6 of 7)
+  147>148>149>151>175>145>2>1  2 of 20 by place, 0 of 20 by the clock
+       3 times  tick   560  AIR    fell: Board still turning   (Switch Backside 180, Fish Steps Four, trick 3 of 15)
+       3 times  tick  2081  RIDE   stumbled: Knocked the block   (Mute, trick 10 of 15)
+       2 times  tick   889  AIR    fell: Landed sideways   (Backside 180, Fish Steps Six, trick 5 of 15)
+  4>41>40                      3 of 20 by place, 5 of 20 by the clock
+       7 times  tick   777  AIR    fell: Came down on the stairs   (Kickflip to Frontside Nosegrind, trick 4 of 5)
+       2 times  tick   387  RIDE   no manual: he caught the edge   (Manual, trick 2 of 5)
+       2 times  tick   431  AIR    stumbled: Clipped the ledge   (Ollie, trick 3 of 5)
+  2>20000>185                  4 of 20 by place, 5 of 20 by the clock
+       7 times  tick   186  RIDE   stumbled: Knocked the wall   (Wallride, trick 1 of 3)
+       4 times  tick   295  AIR    stumbled: Knocked the wall   (Wallride to Fakie, trick 2 of 3)
+       2 times  tick   342  AIR    no wall: he bumped into something   (Wallride to Fakie, trick 2 of 3)
+  20>4>51                      5 of 20 by place, 1 of 20 by the clock
+       6 times  tick   613  RIDE   the line closed   (Backside Noseslide, trick 3 of 4)
+       5 times  tick    97  RIDE   fell: Caught the steps   (Frontside Nosegrind, trick 1 of 4)
+       2 times  tick    76  AIR    fell: Hit the rail   (Frontside Nosegrind, trick 1 of 4)
+  40>30>43                     5 of 20 by place, 2 of 20 by the clock
+      15 times  tick   280  RIDE   no manual: he landed beside it or on it and did not get to it   (Manual, trick 2 of 3)
+  46>44>51                     5 of 20 by place, 3 of 20 by the clock
+      10 times  tick   238  AIR    no flip: he jumped and landed, and it did not count as that one   (Frontside Shove-It, trick 2 of 3)
+       3 times  tick   231  AIR    no flip: he had not jumped, or not come down   (Frontside Shove-It, trick 2 of 3)
+       1 times  tick    93  AIR    fell: Hung up on the ledge   (Frontside Shove-It to Backside Nosegrind, trick 1 of 3)
+what went wrong first in the plays that did not land, over all lines as they are (by place; kind of trick that was due, where he was, what; a play to look at):
+    27 times in  5 lines  flip                           AIR    no flip: he jumped and landed, and it did not count as that one   e.g. --key "6>190>8" --play 2 (Frontside Shove-It 11, Kickflip 8, Hardflip 4)
+    18 times in  4 lines  spin                           AIR    no spin: he jumped and landed, and it did not count as that one   e.g. --key "46>13>19" --play 0 (Backside 180 9, 360 Flip 7, Switch Frontside 180 2)
+    16 times in  5 lines  spin                           AIR    fell: Landed sideways   e.g. --key "147>148>149>151>175>145>2>1" --play 1 (Backside 180 11, Backside 180, Fish Steps Six 2, Backside 180, Fish Steps Two 1)
+    16 times in  4 lines  flip                           RIDE   no flip: he jumped and landed, and it did not count as that one   e.g. --key "6>190>8" --play 8 (Heelflip 11, Switch Inward Heelflip 3, Inward Heelflip 1)
+    15 times in  5 lines  spin                           RIDE   no spin: he jumped and landed, and it did not count as that one   e.g. --key "46>13>19" --play 4 (Backside 180 6, 360 Flip 6, Switch Frontside 180 3)
+    15 times in  1 lines  manual                         RIDE   no manual: he landed beside it or on it and did not get to it   e.g. --key "40>30>43" --play 0 (Manual 15)
+    10 times in  2 lines  grind                          AIR    no grind: he had not jumped, or not come down   e.g. --key "3>4>5" --play 0 (Frontside Crooked Grind 5, Backside 50-50 3, Backside 5-0 2)
+     9 times in  4 lines  flip or spin into a grind      RIDE   no flip or spin into a grind: he landed beside it or on it and did not lock (late)   e.g. --key "46>13>19" --play 2 (Ollie to Frontside 50-50 6, Kickflip to Frontside Nosegrind 1, Laser Flip to Backside 5-0 1)
+     9 times in  1 lines  manual                         RIDE   fell: Hit the rail   e.g. --key "16>17>25" --play 2 (Manual 9)
+     8 times in  3 lines  grind                          RIDE   no grind: he landed beside it or on it and did not lock   e.g. --key "3>4>5" --play 15 (Backside 5-0 4, Frontside Crooked Grind 2, Frontside Nosegrind 2)
+     8 times in  1 lines  spin                           RIDE   fell: Caught the ledge   e.g. --key "4>9>165" --play 3 (360 Flip 8)
+     7 times in  2 lines  flip or spin into a grind      AIR    no flip or spin into a grind: he landed beside it or on it and did not lock (late)   e.g. --key "46>13>19" --play 1 (Ollie to Frontside 50-50 5, Frontside 180 to Switch Frontside Smith Grind 2)
+     7 times in  1 lines  wall                           RIDE   stumbled: Knocked the wall   e.g. --key "2>20000>185" --play 0 (Wallride 7)
+     7 times in  1 lines  flip or spin into a grind      AIR    fell: Came down on the stairs   e.g. --key "4>41>40" --play 1 (Kickflip to Frontside Nosegrind 7)
+     6 times in  2 lines  air                            RIDE   the line closed   e.g. --key "147>148>149>151>175>145>2>1" --play 6 (Air 4, Ollie 2)
+     6 times in  3 lines  grab                           RIDE   the line closed   e.g. --key "147>148>149>151>175>145>2>1" --play 7 (Switch Method 3, Switch Stalefish 2, Mute 1)
+what went wrong first in the plays that did not land, over all lines practised (by place; kind of trick that was due, where he was, what; a play to look at):
+    26 times in  7 lines  flip                           AIR    no flip: he jumped and landed, and it did not count as that one   e.g. --key "6>190>8" --play 0 (Frontside Shove-It 13, Kickflip 5, Switch Inward Heelflip 3)
+    18 times in  5 lines  spin                           AIR    no spin: he jumped and landed, and it did not count as that one   e.g. --key "46>13>19" --play 8 (360 Flip 10, Backside 180 6, Switch Frontside 180 2)
+    17 times in  1 lines  manual                         RIDE   no manual: he landed beside it or on it and did not get to it   e.g. --key "40>30>43" --play 0 (Manual 17)
+    16 times in  6 lines  spin                           RIDE   no spin: he jumped and landed, and it did not count as that one   e.g. --key "147>148>149>151>175>145>2>1" --play 16 (Switch Frontside 180 8, Backside 180 5, 360 Flip 2)
+    12 times in  3 lines  grab                           RIDE   no grab: he jumped and landed, and it did not count as that one   e.g. --key "191>8>7" --play 1 (Mute 6, Nosegrab 5, Switch Stalefish 1)
+    10 times in  7 lines  spin                           AIR    fell: Landed sideways   e.g. --key "147>148>149>151>175>145>2>1" --play 11 (Backside 180 5, Frontside 180 2, Backside 180, Fish Steps Two 1)
+     9 times in  2 lines  grind                          RIDE   the line closed   e.g. --key "40>28>49" --play 3 (Backside 50-50 5, Frontside Nosegrind 4)
+     9 times in  1 lines  flip or spin into a grind      AIR    fell: Came down on the stairs   e.g. --key "4>41>40" --play 0 (Kickflip to Frontside Nosegrind 9)
+     8 times in  1 lines  slide                          RIDE   the line closed   e.g. --key "20>4>51" --play 1 (Backside Noseslide 8)
+     7 times in  5 lines  flip                           RIDE   no flip: he jumped and landed, and it did not count as that one   e.g. --key "147>148>149>151>175>145>2>1" --play 12 (Switch Inward Heelflip 2, Inward Heelflip 2, Switch Hardflip, Fish Steps Three 1)
+     7 times in  6 lines  flip                           AIR    fell: Landed before the catch   e.g. --key "6>190>8" --play 12 (Switch Inward Heelflip 2, Heelflip 2, Frontside Shove-It 1)
+     6 times in  3 lines  grab                           RIDE   the line closed   e.g. --key "147>148>149>151>175>145>2>1" --play 9 (Switch Stalefish 3, Switch Method 2, Mute 1)
+     6 times in  2 lines  flip or spin into a grind      RIDE   stumbled: Knocked the ledge   e.g. --key "184>41>39" --play 6 (Frontside Shove-It to Backside Smith Grind 3, Frontside 180 to Switch Frontside Smith Grind 3)
+     5 times in  2 lines  air                            RIDE   the line closed   e.g. --key "147>148>149>151>175>145>2>1" --play 8 (Ollie 3, Air 2)
+     5 times in  3 lines  flip or spin into a grind      RIDE   no flip or spin into a grind: he bumped into something   e.g. --key "46>13>19" --play 9 (Frontside Shove-It to Backside Smith Grind 3, Ollie to Frontside 50-50 1, Hardflip to Backside 5-0 1)
+     5 times in  3 lines  grind                          RIDE   no grind: he landed beside it or on it and did not lock   e.g. --key "3>4>5" --play 4 (Frontside Nosegrind 2, Backside 5-0 2, Frontside Crooked Grind 1)
+the line closed first in 34 plays: in 23 of them everything before was as on the tape (3 where the tape itself had less than 0.5 s left; e.g. --key "2>20000>185" --play 19); in the others something else had come first: flip instead of flip or spin into a grind 4 (e.g. --key "21>24>106" --play 4), flip or spin into a grind instead of spin 2 (e.g. --key "147>148>149>151>175>145>2>1" --play 5), another grab instead of that one 2 (e.g. --key "40>28>49" --play 4), another flip instead of that one 1 (e.g. --key "147>148>149>151>175>145>2>1" --play 7), slide instead of spin 1 (e.g. --key "147>148>149>151>175>145>2>1" --play 19), slide instead of air 1 (e.g. --key "20>4>51" --play 17)
+how near the lines are to closing as they are on their tapes: of 67 waits between two tricks (rolling) the line has less than 0.3 s left in 4, less than 0.5 s in 7, less than 1.0 s in 20
+on bars: 190 locks in the shaken plays, 0 of them from between 0.10 and 0.12 m over the bar (a truck on it first; told, not judged), at most 0.000 m
+what ended the line (by sight): an obstacle was missed 110, the line closed 34, stumbled: Knocked the wall 23, fell: Landed sideways 22, fell: Hit the rail 22, stumbled: Knocked the ledge 21, fell: Hit the hubba 15, fell: Caught the ledge 13, fell: Came down on the stairs 10, fell: Hit the ramp 9, fell: Board still turning 8, fell: Hung up on the ledge 8, fell: Landed before the catch 7, stumbled: Knocked the hubba 6
+what came instead of the first trick that was not the same: another flip or spin into a grind instead of that one 62, flip instead of flip or spin into a grind 23, stumbled: Knocked the wall 21, another manual instead of that one 19, fell: Landed sideways 18, air instead of flip or spin into a grind 15, another flip instead of that one 14, air instead of grind 14, another grab instead of that one 12, nothing more landed 10, slide instead of grind 10, flip instead of manual 9, another grind instead of that one 9, fell: Came down on the stairs 8
+most fragile first (by sight, share of the times the trick was landed when all before it was):
+  flip or spin into a grind     43.8%  of 226
+  grind                         71.7%  of 184
+  manual                        72.3%  of 137
+  wall                          74.4%  of 82
+  spin                          82.7%  of 278
+  grab                          86.5%  of 148
+  slide                         88.5%  of 87
+  air                           88.6%  of 201
+  flip                          90.2%  of 451
+windows: one press moved alone, everything else on time: share that stays up (and in the line) at -0.10, -0.05, +0.05, +0.10 s; the same trick; what went wrong
+  LOCK up        before grind                           3    67%  67% 100%  67%   same  67%  67% 100%  67%   early: nothing more landed 4, late: nothing more landed 1
+  POP up         before wall                            8   100% 100% 100%  75%   same 100% 100% 100%  75%   late: stumbled: Clipped the wall 2, late: stumbled: Knocked the wall 1
+  POP up         before flip or spin into a grind      18    89%  89%  89%  89%   same  56%  61%  44%  50%   early: flip instead of flip or spin into a grind 4, late: air instead of flip or spin into a grind 3, late: flip instead of flip or spin into a grind 3
+  POP up         before flip                           17    94% 100% 100%  88%   same  94% 100%  53%  71%   early: fell: Landed before the catch 2, late: flip or spin into a grind instead of flip 2, late: air instead of flip 1
+  POP up         before grind                          14    86%  93% 100% 100%   same  71%  79%  86%  64%   early: flip instead of grind 3, early: fell: Hung up on the ledge 1
+  POP down       before flip or spin into a grind      18    89%  94% 100% 100%   same  89%  89%  94%  94%   early: flip instead of flip or spin into a grind 3, early: air instead of flip or spin into a grind 2
+  LOCK down      before grind                          12   100% 100% 100%  92%   same 100% 100% 100%  92%   late: air instead of grind 2
+  RIGHT up       before spin                           12    92% 100% 100% 100%   same  92% 100% 100% 100%   early: fell: Hung up on the ledge 1, late: fell: Hung up on the ledge 1
+  POP up         before spin                           14   100% 100%  93%  93%   same 100% 100%  71%  86%   late: flip instead of spin 3
+  FLIP down      before flip                           25   100% 100% 100% 100%   same  96%  92% 100% 100%   
+  FLIP down      before flip or spin into a grind      16   100% 100% 100% 100%   same  75% 100%  94% 100%   
+  FLIP up        before flip                           34   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  FLIP up        before flip or spin into a grind      11   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  GRAB down      before grab                           10   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  GRAB up        before grab                           10   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK down      before flip or spin into a grind      14   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK up        before air                            11   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK up        before flip                           12   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP down       before flip                           17   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP down       before grab                            8   100% 100% 100% 100%   same  88%  88% 100% 100%   
+  POP down       before grind                          14   100% 100% 100% 100%   same 100% 100% 100%  86%   
+  POP down       before spin                           14   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP down       before wall                            8   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP up         before grab                            8   100% 100% 100% 100%   same  88%  88% 100%  50%   
+  RIGHT down     before spin                           12   100% 100% 100% 100%   same 100% 100% 100% 100%   
+broke on: Nose Manual 22, Frontside 180 to Switch Frontside Smith Grind 21, Frontside Nosegrind 20, Ollie 19, Kickflip to Frontside 50-50 19, Ollie to Frontside 50-50 17, Manual 16, Frontside Shove-It to Backside Smith Grind 16, Switch Frontside 180 14, Backside 180 14, 360 Flip 12, Wallride 11

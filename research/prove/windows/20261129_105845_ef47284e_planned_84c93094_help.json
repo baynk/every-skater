@@ -1,0 +1,3489 @@
+{
+ "level": "45fea00589",
+ "sim": "c3a424e0",
+ "programs": "361c",
+ "lines": 91,
+ "covering_every_obstacle": 46,
+ "replayed_exactly": 91,
+ "same": {
+  "plain": 0.0,
+  "steered": 0.260989010989011,
+  "sight": 0.3791208791208791
+ },
+ "line": {
+  "plain": 0.0,
+  "steered": 0.3516483516483517,
+  "sight": 0.5516483516483517
+ },
+ "tricks_in_order": {
+  "plain": 0.0,
+  "steered": 0.44410377358490566,
+  "sight": 0.5136006289308176
+ },
+ "worst": [
+  {
+   "key": "27>106>94>18",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Heelflip to Switch Frontside Lipslide",
+     "no": 9,
+     "of": 10,
+     "state": "RIDE",
+     "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+     "n": 7,
+     "tick": 2767
+    },
+    {
+     "trick": "Switch Heelflip to Switch Frontside Lipslide",
+     "no": 9,
+     "of": 10,
+     "state": "AIR",
+     "what": "no flip or spin into a grind: he had not jumped, or not come down",
+     "n": 3,
+     "tick": 2752
+    },
+    {
+     "trick": "Switch Kickflip",
+     "no": 6,
+     "of": 10,
+     "state": "AIR",
+     "what": "fell: Landed before the catch",
+     "n": 2,
+     "tick": 2023.0
+    }
+   ]
+  },
+  {
+   "key": "106>26>24",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Kickflip",
+     "no": 2,
+     "of": 11,
+     "state": "RIDE",
+     "what": "the line closed",
+     "n": 5,
+     "tick": 822
+    },
+    {
+     "trick": "Pop Shove-It to Backside Feeble Grind",
+     "no": 3,
+     "of": 11,
+     "state": "RIDE",
+     "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+     "n": 5,
+     "tick": 1329
+    },
+    {
+     "trick": "Kickflip",
+     "no": 2,
+     "of": 11,
+     "state": "AIR",
+     "what": "fell: Hung up on the block",
+     "n": 2,
+     "tick": 919.5
+    }
+   ]
+  },
+  {
+   "key": "43>37>46>10",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Inward Heelflip",
+     "no": 3,
+     "of": 6,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 7,
+     "tick": 861
+    },
+    {
+     "trick": "Frontside Smith Grind",
+     "no": 5,
+     "of": 6,
+     "state": "RIDE",
+     "what": "fell: Caught the steps",
+     "n": 3,
+     "tick": 1774
+    },
+    {
+     "trick": "Frontside Smith Grind",
+     "no": 5,
+     "of": 6,
+     "state": "GRIND",
+     "what": "no grind: he landed beside it or on it and did not lock",
+     "n": 2,
+     "tick": 1913.5
+    }
+   ]
+  },
+  {
+   "key": "117>34>10018>44>55",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Laser Flip, Basin Hip Transfer",
+     "no": 5,
+     "of": 9,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 10,
+     "tick": 875.5
+    },
+    {
+     "trick": "Wallride",
+     "no": 4,
+     "of": 9,
+     "state": "RIDE",
+     "what": "no wall: he landed beside it or on it and did not get to it",
+     "n": 7,
+     "tick": 592
+    },
+    {
+     "trick": "Hardflip",
+     "no": 3,
+     "of": 9,
+     "state": "AIR",
+     "what": "fell: Board still turning",
+     "n": 2,
+     "tick": 473.5
+    }
+   ]
+  },
+  {
+   "key": "161>175>106>105>95>98>96>10026",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Backside 360",
+     "no": 5,
+     "of": 18,
+     "state": "AIR",
+     "what": "fell: Landed sideways",
+     "n": 8,
+     "tick": 1044.0
+    },
+    {
+     "trick": "Inward Heelflip",
+     "no": 9,
+     "of": 18,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 3,
+     "tick": 2021
+    },
+    {
+     "trick": "Frontside 180",
+     "no": 6,
+     "of": 18,
+     "state": "AIR",
+     "what": "fell: Landed sideways",
+     "n": 2,
+     "tick": 1280.0
+    }
+   ]
+  },
+  {
+   "key": "10027>131>129>97>80>79",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch 360 Flip",
+     "no": 14,
+     "of": 14,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the hubba",
+     "n": 4,
+     "tick": 2489.0
+    },
+    {
+     "trick": "Heelflip",
+     "no": 6,
+     "of": 14,
+     "state": "RIDE",
+     "what": "the line closed",
+     "n": 3,
+     "tick": 1091
+    },
+    {
+     "trick": "Method",
+     "no": 7,
+     "of": 14,
+     "state": "RIDE",
+     "what": "no grab: he jumped and landed, and it did not count as that one",
+     "n": 3,
+     "tick": 1378
+    }
+   ]
+  },
+  {
+   "key": "43>37>51>61",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    1,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Tailgrab",
+     "no": 4,
+     "of": 10,
+     "state": "RIDE",
+     "what": "no grab: he jumped and landed, and it did not count as that one",
+     "n": 6,
+     "tick": 883.0
+    },
+    {
+     "trick": "Frontside 180",
+     "no": 1,
+     "of": 10,
+     "state": "AIR",
+     "what": "fell: Landed sideways",
+     "n": 5,
+     "tick": 486
+    },
+    {
+     "trick": "Switch Inward Heelflip",
+     "no": 8,
+     "of": 10,
+     "state": "AIR",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 5,
+     "tick": 1827
+    }
+   ]
+  },
+  {
+   "key": "195>125>112",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    3,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Pop Shove-It",
+     "no": 7,
+     "of": 7,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 5,
+     "tick": 1156
+    },
+    {
+     "trick": "Ollie",
+     "no": 3,
+     "of": 7,
+     "state": "AIR",
+     "what": "fell: Landed before the catch",
+     "n": 3,
+     "tick": 441
+    },
+    {
+     "trick": "Switch Laser Flip",
+     "no": 4,
+     "of": 7,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 3,
+     "tick": 534
+    }
+   ]
+  },
+  {
+   "key": "43>37>46",
+   "sight": [
+    2,
+    20
+   ],
+   "steered": [
+    1,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Inward Heelflip",
+     "no": 3,
+     "of": 5,
+     "state": "RIDE",
+     "what": "no flip: he jumped and landed, and it did not count as that one",
+     "n": 6,
+     "tick": 861.5
+    },
+    {
+     "trick": "Frontside Smith Grind",
+     "no": 5,
+     "of": 5,
+     "state": "RIDE",
+     "what": "no grind: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 1929.5
+    },
+    {
+     "trick": "Switch Backside 180",
+     "no": 2,
+     "of": 5,
+     "state": "AIR",
+     "what": "fell: Landed sideways",
+     "n": 3,
+     "tick": 625
+    }
+   ]
+  },
+  {
+   "key": "43>37>51",
+   "sight": [
+    2,
+    20
+   ],
+   "steered": [
+    1,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Inward Heelflip",
+     "no": 8,
+     "of": 9,
+     "state": "RIDE",
+     "what": "the line closed",
+     "n": 6,
+     "tick": 1625.0
+    },
+    {
+     "trick": "Switch Tailgrab",
+     "no": 4,
+     "of": 9,
+     "state": "RIDE",
+     "what": "no grab: he jumped and landed, and it did not count as that one",
+     "n": 3,
+     "tick": 889
+    },
+    {
+     "trick": "Frontside 180",
+     "no": 1,
+     "of": 9,
+     "state": "AIR",
+     "what": "fell: Landed sideways",
+     "n": 2,
+     "tick": 486.5
+    }
+   ]
+  }
+ ],
+ "first_wrong": [
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "no flip: he jumped and landed, and it did not count as that one",
+   "n": 91,
+   "key": "98>96>95>77>75>76",
+   "play": 8,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     23
+    ],
+    [
+     "Inward Heelflip",
+     21
+    ],
+    [
+     "Laser Flip, Basin Hip Transfer",
+     10
+    ]
+   ],
+   "lines": 22
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Landed sideways",
+   "n": 71,
+   "key": "32>33>43",
+   "play": 10,
+   "tricks": [
+    [
+     "Backside 360",
+     19
+    ],
+    [
+     "Frontside 180",
+     17
+    ],
+    [
+     "Switch Backside 180",
+     11
+    ]
+   ],
+   "lines": 29
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "no grab: he jumped and landed, and it did not count as that one",
+   "n": 49,
+   "key": "98>96>95>77>75>76",
+   "play": 17,
+   "tricks": [
+    [
+     "Method",
+     14
+    ],
+    [
+     "Switch Tailgrab",
+     9
+    ],
+    [
+     "Nosegrab",
+     6
+    ]
+   ],
+   "lines": 16
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 41,
+   "key": "106>26>14",
+   "play": 0,
+   "tricks": [
+    [
+     "Heelflip",
+     10
+    ],
+    [
+     "Kickflip",
+     9
+    ],
+    [
+     "Frontside Shove-It, Over the Weir",
+     7
+    ]
+   ],
+   "lines": 16
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "no flip: he jumped and landed, and it did not count as that one",
+   "n": 35,
+   "key": "86>10027>97",
+   "play": 5,
+   "tricks": [
+    [
+     "Switch Inward Heelflip",
+     6
+    ],
+    [
+     "Frontside Shove-It",
+     5
+    ],
+    [
+     "Laser Flip",
+     4
+    ]
+   ],
+   "lines": 18
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 34,
+   "key": "98>96>95>77>75>76",
+   "play": 0,
+   "tricks": [
+    [
+     "Inward Heelflip",
+     14
+    ],
+    [
+     "Laser Flip",
+     6
+    ],
+    [
+     "Switch Laser Flip",
+     3
+    ]
+   ],
+   "lines": 14
+  },
+  {
+   "kind": "wall",
+   "state": "RIDE",
+   "what": "no wall: he landed beside it or on it and did not get to it",
+   "n": 30,
+   "key": "29>51>4",
+   "play": 0,
+   "tricks": [
+    [
+     "Wallride",
+     29
+    ],
+    [
+     "Wallride to Fakie",
+     1
+    ]
+   ],
+   "lines": 7
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "no spin: he jumped and landed, and it did not count as that one",
+   "n": 28,
+   "key": "151>162>175",
+   "play": 13,
+   "tricks": [
+    [
+     "360 Flip",
+     14
+    ],
+    [
+     "Backside 360",
+     9
+    ],
+    [
+     "Switch 360 Flip",
+     4
+    ]
+   ],
+   "lines": 8
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 18,
+   "key": "117>8>190",
+   "play": 9,
+   "tricks": [
+    [
+     "Heelflip",
+     5
+    ],
+    [
+     "Laser Flip",
+     5
+    ],
+    [
+     "Switch Laser Flip",
+     4
+    ]
+   ],
+   "lines": 10
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+   "n": 17,
+   "key": "106>26>14",
+   "play": 3,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     9
+    ],
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     7
+    ],
+    [
+     "Frontside Shove-It to Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 4
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: he landed beside it or on it and did not lock",
+   "n": 17,
+   "key": "117>8>190",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Backside Nosegrind",
+     8
+    ],
+    [
+     "Frontside Smith Grind",
+     4
+    ],
+    [
+     "Frontside 50-50",
+     3
+    ]
+   ],
+   "lines": 8
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 17,
+   "key": "36>117>174",
+   "play": 13,
+   "tricks": [
+    [
+     "Frontside Crooked Grind",
+     11
+    ],
+    [
+     "Backside 50-50",
+     5
+    ],
+    [
+     "Frontside 50-50",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "fell: Caught the ledge",
+   "n": 11,
+   "key": "195>125>112",
+   "play": 2,
+   "tricks": [
+    [
+     "Frontside Shove-It, Over the Weir",
+     4
+    ],
+    [
+     "Switch Frontside Shove-It",
+     3
+    ],
+    [
+     "Switch Inward Heelflip",
+     2
+    ]
+   ],
+   "lines": 6
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Board still turning",
+   "n": 11,
+   "key": "40>43>37",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     5
+    ],
+    [
+     "Hardflip",
+     3
+    ],
+    [
+     "Switch Pop Shove-It",
+     1
+    ]
+   ],
+   "lines": 6
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 9,
+   "key": "98>96>95>77>75>76",
+   "play": 15,
+   "tricks": [
+    [
+     "Switch Frontside Nosegrind",
+     3
+    ],
+    [
+     "Frontside Smith Grind",
+     2
+    ],
+    [
+     "Frontside Crooked Grind",
+     1
+    ]
+   ],
+   "lines": 7
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 9,
+   "key": "106>94>105>134",
+   "play": 15,
+   "tricks": [
+    [
+     "Indy",
+     2
+    ],
+    [
+     "Stalefish",
+     2
+    ],
+    [
+     "Switch Indy, Upper Eight",
+     2
+    ]
+   ],
+   "lines": 6
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 9,
+   "key": "54>62>10027>95>134>105>94",
+   "play": 0,
+   "tricks": [
+    [
+     "Method, Fish Steps Four",
+     3
+    ],
+    [
+     "Tailgrab",
+     2
+    ],
+    [
+     "Melon, Fish Steps Four",
+     2
+    ]
+   ],
+   "lines": 5
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "no flip or spin into a grind: he had not jumped, or not come down",
+   "n": 8,
+   "key": "106>26>14",
+   "play": 12,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     3
+    ],
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     3
+    ],
+    [
+     "Frontside Shove-It to Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 4
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "fell: Caught the ledge",
+   "n": 8,
+   "key": "86>10027>97",
+   "play": 3,
+   "tricks": [
+    [
+     "Backside 50-50",
+     8
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "no manual: he landed beside it or on it and did not get to it",
+   "n": 8,
+   "key": "188>110>114",
+   "play": 11,
+   "tricks": [
+    [
+     "Manual",
+     6
+    ],
+    [
+     "Nose Manual",
+     2
+    ]
+   ],
+   "lines": 4
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "no flip: he had not jumped, or not come down",
+   "n": 8,
+   "key": "151>175>105>98>96>100",
+   "play": 4,
+   "tricks": [
+    [
+     "Inward Heelflip",
+     4
+    ],
+    [
+     "Switch Hardflip",
+     2
+    ],
+    [
+     "Switch Inward Heelflip, Over the Weir",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the block",
+   "n": 7,
+   "key": "106>26>14",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     3
+    ],
+    [
+     "Hardflip",
+     3
+    ],
+    [
+     "Kickflip",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the block",
+   "n": 7,
+   "key": "117>34>33>32>8>16>24",
+   "play": 10,
+   "tricks": [
+    [
+     "Switch Nosegrab",
+     6
+    ],
+    [
+     "Switch Indy, Upper Eight",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "no grab: he jumped and landed, and it did not count as that one",
+   "n": 6,
+   "key": "98>96>95>77>75>76",
+   "play": 3,
+   "tricks": [
+    [
+     "Switch Melon",
+     3
+    ],
+    [
+     "Switch Stalefish",
+     1
+    ],
+    [
+     "Melon",
+     1
+    ]
+   ],
+   "lines": 4
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 6,
+   "key": "185>8>31",
+   "play": 8,
+   "tricks": [
+    [
+     "Switch 360 Flip",
+     5
+    ],
+    [
+     "Frontside 180, Upper Eight",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "fell: Caught the hubba",
+   "n": 6,
+   "key": "98>95>96>133",
+   "play": 2,
+   "tricks": [
+    [
+     "Switch Frontside Shove-It, Over the Weir",
+     5
+    ],
+    [
+     "Switch Kickflip",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 5,
+   "key": "106>26>14",
+   "play": 17,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     2
+    ],
+    [
+     "Frontside Shove-It to Frontside Lipslide",
+     2
+    ],
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 5
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 5,
+   "key": "195>125>112",
+   "play": 1,
+   "tricks": [
+    [
+     "Ollie",
+     5
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "no grab: he had not jumped, or not come down",
+   "n": 5,
+   "key": "54>62>10027>95>105>94>27>98>96>180>172",
+   "play": 2,
+   "tricks": [
+    [
+     "Tailgrab",
+     4
+    ],
+    [
+     "Switch Tailgrab",
+     1
+    ]
+   ],
+   "lines": 4
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "no spin: he had not jumped, or not come down",
+   "n": 5,
+   "key": "97>96>98>95>115",
+   "play": 9,
+   "tricks": [
+    [
+     "360 Flip",
+     4
+    ],
+    [
+     "Backside 180, Flip Gap",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "slide",
+   "state": "AIR",
+   "what": "no slide: he had not jumped, or not come down",
+   "n": 5,
+   "key": "97>96>98>95>115",
+   "play": 17,
+   "tricks": [
+    [
+     "Switch Frontside Boardslide",
+     4
+    ],
+    [
+     "Backside Lipslide",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "no flip: he bumped into something",
+   "n": 4,
+   "key": "10>13>19>3",
+   "play": 4,
+   "tricks": [
+    [
+     "Inward Heelflip",
+     3
+    ],
+    [
+     "Switch Laser Flip",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "revert",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the post",
+   "n": 4,
+   "key": "185>8>31",
+   "play": 6,
+   "tricks": [
+    [
+     "Revert",
+     4
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 4,
+   "key": "10>13>19>145",
+   "play": 8,
+   "tricks": [
+    [
+     "Backside 180 to Switch Backside Crooked Grind",
+     4
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "no spin: he jumped and landed, and it did not count as that one",
+   "n": 4,
+   "key": "98>95>96>133",
+   "play": 4,
+   "tricks": [
+    [
+     "360 Flip",
+     2
+    ],
+    [
+     "Frontside 180, Over the Weir",
+     1
+    ],
+    [
+     "Frontside 180, Upper Eight",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the block",
+   "n": 4,
+   "key": "109>175>161>183",
+   "play": 6,
+   "tricks": [
+    [
+     "Ollie",
+     2
+    ],
+    [
+     "Switch Ollie",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: In the river",
+   "n": 4,
+   "key": "143>131>96",
+   "play": 8,
+   "tricks": [
+    [
+     "360 Flip",
+     4
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 4,
+   "key": "54>62>10027>95>134>105>94",
+   "play": 16,
+   "tricks": [
+    [
+     "Switch Frontside 180",
+     2
+    ],
+    [
+     "360 Flip",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "wall",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 4,
+   "key": "6>2>8>32>43",
+   "play": 1,
+   "tricks": [
+    [
+     "Wallride to Fakie",
+     4
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock (wide)",
+   "n": 3,
+   "key": "143>76>91",
+   "play": 1,
+   "tricks": [
+    [
+     "Frontside 180 to Switch Frontside Boardslide",
+     1
+    ],
+    [
+     "Switch Inward Heelflip to Switch Frontside Smith Grind",
+     1
+    ],
+    [
+     "Switch Kickflip to Switch Frontside Nosegrind",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Knocked the wall",
+   "n": 3,
+   "key": "143>76>91",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Frontside Shove-It",
+     2
+    ],
+    [
+     "Pop Shove-It",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 3,
+   "key": "143>76>91",
+   "play": 10,
+   "tricks": [
+    [
+     "Switch Frontside Shove-It",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 3,
+   "key": "98>96>95>77>75>76",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Melon",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "no flip: he bumped into something",
+   "n": 3,
+   "key": "195>125>112",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     2
+    ],
+    [
+     "Switch Frontside Shove-It",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "fell: Hit the wall",
+   "n": 3,
+   "key": "36>117>174",
+   "play": 3,
+   "tricks": [
+    [
+     "Frontside Crooked Grind",
+     2
+    ],
+    [
+     "Frontside 50-50",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "fell: Hit the rail",
+   "n": 3,
+   "key": "106>94>105>134",
+   "play": 8,
+   "tricks": [
+    [
+     "Nosegrab",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 3,
+   "key": "55>54>70",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Frontside Boardslide",
+     2
+    ],
+    [
+     "Switch Backside Boardslide",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 3,
+   "key": "43>37>46",
+   "play": 8,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     2
+    ],
+    [
+     "Switch Backside Nosegrind",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "no grind: he locked on something else, or too short",
+   "n": 3,
+   "key": "151>175>105>98>96>100",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "no grind: he had not jumped, or not come down",
+   "n": 3,
+   "key": "54>62>10027>95>105>94>27>98>96>180>172",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     2
+    ],
+    [
+     "Frontside 50-50",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 3,
+   "key": "54>62>10027>95>105>94>27>98>96>180>172",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Kickflip Transfer",
+     1
+    ],
+    [
+     "Switch Kickflip",
+     1
+    ],
+    [
+     "Kickflip",
+     1
+    ]
+   ],
+   "lines": 3
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "fell: Hit the hubba",
+   "n": 3,
+   "key": "98>95>96>133",
+   "play": 3,
+   "tricks": [
+    [
+     "Switch Backside Crooked Grind",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "GRIND",
+   "what": "no grab: he locked on something else, or too short",
+   "n": 3,
+   "key": "10027>131>129>97>80>96>132",
+   "play": 13,
+   "tricks": [
+    [
+     "Method",
+     3
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 3,
+   "key": "97>96>98>95>115",
+   "play": 0,
+   "tricks": [
+    [
+     "Ollie",
+     2
+    ],
+    [
+     "Air",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Board still turning",
+   "n": 3,
+   "key": "54>62>10027>95>134>105>94",
+   "play": 12,
+   "tricks": [
+    [
+     "360 Flip",
+     2
+    ],
+    [
+     "Switch Frontside 180",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "fell: Caught the steps",
+   "n": 3,
+   "key": "43>37>46>10",
+   "play": 3,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Hung up on the ledge",
+   "n": 3,
+   "key": "151>162>175>94>106",
+   "play": 10,
+   "tricks": [
+    [
+     "Method, Fish Steps Six",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Hung up on the rail",
+   "n": 3,
+   "key": "146>147>148>149>151>175",
+   "play": 4,
+   "tricks": [
+    [
+     "Indy, Fish Steps Two",
+     3
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "no slide: he landed beside it or on it and did not lock",
+   "n": 3,
+   "key": "117>34>33>32>8>4>3",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Frontside Boardslide",
+     3
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock (early)",
+   "n": 2,
+   "key": "106>26>14",
+   "play": 16,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ],
+    [
+     "Frontside Shove-It to Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock (late)",
+   "n": 2,
+   "key": "143>76>91",
+   "play": 5,
+   "tricks": [
+    [
+     "Frontside 180 to Switch Frontside Boardslide",
+     1
+    ],
+    [
+     "Pop Shove-It, Fish Steps Four to Frontside 5-0",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 2,
+   "key": "143>76>91",
+   "play": 16,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: he landed beside it or on it and did not lock (late)",
+   "n": 2,
+   "key": "188>110>114",
+   "play": 14,
+   "tricks": [
+    [
+     "Frontside 50-50",
+     1
+    ],
+    [
+     "Backside Nosegrind",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "no wall: a wall",
+   "n": 2,
+   "key": "29>51>4",
+   "play": 6,
+   "tricks": [
+    [
+     "Wallride",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "fell: Hit the block",
+   "n": 2,
+   "key": "195>125>112",
+   "play": 14,
+   "tricks": [
+    [
+     "Switch Pop Shove-It",
+     1
+    ],
+    [
+     "Hardflip",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "fell: Board still turning",
+   "n": 2,
+   "key": "195>125>112",
+   "play": 18,
+   "tricks": [
+    [
+     "Ollie",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "fell: Caught the hubba",
+   "n": 2,
+   "key": "117>8>190",
+   "play": 5,
+   "tricks": [
+    [
+     "Switch Backside Nosegrind",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "fell: Caught the steps",
+   "n": 2,
+   "key": "117>8>190",
+   "play": 11,
+   "tricks": [
+    [
+     "Frontside 180",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "fell: Clipped the ledge",
+   "n": 2,
+   "key": "97>96>180",
+   "play": 9,
+   "tricks": [
+    [
+     "Ollie",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 2,
+   "key": "151>162>175",
+   "play": 15,
+   "tricks": [
+    [
+     "Backside 180",
+     1
+    ],
+    [
+     "Switch Backside 180",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "stumbled: Clipped the wall",
+   "n": 2,
+   "key": "36>117>124",
+   "play": 3,
+   "tricks": [
+    [
+     "Wallride",
+     1
+    ],
+    [
+     "Wallride to Fakie",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "no wall: he had not jumped, or not come down",
+   "n": 2,
+   "key": "36>117>124",
+   "play": 10,
+   "tricks": [
+    [
+     "Wallride",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "no wall: he landed beside it or on it and did not get to it",
+   "n": 2,
+   "key": "36>117>124",
+   "play": 14,
+   "tricks": [
+    [
+     "Wallride",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "no slide: he landed beside it or on it and did not lock (early)",
+   "n": 2,
+   "key": "55>54>70",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Backside Boardslide",
+     1
+    ],
+    [
+     "Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 2,
+   "key": "55>54>70",
+   "play": 13,
+   "tricks": [
+    [
+     "Switch Backside Boardslide",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the wall",
+   "n": 2,
+   "key": "117>8>190>7>12",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "fell: Caught the ledge",
+   "n": 2,
+   "key": "117>8>190>7>12",
+   "play": 19,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     1
+    ],
+    [
+     "Method",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "no flip: he locked on something else, or too short",
+   "n": 2,
+   "key": "113>10014>112",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock (slow)",
+   "n": 2,
+   "key": "10>13>19>145",
+   "play": 6,
+   "tricks": [
+    [
+     "Backside 180 to Switch Backside Crooked Grind",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Knocked the ledge",
+   "n": 2,
+   "key": "109>175>161>183",
+   "play": 15,
+   "tricks": [
+    [
+     "Inward Heelflip",
+     1
+    ],
+    [
+     "Frontside Shove-It, Fish Steps Four",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "stumbled: Clipped the block",
+   "n": 2,
+   "key": "109>175>161>183",
+   "play": 16,
+   "tricks": [
+    [
+     "Ollie",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Came down on the stairs",
+   "n": 2,
+   "key": "5>16>17>10025",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Frontside 360, Lower Eight",
+     1
+    ],
+    [
+     "Frontside 180, Upper Eight",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the rail",
+   "n": 2,
+   "key": "5>16>17>10025",
+   "play": 5,
+   "tricks": [
+    [
+     "Frontside 180, Upper Eight",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "no grab: he caught the edge",
+   "n": 2,
+   "key": "98>95>27",
+   "play": 8,
+   "tricks": [
+    [
+     "Stalefish",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Hung up on the block",
+   "n": 2,
+   "key": "106>26>24",
+   "play": 11,
+   "tricks": [
+    [
+     "Kickflip",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "GRIND",
+   "what": "no grind: he landed beside it or on it and did not lock",
+   "n": 2,
+   "key": "43>37>46>10",
+   "play": 4,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "no flip: he caught the edge",
+   "n": 2,
+   "key": "151>162>175>94>106",
+   "play": 12,
+   "tricks": [
+    [
+     "Hardflip",
+     1
+    ],
+    [
+     "Switch Laser Flip",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Board still turning",
+   "n": 2,
+   "key": "148>149>151",
+   "play": 14,
+   "tricks": [
+    [
+     "Method, Fish Steps Four",
+     1
+    ],
+    [
+     "Switch Tailgrab",
+     1
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "manual",
+   "state": "AIR",
+   "what": "no manual: he had not jumped, or not come down",
+   "n": 2,
+   "key": "43>41>39>44",
+   "play": 0,
+   "tricks": [
+    [
+     "Manual",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "no slide: he landed beside it or on it and did not lock (late)",
+   "n": 2,
+   "key": "43>41>39>44",
+   "play": 11,
+   "tricks": [
+    [
+     "Backside Boardslide",
+     2
+    ]
+   ],
+   "lines": 2
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Clipped the ledge",
+   "n": 2,
+   "key": "117>34>33>32>8>4>3",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "no grab: he caught the edge",
+   "n": 2,
+   "key": "114>10014>112",
+   "play": 8,
+   "tricks": [
+    [
+     "Crail",
+     2
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the block",
+   "n": 1,
+   "key": "106>26>14",
+   "play": 1,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "fell: Hung up on the rail",
+   "n": 1,
+   "key": "106>26>14",
+   "play": 18,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: he bumped into something",
+   "n": 1,
+   "key": "143>76>91",
+   "play": 4,
+   "tricks": [
+    [
+     "Backside 5-0",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock (low)",
+   "n": 1,
+   "key": "143>76>91",
+   "play": 14,
+   "tricks": [
+    [
+     "Frontside 180 to Switch Frontside Boardslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "GRIND",
+   "what": "no flip or spin into a grind: he locked on something else, or too short",
+   "n": 1,
+   "key": "143>76>91",
+   "play": 17,
+   "tricks": [
+    [
+     "Frontside 180 to Switch Frontside Boardslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "no flip: he caught the edge",
+   "n": 1,
+   "key": "10>13>19>3",
+   "play": 16,
+   "tricks": [
+    [
+     "Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "29>51>4",
+   "play": 8,
+   "tricks": [
+    [
+     "Wallride",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Hung up",
+   "n": 1,
+   "key": "29>51>4",
+   "play": 12,
+   "tricks": [
+    [
+     "360 Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "195>125>112",
+   "play": 8,
+   "tricks": [
+    [
+     "Switch Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: a wall",
+   "n": 1,
+   "key": "36>117>174",
+   "play": 1,
+   "tricks": [
+    [
+     "Frontside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Knocked the rail",
+   "n": 1,
+   "key": "106>94>105>134",
+   "play": 18,
+   "tricks": [
+    [
+     "Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "GRIND",
+   "what": "no wall: he locked on something else, or too short",
+   "n": 1,
+   "key": "36>117>124",
+   "play": 15,
+   "tricks": [
+    [
+     "Wallride",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: he landed beside it or on it and did not lock (slow)",
+   "n": 1,
+   "key": "43>37>46",
+   "play": 15,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "fell: Hit the post",
+   "n": 1,
+   "key": "117>8>190>7>12",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "no grab: he bumped into something",
+   "n": 1,
+   "key": "117>8>190>7>12",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "stumbled: Knocked the wall",
+   "n": 1,
+   "key": "117>8>190>7>12",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "fell: Caught the ledge",
+   "n": 1,
+   "key": "117>8>190>7>12",
+   "play": 8,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Hit the wall",
+   "n": 1,
+   "key": "117>8>190>7>12",
+   "play": 15,
+   "tricks": [
+    [
+     "Switch Stalefish",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "RIDE",
+   "what": "no grind: he landed beside it or on it and did not lock (wide)",
+   "n": 1,
+   "key": "151>175>105>98>96>100",
+   "play": 12,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "fell: Caught the ramp",
+   "n": 1,
+   "key": "185>8>31",
+   "play": 12,
+   "tricks": [
+    [
+     "Switch Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "fell: Caught the rail",
+   "n": 1,
+   "key": "98>95>105",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Frontside Shove-It",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Hung up on the rail",
+   "n": 1,
+   "key": "54>62>10027>95>105>94>27>98>96>180>172",
+   "play": 3,
+   "tricks": [
+    [
+     "Switch Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "no grind: he landed beside it or on it and did not lock",
+   "n": 1,
+   "key": "54>62>10027>95>105>94>27>98>96>180>172",
+   "play": 12,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Hung up on the ramp",
+   "n": 1,
+   "key": "98>95>96>133",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Kickflip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "AIR",
+   "what": "fell: Hung up on the ledge",
+   "n": 1,
+   "key": "98>95>96>133",
+   "play": 9,
+   "tricks": [
+    [
+     "Frontside 180, Over the Weir",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "fell: Caught the block",
+   "n": 1,
+   "key": "109>175>161>183",
+   "play": 13,
+   "tricks": [
+    [
+     "Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 1,
+   "key": "27>106>94>18",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ramp",
+   "n": 1,
+   "key": "27>106>94>18",
+   "play": 4,
+   "tricks": [
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+   "n": 1,
+   "key": "27>106>94>18",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "fell: Caught the block",
+   "n": 1,
+   "key": "27>106>94>18",
+   "play": 11,
+   "tricks": [
+    [
+     "Switch Heelflip to Switch Frontside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "GRIND",
+   "what": "no manual: he landed beside it or on it and did not get to it",
+   "n": 1,
+   "key": "161>175>106>105>95>98>96>10026",
+   "play": 3,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the rail",
+   "n": 1,
+   "key": "161>175>106>105>95>98>96>10026",
+   "play": 6,
+   "tricks": [
+    [
+     "Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "no air: he jumped and landed, and it did not count as that one",
+   "n": 1,
+   "key": "161>175>106>105>95>98>96>10026",
+   "play": 10,
+   "tricks": [
+    [
+     "Air",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the hubba",
+   "n": 1,
+   "key": "97>96>98>95>115",
+   "play": 16,
+   "tricks": [
+    [
+     "Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Came down crooked",
+   "n": 1,
+   "key": "97>96>98>95",
+   "play": 5,
+   "tricks": [
+    [
+     "Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "146>148>149>162>175",
+   "play": 6,
+   "tricks": [
+    [
+     "Frontside Shove-It to Frontside Crooked Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "stumbled: Clipped the block",
+   "n": 1,
+   "key": "106>26>24",
+   "play": 0,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "fell: Caught the hubba",
+   "n": 1,
+   "key": "106>26>24",
+   "play": 1,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the rail",
+   "n": 1,
+   "key": "106>26>24",
+   "play": 2,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "no flip or spin into a grind: he locked on something else, or too short",
+   "n": 1,
+   "key": "106>26>24",
+   "play": 7,
+   "tricks": [
+    [
+     "Pop Shove-It to Backside Feeble Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the post",
+   "n": 1,
+   "key": "10027>131>129>97>80>96>98>72",
+   "play": 6,
+   "tricks": [
+    [
+     "Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "stumbled: Clipped the ledge",
+   "n": 1,
+   "key": "43>37>46>10",
+   "play": 9,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "GRIND",
+   "what": "no grind: he locked on something else, or too short",
+   "n": 1,
+   "key": "43>37>46>10",
+   "play": 12,
+   "tricks": [
+    [
+     "Frontside Smith Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "no grind: he landed beside it or on it and did not lock (late)",
+   "n": 1,
+   "key": "36>117>124>195",
+   "play": 2,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the steps",
+   "n": 1,
+   "key": "36>117>124>195",
+   "play": 4,
+   "tricks": [
+    [
+     "Wallride",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 1,
+   "key": "36>117>124>195",
+   "play": 7,
+   "tricks": [
+    [
+     "Wallride",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "AIR",
+   "what": "stumbled: Came down crooked",
+   "n": 1,
+   "key": "36>117>124>195",
+   "play": 8,
+   "tricks": [
+    [
+     "Switch Heelflip to Switch Frontside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grind",
+   "state": "AIR",
+   "what": "fell: Landed sideways",
+   "n": 1,
+   "key": "36>117>124>195",
+   "play": 10,
+   "tricks": [
+    [
+     "Switch Backside 50-50",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "AIR",
+   "what": "fell: Came down on the stairs",
+   "n": 1,
+   "key": "165>149>150>151",
+   "play": 0,
+   "tricks": [
+    [
+     "Melon, Fish Steps Four",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "96>98>95>77",
+   "play": 11,
+   "tricks": [
+    [
+     "Crail, Over the Weir",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "165>148>24",
+   "play": 0,
+   "tricks": [
+    [
+     "Switch 360 Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "AIR",
+   "what": "no slide: he landed beside it or on it and did not lock (late)",
+   "n": 1,
+   "key": "117>34>33>32>8>16>24",
+   "play": 14,
+   "tricks": [
+    [
+     "Backside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "AIR",
+   "what": "no slide: he locked on something else, or too short",
+   "n": 1,
+   "key": "117>34>33>32>8>16>24",
+   "play": 18,
+   "tricks": [
+    [
+     "Backside Lipslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: In the river",
+   "n": 1,
+   "key": "10027>131>144>115",
+   "play": 11,
+   "tricks": [
+    [
+     "Heelflip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "no flip or spin into a grind: he locked on something else, or too short",
+   "n": 1,
+   "key": "10027>131>144>115",
+   "play": 15,
+   "tricks": [
+    [
+     "Switch Kickflip to Switch Frontside Nosegrind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "fell: Hung up on the block",
+   "n": 1,
+   "key": "10027>131>144>115",
+   "play": 19,
+   "tricks": [
+    [
+     "Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "AIR",
+   "what": "fell: Landed off the board",
+   "n": 1,
+   "key": "43>41>39>44",
+   "play": 5,
+   "tricks": [
+    [
+     "Air",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "no slide: he landed beside it or on it and did not lock (wide)",
+   "n": 1,
+   "key": "43>41>39>44",
+   "play": 13,
+   "tricks": [
+    [
+     "Backside Boardslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "stumbled: Knocked the wall",
+   "n": 1,
+   "key": "6>2>8>32",
+   "play": 5,
+   "tricks": [
+    [
+     "Wallride to Fakie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "wall",
+   "state": "AIR",
+   "what": "fell: Clipped the wall",
+   "n": 1,
+   "key": "6>2>8>32",
+   "play": 13,
+   "tricks": [
+    [
+     "Wallride to Fakie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip or spin into a grind",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the steps",
+   "n": 1,
+   "key": "36>42>40>54>55",
+   "play": 16,
+   "tricks": [
+    [
+     "Laser Flip to Backside Crooked Grind",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "fell: Caught the hubba",
+   "n": 1,
+   "key": "117>8>190>7",
+   "play": 9,
+   "tricks": [
+    [
+     "Frontside 180",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "fell: Hung up on the ledge",
+   "n": 1,
+   "key": "146>147>148>149>151>175",
+   "play": 3,
+   "tricks": [
+    [
+     "Frontside Shove-It, Fish Steps Four",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "AIR",
+   "what": "stumbled: Clipped the hubba",
+   "n": 1,
+   "key": "117>34>10018>44>55",
+   "play": 9,
+   "tricks": [
+    [
+     "Inward Heelflip",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "spin",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ramp",
+   "n": 1,
+   "key": "146>148>149>150>151>175>27",
+   "play": 7,
+   "tricks": [
+    [
+     "Switch Backside 180",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "AIR",
+   "what": "fell: Landed before the catch",
+   "n": 1,
+   "key": "146>148>149>150>151>175>27",
+   "play": 10,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "stumbled: Knocked the ledge",
+   "n": 1,
+   "key": "146>148>149>150>151>175>27",
+   "play": 14,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "manual",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 1,
+   "key": "146>148>149>150>151>175>27",
+   "play": 15,
+   "tricks": [
+    [
+     "Nose Manual",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "air",
+   "state": "RIDE",
+   "what": "the line closed",
+   "n": 1,
+   "key": "43>37>51",
+   "play": 6,
+   "tricks": [
+    [
+     "Switch Ollie",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "slide",
+   "state": "RIDE",
+   "what": "no slide: he caught the edge",
+   "n": 1,
+   "key": "117>34>33>32>8>4>3",
+   "play": 1,
+   "tricks": [
+    [
+     "Switch Frontside Boardslide",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "grab",
+   "state": "RIDE",
+   "what": "fell: Caught the bank",
+   "n": 1,
+   "key": "10027>131>129>97>80>79",
+   "play": 15,
+   "tricks": [
+    [
+     "Stalefish",
+     1
+    ]
+   ],
+   "lines": 1
+  },
+  {
+   "kind": "flip",
+   "state": "RIDE",
+   "what": "fell: Hit the wall",
+   "n": 1,
+   "key": "10027>131>129>97>80>79",
+   "play": 16,
+   "tricks": [
+    [
+     "Laser Flip",
+     1
+    ]
+   ],
+   "lines": 1
+  }
+ ],
+ "closed": {
+  "n": 72,
+  "slow": 38,
+  "tight": 0,
+  "after": [
+   {
+    "what": "another flip instead of that one",
+    "n": 10,
+    "key": "43>37>46",
+    "play": 7
+   },
+   {
+    "what": "another manual instead of that one",
+    "n": 9,
+    "key": "10027>131>129>97>78",
+    "play": 7
+   },
+   {
+    "what": "another flip or spin into a grind instead of that one",
+    "n": 5,
+    "key": "195>125>112",
+    "play": 17
+   },
+   {
+    "what": "grab instead of revert",
+    "n": 4,
+    "key": "43>37>51",
+    "play": 0
+   },
+   {
+    "what": "flip instead of spin",
+    "n": 1,
+    "key": "106>94>105>134",
+    "play": 15
+   },
+   {
+    "what": "air instead of flip",
+    "n": 1,
+    "key": "98>95>96>133",
+    "play": 6
+   },
+   {
+    "what": "air instead of manual",
+    "n": 1,
+    "key": "10027>131>129>97>80>96>132",
+    "play": 16
+   },
+   {
+    "what": "grind instead of slide",
+    "n": 1,
+    "key": "6>2>8>32>43",
+    "play": 16
+   },
+   {
+    "what": "spin instead of air",
+    "n": 1,
+    "key": "10027>131>144>115",
+    "play": 1
+   },
+   {
+    "what": "another air instead of that one",
+    "n": 1,
+    "key": "43>37>51",
+    "play": 12
+   }
+  ],
+  "slow_at": {
+   "key": "106>26>14",
+   "play": 0
+  }
+ },
+ "left": {
+  "waits": 477,
+  "under_0.3": 0,
+  "under_0.5": 0,
+  "under_1.0": 0
+ },
+ "set": 91,
+ "chosen": {
+  "commit": "84c93094",
+  "each": 12,
+  "left": 1.0,
+  "lines": 91,
+  "sure": 6
+ },
+ "median_line": {
+  "steered": 0.2,
+  "sight": 0.55
+ },
+ "again": {
+  "by tape": 91
+ },
+ "dropped": [],
+ "still": {
+  "sight": [
+   91,
+   91
+  ],
+  "steered": [
+   91,
+   91
+  ]
+ },
+ "lines_that_land_mostly": [
+  49,
+  91
+ ],
+ "lines_that_land_mostly_by_the_clock": [
+  26,
+  91
+ ],
+ "shift": {},
+ "kinds": {
+  "revert": {
+   "times": 105,
+   "landed": 52,
+   "share": 0.49523809523809526
+  },
+  "manual": {
+   "times": 474,
+   "landed": 294,
+   "share": 0.620253164556962
+  },
+  "flip or spin into a grind": {
+   "times": 303,
+   "landed": 194,
+   "share": 0.6402640264026402
+  },
+  "grind": {
+   "times": 520,
+   "landed": 396,
+   "share": 0.7615384615384615
+  },
+  "slide": {
+   "times": 138,
+   "landed": 116,
+   "share": 0.8405797101449275
+  },
+  "wall": {
+   "times": 278,
+   "landed": 240,
+   "share": 0.8633093525179856
+  },
+  "flip": {
+   "times": 2696,
+   "landed": 2371,
+   "share": 0.8794510385756676
+  },
+  "spin": {
+   "times": 1102,
+   "landed": 983,
+   "share": 0.8920145190562614
+  },
+  "air": {
+   "times": 767,
+   "landed": 693,
+   "share": 0.9035202086049544
+  },
+  "grab": {
+   "times": 1260,
+   "landed": 1174,
+   "share": 0.9317460317460318
+  },
+  "lip stall": {
+   "times": 20,
+   "landed": 20,
+   "share": 1.0
+  }
+ },
+ "broke_on": {
+  "Nose Manual": 144,
+  "Revert": 53,
+  "Ollie": 44,
+  "Inward Heelflip": 42,
+  "Manual": 36,
+  "Hardflip": 34,
+  "Wallride": 31,
+  "Heelflip": 30,
+  "Backside 360": 28,
+  "Frontside Crooked Grind": 25,
+  "Pop Shove-It to Backside Feeble Grind": 23,
+  "Frontside 180": 22,
+  "Frontside Shove-It, Over the Weir": 22,
+  "Switch Backside 50-50": 21,
+  "360 Flip to Frontside Noseslide": 21,
+  "Switch Laser Flip": 20,
+  "360 Flip": 19,
+  "Frontside Shove-It": 19,
+  "Switch Backside Nosegrind": 19,
+  "Frontside Nosegrind": 19,
+  "Switch Ollie": 18,
+  "Inward Heelflip to Backside Smith Grind": 18,
+  "Laser Flip": 15,
+  "Frontside 50-50": 15,
+  "Hardflip Transfer": 14,
+  "Stalefish, Over the Weir": 14,
+  "Kickflip": 13,
+  "Switch Pop Shove-It": 13,
+  "Switch Backside 180": 12,
+  "Switch Frontside Shove-It, Over the Weir": 12
+ },
+ "whys": {
+  "another flip instead of that one": 154,
+  "another manual instead of that one": 124,
+  "another flip or spin into a grind instead of that one": 71,
+  "another grab instead of that one": 59,
+  "fell: Landed sideways": 57,
+  "another grind instead of that one": 48,
+  "the line closed": 47,
+  "fell: Landed before the catch": 45,
+  "air instead of flip": 35,
+  "flip instead of air": 25,
+  "air instead of grind": 23,
+  "flip instead of revert": 23,
+  "another spin instead of that one": 20,
+  "flip instead of flip or spin into a grind": 19,
+  "air instead of wall": 18,
+  "stumbled: Knocked the wall": 17,
+  "fell: Board still turning": 17,
+  "air instead of manual": 17,
+  "grab instead of revert": 17,
+  "flip instead of manual": 16,
+  "air instead of spin": 16,
+  "flip or spin into a grind instead of flip": 15,
+  "nothing more landed": 13,
+  "stumbled: Knocked the ledge": 13,
+  "slide instead of manual": 13,
+  "another air instead of that one": 13,
+  "flip instead of grind": 12,
+  "grab instead of air": 10,
+  "air instead of revert": 10,
+  "fell: Caught the ledge": 9
+ },
+ "breaks": {
+  "an obstacle was missed": 194,
+  "the line closed": 148,
+  "fell: Landed sideways": 77,
+  "fell: Landed before the catch": 59,
+  "stumbled: Knocked the wall": 47,
+  "stumbled: Knocked the ledge": 42,
+  "fell: Caught the ledge": 34,
+  "stumbled: Knocked the block": 28,
+  "stumbled: Knocked the hubba": 28,
+  "fell: Board still turning": 20,
+  "fell: Caught the hubba": 18,
+  "fell: Hit the wall": 10,
+  "stumbled: Knocked the rail": 10,
+  "fell: Hung up on the rail": 8,
+  "fell: In the river": 7,
+  "fell: Hit the hubba": 6,
+  "fell: Hit the rail": 6,
+  "fell: Caught the steps": 5,
+  "stumbled: Knocked the post": 5,
+  "fell: Hung up on the ledge": 5,
+  "fell: Hit the block": 4,
+  "stumbled: Clipped the ledge": 4,
+  "fell: Came down on the stairs": 4,
+  "stumbled: Rattled on the stairs": 4,
+  "fell: Caught the block": 3,
+  "fell: Clipped the ledge": 3,
+  "stumbled: Knocked the ramp": 3,
+  "stumbled: Clipped the hubba": 3,
+  "fell: Hung up on the ramp": 3,
+  "stumbled: Clipped the block": 3
+ },
+ "by_tricks_in_line": {
+  "1": 0.988,
+  "2": 1.0,
+  "3": 0.8,
+  "4": 0.856,
+  "5": 0.679,
+  "6": 0.483,
+  "7": 0.438,
+  "8": 0.567,
+  "9": 0.438,
+  "10": 0.283,
+  "11": 0.167,
+  "12": 0.4,
+  "13": 0.425,
+  "14": 0.125,
+  "15": 0.15,
+  "17": 0.15,
+  "18": 0.1
+ },
+ "windows": {},
+ "practised": null
+}

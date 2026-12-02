@@ -1,0 +1,389 @@
+{
+ "falls": 38,
+ "far": 0,
+ "metres_most": 0.99,
+ "rows": [
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "start",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "start",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Headworks",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Headworks",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Head of the steps",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Head of the steps",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "The Wave",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "The Wave",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Basin rim",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Basin rim",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Basin floor",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Basin floor",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "West door",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "West door",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Turbine hall",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Turbine hall",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Control balcony",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Control balcony",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Terrace",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Terrace",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Forecourt",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Forecourt",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Outfall",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Outfall",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Channel west",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Channel west",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Crest",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Crest",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Foot of the haul road",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Foot of the haul road",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Head of the fish ladder",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Head of the fish ladder",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Foot of the towpath",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Foot of the towpath",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Undercroft",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Undercroft",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Levee path",
+   "turn": 0.0,
+   "unseen": [],
+   "up": true
+  },
+  {
+   "dark": 0.0,
+   "far": false,
+   "m": 0.99,
+   "over": 0.92,
+   "start": "Levee path",
+   "turn": 0.55,
+   "unseen": [],
+   "up": true
+  }
+ ],
+ "unseen": 0,
+ "went_dark": 0
+}

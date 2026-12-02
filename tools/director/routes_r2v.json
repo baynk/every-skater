@@ -1,0 +1,276 @@
+[
+ {
+  "name": "v_slip",
+  "start": "Headworks",
+  "secs": 24,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "gap Off the Slip",
+    "by": 7.5,
+    "worth": 1.5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 12,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 3
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 15.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.3,
+    "give_up": 3
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "by": 19,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_floor",
+  "start": "Basin floor",
+  "secs": 18,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "Basin East Wall",
+    "by": 4.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.3,
+    "give_up": 3
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 8,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "by": 11.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_north",
+  "start": "Basin floor",
+  "secs": 18,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "Basin North Wall",
+    "by": 4.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "by": 8,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 11.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_pit2",
+  "start": "Turbine hall",
+  "secs": 22,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "Pit Two",
+    "by": 6,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 4
+   },
+   {
+    "spot": "Pit Two",
+    "by": 9.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 13,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_pit1",
+  "start": "West door",
+  "secs": 22,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "Pit One",
+    "by": 7,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 4
+   },
+   {
+    "spot": "Pit One",
+    "by": 10.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 3
+   },
+   {
+    "spot": "Pit One",
+    "by": 14,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.15,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_out",
+  "start": "Outfall",
+  "secs": 20,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "Outfall East Wall",
+    "by": 6,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.3,
+    "give_up": 4
+   },
+   {
+    "spot": "Outfall Corner",
+    "by": 10,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.1,
+    "give_up": 3
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 14,
+    "worth": 2.0,
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "v_elbow",
+  "start": {
+   "pos": [
+    -12,
+    0.4,
+    22.0
+   ],
+   "dir": [
+    -0.95,
+    0,
+    -0.3
+   ],
+   "speed": 7.0
+  },
+  "secs": 20,
+  "likes": {
+   "big": 1.6,
+   "flat": 0.2,
+   "manual": 0.4
+  },
+  "points": 0.3,
+  "goals": [
+   {
+    "spot": "The Elbow",
+    "by": 5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 3
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 9.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 4
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 14,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 4
+   }
+  ]
+ }
+]

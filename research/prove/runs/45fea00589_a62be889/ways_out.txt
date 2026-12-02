@@ -1,0 +1,29 @@
+WAYS OUT  level 45fea00589: at the highest speed that could be had anywhere (pumped in the pipes, pumped elsewhere, pushed on the highest ground, less friction on the straight way) somebody got out at 27 places
+somebody in the 587.7 hours of skating of C and D had what it takes within 7 m of where it begins: 1 of 27 places  (needs, most: speed and height together, as metres)
+  HAD     at (67.7, 8.9, 17.1) from (63.2, 0.8, 16.3): needs 6.79 m (10.8 m/s there), the most anybody had: 7.09 m  x80 mash
+  not had at (-52.2, 8.5, 28.6) from (-45.6, 0.5, 27.9): needs 7.10 m (11.4 m/s there), the most anybody had: 6.76 m  x30 over
+  not had at (47.7, 9.8, -53.8) from (46.7, 9.8, -52.8): needs 9.85 m (1.0 m/s there), the most anybody had: 9.40 m; begins 4.8 m over ground that can be rolled to  x16 neutral
+  not had at (-49.9, 10.6, -50.6) from (-50.0, 5.7, -44.6): needs 10.23 m (9.4 m/s there), the most anybody had: 9.65 m  x8 mash
+  not had at (18.3, 11.3, -55.7) from (18.1, 3.2, -45.2): needs 10.30 m (11.8 m/s there), the most anybody had: 9.42 m  x45 over
+  not had at (28.9, 11.5, -55.7) from (22.7, 3.9, -49.1): needs 10.35 m (11.2 m/s there), the most anybody had: 9.38 m  x44 over
+  not had at (23.1, 11.1, -55.7) from (22.1, 4.3, -47.3): needs 10.53 m (11.1 m/s there), the most anybody had: 9.37 m  x16 over
+  not had at (43.9, 9.9, -55.7) from (46.7, 9.8, -52.8): needs 10.57 m (3.9 m/s there), the most anybody had: 9.40 m; begins 4.8 m over ground that can be rolled to  x3 over
+  not had at (34.2, 11.0, -55.6) from (39.0, 3.1, -46.1): needs 10.96 m (12.4 m/s there), the most anybody had: 9.31 m  x20 over
+  not had at (14.2, 10.7, -55.6) from (17.7, 3.8, -45.7): needs 11.17 m (12.0 m/s there), the most anybody had: 9.42 m  x12 over
+  not had at (67.6, 7.4, 12.3) from (59.6, 1.6, 17.9): needs 9.52 m (12.4 m/s there), the most anybody had: 7.20 m  x7 mash
+  not had at (38.6, 10.6, -55.7) from (39.5, 3.2, -44.1): needs 11.90 m (13.0 m/s there), the most anybody had: 9.55 m  x8 over
+  not had at (56.8, 9.4, -52.9) from (60.8, 5.6, -46.8): needs 11.85 m (11.1 m/s there), the most anybody had: 9.41 m  x1 over
+  not had at (67.6, 9.6, -46.8) from (60.2, 5.6, -46.8): needs 11.87 m (11.1 m/s there), the most anybody had: 9.41 m  x4 neutral
+  not had at (1.6, 9.6, -55.7) from (0.8, 4.9, -45.3): needs 12.56 m (12.2 m/s there), the most anybody had: 10.02 m  x5 over
+  not had at (67.6, 7.4, 31.3) from (54.5, 2.7, 33.0): needs 10.85 m (12.7 m/s there), the most anybody had: 8.29 m  x2 over
+  not had at (67.7, 7.4, 25.1) from (57.3, 2.8, 31.7): needs 10.84 m (12.6 m/s there), the most anybody had: 8.17 m  x4 over
+  not had at (7.1, 9.6, -55.7) from (19.0, 2.8, -45.0): needs 12.82 m (14.0 m/s there), the most anybody had: 9.42 m  x1 over
+  not had at (67.7, 7.4, 8.1) from (59.0, 1.0, 18.4): needs 11.01 m (14.0 m/s there), the most anybody had: 7.35 m  x2 over
+  not had at (-1.2, 14.7, -51.0) from (-0.4, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 10.02 m; begins 10.0 m over ground that can be rolled to  x2 neutral
+  not had at (-0.4, 15.0, -55.5) from (-0.4, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 10.02 m; begins 10.0 m over ground that can be rolled to  x1 neutral
+  not had at (-6.1, 14.7, -51.0) from (-5.2, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 10.00 m; begins 9.4 m over ground that can be rolled to  x32 neutral
+  not had at (-27.5, 14.7, -51.0) from (-26.6, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 9.63 m; begins 7.5 m over ground that can be rolled to  x30 neutral
+  not had at (-23.1, 14.6, -51.1) from (-24.0, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 9.63 m; begins 7.5 m over ground that can be rolled to  x12 neutral
+  not had at (-17.0, 14.6, -51.0) from (-16.1, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 9.54 m; begins 7.5 m over ground that can be rolled to  x32 neutral
+  not had at (-34.9, 14.7, -51.0) from (-34.1, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 9.54 m; begins 10.0 m over ground that can be rolled to  x21 neutral
+  not had at (-11.9, 14.7, -51.0) from (-12.8, 15.0, -50.2): needs 15.05 m (1.0 m/s there), the most anybody had: 9.52 m; begins 7.5 m over ground that can be rolled to  x11 neutral

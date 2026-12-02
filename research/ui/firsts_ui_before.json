@@ -1,0 +1,239 @@
+{
+ "by": {
+  "a fall": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 304,
+   "slowest_ms": 47.325,
+   "special": 0,
+   "tex": 0.0
+  },
+  "a jump": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 114,
+   "slowest_ms": 138.367,
+   "special": 0,
+   "tex": 4.71875
+  },
+  "a line of many places": {
+   "canvas": 1,
+   "draw": 0,
+   "pictures": 380,
+   "slowest_ms": 97.274,
+   "special": 0,
+   "tex": 86.15625
+  },
+  "banked": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 150,
+   "slowest_ms": 42.031,
+   "special": 0,
+   "tex": 0.0
+  },
+  "boot": {
+   "canvas": 1,
+   "draw": 92,
+   "pictures": 83,
+   "slowest_ms": 1741.855,
+   "special": 152,
+   "tex": 1245.21911621094
+  },
+  "card": {
+   "canvas": 3,
+   "draw": 0,
+   "pictures": 44,
+   "slowest_ms": 19.204,
+   "special": 0,
+   "tex": 3.90625
+  },
+  "carry on": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 129,
+   "slowest_ms": 20.349,
+   "special": 0,
+   "tex": 0.0
+  },
+  "controls": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 109,
+   "slowest_ms": 41.696,
+   "special": 0,
+   "tex": 0.0
+  },
+  "every lesson": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 234,
+   "slowest_ms": 146.252,
+   "special": 0,
+   "tex": 2.34375
+  },
+  "gap and goal": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 190,
+   "slowest_ms": 40.241,
+   "special": 0,
+   "tex": 1.03125
+  },
+  "keys": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 148,
+   "slowest_ms": 20.348,
+   "special": 0,
+   "tex": 0.0
+  },
+  "last 20 seconds": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 186,
+   "slowest_ms": 234.695,
+   "special": 0,
+   "tex": 1.3125
+  },
+  "pause": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 64,
+   "slowest_ms": 26.341,
+   "special": 0,
+   "tex": 1.453125
+  },
+  "place": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 243,
+   "slowest_ms": 23.437,
+   "special": 0,
+   "tex": 0.65625
+  },
+  "practice": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 175,
+   "slowest_ms": 91.863,
+   "special": 0,
+   "tex": 0.28125
+  },
+  "result": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 120,
+   "slowest_ms": 91.088,
+   "special": 0,
+   "tex": 4.140625
+  },
+  "run begins": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 64,
+   "slowest_ms": 18.939,
+   "special": 0,
+   "tex": 11.233642578125
+  },
+  "settings": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 61,
+   "slowest_ms": 19.166,
+   "special": 0,
+   "tex": 1.6875
+  },
+  "sources": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 123,
+   "slowest_ms": 81.927,
+   "special": 0,
+   "tex": 0.0
+  },
+  "the last ten seconds": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 679,
+   "slowest_ms": 33.466,
+   "special": 0,
+   "tex": 42.65625
+  },
+  "the meter": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 40,
+   "slowest_ms": 17.329,
+   "special": 0,
+   "tex": 0.0
+  },
+  "title": {
+   "canvas": 1,
+   "draw": 0,
+   "pictures": 60,
+   "slowest_ms": 31.782,
+   "special": 0,
+   "tex": 17.5625
+  },
+  "title again": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 115,
+   "slowest_ms": 33.579,
+   "special": 0,
+   "tex": 0.0
+  },
+  "watch the line": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 195,
+   "slowest_ms": 80.521,
+   "special": 0,
+   "tex": 0.0
+  }
+ },
+ "canvas": 5,
+ "columns": [
+  "label",
+  "ms",
+  "canvas",
+  "mesh",
+  "surface",
+  "draw",
+  "special",
+  "tex_mb"
+ ],
+ "order": [
+  "boot",
+  "title",
+  "card",
+  "run begins",
+  "a jump",
+  "every lesson",
+  "a line of many places",
+  "the meter",
+  "gap and goal",
+  "banked",
+  "a fall",
+  "pause",
+  "controls",
+  "place",
+  "settings",
+  "keys",
+  "last 20 seconds",
+  "carry on",
+  "the last ten seconds",
+  "result",
+  "watch the line",
+  "title again",
+  "sources",
+  "practice"
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "tex_mb": 179.139892578125,
+ "how": "godot --path game --windowed --resolution 1920x1080 -s res://tests/firsts_ui.gd -- --nosave --windowed=1 --out ABS.json (its rows, one for every picture, left out)"
+}

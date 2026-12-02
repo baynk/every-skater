@@ -1,0 +1,328 @@
+{
+ "source": "https://thunderstore.io/c/reskate/api/v1/package/",
+ "file": "packages-2026-11-25.json",
+ "packages": 6580,
+ "top": {
+  "camera": [
+   [
+    181964,
+    "NOBLE1337-Smoke_Session",
+    "Smoke Session - Utility Mod: 9 NOBLE gestures in own slots (smoke with own joint prop, hand bong, bong table, beer shotgun, twerk, gang signs, 187, camera). NOB"
+   ],
+   [
+    29259,
+    "SunJayTeam-SunJays_Low_Cam",
+    "Lower camera for better street skating. NOW WITH SETTINGS IN THE GAMES ADVANCED CAMERA SETTINGS MENU"
+   ],
+   [
+    24914,
+    "SunJay-SunJays_Camera_Light",
+    "SunJays Camera Light"
+   ],
+   [
+    18453,
+    "neekgate-Filmer",
+    "A filmer follows you, or you film a friend, with VX1000 style fisheye look."
+   ],
+   [
+    15531,
+    "Kitty_Meow-OG_Camera",
+    "Skate 3's camera in skate.: its 12 mm fisheye lens, its low and high chase cams, its lazy swing, and its grind, manual and big air shots. Data only, no DLL."
+   ],
+   [
+    4485,
+    "aescher-Dynamic_Camera",
+    "Dynamic Camera for ReSkate: a Skate 3 style riding camera that follows your movement, turns for tricks, moves in for manuals and grinds, rises in big airs and s"
+   ],
+   [
+    2040,
+    "inferneau-FullBodyView",
+    "Zoom out in wardobe!! - adds a button to toggle camera between fullbody and slot view in the Apparel menus, rebindable for keyboard and controller."
+   ],
+   [
+    510,
+    "DreadHeadHippy-Nose_Cam",
+    "A GoPro-style camera strapped to the board nose, facing the skater while free skating (not supported in the replay editor). Wide-angle Raw Action or Stable Cine"
+   ]
+  ],
+  "bail consequences": [
+   [
+    207716,
+    "Fourth_Studio-Board_Break_Pack",
+    "Board Break for ReSkate: slams and rail slides snap your board, boards wear out, and a deck showroom with your installed modders' deck packs. 16 deck shapes, ev"
+   ],
+   [
+    108613,
+    "Fourth_Studio-Road_Rash",
+    "Road Rash 2: wounds build up where you really hit, 4 stages, 5 designs picked by how you fall, real bruises, 4 face stages. Open cuts bleed and drip on the grou"
+   ],
+   [
+    43511,
+    "L2D-Bloody_Clothing_Pack",
+    "BLOODY CLOTHES / Live 2 Die streetwear clothes for skate."
+   ],
+   [
+    37442,
+    "epreyjeffstein-Bleood_Cosmetic_Pack",
+    "bleed bleed bleed all i need is your blood would you bleed for me"
+   ],
+   [
+    12361,
+    "Stoops-Highly_Regarded",
+    "XP, levels, Trick of the Hour, Hall of Meat, Goofy vs Regular, Classic S.K.A.T.E. and Highly Regarded TV for servers running Highly Regarded, in Skate 3's HUD f"
+   ],
+   [
+    11940,
+    "Kitty_Meow-Hall_of_Meat",
+    "REQUIRES the GitHub download or it does NOTHING (link in README). Skate 3's Hall of Meat: X-ray bones, scoring, Thrasher panel, sounds, slow-mo. Download Hall-o"
+   ],
+   [
+    10127,
+    "KENNYoMKV-Serial_Killer",
+    "Contains boots, boiler suit, and mask. All white and with visible blood stains"
+   ],
+   [
+    7511,
+    "KKStudios-Hall_of_Meat",
+    "skate. 3's Hall of Meat: your bails show the bones they hurt and score a Meat card."
+   ]
+  ],
+  "animation and style": [
+   [
+    57948,
+    "Heatz-VersacePlug_Pack",
+    "Animator Studio pack: Versace Plug Pack V1 - Includes Normal Tricks and some of his crazy versions."
+   ],
+   [
+    29285,
+    "FIENDSKATEBOARDS-RENZKIPACK",
+    "Animator Studio pack: NEW BIGSPINS CUZ LAST ONES AINT IT CMON ON BRO"
+   ],
+   [
+    26058,
+    "Worthless-steez",
+    "Animator Studio pack: textbook steez! bigspin/bigflip tricks are for the special button so youll have to set that yourself, also most tricks have 6 types for ea"
+   ],
+   [
+    23348,
+    "inferneau-FakeSteez",
+    "the OG Fent lean, replaces 'Oh Come On' emote gesture and icon with Fake Steez."
+   ],
+   [
+    14948,
+    "smonky-smonkpack",
+    "Animator Studio pack: updated 11-24. not done yet."
+   ],
+   [
+    12461,
+    "leafbro-Just_Better_Grinds",
+    "Animator Studio pack: Just better animations loops/in/out depending on the trick. Will be updated again"
+   ],
+   [
+    11481,
+    "Zesterfield-Zestpack",
+    "Animator Studio pack: Put joint limits off /"
+   ],
+   [
+    9291,
+    "takeover-Digi_Steeze",
+    "Animator Studio pack: itz digi steeze."
+   ]
+  ],
+  "landing, balance, trucks": [
+   [
+    9470,
+    "OrdinaryCoconut-Truck_Tightness_and_Wheel_Size",
+    "Set your truck tightness, from Locked to Daewon-loose trucks that hang and swing with their own weight, and your wheel size, 40 to 110 mm. The full Wheel Size m"
+   ],
+   [
+    5783,
+    "Ninel-Absorb_and_Balance",
+    "Feel the weight of every landing. Clean rollaways, dozens of procedural Sketchy reactions including one-foot saves, and visible weight shifts in grinds and manu"
+   ],
+   [
+    3045,
+    "OrdinaryCoconut-Wheel_Size",
+    "Moving to Truck Tightness and Wheel Size, which has everything here plus truck tightness; this one will be deprecated soon. Pick your wheel size, 40 to 110 mm: "
+   ],
+   [
+    2616,
+    "Aum-Trainer",
+    "A custom physics trainer preset for ReSkate and clone my style at **Skater XL** featuring Hardcore and Realistic modes with tuned jump, grind, push, and wipeout"
+   ],
+   [
+    1235,
+    "OrdinaryCoconut-Manuals_Keep_Speed",
+    "Manuals roll like four wheels: no extra slowdown, and downhill they speed up. Needs ReSkate 2.1.4 or newer."
+   ]
+  ],
+  "surface and board sound": [
+   [
+    913434,
+    "333-Skate_3_Improved",
+    "An improved Skate 3 map for ReSkate with original geometry, DLC maps, original decals and material-based surface sounds"
+   ],
+   [
+    265318,
+    "AltDoug-South_Florida",
+    "South Florida from Skater XL, by B-Row; commissioned & ported by AltDoug. Now alive: traffic, pedestrians, a city bus, lit nights, real surface sounds and 20 fa"
+   ],
+   [
+    250019,
+    "333-Skate_2_Improved",
+    "An improved Skate 2 map for ReSkate with original geometry, DLC maps, original decals and material-based surface sounds"
+   ],
+   [
+    121966,
+    "333-Skate_1_Improved",
+    "An improved Skate 1 map for ReSkate with original geometry, original decals and material-based surface sounds"
+   ],
+   [
+    73459,
+    "builders-Southbank",
+    "London's Southbank Undercroft at night, ported from g0ya's Photorealistic Southbank for Skater XL. Real lights, a riverside outside the railing, tuned grinds an"
+   ],
+   [
+    5127,
+    "LokiGarage-KuyoArt_Plaza_By_KuyoArt",
+    "Original map: KuyoArt. ReSkate conversion: LokiGarage. Indoor plaza at 105% scale, overhead lighting, 2,354 grind paths and surface sounds."
+   ],
+   [
+    4692,
+    "LokiGarage-LokiGarage_KuyoArt_Plaza",
+    "Original map: KuyoArt. ReSkate conversion: LokiGarage. Indoor plaza at 105% scale, overhead lighting, 2,354 grind paths and surface sounds."
+   ],
+   [
+    34,
+    "LeClan-South_Florida",
+    "South Florida from Skater XL, by B-Row; commissioned & ported by AltDoug. Now alive: traffic, pedestrians, a city bus, lit nights, real surface sounds and 20 fa"
+   ]
+  ],
+  "music": [
+   [
+    55317,
+    "Prayboy-Skate3Soundtrack",
+    "The skate 3 soundtrack as a radio station with cover art. 46 tracks, added not replaced."
+   ],
+   [
+    21848,
+    "nytolabuser-Random_Underground_Playlist",
+    "100+ TRACKS - @benadrylspiderz on dc if u want a song added -Playlist of random ug songs. Includes: bladee, bleood, che, hi-c, nettspend, osamason, sematary, xa"
+   ],
+   [
+    12779,
+    "Big6-All_C418_Minecraft_Songs_and_Pigstep",
+    "Adds 55 song(s) to skate."
+   ],
+   [
+    11014,
+    "DevAnarchy-Skate_Unofficial_Soundtrack",
+    "139 songs across 90s, 2000s, 2010s and Bonus Tracks. Album artwork for every song, cleaned titles and spaced-out artists."
+   ],
+   [
+    9387,
+    "YoshiAlfie-GTA_V_Radios",
+    "Adds multiple GTA V Radio Stations. 285 songs currently."
+   ],
+   [
+    9264,
+    "YNTJoshy-1629_Uzi_Carti_Tape_Unreleased",
+    "Adds 16 historical song(s) to skate."
+   ],
+   [
+    8957,
+    "baked-baked_races",
+    "Races on ReSkate servers: creators build tracks with checkpoints, anyone hosts one, players join, the host starts a 3-2-1 countdown, and the first to the finish"
+   ],
+   [
+    8942,
+    "Daroux-Juice_WRLD_Unreleased_Bangers_CDQ_Quality",
+    "A mix of 164 mostly unreleased Juice WRLD songs in CDQ quality, straight from the vault. Fixed Sorry!!"
+   ]
+  ],
+  "HUD": [
+   [
+    50614,
+    "ProbablyFineSoft-Skate3_HUD",
+    "Skate 3 style scoring HUD: the classic blue xN multiplier badge with its progress ring, and a Futura-like font for the trick list and score."
+   ],
+   [
+    21665,
+    "baked-baked_core",
+    "The baked. HUD for the baked. servers: your time played, role, cheers, ranks and the crew's links (F6), your team and its tag, server notes, a trick hud for you"
+   ],
+   [
+    12361,
+    "Stoops-Highly_Regarded",
+    "XP, levels, Trick of the Hour, Hall of Meat, Goofy vs Regular, Classic S.K.A.T.E. and Highly Regarded TV for servers running Highly Regarded, in Skate 3's HUD f"
+   ],
+   [
+    4073,
+    "bloodfl0w-Blood_UI",
+    "Blood-red and gunmetal HUD: silver trick names and score with solid black borders, black-chrome LINE/Clean/Sketchy, black-to-red bars, a black-red multiplier wi"
+   ],
+   [
+    2851,
+    "Epoch_FTP-Epoch_Neon_Empire_Matrix_UI",
+    "Native Matrix-green menu and HUD recolour for skate. No ReShade needed. Menus, buttons, highlights and accents turn digital-rain green. By Glassy_Epoch."
+   ],
+   [
+    2300,
+    "OrdinaryCoconut-Speedometer",
+    "A speedometer in a corner of the screen while you skate: a dial or digital, four color schemes, mph or km/h, top speed, four corners and three sizes. A ReSkate "
+   ],
+   [
+    2086,
+    "HarryBrazzers-Leveling_System",
+    "Old-school levels and prestige for every map: XP from tricks, 6 ranks to level 55, 10 prestiges, Max Prestige to 1000. Real trick names, 60+ challenges, sounds,"
+   ],
+   [
+    1898,
+    "MysteriousMagexX-Hubba_Wheel_Pack",
+    "80 real Hubba Wheels graphics: Street Sweepers, Pop Rocks, Speedometers, Pacman, the Hops beer labels and pro wheels for Bassett, PJ Ladd, P-Rod, Calloway, West"
+   ]
+  ],
+  "light and colour": [
+   [
+    265318,
+    "AltDoug-South_Florida",
+    "South Florida from Skater XL, by B-Row; commissioned & ported by AltDoug. Now alive: traffic, pedestrians, a city bus, lit nights, real surface sounds and 20 fa"
+   ],
+   [
+    21582,
+    "jrkmods-True_Darkness",
+    "Make nights feel like nights. Inspired by the True Darkness Minecraft mod: realistic, weighty night-time skating where lights feel impactful. Early release."
+   ],
+   [
+    13514,
+    "SunJay-Less_Fortnite_Color_Correction",
+    "Less Fortnite Color Correction"
+   ],
+   [
+    6255,
+    "SunJay-Skate2_Color_Correction",
+    "Skate2 Color Correction"
+   ],
+   [
+    3301,
+    "Bledder-Bo2_Die_Rise",
+    "Die Rise from Black Ops 2 Zombies as a skate. map. 12 fast-travel spots, smoothed floors you can roll through, and climbable ledges and railings. Best with Time"
+   ],
+   [
+    3176,
+    "ChocsTeam-Weather_Studio",
+    "Live weather presets, independent sunlight and shadow controls, and cosmetic rain for ReSkate."
+   ],
+   [
+    2000,
+    "MysteriousMagexX-Baker_Holo_Vault",
+    "30 real Baker decks turned holographic on the game's real foil shader, six for each effect: Pearl, Glitter, Vertical, Cellular and Frost. Reynolds, Herman, T-Fu"
+   ],
+   [
+    1558,
+    "ReboundSociety-Rebounds_Cuban_Link_Chain",
+    "Cuban Chain w/ Custom Sparkle Shader - 3 Variant Rigs - Made by @reboundsociety"
+   ]
+  ]
+ }
+}

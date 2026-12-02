@@ -1,0 +1,174 @@
+[
+ {
+  "object": "doubleset/Upper Eight",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "hall/Balcony Sixteen",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "basin/Basin Stairs",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps One",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps Two",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps Three",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps Four",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps Five",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Steps Six",
+  "why": "Stair nosing: a riser of 13 to 31 cm stands before the board and the next step lies 32 to 36 cm on; nobody grinds along a step. The hubbas and rails beside it are the edges."
+ },
+ {
+  "object": "fishladder/Fish Pool Weirs",
+  "why": "The crest of a fish pool's cross wall: 4.6 m between the two pool walls, which stand 8 cm and more over it; the straight high part is 1.7 m and runs into one wall, the rest is worn down to the floor of the pool above at the other. An edge is cut back until 1.9 m straight on are free at both ends for board and body: less than a metre would be left. It is rolled over, downstream (168 of 168 ways, smoke.gd)."
+ },
+ {
+  "object": "hall/Crates",
+  "why": "Packing cases against the hall's east wall: 1.7 m to the wall on the long side and 0.9 m at the end. With 1.9 m kept free straight on before the wall nothing of a metre is left. They are landed on (0.43 m)."
+ },
+ {
+  "object": "forecourt/Yard Drums",
+  "why": "Upright drums, 0.88 m high and round (0.58 m across): no straight line of a metre; they are to be met, not ridden."
+ },
+ {
+  "object": "hall/Hall Drums",
+  "why": "Upright drums, 0.88 m high and round (0.58 m across): no straight line of a metre; they are to be met, not ridden."
+ },
+ {
+  "object": "plaza/Bin East",
+  "why": "A bin, 0.80 m high and round (0.50 m across): no straight line of a metre."
+ },
+ {
+  "object": "plaza/Bin West",
+  "why": "A bin, 0.80 m high and round (0.50 m across): no straight line of a metre."
+ },
+ {
+  "object": "plaza/Lamp post",
+  "why": "The foot of a lamp post: 18 cm long, the post stands on it."
+ },
+ {
+  "object": "fishladder/Works Van",
+  "why": "A van's bonnet and roof, 1.10 m over the ground (a full pop rises 0.8 m), its west end and its back against the walls."
+ },
+ {
+  "object": "fishladder/Pipe Stack",
+  "why": "The ends of round pipes, 0.6 m of a circle of 1 m across; 0.9 to 1.0 m high."
+ },
+ {
+  "object": "plaza/Pool Ramp East",
+  "why": "The upright side of a ramp against the pool's kerb: 0.8 to 1.1 m, 10 to 33 cm high, falling to nothing at the foot."
+ },
+ {
+  "object": "plaza/Pool Ramp West",
+  "why": "The upright side of a ramp against the pool's kerb: 0.8 to 1.1 m, 10 to 33 cm high, falling to nothing at the foot."
+ },
+ {
+  "object": "fishladder/Screens Quarter",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "forecourt/Gable Quarter",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "hall/Roll-in",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "terrace/The Turnaround",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "terrace/Undercroft Bank East",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "terrace/Undercroft Bank West",
+  "why": "The upright side of a bank or a quarter: the part of it that is 9 cm to 1.1 m high and not steeper than 45 degrees is 0.3 to 2.4 m long, falls to the floor at one end and meets a wall or the coping's block at the other. It is ridden across, not along its side."
+ },
+ {
+  "object": "spillway/Hoist Plinth",
+  "why": "A pad of 18 cm: its west side (1.6 m straight, then the ramp to the road) faces the pier of the haul road's head 0.6 m away: no room for a body along it. The sides that are ground are in the list."
+ },
+ {
+  "object": "channel/Pipe Bridge",
+  "why": "The concrete feet of the pipe bridge, 0.3 to 0.4 m long, under the pipe that is ground."
+ },
+ {
+  "object": "basin/Timber Stack",
+  "why": "The short end of something whose long sides are in the list: 0.4 to 1.1 m, and less than a metre of it has room straight on at both ends (the stack's ends run into the boundary wall)."
+ },
+ {
+  "object": "forecourt/Pallets",
+  "why": "The short end of something whose long sides are in the list: 0.4 to 1.1 m, and less than a metre of it has room straight on at both ends (the stack's ends run into the boundary wall)."
+ },
+ {
+  "object": "terrace/Stoplogs",
+  "why": "The short end of something whose long sides are in the list: 0.4 to 1.1 m, and less than a metre of it has room straight on at both ends (the stack's ends run into the boundary wall)."
+ },
+ {
+  "object": "plaza/West Bench",
+  "why": "The short end of something whose long sides are in the list: 0.4 to 1.1 m, and less than a metre of it has room straight on at both ends (the stack's ends run into the boundary wall)."
+ },
+ {
+  "object": "fishladder/Towpath Kerb",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "haulroad/Road Barriers",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "haulroad/Haul Kerb",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "terrace/Undercroft Ledge East",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "terrace/Undercroft Ledge West",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "spillway/Lane Ledge",
+  "why": "The end of a ledge: as wide as the ledge (0.3 to 0.8 m), across the way it is ground along; the long sides are in the list."
+ },
+ {
+  "object": "forecourt/Transformer Pads",
+  "why": "The pads stand in a row, each narrower than the one before: of the lower one's far side 0.45 m are open at each end, the rest lies behind the next pad."
+ },
+ {
+  "object": "spillway/Crest Sill",
+  "why": "The last half metre of the sill before the parapet (x 59.45 to 59.95): the edge is cut back there so that 1.9 m straight on stay free; the rest is in the list."
+ },
+ {
+  "object": "terrace/Terrace and undercroft",
+  "why": "The terrace's border beside the wing wall (0.7 m) and over the Fan (it lies in the walk's ledge): less than a metre that is open."
+ },
+ {
+  "object": "basin/Forebay basin",
+  "why": "0.8 m of the deck's border beside the walk's ramp, 10 to 22 cm high and falling to nothing."
+ },
+ {
+  "object": "elbow/The Elbow",
+  "why": "The end of the elbow's wall where it has sunk to the channel's floor: 1.3 m, falling to nothing."
+ }
+]

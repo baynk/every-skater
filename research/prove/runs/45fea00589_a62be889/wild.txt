@@ -1,0 +1,25 @@
+WILD PLAYERS  level 45fea00589  sim a62be889  programs fc11
+200 of 200 runs, 400 minutes, 2877639 ticks; they were over 9366 of the 9558 square metres that have a floor (98.0%)
+ticks: AIR 1398088, RIDE 1232761, GRIND 50886, WALL 11252, BAIL 184652; at 30 pictures a second 926760, 60 pictures a second 957068, 120 pictures a second 993811
+what they did: pop 20543, land 17805, lock 1312, wall 370, bail 2523, respawn 2440, respawn far 157, fell again 179
+what went wrong: put back: not free to stand 1; told, not judged: went through: 1.6 m 6
+  put back: not free to stand    1 times in 1 runs   at [7.21, 3.35, -16.039]  e.g. run 106 tick 0, RIDE>RIDE, v [2.914, 0.0, -0.711] up [0.0, 1.0, 0.0], 30 pictures, not free to stand
+  went through: 1.6 m            6 times in 3 runs  terrace/Undercroft wall at [46.965, 0.4, 8.297]  e.g. run 47 tick 993, RIDE>RIDE, v [-5.478, 0.0, -1.631] up [0.0, 1.0, 0.0], 60 pictures
+  (one again: show_wild.gd -- --file work/prove/<..>/wild_<..>.jsonl --run N --event K)
+
+LOCK AT EVERY WALL  programs dffa: 19728 runs (along 7593, at 7625, from the ground 4510, in a slot 1924) at 7330 of 22777 upright square metres, 203 of them in front of something less than 1.8 m off, 2355629 ticks
+got on: plant 3395, ride 2898; left by: blocked 180, end 1013, ground 594, plant 2547, pop 1941
+left out: higher than anybody gets 2394, no floor to come from 146, no room to come from 2160, nobody gets there 10814, over nothing 1679, over the border from high up 4, too narrow for a board 69
+what went wrong: went through: head 2
+  went through: head              2  plaza/Tree                         at 1, at, in a slot 1  e.g. from [-10.558, 7.901, -26.981] at [-1.026, 1.162, -1.949], let go, tick 31, in plaza/Tree
+  (one again: prove_walls.gd -- --show work/prove/<..>/walls_<..>.jsonl --match "check|object")
+
+STANDING STILL  programs 3395: 300 places (corner 90, kerb foot 30, kerb top 30, open 30, wall 120) of 300, 0 not found; stood 298, got away 298; 30: 100, 60: 100, 120: 100 frames a second
+turned 720 degrees both ways on the spot, the least of it 3; moved off it at most 0.42 m; told: cannot turn right round 8
+what went wrong: cannot turn on the spot 23, did not come to stand 2
+  cannot turn on the spot         9  kerb foot  30 fps 5, 60 fps 2, 120 fps 2  e.g. place 66, 30 frames, turn 1
+  cannot turn on the spot         7  corner     30 fps 3, 60 fps 3, 120 fps 1  e.g. place 4, 60 frames, turn 1
+  cannot turn on the spot         7  wall       30 fps 2, 60 fps 4, 120 fps 1  e.g. place 78, 30 frames, turn 1
+  did not come to stand           1  kerb foot  120 fps 1  e.g. place 86, 120 frames, brake
+  did not come to stand           1  kerb top   60 fps 1  e.g. place 67, 60 frames, brake
+  (one again: prove_stand.gd -- --show work/prove/<..>/stand_<..>.jsonl --match "check|kind")

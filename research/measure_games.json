@@ -1,0 +1,5851 @@
+{
+ "moments": [
+  {
+   "id": "M01",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    5035,
+    5635
+   ],
+   "seconds": [
+    84.0,
+    94.01
+   ],
+   "shows": "Kona, sun: kinked rail 50-50, hardflip to manual, varial McTwist in the quarter, shove-it to manual (flat tricks + rail + vert in one line)",
+   "watch_out": "red smoke passes at the left 5544-5596, skater visible"
+  },
+  {
+   "id": "M02",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    695,
+    1295
+   ],
+   "seconds": [
+    11.59,
+    21.6
+   ],
+   "shows": "Waterpark: flat ollie over a rail, thin pool-lip 50-50, kickflip, teal pool in golden light",
+   "watch_out": "few tricks after 900"
+  },
+  {
+   "id": "M03",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    3070,
+    3670
+   ],
+   "seconds": [
+    51.22,
+    61.23
+   ],
+   "shows": "Waterpark alley: wallride, wallie to ledge 50-50, shove-it, tight walls",
+   "watch_out": "pose and view change in one picture at 3104->3105 and 3121->3122"
+  },
+  {
+   "id": "M04",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    2256,
+    2856
+   ],
+   "seconds": [
+    37.64,
+    47.65
+   ],
+   "shows": "Waterpark: shade and golden sun, boneless into the neon arcade, curved rail 50-50 among the machines, out into the sun again (light interior to exterior)",
+   "watch_out": "few tricks; the skater is moved through a doorway at 2859, so stop at 2856"
+  },
+  {
+   "id": "M05",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    6072,
+    6672
+   ],
+   "seconds": [
+    101.3,
+    111.31
+   ],
+   "shows": "Kona grass: revert, manual, Impossible, cruise and carve, flat ollie over a pad",
+   "watch_out": "starts just after white smoke that fills the picture until 6069"
+  },
+  {
+   "id": "M06",
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8230,
+    8830
+   ],
+   "seconds": [
+    137.3,
+    147.31
+   ],
+   "shows": "Kona quarter: The 900, 720 Japan, 540 (big vert)",
+   "watch_out": "held pose 8334-8346, view turns in one picture 8512->8513, timer runs out (red, then Overtime! text)"
+  },
+  {
+   "id": "M07",
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    404,
+    1004
+   ],
+   "seconds": [
+    6.74,
+    16.75
+   ],
+   "shows": "Canada snow: long rail line, big drop, manual, log grind, two flips to the ground",
+   "watch_out": "starts on the rail (contact is near 375); notice box at the right from about 768; log hides the take-off near 930"
+  },
+  {
+   "id": "M08",
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    2248,
+    2848
+   ],
+   "seconds": [
+    37.5,
+    47.51
+   ],
+   "shows": "Canada bowl: 360 Indy air, manual, funbox flip, lip slide",
+   "watch_out": "red text of the last bail at the start, camera jump 2415->2416"
+  },
+  {
+   "id": "M09",
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    3476,
+    4076
+   ],
+   "seconds": [
+    57.99,
+    68.0
+   ],
+   "shows": "Canada: spine transfer, long manual line, hardflip to manual, low bowl air",
+   "watch_out": "fast pose change 3784->3785, green money box at the right until about 3670"
+  },
+  {
+   "id": "M10",
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    1860,
+    2460
+   ],
+   "seconds": [
+    31.03,
+    41.04
+   ],
+   "shows": "Canada bowl: lip 50-50, bail at frame 2087, reset, 360 Indy (bail)",
+   "watch_out": "limp body from 2088, tearing effect 2137-2184, text over him, camera jump 2415->2416"
+  },
+  {
+   "id": "M11",
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    274,
+    874
+   ],
+   "seconds": [
+    4.57,
+    14.58
+   ],
+   "shows": "Waterpark pier: plaza, 50-50 on a tube under a roof, Impossible to manual, second tube, shove-it to pool-ledge 50-50, kickflip (camera in a tight space)",
+   "watch_out": "cyan burst over the skater 464; the skater is moved through a doorway at 876, so stop at 874"
+  },
+  {
+   "id": "M12",
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    7160,
+    7760
+   ],
+   "seconds": [
+    119.45,
+    129.46
+   ],
+   "shows": "Waterpark plaza: flat ollies over rails, pool carve in golden light",
+   "watch_out": "skater half behind a pillar and camera jump 7144-7149, so start at 7160"
+  },
+  {
+   "id": "M13",
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    230,
+    830
+   ],
+   "seconds": [
+    3.84,
+    13.85
+   ],
+   "shows": "Warehouse: big rail 50-50, 540 Melon, revert, The 900",
+   "watch_out": "pulled onto the rail 233->234, cyan burst beside him near 440, goal text at the top"
+  },
+  {
+   "id": "M14",
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    2698,
+    3298
+   ],
+   "seconds": [
+    45.01,
+    55.02
+   ],
+   "shows": "Warehouse, dim: lip grind, Impossible to manual, ledges (dark interior)",
+   "watch_out": "skater close to black in shade"
+  },
+  {
+   "id": "M15",
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    7560,
+    8160
+   ],
+   "seconds": [
+    126.13,
+    136.14
+   ],
+   "shows": "School: handrail nosegrind and noseblunt slides, flat ground line (street)",
+   "watch_out": "pulled onto the rail 7875->7876, level-up card from 8071, gold flash 8093-8106"
+  },
+  {
+   "id": "M16",
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    4780,
+    5380
+   ],
+   "seconds": [
+    79.75,
+    89.76
+   ],
+   "shows": "Hangar: roll-in, Impossible to manual, beam grind, under-rotated 900 bail",
+   "watch_out": "no compression at 4858-4862"
+  },
+  {
+   "id": "M17",
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    6720,
+    7320
+   ],
+   "seconds": [
+    112.11,
+    122.12
+   ],
+   "shows": "Hangar halfpipe: vert combo with reverts and manuals",
+   "watch_out": "red text of the last bail at the start, skater dark"
+  },
+  {
+   "id": "M18",
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    1040,
+    1640
+   ],
+   "seconds": [
+    17.35,
+    27.36
+   ],
+   "shows": "Hangar: purple-lit tunnel and grinds (coloured interior light)",
+   "watch_out": "dark, level-up card at the start, goal text until about 1160"
+  },
+  {
+   "id": "X01",
+   "file": "refs/clips/games/skater-xl-clip.mp4",
+   "frames": [
+    0,
+    505
+   ],
+   "seconds": [
+    0.0,
+    8.42
+   ],
+   "shows": "Skater XL replay, mega ramp gap, no HUD (8.4 s, the whole clip)",
+   "watch_out": "one trick, replay camera, playback speed unknown"
+  },
+  {
+   "id": "X02",
+   "file": "refs/clips/games/skater-xl-trailer.mp4",
+   "frames": [
+    1019,
+    1319
+   ],
+   "seconds": [
+    34.03,
+    44.04
+   ],
+   "shows": "Skater XL trailer, street lines, IGN watermark bottom right",
+   "watch_out": "edited, slow motion possible"
+  },
+  {
+   "id": "X03",
+   "file": "refs/clips/games/skate3-x360-360p.mp4",
+   "frames": [
+    840,
+    1140
+   ],
+   "seconds": [
+    28.0,
+    38.0
+   ],
+   "shows": "Skate 3 plaza: ledge 50-50 and flat ground; 360p",
+   "watch_out": "low resolution, HUD bottom"
+  }
+ ],
+ "hud_rects": [
+  {
+   "game": "thps34",
+   "what": "total score and special meter (always)",
+   "rect_1280x720": [
+    28,
+    18,
+    318,
+    84
+   ],
+   "rect_source": [
+    56,
+    36,
+    636,
+    168
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-b 5430"
+  },
+  {
+   "game": "thps34",
+   "what": "timer (always)",
+   "rect_1280x720": [
+    582,
+    26,
+    108,
+    52
+   ],
+   "rect_source": [
+    1164,
+    52,
+    216,
+    104
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-b 5430"
+  },
+  {
+   "game": "thps34",
+   "what": "stance icon (always)",
+   "rect_1280x720": [
+    1196,
+    18,
+    80,
+    98
+   ],
+   "rect_source": [
+    2392,
+    36,
+    160,
+    196
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-b 5430"
+  },
+  {
+   "game": "thps34",
+   "what": "trick score and string, up to 3 lines (combo)",
+   "rect_1280x720": [
+    225,
+    560,
+    825,
+    120
+   ],
+   "rect_source": [
+    450,
+    1120,
+    1650,
+    240
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-c 470"
+  },
+  {
+   "game": "thps34",
+   "what": "trick score and string, 1 line",
+   "rect_1280x720": [
+    300,
+    560,
+    680,
+    62
+   ],
+   "rect_source": [
+    600,
+    1120,
+    1360,
+    124
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-a 1260"
+  },
+  {
+   "game": "thps34",
+   "what": "goal banner",
+   "rect_1280x720": [
+    480,
+    90,
+    310,
+    110
+   ],
+   "rect_source": [
+    960,
+    180,
+    620,
+    220
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-a 1260"
+  },
+  {
+   "game": "thps34",
+   "what": "notices at right",
+   "rect_1280x720": [
+    920,
+    66,
+    360,
+    50
+   ],
+   "rect_source": [
+    1840,
+    132,
+    720,
+    100
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-a 1260"
+  },
+  {
+   "game": "thps34",
+   "what": "COMBO letters at right",
+   "rect_1280x720": [
+    1200,
+    235,
+    60,
+    320
+   ],
+   "rect_source": [
+    2400,
+    470,
+    120,
+    640
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-c 4600"
+  },
+  {
+   "game": "thps34",
+   "what": "pickup text in the centre",
+   "rect_1280x720": [
+    555,
+    378,
+    170,
+    32
+   ],
+   "rect_source": [
+    1110,
+    756,
+    340,
+    64
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-c 470"
+  },
+  {
+   "game": "thps34",
+   "what": "grind balance arc above the skater",
+   "rect_1280x720": [
+    520,
+    198,
+    242,
+    82
+   ],
+   "rect_source": [
+    1040,
+    396,
+    484,
+    164
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-b 5430"
+  },
+  {
+   "game": "thps34",
+   "what": "manual balance arc left of the skater",
+   "rect_1280x720": [
+    432,
+    270,
+    84,
+    246
+   ],
+   "rect_source": [
+    864,
+    540,
+    168,
+    492
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-b 5200"
+  },
+  {
+   "game": "thps34",
+   "what": "voice subtitle",
+   "rect_1280x720": [
+    420,
+    672,
+    440,
+    24
+   ],
+   "rect_source": [
+    840,
+    1344,
+    880,
+    48
+   ],
+   "source_size": "2560x1440",
+   "read_on": "thps34-pc-a 4500"
+  },
+  {
+   "game": "thps12",
+   "what": "total score and special meter (always)",
+   "rect_1280x720": [
+    36,
+    22,
+    282,
+    56
+   ],
+   "rect_source": [
+    54,
+    33,
+    423,
+    84
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 2990"
+  },
+  {
+   "game": "thps12",
+   "what": "timer (always)",
+   "rect_1280x720": [
+    600,
+    34,
+    76,
+    36
+   ],
+   "rect_source": [
+    900,
+    51,
+    114,
+    54
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 2990"
+  },
+  {
+   "game": "thps12",
+   "what": "stance icon (always)",
+   "rect_1280x720": [
+    1205,
+    10,
+    67,
+    85
+   ],
+   "rect_source": [
+    1808,
+    15,
+    100,
+    128
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 2990"
+  },
+  {
+   "game": "thps12",
+   "what": "trick score and string, 1 line (2-3 lines reach y 675)",
+   "rect_1280x720": [
+    285,
+    585,
+    710,
+    45
+   ],
+   "rect_source": [
+    428,
+    878,
+    1065,
+    68
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 2990"
+  },
+  {
+   "game": "thps12",
+   "what": "manual balance arc left of the skater",
+   "rect_1280x720": [
+    445,
+    278,
+    65,
+    232
+   ],
+   "rect_source": [
+    668,
+    417,
+    98,
+    348
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 2990"
+  },
+  {
+   "game": "thps12",
+   "what": "grind balance arc above the skater",
+   "rect_1280x720": [
+    515,
+    206,
+    250,
+    78
+   ],
+   "rect_source": [
+    772,
+    309,
+    375,
+    117
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 270"
+  },
+  {
+   "game": "thps12",
+   "what": "goal progress text",
+   "rect_1280x720": [
+    465,
+    112,
+    350,
+    42
+   ],
+   "rect_source": [
+    698,
+    168,
+    525,
+    63
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 7700"
+  },
+  {
+   "game": "thps12",
+   "what": "level-up card",
+   "rect_1280x720": [
+    1140,
+    190,
+    140,
+    355
+   ],
+   "rect_source": [
+    1710,
+    285,
+    210,
+    532
+   ],
+   "source_size": "1920x1080",
+   "read_on": "thps12-pc-a 8100"
+  },
+  {
+   "game": "skate3",
+   "what": "watermark BENEDICT (whole clip)",
+   "rect_1280x720": [
+    1160,
+    0,
+    120,
+    40
+   ],
+   "rect_source": [
+    580,
+    0,
+    60,
+    20
+   ],
+   "source_size": "640x360",
+   "read_on": "skate3-x360-360p 840-1140"
+  },
+  {
+   "game": "skate3",
+   "what": "stick diagram (during the challenge)",
+   "rect_1280x720": [
+    1068,
+    50,
+    120,
+    120
+   ],
+   "rect_source": [
+    534,
+    25,
+    60,
+    60
+   ],
+   "source_size": "640x360",
+   "read_on": "skate3-x360-360p 930"
+  },
+  {
+   "game": "skate3",
+   "what": "challenge box",
+   "rect_1280x720": [
+    976,
+    600,
+    224,
+    80
+   ],
+   "rect_source": [
+    488,
+    300,
+    112,
+    40
+   ],
+   "source_size": "640x360",
+   "read_on": "skate3-x360-360p 840"
+  },
+  {
+   "game": "skate3",
+   "what": "distance text over the skater's feet",
+   "rect_1280x720": [
+    586,
+    616,
+    112,
+    48
+   ],
+   "rect_source": [
+    293,
+    308,
+    56,
+    24
+   ],
+   "source_size": "640x360",
+   "read_on": "skate3-x360-360p 930"
+  },
+  {
+   "game": "skate3",
+   "what": "trick name, multiplier and score",
+   "rect_1280x720": [
+    40,
+    510,
+    380,
+    150
+   ],
+   "rect_source": [
+    20,
+    255,
+    190,
+    75
+   ],
+   "source_size": "640x360",
+   "read_on": "skate3-x360-360p 1125"
+  },
+  {
+   "game": "sxl-trailer",
+   "what": "IGN watermark (whole clip)",
+   "rect_1280x720": [
+    1050,
+    590,
+    215,
+    100
+   ],
+   "rect_source": [
+    1050,
+    590,
+    215,
+    100
+   ],
+   "source_size": "1280x720",
+   "read_on": "skater-xl-trailer 1019-1319"
+  }
+ ],
+ "obstructions": [
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    1026,
+    1032
+   ],
+   "read_every": 2,
+   "kind": "hidden",
+   "what": "white burst (snowman), only the head shows; washed out 1018-1024 and 1034-1036, clear at 1038"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    1249,
+    1252
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "cyan pickup burst; partly 1248, 1253, 1254"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    1365,
+    1368
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "cyan pickup burst; partly 1364, 1369, 1370"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    144,
+    156
+   ],
+   "read_every": 4,
+   "kind": "washed",
+   "what": "gold goal flash"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    5511,
+    5536
+   ],
+   "read_every": 5,
+   "kind": "close",
+   "what": "standing still in the bowl, legs out of the picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    1726,
+    1729
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "pillar between camera and skater, black picture 1727-1729, camera past it at 1730"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    2205,
+    2207
+   ],
+   "read_every": 1,
+   "kind": "partly",
+   "what": "ledge covers the legs, camera jumps in at 2208"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    2110,
+    2140
+   ],
+   "read_every": 5,
+   "kind": "partly",
+   "what": "low wall covers the legs"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    6061,
+    6069
+   ],
+   "read_every": 1,
+   "kind": "washed",
+   "what": "white smoke over the whole picture, gone in one frame at 6070"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    7789,
+    7791
+   ],
+   "read_every": 1,
+   "kind": "close",
+   "what": "camera jumps to his back for three pictures (7788->7789) and out again (7791->7792)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    7792,
+    7798
+   ],
+   "read_every": 2,
+   "kind": "hidden",
+   "what": "edge of a ramp, only the cap shows; partly 7786-7788 and 7800-7804"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8012,
+    8023
+   ],
+   "read_every": 1,
+   "kind": "close",
+   "what": "camera jumps to his back (8011->8012)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8024,
+    8024
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "camera inside a wooden floor for one picture (8023->8024->8025)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    463,
+    466
+   ],
+   "read_every": 1,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    958,
+    962
+   ],
+   "read_every": 1,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1401,
+    1403
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "cyan pickup burst; partly 1399, 1400, 1404"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1559,
+    1563
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "edge of a ledge, at most the head shows"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1878,
+    1881
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    3006,
+    3009
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    3105,
+    3108
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    3310,
+    3313
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "cyan pickup burst; partly 3309, 3314, 3315"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    3838,
+    3847
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "paint splash"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    3956,
+    3957
+   ],
+   "read_every": 1,
+   "kind": "hidden",
+   "what": "cyan pickup burst; partly 3958-3961"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    4406,
+    4409
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    4560,
+    4564
+   ],
+   "read_every": 1,
+   "kind": "close",
+   "what": "camera jumps in (4559->4560)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    7144,
+    7147
+   ],
+   "read_every": 1,
+   "kind": "partly",
+   "what": "pillar covers half of him, camera jumps past it (7147->7148)"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    0,
+    18
+   ],
+   "read_every": 3,
+   "kind": "close",
+   "what": "start of the film, his back fills the picture"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    80,
+    92
+   ],
+   "read_every": 2,
+   "kind": "partly",
+   "what": "crate debris"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    2057,
+    2062
+   ],
+   "read_every": 1,
+   "kind": "partly",
+   "what": "cyan pickup burst"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    2074,
+    2088
+   ],
+   "read_every": 3,
+   "kind": "hidden",
+   "what": "gold goal flash and falling beams; partly 2071 and 2089-2095"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    2098,
+    2098
+   ],
+   "read_every": 3,
+   "kind": "hidden",
+   "what": "planks"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    5218,
+    5224
+   ],
+   "read_every": 2,
+   "kind": "hidden",
+   "what": "box debris and dust; partly 5214-5216 (then he bails)"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-a.mp4",
+   "frames": [
+    8096,
+    8104
+   ],
+   "read_every": 4,
+   "kind": "washed",
+   "what": "gold level-up flash"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    952,
+    960
+   ],
+   "read_every": 4,
+   "kind": "washed",
+   "what": "gold flash"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    2007,
+    2019
+   ],
+   "read_every": 3,
+   "kind": "partly",
+   "what": "glass shards"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    3768,
+    3788
+   ],
+   "read_every": 4,
+   "kind": "partly",
+   "what": "glass shards"
+  },
+  {
+   "file": "refs/clips/games/thps12-pc-b.mp4",
+   "frames": [
+    6104,
+    6116
+   ],
+   "read_every": 4,
+   "kind": "partly",
+   "what": "glass shards and a pipe in front"
+  }
+ ],
+ "jumps": [
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    1036,
+    1037
+   ],
+   "kind": "effect pop",
+   "what": "the white burst clears in one picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    2087,
+    2088
+   ],
+   "kind": "bail start",
+   "what": "falls off a lip grind"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    2415,
+    2416
+   ],
+   "kind": "camera jump",
+   "what": "onto the fence rail above the bowl: skater and camera lifted in one picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    6320,
+    6321
+   ],
+   "kind": "camera jump",
+   "what": "onto the bowl coping: board below the coping, then standing on it, camera lifted (6320 repeats 6319, so two frames of game time)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-a.mp4",
+   "frames": [
+    7797,
+    7800
+   ],
+   "kind": "camera jump",
+   "what": "close in one picture (7798), inside a wooden beam for one picture (7799), out at 7800"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    1729,
+    1730
+   ],
+   "kind": "camera jump",
+   "what": "out of a pillar it was inside (black 1727-1729)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    2207,
+    2208
+   ],
+   "kind": "camera jump",
+   "what": "about twice as close, past a ledge"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    2858,
+    2859
+   ],
+   "kind": "doorway",
+   "what": "Waterpark"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    6069,
+    6070
+   ],
+   "kind": "effect pop",
+   "what": "white smoke over the whole picture is gone in one picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    7788,
+    7792
+   ],
+   "kind": "camera jump",
+   "what": "to his back for three pictures (7789-7791) and out again (7792), then he is hidden behind the edge of a ramp"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8011,
+    8012
+   ],
+   "kind": "camera jump",
+   "what": "to his back, close-up until 8023"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8023,
+    8027
+   ],
+   "kind": "camera jump",
+   "what": "inside a wooden floor for one picture (8024), then a dark roof edge flickers (8025 on, 8026 off, 8027 on)"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-b.mp4",
+   "frames": [
+    8512,
+    8513
+   ],
+   "kind": "camera jump",
+   "what": "revert: the view turns strongly in one picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    875,
+    876
+   ],
+   "kind": "doorway",
+   "what": "Waterpark"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1013,
+    1014
+   ],
+   "kind": "camera jump",
+   "what": "landing on the slide, body turned 37 degrees in the same picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1793,
+    1794
+   ],
+   "kind": "doorway",
+   "what": "Waterpark"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    1935,
+    1936
+   ],
+   "kind": "bail start",
+   "what": "kickflip lands wrong on the slide"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    2550,
+    2551
+   ],
+   "kind": "bail start",
+   "what": "hardflip lands wrong on the slide"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    4317,
+    4318
+   ],
+   "kind": "doorway",
+   "what": "Waterpark"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    4559,
+    4560
+   ],
+   "kind": "camera jump",
+   "what": "about twice as close, past a pillar"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    5525,
+    5526
+   ],
+   "kind": "camera jump",
+   "what": "landing on a sloped deck beside the pool, body turned 48 degrees in the same picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    6108,
+    6109
+   ],
+   "kind": "camera jump",
+   "what": "off the pool-edge rail onto the pool wall, body turned 79 degrees in the same picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    6449,
+    6450
+   ],
+   "kind": "bail start",
+   "what": "at the pool edge beside a pillar, body turned 72 degrees in the same picture"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    7147,
+    7148
+   ],
+   "kind": "camera jump",
+   "what": "past the pillar that hid half of him"
+  },
+  {
+   "file": "refs/clips/games/thps34-pc-c.mp4",
+   "frames": [
+    8764,
+    8765
+   ],
+   "kind": "camera jump",
+   "what": "through the pool rail; at 8767 the camera is in a dark wall on the right"
+  }
+ ],
+ "safe_crop_16_9": {
+  "thps34 (2560x1440)": [
+   482,
+   234,
+   1596,
+   898
+  ],
+  "thps12 (1920x1080)": [
+   293,
+   120,
+   1333,
+   750
+  ],
+  "sxl-trailer (1280x720)": [
+   0,
+   0,
+   1045,
+   588
+  ],
+  "skater-xl-clip (1920x1080)": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "note": "free of the score, timer, stance icon, notices and trick string. Still inside: grind arc, manual arc, goal text and pickup text while they show; mask those rectangles in both films. The THPS 3+4 crop ends at the wheels (the score text starts 566 px down in 1280x720). Skate 3 has no clean crop: text lies over the board."
+ },
+ "meta": {
+  "frame_numbers": "0-based picture number in ffmpeg order: ffmpeg -i CLIP -vf \"select=eq(n\\,N)\" -frames:v 1 out.png. Exact picture times: research/measure_games_inputs/frames/<clip>/pts.csv. tools/measure/extract_frames.py CLIP work/measure_games/frames/<clip> makes the full JPEG dump again (it was deleted to save space).",
+  "evidence_pictures": [
+   "research/measure_games_evidence_1.jpg",
+   "research/measure_games_evidence_2.jpg",
+   "research/measure_games_evidence_3.jpg",
+   "research/measure_games_evidence_4.jpg",
+   "research/measure_games_evidence_5.jpg",
+   "research/measure_games_evidence_6.jpg",
+   "research/measure_games_evidence_7.jpg"
+  ],
+  "fps": {
+   "thps34-pc-*": 59.94,
+   "thps12-pc-*": 59.94,
+   "skate3-x360-360p": 30,
+   "thps2-ps1": 59.29,
+   "skater-xl-clip": 60,
+   "skater-xl-trailer": 29.97
+  },
+  "yardstick": "skater 1.80 m sole to top of head when rolling upright; board 0.80 m; all metres and m/s carry +-6 to 8 % from this and from the body-length reading",
+  "reading_error": "+-1 frame by eye unless a note says otherwise; 0.6-3.9 % of the frames of a clip are repeats of the one before",
+  "written_by": "tools/measure/stats.py"
+ },
+ "targets": {
+  "thps34.flip.flat_wheels_off_to_touchdown": {
+   "mean": 0.6553,
+   "min": 0.5589,
+   "max": 0.7174,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6190",
+    "F2 thps34-pc-a 3743.5-3785",
+    "F3 thps34-pc-b 5133-5176",
+    "F4 thps34-pc-c 4196.5-4239.5",
+    "F5 thps34-pc-b 5430-5471",
+    "F6 thps34-pc-a 4284.5-4321",
+    "F9 thps34-pc-a 2596-2631",
+    "F10 thps34-pc-a 6341-6374.5",
+    "F11 thps34-pc-c 757.5-799.5"
+   ],
+   "sd": 0.0602,
+   "note": "flips with at most 0.9 s in the air; the longer ones are gaps"
+  },
+  "thps34.flip.flat_rotation_time": {
+   "mean": 0.2857,
+   "min": 0.2002,
+   "max": 0.367,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6153-6174",
+    "F3 thps34-pc-b 5136-5151",
+    "F4 thps34-pc-c 4200-4216",
+    "F5 thps34-pc-b 5431-5443",
+    "F6 thps34-pc-a 4286-4307",
+    "F9 thps34-pc-a 2597-2610",
+    "F10 thps34-pc-a 6342-6364",
+    "F11 thps34-pc-c 760-777"
+   ],
+   "sd": 0.064
+  },
+  "thps12.flip.flat_wheels_off_to_touchdown": {
+   "mean": 0.7024,
+   "min": 0.6089,
+   "max": 0.8091,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8600-8636.5",
+    "G2 thps12-pc-a 2910-2949",
+    "G3 thps12-pc-a 5075-5119.5",
+    "P3 thps12-pc-a 8162-8210.5",
+    "P6 thps12-pc-a 2014-2056"
+   ],
+   "sd": 0.0781,
+   "note": "flips with at most 0.9 s in the air; the longer ones are gaps"
+  },
+  "thps12.flip.flat_rotation_time": {
+   "mean": 0.352,
+   "min": 0.2669,
+   "max": 0.4004,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8601-8625",
+    "G2 thps12-pc-a 2911-2933",
+    "G3 thps12-pc-a 5076-5097",
+    "P3 thps12-pc-a 8167-8183",
+    "P6 thps12-pc-a 2016.5-2039"
+   ],
+   "sd": 0.0509
+  },
+  "thps.flip.flat_wheels_off_to_touchdown": {
+   "mean": 0.6721,
+   "min": 0.5589,
+   "max": 0.8091,
+   "n": 14,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6190",
+    "F2 thps34-pc-a 3743.5-3785",
+    "F3 thps34-pc-b 5133-5176",
+    "F4 thps34-pc-c 4196.5-4239.5",
+    "F5 thps34-pc-b 5430-5471",
+    "F6 thps34-pc-a 4284.5-4321",
+    "G1 thps12-pc-a 8600-8636.5",
+    "G2 thps12-pc-a 2910-2949",
+    "G3 thps12-pc-a 5075-5119.5",
+    "F9 thps34-pc-a 2596-2631",
+    "F10 thps34-pc-a 6341-6374.5",
+    "F11 thps34-pc-c 757.5-799.5",
+    "P3 thps12-pc-a 8162-8210.5",
+    "P6 thps12-pc-a 2014-2056"
+   ],
+   "sd": 0.0682,
+   "note": "flips with at most 0.9 s in the air; the longer ones are gaps"
+  },
+  "thps.flip.flat_rotation_time": {
+   "mean": 0.3112,
+   "min": 0.2002,
+   "max": 0.4004,
+   "n": 13,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6153-6174",
+    "F3 thps34-pc-b 5136-5151",
+    "F4 thps34-pc-c 4200-4216",
+    "F5 thps34-pc-b 5431-5443",
+    "F6 thps34-pc-a 4286-4307",
+    "G1 thps12-pc-a 8601-8625",
+    "G2 thps12-pc-a 2911-2933",
+    "G3 thps12-pc-a 5076-5097",
+    "F9 thps34-pc-a 2597-2610",
+    "F10 thps34-pc-a 6342-6364",
+    "F11 thps34-pc-c 760-777",
+    "P3 thps12-pc-a 8167-8183",
+    "P6 thps12-pc-a 2016.5-2039"
+   ],
+   "sd": 0.0662
+  },
+  "thps34.ollie.rise_to_wheels_off": {
+   "mean": 0.0617,
+   "min": 0.0417,
+   "max": 0.0834,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 705-708",
+    "O2 thps34-pc-b 6845-6850",
+    "O3 thps34-pc-c 5609-5613",
+    "O4 thps34-pc-c 7203-7205.5",
+    "O5 thps34-pc-b 6598-6602"
+   ],
+   "sd": 0.0163
+  },
+  "thps34.ollie.wheels_off_to_touchdown": {
+   "mean": 0.6106,
+   "min": 0.5839,
+   "max": 0.634,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 708-746",
+    "O2 thps34-pc-b 6850-6886",
+    "O3 thps34-pc-c 5613-5651",
+    "O4 thps34-pc-c 7205.5-7241.5",
+    "O5 thps34-pc-b 6602-6637"
+   ],
+   "sd": 0.0224
+  },
+  "thps34.ollie.rise_to_touchdown": {
+   "mean": 0.6723,
+   "min": 0.6423,
+   "max": 0.7007,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 705-746",
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.0247
+  },
+  "thps34.ollie.wheels_off_to_board_level": {
+   "mean": 0.2853,
+   "min": 0.2669,
+   "max": 0.317,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 708-727",
+    "O2 thps34-pc-b 6850-6866",
+    "O3 thps34-pc-c 5613-5631",
+    "O4 thps34-pc-c 7205.5-7222",
+    "O5 thps34-pc-b 6602-6618"
+   ],
+   "sd": 0.0224
+  },
+  "thps34.flip.wheels_off_to_touchdown": {
+   "mean": 0.6553,
+   "min": 0.5589,
+   "max": 0.7174,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6190",
+    "F2 thps34-pc-a 3743.5-3785",
+    "F3 thps34-pc-b 5133-5176",
+    "F4 thps34-pc-c 4196.5-4239.5",
+    "F5 thps34-pc-b 5430-5471",
+    "F6 thps34-pc-a 4284.5-4321",
+    "F9 thps34-pc-a 2596-2631",
+    "F10 thps34-pc-a 6341-6374.5",
+    "F11 thps34-pc-c 757.5-799.5"
+   ],
+   "sd": 0.0602
+  },
+  "thps34.flip.start_delay_after_wheels_off": {
+   "mean": 0.038,
+   "min": 0.0167,
+   "max": 0.1001,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6153",
+    "F3 thps34-pc-b 5133-5136",
+    "F4 thps34-pc-c 4196.5-4200",
+    "F5 thps34-pc-b 5430-5431",
+    "F6 thps34-pc-a 4284.5-4286",
+    "F9 thps34-pc-a 2596-2597",
+    "F10 thps34-pc-a 6341-6342",
+    "F11 thps34-pc-c 757.5-760",
+    "F12 thps34-pc-a 6683-6689"
+   ],
+   "sd": 0.0283
+  },
+  "thps34.flip.rotation_time": {
+   "mean": 0.2781,
+   "min": 0.2002,
+   "max": 0.367,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6153-6174",
+    "F3 thps34-pc-b 5136-5151",
+    "F4 thps34-pc-c 4200-4216",
+    "F5 thps34-pc-b 5431-5443",
+    "F6 thps34-pc-a 4286-4307",
+    "F9 thps34-pc-a 2597-2610",
+    "F10 thps34-pc-a 6342-6364",
+    "F11 thps34-pc-c 760-777",
+    "F12 thps34-pc-a 6689-6702"
+   ],
+   "sd": 0.0641
+  },
+  "thps34.flip.wheels_off_to_catch": {
+   "mean": 0.3362,
+   "min": 0.2252,
+   "max": 0.4087,
+   "n": 10,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6174",
+    "F2 thps34-pc-a 3743.5-3766",
+    "F3 thps34-pc-b 5133-5152.5",
+    "F4 thps34-pc-c 4196.5-4216.5",
+    "F5 thps34-pc-b 5430-5443.5",
+    "F6 thps34-pc-a 4284.5-4308",
+    "F9 thps34-pc-a 2596-2611.5",
+    "F10 thps34-pc-a 6341-6365.5",
+    "F11 thps34-pc-c 757.5-778",
+    "F12 thps34-pc-a 6683-6703"
+   ],
+   "sd": 0.0571
+  },
+  "thps34.flip.catch_to_touchdown": {
+   "mean": 0.3079,
+   "min": 0.1501,
+   "max": 0.4588,
+   "n": 11,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6174-6190",
+    "F2 thps34-pc-a 3766-3785",
+    "F3 thps34-pc-b 5152.5-5176",
+    "F4 thps34-pc-c 4216.5-4239.5",
+    "F5 thps34-pc-b 5443.5-5471",
+    "F6 thps34-pc-a 4308-4321",
+    "F7 thps34-pc-a 970.5-985.5",
+    "F8 thps34-pc-a 1308-1324",
+    "F9 thps34-pc-a 2611.5-2631",
+    "F10 thps34-pc-a 6365.5-6374.5",
+    "F11 thps34-pc-c 778-799.5"
+   ],
+   "sd": 0.0886
+  },
+  "thps34.flip.catch_fraction_of_air": {
+   "mean": 0.5195,
+   "min": 0.3293,
+   "max": 0.7313,
+   "n": 9,
+   "unit": "fraction",
+   "source": [
+    "F1 thps34-pc-b 6152/6174/6190",
+    "F2 thps34-pc-a 3743.5/3766/3785",
+    "F3 thps34-pc-b 5133/5152.5/5176",
+    "F4 thps34-pc-c 4196.5/4216.5/4239.5",
+    "F5 thps34-pc-b 5430/5443.5/5471",
+    "F6 thps34-pc-a 4284.5/4308/4321",
+    "F9 thps34-pc-a 2596/2611.5/2631",
+    "F10 thps34-pc-a 6341/6365.5/6374.5",
+    "F11 thps34-pc-c 757.5/778/799.5"
+   ],
+   "sd": 0.1198
+  },
+  "thps34.vert.air_coping_to_touchdown": {
+   "mean": 1.5173,
+   "min": 0.9426,
+   "max": 1.952,
+   "n": 10,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 100.5-175",
+    "V2 thps34-pc-a 1946.5-2043",
+    "V3 thps34-pc-a 2259.5-2339",
+    "V4 thps34-pc-b 5237-5317",
+    "V5 thps34-pc-b 8240-8357",
+    "V6 thps34-pc-b 8404.5-8512.5",
+    "V7 thps34-pc-c 5268.5-5367",
+    "V8 thps34-pc-c 6869.5-6965.5",
+    "V9 thps34-pc-a 3952.5-4009",
+    "V10 thps34-pc-a 6904-7007"
+   ],
+   "sd": 0.3013
+  },
+  "thps34.vert.air_coping_to_coping": {
+   "mean": 1.4035,
+   "min": 0.8592,
+   "max": 1.8519,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 100.5-170",
+    "V3 thps34-pc-a 2259.5-2334",
+    "V4 thps34-pc-b 5237-5312",
+    "V5 thps34-pc-b 8240-8351",
+    "V6 thps34-pc-b 8404.5-8509",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962",
+    "V9 thps34-pc-a 3952.5-4004"
+   ],
+   "sd": 0.3318
+  },
+  "thps34.vert.coping_to_wheels_down": {
+   "mean": 0.0772,
+   "min": 0.0584,
+   "max": 0.1001,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 170-175",
+    "V3 thps34-pc-a 2334-2339",
+    "V4 thps34-pc-b 5312-5317",
+    "V5 thps34-pc-b 8351-8357",
+    "V6 thps34-pc-b 8509-8512.5",
+    "V7 thps34-pc-c 5363-5367",
+    "V8 thps34-pc-c 6962-6965.5",
+    "V9 thps34-pc-a 4004-4009"
+   ],
+   "sd": 0.0146
+  },
+  "thps34.landing.flat_touchdown_to_lowest": {
+   "mean": 0.0709,
+   "min": 0.05,
+   "max": 0.0918,
+   "n": 16,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 746-749",
+    "O2 thps34-pc-b 6886-6891.5",
+    "O3 thps34-pc-c 5651-5654",
+    "O4 thps34-pc-c 7241.5-7245",
+    "O5 thps34-pc-b 6637-6641.5",
+    "F1 thps34-pc-b 6190-6195",
+    "F2 thps34-pc-a 3785-3789",
+    "F3 thps34-pc-b 5176-5181",
+    "F4 thps34-pc-c 4239.5-4244",
+    "F5 thps34-pc-b 5471-5476",
+    "F6 thps34-pc-a 4321-4324",
+    "F7 thps34-pc-a 985.5-990.5",
+    "F8 thps34-pc-a 1324-1328",
+    "F9 thps34-pc-a 2631-2635.5",
+    "F10 thps34-pc-a 6374.5-6378",
+    "F11 thps34-pc-c 799.5-804.5"
+   ],
+   "sd": 0.014
+  },
+  "thps34.landing.flat_lowest_to_rolling_stance": {
+   "mean": 0.2109,
+   "min": 0.1335,
+   "max": 0.3086,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O2 thps34-pc-b 6891.5-6910",
+    "O5 thps34-pc-b 6641.5-6654",
+    "F1 thps34-pc-b 6195-6210",
+    "F7 thps34-pc-a 990.5-1004",
+    "F8 thps34-pc-a 1328-1338",
+    "F10 thps34-pc-a 6378-6386",
+    "F11 thps34-pc-c 804.5-815.5"
+   ],
+   "sd": 0.0577
+  },
+  "thps34.landing.flat_touchdown_to_rolling_stance": {
+   "mean": 0.2884,
+   "min": 0.1919,
+   "max": 0.4004,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O2 thps34-pc-b 6886-6910",
+    "O5 thps34-pc-b 6637-6654",
+    "F1 thps34-pc-b 6190-6210",
+    "F7 thps34-pc-a 985.5-1004",
+    "F8 thps34-pc-a 1324-1338",
+    "F10 thps34-pc-a 6374.5-6386",
+    "F11 thps34-pc-c 799.5-815.5"
+   ],
+   "sd": 0.0681
+  },
+  "thps34.landing.vert_touchdown_to_lowest": {
+   "mean": 0.1227,
+   "min": 0.05,
+   "max": 0.1835,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 175-185",
+    "V4 thps34-pc-b 5317-5324",
+    "V5 thps34-pc-b 8357-8368",
+    "V7 thps34-pc-c 5367-5374",
+    "V8 thps34-pc-c 6965.5-6970",
+    "V9 thps34-pc-a 4009-4018",
+    "V10 thps34-pc-a 7007-7010"
+   ],
+   "sd": 0.0483
+  },
+  "thps34.landing.vert_lowest_to_rolling_stance": {
+   "mean": 0.2336,
+   "min": 0.2336,
+   "max": 0.2336,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 185-199"
+   ]
+  },
+  "thps34.grind.contact_to_lowest": {
+   "mean": 0.1018,
+   "min": 0.0751,
+   "max": 0.1418,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-790",
+    "GR3 thps34-pc-b 2910.5-2915",
+    "GR4 thps34-pc-b 3121.5-3129",
+    "GR5 thps34-pc-b 5057.5-5062",
+    "GR6 thps34-pc-c 730.5-739"
+   ],
+   "sd": 0.0303
+  },
+  "thps34.grind.contact_to_settled_pose": {
+   "mean": 0.3073,
+   "min": 0.1919,
+   "max": 0.342,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-805",
+    "GR2 thps34-pc-a 1228.5-1240",
+    "GR3 thps34-pc-b 2910.5-2930",
+    "GR4 thps34-pc-b 3121.5-3142",
+    "GR5 thps34-pc-b 5057.5-5077.5",
+    "GR6 thps34-pc-c 730.5-749"
+   ],
+   "sd": 0.0579
+  },
+  "thps34.grind.contact_to_name_shown": {
+   "mean": 0.2642,
+   "min": 0.2419,
+   "max": 0.2753,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-800",
+    "GR2 thps34-pc-a 1228.5-1244",
+    "GR3 thps34-pc-b 2910.5-2927",
+    "GR4 thps34-pc-b 3121.5-3138",
+    "GR5 thps34-pc-b 5057.5-5072",
+    "GR6 thps34-pc-c 730.5-747"
+   ],
+   "sd": 0.0136
+  },
+  "thps34.manual.touchdown_to_settled_balance": {
+   "mean": 0.2961,
+   "min": 0.2586,
+   "max": 0.3503,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "F2 thps34-pc-a 3785-3806",
+    "F3 thps34-pc-b 5176-5194",
+    "F4 thps34-pc-c 4239.5-4255",
+    "F5 thps34-pc-b 5471-5488",
+    "F6 thps34-pc-a 4321-4338",
+    "F9 thps34-pc-a 2631-2649"
+   ],
+   "sd": 0.0306
+  },
+  "thps34.manual.meter_to_settled_balance": {
+   "mean": 0.3086,
+   "min": 0.3086,
+   "max": 0.3086,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "MA1 thps34-pc-a 827.5-846"
+   ]
+  },
+  "thps34.manual.meter_to_name_shown": {
+   "mean": 0.2377,
+   "min": 0.2336,
+   "max": 0.2419,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "MA1 thps34-pc-a 827.5-842",
+    "MA2 thps34-pc-b 8703-8717"
+   ]
+  },
+  "thps34.manual.meter_off_to_wheels_off": {
+   "mean": 0.0556,
+   "min": 0.0167,
+   "max": 0.0834,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "ME2 thps34-pc-c 616-617",
+    "ME3 thps34-pc-b 6148-6152",
+    "ME4 thps34-pc-a 853-858"
+   ],
+   "sd": 0.0347
+  },
+  "thps34.bail.loss_to_upright_on_board": {
+   "mean": 1.3096,
+   "min": 1.3096,
+   "max": 1.3096,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2166",
+    "BA2 thps34-pc-c 2550.5-2629",
+    "BA3 thps34-pc-c 5094.5-5173"
+   ],
+   "sd": 0.0
+  },
+  "thps34.bail.loss_to_control_clean": {
+   "mean": 1.6099,
+   "min": 1.6099,
+   "max": 1.6099,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2184",
+    "BA2 thps34-pc-c 2550.5-2647",
+    "BA3 thps34-pc-c 5094.5-5191"
+   ],
+   "sd": 0.0
+  },
+  "thps34.bail.loss_to_glitch": {
+   "mean": 0.8147,
+   "min": 0.8091,
+   "max": 0.8258,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2137",
+    "BA2 thps34-pc-c 2550.5-2599",
+    "BA3 thps34-pc-c 5094.5-5143"
+   ],
+   "sd": 0.0096
+  },
+  "thps12.ollie.rise_to_wheels_off": {
+   "mean": 0.0375,
+   "min": 0.0334,
+   "max": 0.0417,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3960-3962.5",
+    "P2 thps12-pc-b 3393-3395"
+   ]
+  },
+  "thps12.ollie.wheels_off_to_touchdown": {
+   "mean": 0.6173,
+   "min": 0.6089,
+   "max": 0.6256,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3962.5-4000",
+    "P2 thps12-pc-b 3395-3431.5"
+   ]
+  },
+  "thps12.ollie.rise_to_touchdown": {
+   "mean": 0.6548,
+   "min": 0.6423,
+   "max": 0.6673,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3960-4000",
+    "P2 thps12-pc-b 3393-3431.5"
+   ]
+  },
+  "thps12.ollie.wheels_off_to_board_level": {
+   "mean": 0.3212,
+   "min": 0.3003,
+   "max": 0.342,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3962.5-3983",
+    "P2 thps12-pc-b 3395-3413"
+   ]
+  },
+  "thps12.flip.wheels_off_to_touchdown": {
+   "mean": 0.8818,
+   "min": 0.6089,
+   "max": 1.4014,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8600-8636.5",
+    "G2 thps12-pc-a 2910-2949",
+    "G3 thps12-pc-a 5075-5119.5",
+    "P3 thps12-pc-a 8162-8210.5",
+    "P4 thps12-pc-b 2459.5-2535",
+    "P5 thps12-pc-b 8033-8117",
+    "P6 thps12-pc-a 2014-2056"
+   ],
+   "sd": 0.3157
+  },
+  "thps12.flip.start_delay_after_wheels_off": {
+   "mean": 0.0453,
+   "min": 0.0167,
+   "max": 0.1001,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8600-8601",
+    "G2 thps12-pc-a 2910-2911",
+    "G3 thps12-pc-a 5075-5076",
+    "P3 thps12-pc-a 8162-8167",
+    "P4 thps12-pc-b 2459.5-2462",
+    "P5 thps12-pc-b 8033-8039",
+    "P6 thps12-pc-a 2014-2016.5"
+   ],
+   "sd": 0.034
+  },
+  "thps12.flip.rotation_time": {
+   "mean": 0.373,
+   "min": 0.2669,
+   "max": 0.5839,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8601-8625",
+    "G2 thps12-pc-a 2911-2933",
+    "G3 thps12-pc-a 5076-5097",
+    "P3 thps12-pc-a 8167-8183",
+    "P4 thps12-pc-b 2462-2497",
+    "P5 thps12-pc-b 8039-8055",
+    "P6 thps12-pc-a 2016.5-2039"
+   ],
+   "sd": 0.1067
+  },
+  "thps12.flip.wheels_off_to_catch": {
+   "mean": 0.4338,
+   "min": 0.367,
+   "max": 0.6423,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8600-8625.5",
+    "G2 thps12-pc-a 2910-2933.5",
+    "G3 thps12-pc-a 5075-5097.5",
+    "P3 thps12-pc-a 8162-8184",
+    "P4 thps12-pc-b 2459.5-2498",
+    "P5 thps12-pc-b 8033-8057",
+    "P6 thps12-pc-a 2014-2040"
+   ],
+   "sd": 0.0951
+  },
+  "thps12.flip.catch_to_touchdown": {
+   "mean": 0.4481,
+   "min": 0.1835,
+   "max": 1.001,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "G1 thps12-pc-a 8625.5-8636.5",
+    "G2 thps12-pc-a 2933.5-2949",
+    "G3 thps12-pc-a 5097.5-5119.5",
+    "P3 thps12-pc-a 8184-8210.5",
+    "P4 thps12-pc-b 2498-2535",
+    "P5 thps12-pc-b 8057-8117",
+    "P6 thps12-pc-a 2040-2056"
+   ],
+   "sd": 0.2827
+  },
+  "thps12.flip.catch_fraction_of_air": {
+   "mean": 0.525,
+   "min": 0.2857,
+   "max": 0.6986,
+   "n": 7,
+   "unit": "fraction",
+   "source": [
+    "G1 thps12-pc-a 8600/8625.5/8636.5",
+    "G2 thps12-pc-a 2910/2933.5/2949",
+    "G3 thps12-pc-a 5075/5097.5/5119.5",
+    "P3 thps12-pc-a 8162/8184/8210.5",
+    "P4 thps12-pc-b 2459.5/2498/2535",
+    "P5 thps12-pc-b 8033/8057/8117",
+    "P6 thps12-pc-a 2014/2040/2056"
+   ],
+   "sd": 0.1341
+  },
+  "thps12.vert.air_coping_to_touchdown": {
+   "mean": 1.5071,
+   "min": 1.3347,
+   "max": 1.7434,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "W1 thps12-pc-a 708-793",
+    "W2 thps12-pc-a 2198-2283",
+    "W3 thps12-pc-a 4468.5-4552.5",
+    "W4 thps12-pc-b 202.5-307",
+    "W5 thps12-pc-b 559.5-663",
+    "W6 thps12-pc-b 2281-2361"
+   ],
+   "sd": 0.1793
+  },
+  "thps12.landing.flat_touchdown_to_lowest": {
+   "mean": 0.0723,
+   "min": 0.0584,
+   "max": 0.0918,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 4000-4003.5",
+    "P2 thps12-pc-b 3431.5-3435.5",
+    "G1 thps12-pc-a 8636.5-8642",
+    "G3 thps12-pc-a 5119.5-5123.5",
+    "L1 thps12-pc-b 473.5-477.5",
+    "L2 thps12-pc-a 8061.5-8065.5",
+    "P3 thps12-pc-a 8210.5-8216",
+    "P4 thps12-pc-b 2535-2538.5",
+    "P5 thps12-pc-b 8117-8122"
+   ],
+   "sd": 0.0132
+  },
+  "thps12.landing.flat_lowest_to_rolling_stance": {
+   "mean": 0.2133,
+   "min": 0.1752,
+   "max": 0.3003,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 4003.5-4017",
+    "G1 thps12-pc-a 8642-8653",
+    "L1 thps12-pc-b 477.5-490",
+    "L2 thps12-pc-a 8065.5-8076.5",
+    "P3 thps12-pc-a 8216-8229",
+    "P4 thps12-pc-b 2538.5-2549",
+    "P5 thps12-pc-b 8122-8140"
+   ],
+   "sd": 0.0428
+  },
+  "thps12.landing.flat_touchdown_to_rolling_stance": {
+   "mean": 0.2872,
+   "min": 0.2336,
+   "max": 0.3837,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 4000-4017",
+    "G1 thps12-pc-a 8636.5-8653",
+    "L1 thps12-pc-b 473.5-490",
+    "L2 thps12-pc-a 8061.5-8076.5",
+    "P3 thps12-pc-a 8210.5-8229",
+    "P4 thps12-pc-b 2535-2549",
+    "P5 thps12-pc-b 8117-8140"
+   ],
+   "sd": 0.0488
+  },
+  "thps12.landing.vert_touchdown_to_lowest": {
+   "mean": 0.1349,
+   "min": 0.0834,
+   "max": 0.2169,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "W1 thps12-pc-a 793-800",
+    "W2 thps12-pc-a 2283-2292",
+    "W3 thps12-pc-a 4552.5-4560",
+    "W4 thps12-pc-b 307-312",
+    "W5 thps12-pc-b 663-670",
+    "W6 thps12-pc-b 2361-2374"
+   ],
+   "sd": 0.0455
+  },
+  "thps12.landing.vert_lowest_to_rolling_stance": {
+   "mean": 0.2419,
+   "min": 0.1668,
+   "max": 0.367,
+   "n": 4,
+   "unit": "s",
+   "source": [
+    "W1 thps12-pc-a 800-814",
+    "W3 thps12-pc-a 4560-4570",
+    "W4 thps12-pc-b 312-324",
+    "W5 thps12-pc-b 670-692"
+   ],
+   "sd": 0.0878
+  },
+  "thps12.grind.contact_to_lowest": {
+   "mean": 0.1251,
+   "min": 0.1084,
+   "max": 0.1418,
+   "n": 4,
+   "unit": "s",
+   "source": [
+    "GH1 thps12-pc-a 233.5-240",
+    "GH2 thps12-pc-a 7875.5-7883",
+    "GH5 thps12-pc-b 6116.5-6125",
+    "GH6 thps12-pc-a 2840.5-2848"
+   ],
+   "sd": 0.0136
+  },
+  "thps12.grind.contact_to_settled_pose": {
+   "mean": 0.3114,
+   "min": 0.2252,
+   "max": 0.4254,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "GH1 thps12-pc-a 233.5-259",
+    "GH2 thps12-pc-a 7875.5-7891",
+    "GH3 thps12-pc-b 401.5-415",
+    "GH4 thps12-pc-b 4959.5-4973",
+    "GH5 thps12-pc-b 6116.5-6137.5",
+    "GH6 thps12-pc-a 2840.5-2863.5"
+   ],
+   "sd": 0.0865
+  },
+  "thps12.grind.contact_to_name_shown": {
+   "mean": 0.2669,
+   "min": 0.2586,
+   "max": 0.2753,
+   "n": 6,
+   "unit": "s",
+   "source": [
+    "GH1 thps12-pc-a 233.5-249",
+    "GH2 thps12-pc-a 7875.5-7892",
+    "GH3 thps12-pc-b 401.5-418",
+    "GH4 thps12-pc-b 4959.5-4975",
+    "GH5 thps12-pc-b 6116.5-6132",
+    "GH6 thps12-pc-a 2840.5-2857"
+   ],
+   "sd": 0.0091
+  },
+  "thps12.manual.touchdown_to_settled_balance": {
+   "mean": 0.3128,
+   "min": 0.3086,
+   "max": 0.317,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "G2 thps12-pc-a 2949-2968",
+    "G3 thps12-pc-a 5119.5-5138"
+   ]
+  },
+  "thps12.manual.meter_to_settled_balance": {
+   "mean": 0.4338,
+   "min": 0.4338,
+   "max": 0.4338,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "MA4 thps12-pc-b 4860-4886"
+   ]
+  },
+  "thps12.manual.meter_to_name_shown": {
+   "mean": 0.2419,
+   "min": 0.2336,
+   "max": 0.2502,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "MA3 thps12-pc-a 2485-2500",
+    "MA4 thps12-pc-b 4860-4874"
+   ]
+  },
+  "thps12.bail.loss_to_upright_on_board": {
+   "mean": 1.2596,
+   "min": 1.2596,
+   "max": 1.2596,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "BA5 thps12-pc-b 5272.5-5348",
+    "BA6 thps12-pc-a 2577.5-2653"
+   ]
+  },
+  "thps12.bail.loss_to_control_clean": {
+   "mean": 1.5599,
+   "min": 1.5599,
+   "max": 1.5599,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "BA5 thps12-pc-b 5272.5-5366",
+    "BA6 thps12-pc-a 2577.5-2671"
+   ]
+  },
+  "thps12.bail.loss_to_glitch": {
+   "mean": 0.7591,
+   "min": 0.7591,
+   "max": 0.7591,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "BA5 thps12-pc-b 5272.5-5318",
+    "BA6 thps12-pc-a 2577.5-2623"
+   ]
+  },
+  "thps.ollie.rise_to_wheels_off": {
+   "mean": 0.0548,
+   "min": 0.0334,
+   "max": 0.0834,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 705-708",
+    "O2 thps34-pc-b 6845-6850",
+    "O3 thps34-pc-c 5609-5613",
+    "O4 thps34-pc-c 7203-7205.5",
+    "O5 thps34-pc-b 6598-6602",
+    "P1 thps12-pc-a 3960-3962.5",
+    "P2 thps12-pc-b 3393-3395"
+   ],
+   "sd": 0.0179
+  },
+  "thps.ollie.wheels_off_to_touchdown": {
+   "mean": 0.6125,
+   "min": 0.5839,
+   "max": 0.634,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 708-746",
+    "O2 thps34-pc-b 6850-6886",
+    "O3 thps34-pc-c 5613-5651",
+    "O4 thps34-pc-c 7205.5-7241.5",
+    "O5 thps34-pc-b 6602-6637",
+    "P1 thps12-pc-a 3962.5-4000",
+    "P2 thps12-pc-b 3395-3431.5"
+   ],
+   "sd": 0.0192
+  },
+  "thps.ollie.rise_to_touchdown": {
+   "mean": 0.6673,
+   "min": 0.6423,
+   "max": 0.7007,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 705-746",
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637",
+    "P1 thps12-pc-a 3960-4000",
+    "P2 thps12-pc-b 3393-3431.5"
+   ],
+   "sd": 0.0231
+  },
+  "thps.ollie.wheels_off_to_board_level": {
+   "mean": 0.2955,
+   "min": 0.2669,
+   "max": 0.342,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 708-727",
+    "O2 thps34-pc-b 6850-6866",
+    "O3 thps34-pc-c 5613-5631",
+    "O4 thps34-pc-c 7205.5-7222",
+    "O5 thps34-pc-b 6602-6618",
+    "P1 thps12-pc-a 3962.5-3983",
+    "P2 thps12-pc-b 3395-3413"
+   ],
+   "sd": 0.028
+  },
+  "thps.flip.wheels_off_to_touchdown": {
+   "mean": 0.7544,
+   "min": 0.5589,
+   "max": 1.4014,
+   "n": 16,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6190",
+    "F2 thps34-pc-a 3743.5-3785",
+    "F3 thps34-pc-b 5133-5176",
+    "F4 thps34-pc-c 4196.5-4239.5",
+    "F5 thps34-pc-b 5430-5471",
+    "F6 thps34-pc-a 4284.5-4321",
+    "G1 thps12-pc-a 8600-8636.5",
+    "G2 thps12-pc-a 2910-2949",
+    "G3 thps12-pc-a 5075-5119.5",
+    "F9 thps34-pc-a 2596-2631",
+    "F10 thps34-pc-a 6341-6374.5",
+    "F11 thps34-pc-c 757.5-799.5",
+    "P3 thps12-pc-a 8162-8210.5",
+    "P4 thps12-pc-b 2459.5-2535",
+    "P5 thps12-pc-b 8033-8117",
+    "P6 thps12-pc-a 2014-2056"
+   ],
+   "sd": 0.2351
+  },
+  "thps.flip.start_delay_after_wheels_off": {
+   "mean": 0.0412,
+   "min": 0.0167,
+   "max": 0.1001,
+   "n": 16,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6153",
+    "F3 thps34-pc-b 5133-5136",
+    "F4 thps34-pc-c 4196.5-4200",
+    "F5 thps34-pc-b 5430-5431",
+    "F6 thps34-pc-a 4284.5-4286",
+    "G1 thps12-pc-a 8600-8601",
+    "G2 thps12-pc-a 2910-2911",
+    "G3 thps12-pc-a 5075-5076",
+    "F9 thps34-pc-a 2596-2597",
+    "F10 thps34-pc-a 6341-6342",
+    "F11 thps34-pc-c 757.5-760",
+    "F12 thps34-pc-a 6683-6689",
+    "P3 thps12-pc-a 8162-8167",
+    "P4 thps12-pc-b 2459.5-2462",
+    "P5 thps12-pc-b 8033-8039",
+    "P6 thps12-pc-a 2014-2016.5"
+   ],
+   "sd": 0.0301
+  },
+  "thps.flip.rotation_time": {
+   "mean": 0.3196,
+   "min": 0.2002,
+   "max": 0.5839,
+   "n": 16,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6153-6174",
+    "F3 thps34-pc-b 5136-5151",
+    "F4 thps34-pc-c 4200-4216",
+    "F5 thps34-pc-b 5431-5443",
+    "F6 thps34-pc-a 4286-4307",
+    "G1 thps12-pc-a 8601-8625",
+    "G2 thps12-pc-a 2911-2933",
+    "G3 thps12-pc-a 5076-5097",
+    "F9 thps34-pc-a 2597-2610",
+    "F10 thps34-pc-a 6342-6364",
+    "F11 thps34-pc-c 760-777",
+    "F12 thps34-pc-a 6689-6702",
+    "P3 thps12-pc-a 8167-8183",
+    "P4 thps12-pc-b 2462-2497",
+    "P5 thps12-pc-b 8039-8055",
+    "P6 thps12-pc-a 2016.5-2039"
+   ],
+   "sd": 0.0954
+  },
+  "thps.flip.wheels_off_to_catch": {
+   "mean": 0.3764,
+   "min": 0.2252,
+   "max": 0.6423,
+   "n": 17,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6152-6174",
+    "F2 thps34-pc-a 3743.5-3766",
+    "F3 thps34-pc-b 5133-5152.5",
+    "F4 thps34-pc-c 4196.5-4216.5",
+    "F5 thps34-pc-b 5430-5443.5",
+    "F6 thps34-pc-a 4284.5-4308",
+    "G1 thps12-pc-a 8600-8625.5",
+    "G2 thps12-pc-a 2910-2933.5",
+    "G3 thps12-pc-a 5075-5097.5",
+    "F9 thps34-pc-a 2596-2611.5",
+    "F10 thps34-pc-a 6341-6365.5",
+    "F11 thps34-pc-c 757.5-778",
+    "F12 thps34-pc-a 6683-6703",
+    "P3 thps12-pc-a 8162-8184",
+    "P4 thps12-pc-b 2459.5-2498",
+    "P5 thps12-pc-b 8033-8057",
+    "P6 thps12-pc-a 2014-2040"
+   ],
+   "sd": 0.0876
+  },
+  "thps.flip.catch_to_touchdown": {
+   "mean": 0.3624,
+   "min": 0.1501,
+   "max": 1.001,
+   "n": 18,
+   "unit": "s",
+   "source": [
+    "F1 thps34-pc-b 6174-6190",
+    "F2 thps34-pc-a 3766-3785",
+    "F3 thps34-pc-b 5152.5-5176",
+    "F4 thps34-pc-c 4216.5-4239.5",
+    "F5 thps34-pc-b 5443.5-5471",
+    "F6 thps34-pc-a 4308-4321",
+    "F7 thps34-pc-a 970.5-985.5",
+    "G1 thps12-pc-a 8625.5-8636.5",
+    "G2 thps12-pc-a 2933.5-2949",
+    "G3 thps12-pc-a 5097.5-5119.5",
+    "F8 thps34-pc-a 1308-1324",
+    "F9 thps34-pc-a 2611.5-2631",
+    "F10 thps34-pc-a 6365.5-6374.5",
+    "F11 thps34-pc-c 778-799.5",
+    "P3 thps12-pc-a 8184-8210.5",
+    "P4 thps12-pc-b 2498-2535",
+    "P5 thps12-pc-b 8057-8117",
+    "P6 thps12-pc-a 2040-2056"
+   ],
+   "sd": 0.1944
+  },
+  "thps.flip.catch_fraction_of_air": {
+   "mean": 0.5219,
+   "min": 0.2857,
+   "max": 0.7313,
+   "n": 16,
+   "unit": "fraction",
+   "source": [
+    "F1 thps34-pc-b 6152/6174/6190",
+    "F2 thps34-pc-a 3743.5/3766/3785",
+    "F3 thps34-pc-b 5133/5152.5/5176",
+    "F4 thps34-pc-c 4196.5/4216.5/4239.5",
+    "F5 thps34-pc-b 5430/5443.5/5471",
+    "F6 thps34-pc-a 4284.5/4308/4321",
+    "G1 thps12-pc-a 8600/8625.5/8636.5",
+    "G2 thps12-pc-a 2910/2933.5/2949",
+    "G3 thps12-pc-a 5075/5097.5/5119.5",
+    "F9 thps34-pc-a 2596/2611.5/2631",
+    "F10 thps34-pc-a 6341/6365.5/6374.5",
+    "F11 thps34-pc-c 757.5/778/799.5",
+    "P3 thps12-pc-a 8162/8184/8210.5",
+    "P4 thps12-pc-b 2459.5/2498/2535",
+    "P5 thps12-pc-b 8033/8057/8117",
+    "P6 thps12-pc-a 2014/2040/2056"
+   ],
+   "sd": 0.1219
+  },
+  "thps.vert.air_coping_to_touchdown": {
+   "mean": 1.5135,
+   "min": 0.9426,
+   "max": 1.952,
+   "n": 16,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 100.5-175",
+    "V2 thps34-pc-a 1946.5-2043",
+    "V3 thps34-pc-a 2259.5-2339",
+    "V4 thps34-pc-b 5237-5317",
+    "V5 thps34-pc-b 8240-8357",
+    "V6 thps34-pc-b 8404.5-8512.5",
+    "V7 thps34-pc-c 5268.5-5367",
+    "V8 thps34-pc-c 6869.5-6965.5",
+    "V9 thps34-pc-a 3952.5-4009",
+    "V10 thps34-pc-a 6904-7007",
+    "W1 thps12-pc-a 708-793",
+    "W2 thps12-pc-a 2198-2283",
+    "W3 thps12-pc-a 4468.5-4552.5",
+    "W4 thps12-pc-b 202.5-307",
+    "W5 thps12-pc-b 559.5-663",
+    "W6 thps12-pc-b 2281-2361"
+   ],
+   "sd": 0.2554
+  },
+  "thps.vert.air_coping_to_coping": {
+   "mean": 1.4035,
+   "min": 0.8592,
+   "max": 1.8519,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 100.5-170",
+    "V3 thps34-pc-a 2259.5-2334",
+    "V4 thps34-pc-b 5237-5312",
+    "V5 thps34-pc-b 8240-8351",
+    "V6 thps34-pc-b 8404.5-8509",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962",
+    "V9 thps34-pc-a 3952.5-4004"
+   ],
+   "sd": 0.3318
+  },
+  "thps.vert.coping_to_wheels_down": {
+   "mean": 0.0772,
+   "min": 0.0584,
+   "max": 0.1001,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 170-175",
+    "V3 thps34-pc-a 2334-2339",
+    "V4 thps34-pc-b 5312-5317",
+    "V5 thps34-pc-b 8351-8357",
+    "V6 thps34-pc-b 8509-8512.5",
+    "V7 thps34-pc-c 5363-5367",
+    "V8 thps34-pc-c 6962-6965.5",
+    "V9 thps34-pc-a 4004-4009"
+   ],
+   "sd": 0.0146
+  },
+  "thps.landing.flat_touchdown_to_lowest": {
+   "mean": 0.0714,
+   "min": 0.05,
+   "max": 0.0918,
+   "n": 25,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 746-749",
+    "O2 thps34-pc-b 6886-6891.5",
+    "O3 thps34-pc-c 5651-5654",
+    "O4 thps34-pc-c 7241.5-7245",
+    "O5 thps34-pc-b 6637-6641.5",
+    "F1 thps34-pc-b 6190-6195",
+    "F2 thps34-pc-a 3785-3789",
+    "F3 thps34-pc-b 5176-5181",
+    "F4 thps34-pc-c 4239.5-4244",
+    "F5 thps34-pc-b 5471-5476",
+    "F6 thps34-pc-a 4321-4324",
+    "F7 thps34-pc-a 985.5-990.5",
+    "P1 thps12-pc-a 4000-4003.5",
+    "P2 thps12-pc-b 3431.5-3435.5",
+    "G1 thps12-pc-a 8636.5-8642",
+    "G3 thps12-pc-a 5119.5-5123.5",
+    "L1 thps12-pc-b 473.5-477.5",
+    "L2 thps12-pc-a 8061.5-8065.5",
+    "F8 thps34-pc-a 1324-1328",
+    "F9 thps34-pc-a 2631-2635.5",
+    "F10 thps34-pc-a 6374.5-6378",
+    "F11 thps34-pc-c 799.5-804.5",
+    "P3 thps12-pc-a 8210.5-8216",
+    "P4 thps12-pc-b 2535-2538.5",
+    "P5 thps12-pc-b 8117-8122"
+   ],
+   "sd": 0.0134
+  },
+  "thps.landing.flat_lowest_to_rolling_stance": {
+   "mean": 0.2121,
+   "min": 0.1335,
+   "max": 0.3086,
+   "n": 14,
+   "unit": "s",
+   "source": [
+    "O2 thps34-pc-b 6891.5-6910",
+    "O5 thps34-pc-b 6641.5-6654",
+    "F1 thps34-pc-b 6195-6210",
+    "F7 thps34-pc-a 990.5-1004",
+    "P1 thps12-pc-a 4003.5-4017",
+    "G1 thps12-pc-a 8642-8653",
+    "L1 thps12-pc-b 477.5-490",
+    "L2 thps12-pc-a 8065.5-8076.5",
+    "F8 thps34-pc-a 1328-1338",
+    "F10 thps34-pc-a 6378-6386",
+    "F11 thps34-pc-c 804.5-815.5",
+    "P3 thps12-pc-a 8216-8229",
+    "P4 thps12-pc-b 2538.5-2549",
+    "P5 thps12-pc-b 8122-8140"
+   ],
+   "sd": 0.0488
+  },
+  "thps.landing.flat_touchdown_to_rolling_stance": {
+   "mean": 0.2878,
+   "min": 0.1919,
+   "max": 0.4004,
+   "n": 14,
+   "unit": "s",
+   "source": [
+    "O2 thps34-pc-b 6886-6910",
+    "O5 thps34-pc-b 6637-6654",
+    "F1 thps34-pc-b 6190-6210",
+    "F7 thps34-pc-a 985.5-1004",
+    "P1 thps12-pc-a 4000-4017",
+    "G1 thps12-pc-a 8636.5-8653",
+    "L1 thps12-pc-b 473.5-490",
+    "L2 thps12-pc-a 8061.5-8076.5",
+    "F8 thps34-pc-a 1324-1338",
+    "F10 thps34-pc-a 6374.5-6386",
+    "F11 thps34-pc-c 799.5-815.5",
+    "P3 thps12-pc-a 8210.5-8229",
+    "P4 thps12-pc-b 2535-2549",
+    "P5 thps12-pc-b 8117-8140"
+   ],
+   "sd": 0.0569
+  },
+  "thps.landing.vert_touchdown_to_lowest": {
+   "mean": 0.1283,
+   "min": 0.05,
+   "max": 0.2169,
+   "n": 13,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 175-185",
+    "V4 thps34-pc-b 5317-5324",
+    "V5 thps34-pc-b 8357-8368",
+    "V7 thps34-pc-c 5367-5374",
+    "V8 thps34-pc-c 6965.5-6970",
+    "V9 thps34-pc-a 4009-4018",
+    "V10 thps34-pc-a 7007-7010",
+    "W1 thps12-pc-a 793-800",
+    "W2 thps12-pc-a 2283-2292",
+    "W3 thps12-pc-a 4552.5-4560",
+    "W4 thps12-pc-b 307-312",
+    "W5 thps12-pc-b 663-670",
+    "W6 thps12-pc-b 2361-2374"
+   ],
+   "sd": 0.0455
+  },
+  "thps.landing.vert_lowest_to_rolling_stance": {
+   "mean": 0.2402,
+   "min": 0.1668,
+   "max": 0.367,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "V1 thps34-pc-a 185-199",
+    "W1 thps12-pc-a 800-814",
+    "W3 thps12-pc-a 4560-4570",
+    "W4 thps12-pc-b 312-324",
+    "W5 thps12-pc-b 670-692"
+   ],
+   "sd": 0.0761
+  },
+  "thps.grind.contact_to_lowest": {
+   "mean": 0.1121,
+   "min": 0.0751,
+   "max": 0.1418,
+   "n": 9,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-790",
+    "GR3 thps34-pc-b 2910.5-2915",
+    "GR4 thps34-pc-b 3121.5-3129",
+    "GR5 thps34-pc-b 5057.5-5062",
+    "GR6 thps34-pc-c 730.5-739",
+    "GH1 thps12-pc-a 233.5-240",
+    "GH2 thps12-pc-a 7875.5-7883",
+    "GH5 thps12-pc-b 6116.5-6125",
+    "GH6 thps12-pc-a 2840.5-2848"
+   ],
+   "sd": 0.0261
+  },
+  "thps.grind.contact_to_settled_pose": {
+   "mean": 0.3093,
+   "min": 0.1919,
+   "max": 0.4254,
+   "n": 12,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-805",
+    "GR2 thps34-pc-a 1228.5-1240",
+    "GR3 thps34-pc-b 2910.5-2930",
+    "GR4 thps34-pc-b 3121.5-3142",
+    "GR5 thps34-pc-b 5057.5-5077.5",
+    "GR6 thps34-pc-c 730.5-749",
+    "GH1 thps12-pc-a 233.5-259",
+    "GH2 thps12-pc-a 7875.5-7891",
+    "GH3 thps12-pc-b 401.5-415",
+    "GH4 thps12-pc-b 4959.5-4973",
+    "GH5 thps12-pc-b 6116.5-6137.5",
+    "GH6 thps12-pc-a 2840.5-2863.5"
+   ],
+   "sd": 0.0702
+  },
+  "thps.grind.contact_to_name_shown": {
+   "mean": 0.2655,
+   "min": 0.2419,
+   "max": 0.2753,
+   "n": 12,
+   "unit": "s",
+   "source": [
+    "GR1 thps34-pc-b 784.5-800",
+    "GR2 thps34-pc-a 1228.5-1244",
+    "GR3 thps34-pc-b 2910.5-2927",
+    "GR4 thps34-pc-b 3121.5-3138",
+    "GR5 thps34-pc-b 5057.5-5072",
+    "GR6 thps34-pc-c 730.5-747",
+    "GH1 thps12-pc-a 233.5-249",
+    "GH2 thps12-pc-a 7875.5-7892",
+    "GH3 thps12-pc-b 401.5-418",
+    "GH4 thps12-pc-b 4959.5-4975",
+    "GH5 thps12-pc-b 6116.5-6132",
+    "GH6 thps12-pc-a 2840.5-2857"
+   ],
+   "sd": 0.0112
+  },
+  "thps.manual.touchdown_to_settled_balance": {
+   "mean": 0.3003,
+   "min": 0.2586,
+   "max": 0.3503,
+   "n": 8,
+   "unit": "s",
+   "source": [
+    "F2 thps34-pc-a 3785-3806",
+    "F3 thps34-pc-b 5176-5194",
+    "F4 thps34-pc-c 4239.5-4255",
+    "F5 thps34-pc-b 5471-5488",
+    "F6 thps34-pc-a 4321-4338",
+    "G2 thps12-pc-a 2949-2968",
+    "G3 thps12-pc-a 5119.5-5138",
+    "F9 thps34-pc-a 2631-2649"
+   ],
+   "sd": 0.0271
+  },
+  "thps.manual.meter_to_settled_balance": {
+   "mean": 0.3712,
+   "min": 0.3086,
+   "max": 0.4338,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "MA1 thps34-pc-a 827.5-846",
+    "MA4 thps12-pc-b 4860-4886"
+   ]
+  },
+  "thps.manual.meter_to_name_shown": {
+   "mean": 0.2398,
+   "min": 0.2336,
+   "max": 0.2502,
+   "n": 4,
+   "unit": "s",
+   "source": [
+    "MA1 thps34-pc-a 827.5-842",
+    "MA2 thps34-pc-b 8703-8717",
+    "MA3 thps12-pc-a 2485-2500",
+    "MA4 thps12-pc-b 4860-4874"
+   ],
+   "sd": 0.008
+  },
+  "thps.manual.meter_off_to_wheels_off": {
+   "mean": 0.0556,
+   "min": 0.0167,
+   "max": 0.0834,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "ME2 thps34-pc-c 616-617",
+    "ME3 thps34-pc-b 6148-6152",
+    "ME4 thps34-pc-a 853-858"
+   ],
+   "sd": 0.0347
+  },
+  "thps.bail.loss_to_upright_on_board": {
+   "mean": 1.2896,
+   "min": 1.2596,
+   "max": 1.3096,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2166",
+    "BA2 thps34-pc-c 2550.5-2629",
+    "BA3 thps34-pc-c 5094.5-5173",
+    "BA5 thps12-pc-b 5272.5-5348",
+    "BA6 thps12-pc-a 2577.5-2653"
+   ],
+   "sd": 0.0274
+  },
+  "thps.bail.loss_to_control_clean": {
+   "mean": 1.5899,
+   "min": 1.5599,
+   "max": 1.6099,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2184",
+    "BA2 thps34-pc-c 2550.5-2647",
+    "BA3 thps34-pc-c 5094.5-5191",
+    "BA5 thps12-pc-b 5272.5-5366",
+    "BA6 thps12-pc-a 2577.5-2671"
+   ],
+   "sd": 0.0274
+  },
+  "thps.bail.loss_to_glitch": {
+   "mean": 0.7925,
+   "min": 0.7591,
+   "max": 0.8258,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "BA1 thps34-pc-a 2087.5-2137",
+    "BA2 thps34-pc-c 2550.5-2599",
+    "BA3 thps34-pc-c 5094.5-5143",
+    "BA5 thps12-pc-b 5272.5-5318",
+    "BA6 thps12-pc-a 2577.5-2623"
+   ],
+   "sd": 0.0312
+  },
+  "skate3.ollie.wheels_off_to_touchdown": {
+   "mean": 0.85,
+   "min": 0.85,
+   "max": 0.85,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "SK1 skate3-x360-360p 666-691.5"
+   ]
+  },
+  "skate3.landing.touchdown_to_lowest": {
+   "mean": 0.2417,
+   "min": 0.1167,
+   "max": 0.3667,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "SK1 skate3-x360-360p 691.5-695",
+    "SK4 skate3-x360-360p 1069-1080"
+   ]
+  },
+  "skate3.landing.lowest_to_rolling_stance": {
+   "mean": 0.35,
+   "min": 0.3333,
+   "max": 0.3667,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "SK1 skate3-x360-360p 695-705",
+    "SK4 skate3-x360-360p 1080-1091"
+   ]
+  },
+  "skate3.grind.contact_to_settled_pose": {
+   "mean": 0.2667,
+   "min": 0.2667,
+   "max": 0.2667,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "SK2 skate3-x360-360p 1040-1048"
+   ]
+  },
+  "skate3.grind.wheels_off_to_contact": {
+   "mean": 0.7667,
+   "min": 0.7667,
+   "max": 0.7667,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "SK2 skate3-x360-360p 1017-1040"
+   ]
+  },
+  "skate3.bail.loss_to_upright_on_board": {
+   "mean": 2.4167,
+   "min": 2.4167,
+   "max": 2.4167,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "SK3 skate3-x360-360p 483.5-556"
+   ]
+  },
+  "skate3.air.wheels_off_to_touchdown": {
+   "mean": 0.3833,
+   "min": 0.3833,
+   "max": 0.3833,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "SK4 skate3-x360-360p 1057.5-1069"
+   ]
+  },
+  "thps2.landing.touchdown_to_lowest": {
+   "mean": 0.1855,
+   "min": 0.1855,
+   "max": 0.1855,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "T2b thps2-ps1 9011-9022"
+   ]
+  },
+  "thps2.grind.contact_to_settled_pose": {
+   "mean": 0.2193,
+   "min": 0.2193,
+   "max": 0.2193,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "T2a thps2-ps1 8895-8908"
+   ]
+  },
+  "thps2.grind.wheels_off_to_contact": {
+   "mean": 0.1687,
+   "min": 0.1687,
+   "max": 0.1687,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "T2a thps2-ps1 8885-8895"
+   ]
+  },
+  "thps2.bail.loss_to_upright_on_board": {
+   "mean": 2.4625,
+   "min": 2.4625,
+   "max": 2.4625,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "T2c thps2-ps1 10304-10450"
+   ]
+  },
+  "thps2.air.wheels_off_to_touchdown": {
+   "mean": 0.8433,
+   "min": 0.8433,
+   "max": 0.8433,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "T2b thps2-ps1 8961-9011"
+   ]
+  },
+  "skaterxl.landing.touchdown_to_lowest": {
+   "mean": 0.167,
+   "min": 0.1668,
+   "max": 0.1672,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "XL1 skater-xl-clip 454-464",
+    "XL2 skater-xl-trailer 1104-1109"
+   ]
+  },
+  "skaterxl.landing.lowest_to_rolling_stance": {
+   "mean": 0.5005,
+   "min": 0.5005,
+   "max": 0.5005,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "XL2 skater-xl-trailer 1109-1124"
+   ]
+  },
+  "skaterxl.air.wheels_off_to_touchdown": {
+   "mean": 5.2167,
+   "min": 5.2167,
+   "max": 5.2167,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "XL1 skater-xl-clip 141-454"
+   ]
+  },
+  "thps34.grind.pull_onto_rail": {
+   "mean": 0.1677,
+   "min": 0.0516,
+   "max": 0.3677,
+   "n": 5,
+   "unit": "m",
+   "source": [
+    "GR1 thps34-pc-b 784->785 (14 px)",
+    "GR2 thps34-pc-a 1228->1229 (19 px)",
+    "GR3 thps34-pc-b 2910->2911 (8 px)",
+    "GR4 thps34-pc-b 3121->3122 (57 px)",
+    "GR6 thps34-pc-c 730->731 (32 px)"
+   ],
+   "sd": 0.1255,
+   "note": "board centre to its place on the rail, removed in 1 to 3 frames"
+  },
+  "thps34.grind.pull_onto_rail_boards": {
+   "mean": 0.2097,
+   "min": 0.0645,
+   "max": 0.4597,
+   "n": 5,
+   "unit": "board lengths (0.80 m)",
+   "source": [
+    "GR1 thps34-pc-b 784->785 (14 px)",
+    "GR2 thps34-pc-a 1228->1229 (19 px)",
+    "GR3 thps34-pc-b 2910->2911 (8 px)",
+    "GR4 thps34-pc-b 3121->3122 (57 px)",
+    "GR6 thps34-pc-c 730->731 (32 px)"
+   ],
+   "sd": 0.1569
+  },
+  "thps12.grind.pull_onto_rail": {
+   "mean": 0.621,
+   "min": 0.2903,
+   "max": 1.0968,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "GH1 thps12-pc-a 233->234 (73 px)",
+    "GH2 thps12-pc-a 7875->7876 (97 px)",
+    "GH3 thps12-pc-b 401->404 (170 px)",
+    "GH4 thps12-pc-b 4959->4960 (45 px)"
+   ],
+   "sd": 0.3456,
+   "note": "board centre to its place on the rail, removed in 1 to 3 frames"
+  },
+  "thps12.grind.pull_onto_rail_boards": {
+   "mean": 0.7762,
+   "min": 0.3629,
+   "max": 1.371,
+   "n": 4,
+   "unit": "board lengths (0.80 m)",
+   "source": [
+    "GH1 thps12-pc-a 233->234 (73 px)",
+    "GH2 thps12-pc-a 7875->7876 (97 px)",
+    "GH3 thps12-pc-b 401->404 (170 px)",
+    "GH4 thps12-pc-b 4959->4960 (45 px)"
+   ],
+   "sd": 0.432
+  },
+  "thps.grind.pull_onto_rail": {
+   "mean": 0.3692,
+   "min": 0.0516,
+   "max": 1.0968,
+   "n": 9,
+   "unit": "m",
+   "source": [
+    "GR1 thps34-pc-b 784->785 (14 px)",
+    "GR2 thps34-pc-a 1228->1229 (19 px)",
+    "GR3 thps34-pc-b 2910->2911 (8 px)",
+    "GR4 thps34-pc-b 3121->3122 (57 px)",
+    "GR6 thps34-pc-c 730->731 (32 px)",
+    "GH1 thps12-pc-a 233->234 (73 px)",
+    "GH2 thps12-pc-a 7875->7876 (97 px)",
+    "GH3 thps12-pc-b 401->404 (170 px)",
+    "GH4 thps12-pc-b 4959->4960 (45 px)"
+   ],
+   "sd": 0.3312,
+   "note": "board centre to its place on the rail, removed in 1 to 3 frames"
+  },
+  "thps.grind.pull_onto_rail_boards": {
+   "mean": 0.4615,
+   "min": 0.0645,
+   "max": 1.371,
+   "n": 9,
+   "unit": "board lengths (0.80 m)",
+   "source": [
+    "GR1 thps34-pc-b 784->785 (14 px)",
+    "GR2 thps34-pc-a 1228->1229 (19 px)",
+    "GR3 thps34-pc-b 2910->2911 (8 px)",
+    "GR4 thps34-pc-b 3121->3122 (57 px)",
+    "GR6 thps34-pc-c 730->731 (32 px)",
+    "GH1 thps12-pc-a 233->234 (73 px)",
+    "GH2 thps12-pc-a 7875->7876 (97 px)",
+    "GH3 thps12-pc-b 401->404 (170 px)",
+    "GH4 thps12-pc-b 4959->4960 (45 px)"
+   ],
+   "sd": 0.414
+  },
+  "thps34.speed.cruise": {
+   "mean": 17.7172,
+   "min": 14.6009,
+   "max": 19.3476,
+   "n": 8,
+   "unit": "m/s",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 1.4473,
+   "note": "median of each window; scale +-6 %"
+  },
+  "thps34.speed.slow_windows": {
+   "mean": 6.3273,
+   "min": 0.412,
+   "max": 14.0009,
+   "n": 3,
+   "unit": "m/s",
+   "source": [
+    "thps34-pc-a 1100-1150",
+    "thps34-pc-b 400-480",
+    "thps34-pc-c 1230-1340"
+   ],
+   "sd": 6.963
+  },
+  "thps34.camera.distance_behind_cruise": {
+   "mean": 4.3779,
+   "min": 4.2226,
+   "max": 4.4414,
+   "n": 8,
+   "unit": "m",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0755,
+   "note": "horizontal, camera to feet"
+  },
+  "thps34.camera.distance_3d_cruise": {
+   "mean": 4.4985,
+   "min": 4.3798,
+   "max": 4.5709,
+   "n": 8,
+   "unit": "m",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0715,
+   "note": "camera to body centre"
+  },
+  "thps34.camera.height_above_ground_cruise": {
+   "mean": 1.9713,
+   "min": 1.8839,
+   "max": 2.0878,
+   "n": 8,
+   "unit": "m",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0709
+  },
+  "thps34.camera.pitch_cruise": {
+   "mean": -9.0079,
+   "min": -10.6787,
+   "max": -8.2173,
+   "n": 8,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.828
+  },
+  "thps34.camera.distance_behind_slow": {
+   "mean": 3.8687,
+   "min": 3.4242,
+   "max": 4.3438,
+   "n": 3,
+   "unit": "m",
+   "source": [
+    "thps34-pc-a 1100-1150",
+    "thps34-pc-b 400-480",
+    "thps34-pc-c 1230-1340"
+   ],
+   "sd": 0.4606
+  },
+  "thps34.camera.horizon_row": {
+   "mean": 0.3443,
+   "min": 0.3148,
+   "max": 0.3582,
+   "n": 8,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0146
+  },
+  "thps34.camera.head_row": {
+   "mean": 0.4879,
+   "min": 0.4675,
+   "max": 0.5022,
+   "n": 8,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0113
+  },
+  "thps34.camera.feet_row": {
+   "mean": 0.7678,
+   "min": 0.761,
+   "max": 0.7806,
+   "n": 8,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0063
+  },
+  "thps34.camera.lateral_offset": {
+   "mean": 0.0027,
+   "min": -0.0318,
+   "max": 0.0227,
+   "n": 8,
+   "unit": "fraction of frame width, + = skater right of centre",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 0.0224
+  },
+  "thps34.camera.yaw_time_constant_cruise": {
+   "mean": 0.2824,
+   "min": 0.1883,
+   "max": 0.3263,
+   "n": 7,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330"
+   ],
+   "sd": 0.0462,
+   "note": "slope of (travel direction - camera yaw) on camera yaw rate; correlation above 0.85"
+  },
+  "thps34.camera.yaw_time_constant_slow": {
+   "mean": 0.4111,
+   "min": 0.3858,
+   "max": 0.4364,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 1100-1150",
+    "thps34-pc-c 1230-1340"
+   ]
+  },
+  "thps34.camera.max_lag_angle": {
+   "mean": 24.8472,
+   "min": 5.9371,
+   "max": 32.0866,
+   "n": 7,
+   "unit": "deg",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7316-7400",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330"
+   ],
+   "sd": 9.3412,
+   "note": "95th percentile in the window of the angle between travel and camera direction"
+  },
+  "thps34.turning.camera_yaw_rate_in_carves": {
+   "mean": 85.5386,
+   "min": 69.4229,
+   "max": 120.5164,
+   "n": 6,
+   "unit": "deg/s",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-c 5590-5608"
+   ],
+   "sd": 20.1026,
+   "note": "90th percentile of the camera's yaw rate in windows with a carve; the heading itself is noisier and 10-60 % higher for short bursts"
+  },
+  "thps34.turning.heading_rate_in_carves": {
+   "mean": 127.5023,
+   "min": 101.405,
+   "max": 180.092,
+   "n": 5,
+   "unit": "deg/s",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 5688-5730",
+    "thps34-pc-b 6262-6330"
+   ],
+   "sd": 31.6141
+  },
+  "thps34.turning.body_lean_change": {
+   "mean": 9.891,
+   "min": 4.1125,
+   "max": 17.4801,
+   "n": 6,
+   "unit": "deg",
+   "source": [
+    "thps34-pc-a 6400-6500",
+    "thps34-pc-a 7964-8060",
+    "thps34-pc-b 6642-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 6262-6330",
+    "thps34-pc-b 1440-1530"
+   ],
+   "sd": 5.2672,
+   "note": "feet-neck line against the picture vertical, turning above 60 deg/s minus straight"
+  },
+  "thps12.speed.cruise": {
+   "mean": 13.5459,
+   "min": 10.37,
+   "max": 15.2096,
+   "n": 4,
+   "unit": "m/s",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 2.2036,
+   "note": "median of each window; scale +-6 %"
+  },
+  "thps12.speed.slow_windows": {
+   "mean": 13.525,
+   "min": 13.525,
+   "max": 13.525,
+   "n": 1,
+   "unit": "m/s",
+   "source": [
+    "thps12-pc-a 8250-8340"
+   ]
+  },
+  "thps12.camera.distance_behind_cruise": {
+   "mean": 4.0748,
+   "min": 3.9418,
+   "max": 4.2874,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.157,
+   "note": "horizontal, camera to feet"
+  },
+  "thps12.camera.distance_3d_cruise": {
+   "mean": 4.1863,
+   "min": 4.0423,
+   "max": 4.3922,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.1618,
+   "note": "camera to body centre"
+  },
+  "thps12.camera.height_above_ground_cruise": {
+   "mean": 1.8839,
+   "min": 1.8361,
+   "max": 1.9265,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0444
+  },
+  "thps12.camera.pitch_cruise": {
+   "mean": -9.1755,
+   "min": -9.76,
+   "max": -8.5299,
+   "n": 4,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.5036
+  },
+  "thps12.camera.distance_behind_slow": {
+   "mean": 4.6177,
+   "min": 4.6177,
+   "max": 4.6177,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "thps12-pc-a 8250-8340"
+   ]
+  },
+  "thps12.camera.horizon_row": {
+   "mean": 0.3414,
+   "min": 0.3311,
+   "max": 0.3527,
+   "n": 4,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0089
+  },
+  "thps12.camera.head_row": {
+   "mean": 0.4379,
+   "min": 0.3683,
+   "max": 0.4942,
+   "n": 4,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0569
+  },
+  "thps12.camera.feet_row": {
+   "mean": 0.776,
+   "min": 0.7698,
+   "max": 0.7793,
+   "n": 4,
+   "unit": "fraction of frame height from top",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0042
+  },
+  "thps12.camera.lateral_offset": {
+   "mean": 0.008,
+   "min": -0.0103,
+   "max": 0.0168,
+   "n": 4,
+   "unit": "fraction of frame width, + = skater right of centre",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0127
+  },
+  "thps12.camera.yaw_time_constant_cruise": {
+   "mean": 0.2904,
+   "min": 0.2332,
+   "max": 0.3601,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 0.0644,
+   "note": "slope of (travel direction - camera yaw) on camera yaw rate; correlation above 0.85"
+  },
+  "thps12.camera.yaw_time_constant_slow": {
+   "mean": 0.2898,
+   "min": 0.2898,
+   "max": 0.2898,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "thps12-pc-a 8250-8340"
+   ]
+  },
+  "thps12.camera.max_lag_angle": {
+   "mean": 19.5442,
+   "min": 1.4849,
+   "max": 33.8325,
+   "n": 4,
+   "unit": "deg",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 13.5723,
+   "note": "95th percentile in the window of the angle between travel and camera direction"
+  },
+  "thps12.turning.camera_yaw_rate_in_carves": {
+   "mean": 75.8676,
+   "min": 65.38,
+   "max": 87.8169,
+   "n": 3,
+   "unit": "deg/s",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 11.2896,
+   "note": "90th percentile of the camera's yaw rate in windows with a carve; the heading itself is noisier and 10-60 % higher for short bursts"
+  },
+  "thps12.turning.heading_rate_in_carves": {
+   "mean": 138.0039,
+   "min": 102.7304,
+   "max": 178.9926,
+   "n": 3,
+   "unit": "deg/s",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 8820-8900"
+   ],
+   "sd": 38.451
+  },
+  "thps12.turning.body_lean_change": {
+   "mean": 8.1209,
+   "min": 6.3267,
+   "max": 9.9151,
+   "n": 2,
+   "unit": "deg",
+   "source": [
+    "thps12-pc-a 3590-3674",
+    "thps12-pc-a 8820-8900"
+   ],
+   "note": "feet-neck line against the picture vertical, turning above 60 deg/s minus straight"
+  },
+  "thps34.ollie.apex_height": {
+   "mean": 2.5139,
+   "min": 2.4471,
+   "max": 2.6037,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.0683,
+   "note": "board above the landing ground; scale +-6 %"
+  },
+  "thps34.ollie.apex_skater_heights": {
+   "mean": 1.3966,
+   "min": 1.3595,
+   "max": 1.4465,
+   "n": 4,
+   "unit": "skater heights (1.80 m)",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.0379
+  },
+  "thps34.ollie.gravity": {
+   "mean": 47.7294,
+   "min": 46.9436,
+   "max": 48.4067,
+   "n": 4,
+   "unit": "m/s^2",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.616
+  },
+  "thps34.vert.apex_over_coping": {
+   "mean": 7.65,
+   "min": 6.0334,
+   "max": 8.6917,
+   "n": 3,
+   "unit": "m",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 1.4193,
+   "note": "+-12 %"
+  },
+  "thps34.vert.gravity": {
+   "mean": 29.1023,
+   "min": 27.8494,
+   "max": 31.5853,
+   "n": 3,
+   "unit": "m/s^2",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 2.1503,
+   "note": "+-12 %"
+  },
+  "thps12.ollie.apex_height": {
+   "mean": 2.3896,
+   "min": 2.3896,
+   "max": 2.3896,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ],
+   "note": "board above the landing ground; scale +-6 %"
+  },
+  "thps12.ollie.apex_skater_heights": {
+   "mean": 1.3275,
+   "min": 1.3275,
+   "max": 1.3275,
+   "n": 1,
+   "unit": "skater heights (1.80 m)",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.ollie.gravity": {
+   "mean": 45.4914,
+   "min": 45.4914,
+   "max": 45.4914,
+   "n": 1,
+   "unit": "m/s^2",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.vert.apex_over_coping": {
+   "mean": 6.9397,
+   "min": 6.9397,
+   "max": 6.9397,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ],
+   "note": "+-12 %"
+  },
+  "thps12.vert.gravity": {
+   "mean": 29.8439,
+   "min": 29.8439,
+   "max": 29.8439,
+   "n": 1,
+   "unit": "m/s^2",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ],
+   "note": "+-12 %"
+  },
+  "thps.vert.height_coefficient": {
+   "mean": 3.679,
+   "min": 3.454,
+   "max": 3.906,
+   "n": 4,
+   "unit": "m/s^2 (height over coping = k T^2, T coping to coping)",
+   "source": [
+    "V3",
+    "V7",
+    "V8",
+    "W1"
+   ],
+   "note": "gravity in the air = 8 k"
+  },
+  "thps34.vert.apex_over_coping_from_air_time": {
+   "mean": 7.7165,
+   "min": 2.7156,
+   "max": 12.6153,
+   "n": 9,
+   "unit": "m",
+   "source": [
+    "V1 thps34-pc-a 100.5-170",
+    "V2 thps34-pc-a 1946.5-2043",
+    "V3 thps34-pc-a 2259.5-2334",
+    "V4 thps34-pc-b 5237-5312",
+    "V5 thps34-pc-b 8240-8351",
+    "V6 thps34-pc-b 8404.5-8509",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962",
+    "V9 thps34-pc-a 3952.5-4004"
+   ],
+   "sd": 3.175,
+   "note": "k T^2 with k from the directly measured airs; +-15 %"
+  },
+  "thps12.vert.apex_over_coping_from_air_time": {
+   "mean": 7.6217,
+   "min": 5.8186,
+   "max": 10.2152,
+   "n": 6,
+   "unit": "m",
+   "source": [
+    "W1 thps12-pc-a 708-793",
+    "W2 thps12-pc-a 2198-2283",
+    "W3 thps12-pc-a 4468.5-4552.5",
+    "W4 thps12-pc-b 202.5-307",
+    "W5 thps12-pc-b 559.5-663",
+    "W6 thps12-pc-b 2281-2361"
+   ],
+   "sd": 1.9534,
+   "note": "k T^2 with k from the directly measured airs; +-15 %"
+  },
+  "thps12.picture_height.grind_settled": {
+   "mean": 0.3595,
+   "min": 0.3422,
+   "max": 0.3827,
+   "n": 6,
+   "unit": "fraction of frame height",
+   "source": [
+    "GH1",
+    "GH2",
+    "GH3",
+    "GH4",
+    "GH5",
+    "GH6"
+   ]
+  },
+  "thps12.picture_height.manual_settled": {
+   "mean": 0.3504,
+   "min": 0.3381,
+   "max": 0.3651,
+   "n": 3,
+   "unit": "fraction of frame height",
+   "source": [
+    "G2",
+    "G3",
+    "MA4"
+   ]
+  },
+  "thps12.picture_height.rolling": {
+   "mean": 0.2906,
+   "min": 0.2719,
+   "max": 0.3143,
+   "n": 5,
+   "unit": "fraction of frame height",
+   "source": [
+    "thps12-pc-a 600-690",
+    "thps12-pc-a 7690-7780",
+    "thps12-pc-a 8830-8900",
+    "thps12-pc-b 330-390",
+    "thps12-pc-b 5830-5900"
+   ]
+  },
+  "thps12.picture_height.rolling_upright": {
+   "mean": 0.3975,
+   "min": 0.3851,
+   "max": 0.4098,
+   "n": 2,
+   "unit": "fraction of frame height",
+   "source": [
+    "thps12-pc-a 3600-3720",
+    "thps12-pc-b 700-770"
+   ]
+  },
+  "thps12.picture_height.street_air_middle": {
+   "mean": 0.248,
+   "min": 0.2329,
+   "max": 0.2754,
+   "n": 9,
+   "unit": "fraction of frame height",
+   "source": [
+    "P1",
+    "P2",
+    "G1",
+    "G2",
+    "G3",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ]
+  },
+  "thps12.picture_height.vert_air_middle": {
+   "mean": 0.3295,
+   "min": 0.2952,
+   "max": 0.3673,
+   "n": 6,
+   "unit": "fraction of frame height",
+   "source": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+   ]
+  },
+  "thps34.picture_height.grind_settled": {
+   "mean": 0.3585,
+   "min": 0.3426,
+   "max": 0.3679,
+   "n": 6,
+   "unit": "fraction of frame height",
+   "source": [
+    "GR1",
+    "GR2",
+    "GR3",
+    "GR4",
+    "GR5",
+    "GR6"
+   ]
+  },
+  "thps34.picture_height.manual_settled": {
+   "mean": 0.3587,
+   "min": 0.3516,
+   "max": 0.3746,
+   "n": 7,
+   "unit": "fraction of frame height",
+   "source": [
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "MA1",
+    "F9"
+   ]
+  },
+  "thps34.picture_height.rolling": {
+   "mean": 0.2777,
+   "min": 0.27,
+   "max": 0.2904,
+   "n": 6,
+   "unit": "fraction of frame height",
+   "source": [
+    "thps34-pc-b 6690-6730",
+    "thps34-pc-b 5004-5048",
+    "thps34-pc-b 6294-6330",
+    "thps34-pc-a 6440-6500",
+    "thps34-pc-a 7330-7400",
+    "thps34-pc-a 7980-8050"
+   ]
+  },
+  "thps34.picture_height.rolling_upright": {
+   "mean": 0.3881,
+   "min": 0.3766,
+   "max": 0.3996,
+   "n": 2,
+   "unit": "fraction of frame height",
+   "source": [
+    "thps34-pc-b 6658-6668",
+    "thps34-pc-a 1122-1140"
+   ]
+  },
+  "thps34.picture_height.street_air_middle": {
+   "mean": 0.2516,
+   "min": 0.2315,
+   "max": 0.2936,
+   "n": 14,
+   "unit": "fraction of frame height",
+   "source": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F9",
+    "F10",
+    "F11"
+   ]
+  },
+  "thps34.picture_height.vert_air_middle": {
+   "mean": 0.3406,
+   "min": 0.1725,
+   "max": 0.4914,
+   "n": 10,
+   "unit": "fraction of frame height",
+   "source": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10"
+   ]
+  },
+  "thps34.landing.flat_lowest_hip_height": {
+   "mean": 0.4678,
+   "min": 0.2682,
+   "max": 0.6803,
+   "n": 16,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "O1 thps34-pc-b 749",
+    "O2 thps34-pc-b 6893",
+    "O3 thps34-pc-c 5655",
+    "O4 thps34-pc-c 7265",
+    "O5 thps34-pc-b 6642",
+    "F1 thps34-pc-b 6195",
+    "F2 thps34-pc-a 3795",
+    "F3 thps34-pc-b 5178",
+    "F4 thps34-pc-c 4242",
+    "F5 thps34-pc-b 5479",
+    "F6 thps34-pc-a 4331",
+    "F7 thps34-pc-a 993",
+    "F8 thps34-pc-a 1328",
+    "F9 thps34-pc-a 2639",
+    "F10 thps34-pc-a 6377",
+    "F11 thps34-pc-c 804"
+   ],
+   "sd": 0.0921
+  },
+  "thps34.landing.flat_hip_height_just_before_touchdown": {
+   "mean": 0.6871,
+   "min": 0.5034,
+   "max": 0.848,
+   "n": 16,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "O1 thps34-pc-b",
+    "O2 thps34-pc-b",
+    "O3 thps34-pc-c",
+    "O4 thps34-pc-c",
+    "O5 thps34-pc-b",
+    "F1 thps34-pc-b",
+    "F2 thps34-pc-a",
+    "F3 thps34-pc-b",
+    "F4 thps34-pc-c",
+    "F5 thps34-pc-b",
+    "F6 thps34-pc-a",
+    "F7 thps34-pc-a",
+    "F8 thps34-pc-a",
+    "F9 thps34-pc-a",
+    "F10 thps34-pc-a",
+    "F11 thps34-pc-c"
+   ],
+   "sd": 0.1015
+  },
+  "thps34.landing.vert_lowest_hip_height": {
+   "mean": 0.4476,
+   "min": 0.3197,
+   "max": 0.545,
+   "n": 9,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "V1 thps34-pc-a 184",
+    "V2 thps34-pc-a 2049",
+    "V3 thps34-pc-a 2352",
+    "V4 thps34-pc-b 5341",
+    "V5 thps34-pc-b 8367",
+    "V7 thps34-pc-c 5373",
+    "V8 thps34-pc-c 6972",
+    "V9 thps34-pc-a 4015",
+    "V10 thps34-pc-a 7014"
+   ],
+   "sd": 0.0805
+  },
+  "thps34.landing.vert_hip_height_just_before_touchdown": {
+   "mean": 0.6641,
+   "min": 0.4941,
+   "max": 0.8502,
+   "n": 10,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "V1 thps34-pc-a",
+    "V2 thps34-pc-a",
+    "V3 thps34-pc-a",
+    "V4 thps34-pc-b",
+    "V5 thps34-pc-b",
+    "V6 thps34-pc-b",
+    "V7 thps34-pc-c",
+    "V8 thps34-pc-c",
+    "V9 thps34-pc-a",
+    "V10 thps34-pc-a"
+   ],
+   "sd": 0.1084
+  },
+  "thps34.landing.share_with_pose_replaced_in_one_frame": {
+   "mean": 0.259,
+   "min": null,
+   "max": null,
+   "n": 27,
+   "unit": "share of landings (one-frame pose change of at least 7 % of body height and at least 2.4 times both neighbouring frames, the picture before it not a repeat)",
+   "source": [
+    "V8 thps34-pc-c 6964->6965 (18 %, 2.6x both neighbours)",
+    "V9 thps34-pc-a 4013->4014 (15 %, 3.6x both neighbours)",
+    "MA1 thps34-pc-a 825->826 (14 %, 3.7x both neighbours)",
+    "F3 thps34-pc-b 5175->5176 (13 %, 4.0x both neighbours)",
+    "F5 thps34-pc-b 5470->5471 (12 %, 5.1x both neighbours)",
+    "F9 thps34-pc-a 2630->2631 (11 %, 3.8x both neighbours)",
+    "O5 thps34-pc-b 6636->6637 (8 %, 2.6x both neighbours)"
+   ]
+  },
+  "thps34.landing.share_with_fast_first_frames": {
+   "mean": 0.741,
+   "min": null,
+   "max": null,
+   "n": 27,
+   "unit": "share of landings (largest one-frame pose change over 5 % of body height and over 3.5 times the usual step)",
+   "source": [
+    "V6 thps34-pc-b 8512->8513 (25 %)",
+    "V8 thps34-pc-c 6964->6965 (18 %)",
+    "V9 thps34-pc-a 4013->4014 (15 %)",
+    "MA1 thps34-pc-a 825->826 (14 %)",
+    "F3 thps34-pc-b 5175->5176 (13 %)",
+    "F5 thps34-pc-b 5470->5471 (12 %)",
+    "V5 thps34-pc-b 8357->8358 (12 %)",
+    "F9 thps34-pc-a 2630->2631 (11 %)",
+    "V7 thps34-pc-c 5364->5365 (11 %)",
+    "O1 thps34-pc-b 747->748 (10 %)",
+    "F8 thps34-pc-a 1326->1327 (9 %)",
+    "F1 thps34-pc-b 6192->6193 (8 %)",
+    "O5 thps34-pc-b 6636->6637 (8 %)",
+    "O4 thps34-pc-c 7242->7243 (8 %)",
+    "V2 thps34-pc-a 2044->2045 (7 %)",
+    "F11 thps34-pc-c 801->802 (7 %)",
+    "O2 thps34-pc-b 6885->6886 (7 %)",
+    "F2 thps34-pc-a 3784->3785 (6 %)",
+    "F4 thps34-pc-c 4240->4241 (6 %)",
+    "F10 thps34-pc-a 6375->6376 (6 %)"
+   ]
+  },
+  "thps12.landing.flat_lowest_hip_height": {
+   "mean": 0.5439,
+   "min": 0.3712,
+   "max": 0.7039,
+   "n": 10,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "P1 thps12-pc-a 4005",
+    "P2 thps12-pc-b 3439",
+    "G1 thps12-pc-a 8641",
+    "G2 thps12-pc-a 2954",
+    "G3 thps12-pc-a 5127",
+    "L1 thps12-pc-b 478",
+    "L2 thps12-pc-a 8066",
+    "P3 thps12-pc-a 8216",
+    "P4 thps12-pc-b 2539",
+    "P5 thps12-pc-b 8121"
+   ],
+   "sd": 0.1038
+  },
+  "thps12.landing.flat_hip_height_just_before_touchdown": {
+   "mean": 0.7678,
+   "min": 0.6028,
+   "max": 0.9078,
+   "n": 11,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "P1 thps12-pc-a",
+    "P2 thps12-pc-b",
+    "G1 thps12-pc-a",
+    "G2 thps12-pc-a",
+    "G3 thps12-pc-a",
+    "L1 thps12-pc-b",
+    "L2 thps12-pc-a",
+    "P3 thps12-pc-a",
+    "P4 thps12-pc-b",
+    "P5 thps12-pc-b",
+    "P6 thps12-pc-a"
+   ],
+   "sd": 0.0863
+  },
+  "thps12.landing.vert_lowest_hip_height": {
+   "mean": 0.4675,
+   "min": 0.3931,
+   "max": 0.5308,
+   "n": 5,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "W1 thps12-pc-a 803",
+    "W2 thps12-pc-a 2289",
+    "W3 thps12-pc-a 4559",
+    "W4 thps12-pc-b 315",
+    "W5 thps12-pc-b 681"
+   ],
+   "sd": 0.0518
+  },
+  "thps12.landing.vert_hip_height_just_before_touchdown": {
+   "mean": 0.6332,
+   "min": 0.4298,
+   "max": 0.8782,
+   "n": 6,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "W1 thps12-pc-a",
+    "W2 thps12-pc-a",
+    "W3 thps12-pc-a",
+    "W4 thps12-pc-b",
+    "W5 thps12-pc-b",
+    "W6 thps12-pc-b"
+   ],
+   "sd": 0.1881
+  },
+  "thps12.landing.share_with_pose_replaced_in_one_frame": {
+   "mean": 0.167,
+   "min": null,
+   "max": null,
+   "n": 18,
+   "unit": "share of landings (one-frame pose change of at least 7 % of body height and at least 2.4 times both neighbouring frames, the picture before it not a repeat)",
+   "source": [
+    "W1 thps12-pc-a 793->794 (17 %, 3.6x both neighbours)",
+    "P3 thps12-pc-a 8208->8209 (12 %, 2.4x both neighbours)",
+    "W3 thps12-pc-a 4551->4552 (11 %, 2.6x both neighbours)"
+   ]
+  },
+  "thps12.landing.share_with_fast_first_frames": {
+   "mean": 0.667,
+   "min": null,
+   "max": null,
+   "n": 18,
+   "unit": "share of landings (largest one-frame pose change over 5 % of body height and over 3.5 times the usual step)",
+   "source": [
+    "W2 thps12-pc-a 2282->2283 (28 %)",
+    "W1 thps12-pc-a 793->794 (17 %)",
+    "W4 thps12-pc-b 304->305 (15 %)",
+    "W6 thps12-pc-b 2361->2362 (14 %)",
+    "P3 thps12-pc-a 8208->8209 (12 %)",
+    "P4 thps12-pc-b 2533->2534 (12 %)",
+    "W3 thps12-pc-a 4551->4552 (11 %)",
+    "P5 thps12-pc-b 8118->8119 (9 %)",
+    "W5 thps12-pc-b 660->661 (9 %)",
+    "G3 thps12-pc-a 5119->5120 (8 %)",
+    "P1 thps12-pc-a 4004->4005 (7 %)",
+    "MA4 thps12-pc-b 4860->4861 (6 %)"
+   ]
+  },
+  "thps34.pace.tricks_per_10s": {
+   "mean": 4.17,
+   "min": 3.73,
+   "max": 5.0,
+   "n": 176,
+   "unit": "named tricks per 10 s of play",
+   "source": [
+    "tools/measure/pace.csv",
+    "422.2 s of play"
+   ]
+  },
+  "thps34.pace.seconds_between_obstacles": {
+   "mean": 4.8,
+   "min": 4.0,
+   "max": 5.47,
+   "n": 88,
+   "unit": "s",
+   "source": [
+    "tools/measure/pace.csv"
+   ]
+  },
+  "thps34.pace.bails_per_minute": {
+   "mean": 0.57,
+   "min": null,
+   "max": null,
+   "n": 4,
+   "unit": "1/min",
+   "source": [
+    "tools/measure/pace.csv (bails inside named combos only)"
+   ]
+  },
+  "thps12.pace.tricks_per_10s": {
+   "mean": 3.93,
+   "min": 2.92,
+   "max": 5.17,
+   "n": 97,
+   "unit": "named tricks per 10 s of play",
+   "source": [
+    "tools/measure/pace.csv",
+    "247.1 s of play"
+   ]
+  },
+  "thps12.pace.seconds_between_obstacles": {
+   "mean": 4.94,
+   "min": 4.08,
+   "max": 5.95,
+   "n": 50,
+   "unit": "s",
+   "source": [
+    "tools/measure/pace.csv"
+   ]
+  },
+  "thps12.pace.bails_per_minute": {
+   "mean": 1.7,
+   "min": null,
+   "max": null,
+   "n": 7,
+   "unit": "1/min",
+   "source": [
+    "tools/measure/pace.csv (bails inside named combos only)"
+   ]
+  },
+  "thps.pace.tricks_per_10s_in_long_combos": {
+   "mean": 10.5,
+   "min": 7.6,
+   "max": 14.9,
+   "n": 14,
+   "unit": "named tricks per 10 s",
+   "source": [
+    "thps34-pc-a 375-1006",
+    "thps34-pc-a 2259-2997",
+    "thps34-pc-a 3504-4540",
+    "thps34-pc-b 3610-3970",
+    "thps34-pc-b 5057-5640",
+    "thps34-pc-b 5960-6205",
+    "thps34-pc-b 8235-8990",
+    "thps34-pc-c 430-815",
+    "thps34-pc-c 3010-3560",
+    "thps34-pc-c 3900-4620",
+    "thps12-pc-a 2700-3265",
+    "thps12-pc-a 4664-5208",
+    "thps12-pc-b 6080-6380",
+    "thps12-pc-b 6768-7300"
+   ]
+  },
+  "thps.pace.seconds_between_obstacles_in_long_combos": {
+   "mean": 2.26,
+   "min": 1.57,
+   "max": 3.06,
+   "n": 14,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 375-1006",
+    "thps34-pc-a 2259-2997",
+    "thps34-pc-a 3504-4540",
+    "thps34-pc-b 3610-3970",
+    "thps34-pc-b 5057-5640",
+    "thps34-pc-b 5960-6205",
+    "thps34-pc-b 8235-8990",
+    "thps34-pc-c 430-815",
+    "thps34-pc-c 3010-3560",
+    "thps34-pc-c 3900-4620",
+    "thps12-pc-a 2700-3265",
+    "thps12-pc-a 4664-5208",
+    "thps12-pc-b 6080-6380",
+    "thps12-pc-b 6768-7300"
+   ]
+  },
+  "thps34.hud.landed_score_on_screen": {
+   "mean": 3.0574,
+   "min": 2.32,
+   "max": 4.39,
+   "n": 31,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 193-371",
+    "thps34-pc-a 1007-1241",
+    "thps34-pc-a 1476-1649",
+    "thps34-pc-a 1800-1968",
+    "thps34-pc-a 2997-3240",
+    "thps34-pc-a 4540-4781",
+    "thps34-pc-a 5133-5298",
+    "thps34-pc-a 6393-6531",
+    "thps34-pc-a 6756-6923",
+    "thps34-pc-a 7022-7195",
+    "thps34-pc-a 7277-7437",
+    "thps34-pc-a 8583-8809",
+    "thps34-pc-b 875-1039",
+    "thps34-pc-b 2665-2824",
+    "thps34-pc-b 3309-3517",
+    "thps34-pc-b 5675-5937",
+    "thps34-pc-b 6211-6387",
+    "thps34-pc-b 6503-6700",
+    "thps34-pc-b 7145-7345",
+    "thps34-pc-b 7484-7660",
+    "thps34-pc-b 8048-8209",
+    "thps34-pc-c 255-435",
+    "thps34-pc-c 1194-1367",
+    "thps34-pc-c 3563-3740",
+    "thps34-pc-c 4642-4802",
+    "thps34-pc-c 5382-5535",
+    "thps34-pc-c 5548-5709",
+    "thps34-pc-c 6130-6310",
+    "thps34-pc-c 6981-7156",
+    "thps34-pc-c 7908-8073",
+    "thps34-pc-c 8421-8578"
+   ],
+   "sd": 0.5006,
+   "note": "from the pop-in to the end of the count-down; runs of at least 2.25 s (shorter ones are cut by the next combo)"
+  },
+  "thps12.hud.landed_score_on_screen": {
+   "mean": 2.8507,
+   "min": 2.29,
+   "max": 4.42,
+   "n": 14,
+   "unit": "s",
+   "source": [
+    "thps12-pc-a 556-712",
+    "thps12-pc-a 805-949",
+    "thps12-pc-a 1699-1856",
+    "thps12-pc-a 3542-3729",
+    "thps12-pc-a 7677-7824",
+    "thps12-pc-a 8225-8384",
+    "thps12-pc-a 8807-8958",
+    "thps12-pc-b 1651-1825",
+    "thps12-pc-b 2550-2727",
+    "thps12-pc-b 2852-3028",
+    "thps12-pc-b 3951-4120",
+    "thps12-pc-b 5698-5962",
+    "thps12-pc-b 7332-7468",
+    "thps12-pc-b 8132-8312"
+   ],
+   "sd": 0.5171,
+   "note": "from the pop-in to the end of the count-down; runs of at least 2.25 s (shorter ones are cut by the next combo)"
+  },
+  "thps34.hud.touchdown_to_landed_score": {
+   "mean": 0.3353,
+   "min": 0.3086,
+   "max": 0.3587,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "F7 thps34-pc-a 985.5->1007",
+    "F8 thps34-pc-a 1324->1343",
+    "F10 thps34-pc-a 6374.5->6393",
+    "F1 thps34-pc-b 6190->6211",
+    "F11 thps34-pc-c 799.5->820"
+   ],
+   "sd": 0.0216
+  },
+  "thps34.hud.goal_banner_on_screen": {
+   "mean": 2.3357,
+   "min": 2.3357,
+   "max": 2.3357,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 1001-1141 (+-5 each end) COMPLETE! High Score",
+    "thps34-pc-a 1151-1291 (+-5 each end) COMPLETE! Pro Score",
+    "thps34-pc-a 1301-1441 (+-5 each end) COMPLETE! Sick Score (the next one, High Combo, is up from 1451 to beyond 1586)"
+   ],
+   "sd": 0.0
+  },
+  "thps34.hud.notice_on_screen": {
+   "mean": 4.8382,
+   "min": 4.8382,
+   "max": 4.8382,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 755-1045 (+-5 each end) New items available in the Secret Shop",
+    "thps34-pc-a 1065-1355 (+-5 each end) New items available in the Secret Shop, second one"
+   ]
+  },
+  "thps34.hud.pickup_text_on_screen": {
+   "mean": 2.9446,
+   "min": 2.9029,
+   "max": 2.9696,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "thps34-pc-a 1245.5-1423 (+-1 each end) 1/3 Stat Points, in the middle of the picture over the skater",
+    "thps34-pc-a 1961-2139 (+-3 each end) 2/3 Stat Points",
+    "thps34-pc-a 7207-7381 (+-3 each end) 3/3 Stat Points"
+   ],
+   "sd": 0.0364
+  },
+  "thps12.hud.pickup_text_on_screen": {
+   "mean": 2.8695,
+   "min": 2.8695,
+   "max": 2.8695,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "thps12-pc-b 573-745 (+-3 each end) 1/2 Stat Points"
+   ]
+  },
+  "thps12.hud.level_up_card_on_screen": {
+   "mean": 2.002,
+   "min": 2.002,
+   "max": 2.002,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "thps12-pc-a 8071-8191 (+-1 each end) LEVEL UP card at the right, gold flash over the whole picture 8093-8105"
+   ]
+  },
+  "thps34.camera.ollie_cam_up_at_apex": {
+   "mean": 4.2315,
+   "min": 4.1295,
+   "max": 4.4458,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.1451
+  },
+  "thps34.camera.ollie_cam_up_at_touchdown": {
+   "mean": 2.8292,
+   "min": 2.745,
+   "max": 2.926,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.0802
+  },
+  "thps34.camera.ollie_cam_over_feet_at_apex": {
+   "mean": 1.6171,
+   "min": 1.5482,
+   "max": 1.7216,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.0808
+  },
+  "thps34.camera.ollie_dist_at_apex": {
+   "mean": 4.4392,
+   "min": 4.2015,
+   "max": 4.547,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.1598
+  },
+  "thps34.camera.ollie_dist_at_touchdown": {
+   "mean": 4.3614,
+   "min": 4.0,
+   "max": 4.5721,
+   "n": 4,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.2493
+  },
+  "thps34.camera.ollie_pitch_at_apex": {
+   "mean": -12.856,
+   "min": -14.1727,
+   "max": -11.8262,
+   "n": 4,
+   "unit": "deg",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 1.0774
+  },
+  "thps34.camera.ollie_pitch_at_touchdown": {
+   "mean": -19.8356,
+   "min": -20.9088,
+   "max": -18.904,
+   "n": 4,
+   "unit": "deg",
+   "source": [
+    "O2 thps34-pc-b 6845-6886",
+    "O3 thps34-pc-c 5609-5651",
+    "O4 thps34-pc-c 7203-7241.5",
+    "O5 thps34-pc-b 6598-6637"
+   ],
+   "sd": 0.9119
+  },
+  "thps34.camera.ollie_height_10_frames_after_touchdown": {
+   "mean": 2.55,
+   "min": 2.5319,
+   "max": 2.5663,
+   "n": 3,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6886+10",
+    "O3 thps34-pc-c 5651+10",
+    "O5 thps34-pc-b 6637+10"
+   ],
+   "sd": 0.0173
+  },
+  "thps34.camera.ollie_height_20_frames_after_touchdown": {
+   "mean": 2.3425,
+   "min": 2.3397,
+   "max": 2.3452,
+   "n": 2,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6886+20",
+    "O5 thps34-pc-b 6637+20"
+   ]
+  },
+  "thps34.camera.ollie_height_30_frames_after_touchdown": {
+   "mean": 2.1876,
+   "min": 2.1876,
+   "max": 2.1876,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "O2 thps34-pc-b 6886+30"
+   ]
+  },
+  "thps34.camera.vert_pitch_at_takeoff": {
+   "mean": 0.2621,
+   "min": -3.9058,
+   "max": 3.0156,
+   "n": 3,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 3.6711
+  },
+  "thps34.camera.vert_lowest_pitch": {
+   "mean": -82.0138,
+   "min": -86.2747,
+   "max": -75.3552,
+   "n": 3,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 5.8413
+  },
+  "thps34.camera.vert_pitch_at_reentry": {
+   "mean": -79.5401,
+   "min": -85.598,
+   "max": -70.9555,
+   "n": 3,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 7.6413
+  },
+  "thps34.camera.vert_frames_to_45_down": {
+   "mean": 24.1667,
+   "min": 22.5,
+   "max": 25.5,
+   "n": 3,
+   "unit": "frames after the board passes the coping",
+   "source": [
+    "V3 thps34-pc-a 2259.5-2334",
+    "V7 thps34-pc-c 5268.5-5363",
+    "V8 thps34-pc-c 6869.5-6962"
+   ],
+   "sd": 1.5275
+  },
+  "thps34.camera.vert_largest_roll": {
+   "mean": 54.0259,
+   "min": 41.4021,
+   "max": 61.1923,
+   "n": 3,
+   "unit": "deg",
+   "source": [
+    "V3 thps34-pc-a 2285",
+    "V7 thps34-pc-c 5303",
+    "V8 thps34-pc-c 6900"
+   ],
+   "sd": 10.9659,
+   "note": "horizon tilt while the pitch is above -60 deg"
+  },
+  "thps34.camera.vert_fastest_pitch": {
+   "mean": 306.6797,
+   "min": 276.4981,
+   "max": 350.6007,
+   "n": 3,
+   "unit": "deg/s",
+   "source": [
+    "V3 thps34-pc-a 2340",
+    "V7 thps34-pc-c 5368",
+    "V8 thps34-pc-c 6968"
+   ],
+   "sd": 38.915
+  },
+  "thps12.camera.ollie_cam_up_at_apex": {
+   "mean": 4.0052,
+   "min": 4.0052,
+   "max": 4.0052,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_cam_up_at_touchdown": {
+   "mean": 2.7515,
+   "min": 2.7515,
+   "max": 2.7515,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_cam_over_feet_at_apex": {
+   "mean": 1.5661,
+   "min": 1.5661,
+   "max": 1.5661,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_dist_at_apex": {
+   "mean": 4.3827,
+   "min": 4.3827,
+   "max": 4.3827,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_dist_at_touchdown": {
+   "mean": 4.1322,
+   "min": 4.1322,
+   "max": 4.1322,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_pitch_at_apex": {
+   "mean": -12.5624,
+   "min": -12.5624,
+   "max": -12.5624,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_pitch_at_touchdown": {
+   "mean": -19.08,
+   "min": -19.08,
+   "max": -19.08,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "P1 thps12-pc-a 3960-4000"
+   ]
+  },
+  "thps12.camera.ollie_height_10_frames_after_touchdown": {
+   "mean": 2.5451,
+   "min": 2.5451,
+   "max": 2.5451,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 4000+10"
+   ]
+  },
+  "thps12.camera.ollie_height_20_frames_after_touchdown": {
+   "mean": 2.429,
+   "min": 2.429,
+   "max": 2.429,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 4000+20"
+   ]
+  },
+  "thps12.camera.ollie_height_30_frames_after_touchdown": {
+   "mean": 2.4333,
+   "min": 2.4333,
+   "max": 2.4333,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a 4000+30"
+   ]
+  },
+  "thps12.camera.vert_pitch_at_takeoff": {
+   "mean": -8.4492,
+   "min": -8.4492,
+   "max": -8.4492,
+   "n": 1,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ]
+  },
+  "thps12.camera.vert_lowest_pitch": {
+   "mean": -67.3248,
+   "min": -67.3248,
+   "max": -67.3248,
+   "n": 1,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ]
+  },
+  "thps12.camera.vert_pitch_at_reentry": {
+   "mean": -65.1712,
+   "min": -65.1712,
+   "max": -65.1712,
+   "n": 1,
+   "unit": "deg (negative looks down)",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ]
+  },
+  "thps12.camera.vert_frames_to_45_down": {
+   "mean": 24.0,
+   "min": 24.0,
+   "max": 24.0,
+   "n": 1,
+   "unit": "frames after the board passes the coping",
+   "source": [
+    "W1 thps12-pc-a 708-791"
+   ]
+  },
+  "thps12.camera.vert_largest_roll": {
+   "mean": 33.4508,
+   "min": 33.4508,
+   "max": 33.4508,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "W1 thps12-pc-a 728"
+   ],
+   "note": "horizon tilt while the pitch is above -60 deg"
+  },
+  "thps12.camera.vert_fastest_pitch": {
+   "mean": 152.2048,
+   "min": 152.2048,
+   "max": 152.2048,
+   "n": 1,
+   "unit": "deg/s",
+   "source": [
+    "W1 thps12-pc-a 796"
+   ]
+  },
+  "thps34.speed.on_rail": {
+   "mean": 17.1953,
+   "min": 16.5885,
+   "max": 17.8021,
+   "n": 2,
+   "unit": "m/s",
+   "source": [
+    "GR5 thps34-pc-b 5060-5128 (grind, kinked pole, Kona)",
+    "GR7 thps34-pc-b 2592-2636 (grind, arcade rail (curved))"
+   ],
+   "note": "+-8 % and +-0.5 m/s; straight-line fit, so a curved rail reads low"
+  },
+  "thps34.speed.rolling_next_to_rail": {
+   "mean": 16.5055,
+   "min": 14.9849,
+   "max": 18.026,
+   "n": 2,
+   "unit": "m/s",
+   "source": [
+    "GR5roll thps34-pc-b 5008-5046 (rolling just before that grind)",
+    "GR7roll thps34-pc-b 2658-2680 (rolling after it)"
+   ]
+  },
+  "thps34.speed.in_manual": {
+   "mean": 16.2276,
+   "min": 16.2276,
+   "max": 16.2276,
+   "n": 1,
+   "unit": "m/s",
+   "source": [
+    "MA-B5180 thps34-pc-b 5180-5216"
+   ]
+  },
+  "thps12.speed.on_rail": {
+   "mean": 17.9753,
+   "min": 16.593,
+   "max": 19.3576,
+   "n": 2,
+   "unit": "m/s",
+   "source": [
+    "GH1 thps12-pc-a 240-308 (grind, Warehouse rail)",
+    "GH3 thps12-pc-b 440-470 (nosegrind on a helicopter blade, Hangar)"
+   ],
+   "note": "+-8 % and +-0.5 m/s; straight-line fit, so a curved rail reads low"
+  },
+  "thps12.speed.rolling_next_to_rail": {
+   "mean": 16.1639,
+   "min": 16.1639,
+   "max": 16.1639,
+   "n": 1,
+   "unit": "m/s",
+   "source": [
+    "GH3roll thps12-pc-b 480-500 (rolling after it)"
+   ]
+  },
+  "thps34.ollie.hip_drop_before_pop": {
+   "mean": 0.1126,
+   "min": 0.0,
+   "max": 0.33,
+   "n": 5,
+   "unit": "m",
+   "source": [
+    "O1 thps34-pc-b rise 705",
+    "O2 thps34-pc-b rise 6845",
+    "O3 thps34-pc-c rise 5609",
+    "O4 thps34-pc-c rise 7203",
+    "O5 thps34-pc-b rise 6598"
+   ],
+   "sd": 0.1375,
+   "note": "0.08 m or more counts as a visible crouch"
+  },
+  "thps34.ollie.visible_crouch_time": {
+   "mean": 0.292,
+   "min": 0.2,
+   "max": 0.384,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 681-704",
+    "O5 thps34-pc-b 6584-6596"
+   ],
+   "note": "only ollies with a visible crouch (button held)"
+  },
+  "thps34.ollie.leg_extension_time": {
+   "mean": 0.1102,
+   "min": 0.067,
+   "max": 0.167,
+   "n": 5,
+   "unit": "s",
+   "source": [
+    "O1 thps34-pc-b 704-711",
+    "O2 thps34-pc-b 6841-6851",
+    "O3 thps34-pc-c 5608-5614",
+    "O4 thps34-pc-c 7203-7207",
+    "O5 thps34-pc-b 6596-6602"
+   ],
+   "sd": 0.0366
+  },
+  "thps12.ollie.hip_drop_before_pop": {
+   "mean": 0.1665,
+   "min": 0.062,
+   "max": 0.271,
+   "n": 2,
+   "unit": "m",
+   "source": [
+    "P1 thps12-pc-a rise 3960",
+    "P2 thps12-pc-b rise 3393"
+   ],
+   "note": "0.08 m or more counts as a visible crouch"
+  },
+  "thps12.ollie.visible_crouch_time": {
+   "mean": 0.267,
+   "min": 0.267,
+   "max": 0.267,
+   "n": 1,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3944-3960"
+   ],
+   "note": "only ollies with a visible crouch (button held)"
+  },
+  "thps12.ollie.leg_extension_time": {
+   "mean": 0.075,
+   "min": 0.067,
+   "max": 0.083,
+   "n": 2,
+   "unit": "s",
+   "source": [
+    "P1 thps12-pc-a 3960-3965",
+    "P2 thps12-pc-b 3393-3397"
+   ]
+  },
+  "thps34.push.foot_slides_share_of_travel": {
+   "mean": 0.7121,
+   "min": 0.5792,
+   "max": 0.8451,
+   "n": 2,
+   "unit": "share of the distance (0 = planted)",
+   "source": [
+    "PU6 thps34-pc-b 508-516",
+    "PU7 thps34-pc-b 604-614"
+   ]
+  },
+  "thps34.speed.start_acceleration": {
+   "mean": 30.5688,
+   "min": 30.5688,
+   "max": 30.5688,
+   "n": 1,
+   "unit": "m/s^2",
+   "source": [
+    "thps34-pc-b 500-526"
+   ],
+   "note": "2.3 to 15.6 m/s in 0.43 s with one push"
+  },
+  "thps34.push.foot_off_to_foot_on": {
+   "mean": 0.3698,
+   "min": 0.3086,
+   "max": 0.4004,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "PU4 thps34-pc-b 363.5-387.5",
+    "PU6 thps34-pc-b 510.5-529",
+    "PU7 thps34-pc-b 603-627"
+   ],
+   "sd": 0.053
+  },
+  "thps.sound.pop_over_bed_mid_250-2k": {
+   "mean": 6.88,
+   "min": 2.08,
+   "max": 13.36,
+   "n": 24,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 4.9 dB (n=996)"
+  },
+  "thps.sound.pop_over_bed_2-8k": {
+   "mean": 8.87,
+   "min": 1.97,
+   "max": 17.25,
+   "n": 24,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 5.1 dB (n=996)"
+  },
+  "thps.sound.pop_over_bed_8-16k": {
+   "mean": 12.12,
+   "min": 1.13,
+   "max": 23.73,
+   "n": 24,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 6.9 dB (n=996)"
+  },
+  "thps.sound.landing_over_bed_mid_250-2k": {
+   "mean": 11.41,
+   "min": 1.5,
+   "max": 18.32,
+   "n": 45,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 4.9 dB (n=996)"
+  },
+  "thps.sound.landing_over_bed_2-8k": {
+   "mean": 7.97,
+   "min": 1.88,
+   "max": 14.61,
+   "n": 45,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 5.1 dB (n=996)"
+  },
+  "thps.sound.landing_over_bed_8-16k": {
+   "mean": 13.97,
+   "min": 0.94,
+   "max": 23.05,
+   "n": 45,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 6.9 dB (n=996)"
+  },
+  "thps.sound.grind_contact_over_bed_mid_250-2k": {
+   "mean": 9.5,
+   "min": 7.82,
+   "max": 12.39,
+   "n": 12,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 4.9 dB (n=996)"
+  },
+  "thps.sound.grind_contact_over_bed_2-8k": {
+   "mean": 10.52,
+   "min": 5.36,
+   "max": 12.79,
+   "n": 12,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 5.1 dB (n=996)"
+  },
+  "thps.sound.grind_contact_over_bed_8-16k": {
+   "mean": 15.24,
+   "min": 8.35,
+   "max": 22.4,
+   "n": 12,
+   "unit": "dB (min/max are 10th/90th percentile)",
+   "source": [
+    "tools/measure/sound.py"
+   ],
+   "note": "music alone at random moments gives 6.9 dB (n=996)"
+  },
+  "thps.sound.rolling_minus_airborne_full": {
+   "mean": -0.18,
+   "min": null,
+   "max": null,
+   "n": 16,
+   "unit": "dB",
+   "source": [
+    "tools/measure/sound.py, vert airs"
+   ],
+   "note": "standard error 0.72; positive in 7 of 16"
+  },
+  "thps.sound.rolling_minus_airborne_low_60-250": {
+   "mean": -1.09,
+   "min": null,
+   "max": null,
+   "n": 16,
+   "unit": "dB",
+   "source": [
+    "tools/measure/sound.py, vert airs"
+   ],
+   "note": "standard error 1.21; positive in 5 of 16"
+  },
+  "thps.sound.rolling_minus_airborne_mid_250-2k": {
+   "mean": 2.14,
+   "min": null,
+   "max": null,
+   "n": 16,
+   "unit": "dB",
+   "source": [
+    "tools/measure/sound.py, vert airs"
+   ],
+   "note": "standard error 0.89; positive in 13 of 16"
+  },
+  "thps.sound.rolling_minus_airborne_2-8k": {
+   "mean": -2.52,
+   "min": null,
+   "max": null,
+   "n": 16,
+   "unit": "dB",
+   "source": [
+    "tools/measure/sound.py, vert airs"
+   ],
+   "note": "standard error 1.10; positive in 5 of 16"
+  },
+  "thps.sound.rolling_minus_airborne_8-16k": {
+   "mean": -2.86,
+   "min": null,
+   "max": null,
+   "n": 16,
+   "unit": "dB",
+   "source": [
+    "tools/measure/sound.py, vert airs"
+   ],
+   "note": "standard error 1.75; positive in 6 of 16"
+  },
+  "thps34-pc-a.sound.loudness": {
+   "mean": -21.0,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "LUFS integrated",
+   "source": [
+    "thps34-pc-a"
+   ],
+   "note": "range 6.7 LU, peak 2.8 dBFS"
+  },
+  "thps34-pc-b.sound.loudness": {
+   "mean": -20.2,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "LUFS integrated",
+   "source": [
+    "thps34-pc-b"
+   ],
+   "note": "range 6.9 LU, peak -0.5 dBFS"
+  },
+  "thps34-pc-c.sound.loudness": {
+   "mean": -21.4,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "LUFS integrated",
+   "source": [
+    "thps34-pc-c"
+   ],
+   "note": "range 4.4 LU, peak -1.0 dBFS"
+  },
+  "thps12-pc-a.sound.loudness": {
+   "mean": -20.1,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "LUFS integrated",
+   "source": [
+    "thps12-pc-a"
+   ],
+   "note": "range 7.3 LU, peak -0.7 dBFS"
+  },
+  "thps12-pc-b.sound.loudness": {
+   "mean": -19.5,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "LUFS integrated",
+   "source": [
+    "thps12-pc-b"
+   ],
+   "note": "range 7.2 LU, peak -0.2 dBFS"
+  },
+  "thps34.hud.coverage_idle": {
+   "mean": 4.36,
+   "min": null,
+   "max": null,
+   "n": 3,
+   "unit": "% of the frame (bounding boxes, upper bound)",
+   "source": [
+    "tools/measure/hud_rects.csv",
+    "thps34-pc-b 5430",
+    "thps34-pc-b 5430",
+    "thps34-pc-b 5430"
+   ]
+  },
+  "thps34.hud.coverage_trick_score_and_string_120px": {
+   "mean": 10.74,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-c 470"
+   ]
+  },
+  "thps34.hud.coverage_trick_score_and_string_62px": {
+   "mean": 4.57,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-a 1260"
+   ]
+  },
+  "thps34.hud.coverage_goal_banner_110px": {
+   "mean": 3.7,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-a 1260"
+   ]
+  },
+  "thps34.hud.coverage_notices_at_right_50px": {
+   "mean": 1.95,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-a 1260"
+   ]
+  },
+  "thps34.hud.coverage_COMBO_letters_at_right_320px": {
+   "mean": 2.08,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-c 4600"
+   ]
+  },
+  "thps34.hud.coverage_pickup_text_in_the_centre_32px": {
+   "mean": 0.59,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-c 470"
+   ]
+  },
+  "thps34.hud.coverage_grind_balance_arc_above_the_skater_82px": {
+   "mean": 2.15,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-b 5430"
+   ]
+  },
+  "thps34.hud.coverage_manual_balance_arc_left_of_the_skater_246px": {
+   "mean": 2.24,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-b 5200"
+   ]
+  },
+  "thps34.hud.coverage_voice_subtitle_24px": {
+   "mean": 1.15,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps34-pc-a 4500"
+   ]
+  },
+  "thps12.hud.coverage_idle": {
+   "mean": 2.63,
+   "min": null,
+   "max": null,
+   "n": 3,
+   "unit": "% of the frame (bounding boxes, upper bound)",
+   "source": [
+    "tools/measure/hud_rects.csv",
+    "thps12-pc-a 2990",
+    "thps12-pc-a 2990",
+    "thps12-pc-a 2990"
+   ]
+  },
+  "thps12.hud.coverage_trick_score_and_string_45px": {
+   "mean": 3.47,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps12-pc-a 2990"
+   ]
+  },
+  "thps12.hud.coverage_manual_balance_arc_left_of_the_skater_232px": {
+   "mean": 1.64,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps12-pc-a 2990"
+   ]
+  },
+  "thps12.hud.coverage_grind_balance_arc_above_the_skater_78px": {
+   "mean": 2.12,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps12-pc-a 270"
+   ]
+  },
+  "thps12.hud.coverage_goal_progress_text_42px": {
+   "mean": 1.6,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps12-pc-a 7700"
+   ]
+  },
+  "thps12.hud.coverage_level-up_card_355px": {
+   "mean": 5.39,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "% of the frame (bounding box)",
+   "source": [
+    "thps12-pc-a 8100"
+   ]
+  },
+  "thps34.derived.fall_speed_at_flat_touchdown": {
+   "mean": 15.4911,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m/s",
+   "source": [
+    "computed from thps34.ollie.gravity and thps34.ollie.apex_height, sqrt(2 g h)"
+   ]
+  },
+  "thps34.derived.fall_per_frame_at_flat_touchdown": {
+   "mean": 0.2584,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m per frame",
+   "source": [
+    "computed from thps34.derived.fall_speed_at_flat_touchdown at 59.94 frames per second"
+   ]
+  },
+  "thps34.derived.ollie_gravity_in_g": {
+   "mean": 4.8654,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "g (9.81 m/s^2)",
+   "source": [
+    "computed from thps34.ollie.gravity"
+   ]
+  },
+  "thps34.derived.cruise_speed_kmh": {
+   "mean": 63.7819,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "km/h",
+   "source": [
+    "computed from thps34.speed.cruise"
+   ]
+  },
+  "thps34.derived.balanced_lean_earth_gravity_camera_rate": {
+   "mean": 69.6511,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps34.speed.cruise and thps34.turning.camera_yaw_rate_in_carves, atan(v w / 9.81)"
+   ]
+  },
+  "thps34.derived.balanced_lean_game_gravity_camera_rate": {
+   "mean": 28.9942,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps34.speed.cruise, thps34.turning.camera_yaw_rate_in_carves and thps34.ollie.gravity, atan(v w / g)"
+   ]
+  },
+  "thps34.derived.turn_radius_camera_rate": {
+   "mean": 11.8674,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "computed from thps34.speed.cruise and thps34.turning.camera_yaw_rate_in_carves, v / w"
+   ]
+  },
+  "thps34.derived.balanced_lean_earth_gravity_heading_rate": {
+   "mean": 76.0276,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps34.speed.cruise and thps34.turning.heading_rate_in_carves, atan(v w / 9.81)"
+   ]
+  },
+  "thps34.derived.balanced_lean_game_gravity_heading_rate": {
+   "mean": 39.5583,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps34.speed.cruise, thps34.turning.heading_rate_in_carves and thps34.ollie.gravity, atan(v w / g)"
+   ]
+  },
+  "thps34.derived.turn_radius_heading_rate": {
+   "mean": 7.9616,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "computed from thps34.speed.cruise and thps34.turning.heading_rate_in_carves, v / w"
+   ]
+  },
+  "thps34.derived.camera_catchup_63_frames": {
+   "mean": 16.9271,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "frames",
+   "source": [
+    "computed from thps34.camera.yaw_time_constant_cruise"
+   ]
+  },
+  "thps34.derived.camera_catchup_90_frames": {
+   "mean": 38.976,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "frames",
+   "source": [
+    "computed from thps34.camera.yaw_time_constant_cruise, tau ln 10"
+   ]
+  },
+  "thps34.derived.landing_compression_share_of_hip_height": {
+   "mean": 0.2193,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "computed from thps34.landing.flat_hip_height_just_before_touchdown minus thps34.landing.flat_lowest_hip_height"
+   ]
+  },
+  "thps12.derived.fall_speed_at_flat_touchdown": {
+   "mean": 14.7449,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m/s",
+   "source": [
+    "computed from thps12.ollie.gravity and thps12.ollie.apex_height, sqrt(2 g h)"
+   ]
+  },
+  "thps12.derived.fall_per_frame_at_flat_touchdown": {
+   "mean": 0.246,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m per frame",
+   "source": [
+    "computed from thps12.derived.fall_speed_at_flat_touchdown at 59.94 frames per second"
+   ]
+  },
+  "thps12.derived.ollie_gravity_in_g": {
+   "mean": 4.6372,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "g (9.81 m/s^2)",
+   "source": [
+    "computed from thps12.ollie.gravity"
+   ]
+  },
+  "thps12.derived.cruise_speed_kmh": {
+   "mean": 48.7652,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "km/h",
+   "source": [
+    "computed from thps12.speed.cruise"
+   ]
+  },
+  "thps12.derived.balanced_lean_earth_gravity_camera_rate": {
+   "mean": 61.3247,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps12.speed.cruise and thps12.turning.camera_yaw_rate_in_carves, atan(v w / 9.81)"
+   ]
+  },
+  "thps12.derived.balanced_lean_game_gravity_camera_rate": {
+   "mean": 21.5187,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps12.speed.cruise, thps12.turning.camera_yaw_rate_in_carves and thps12.ollie.gravity, atan(v w / g)"
+   ]
+  },
+  "thps12.derived.turn_radius_camera_rate": {
+   "mean": 10.23,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "computed from thps12.speed.cruise and thps12.turning.camera_yaw_rate_in_carves, v / w"
+   ]
+  },
+  "thps12.derived.balanced_lean_earth_gravity_heading_rate": {
+   "mean": 73.2655,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps12.speed.cruise and thps12.turning.heading_rate_in_carves, atan(v w / 9.81)"
+   ]
+  },
+  "thps12.derived.balanced_lean_game_gravity_heading_rate": {
+   "mean": 35.6485,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "computed from thps12.speed.cruise, thps12.turning.heading_rate_in_carves and thps12.ollie.gravity, atan(v w / g)"
+   ]
+  },
+  "thps12.derived.turn_radius_heading_rate": {
+   "mean": 5.6239,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "m",
+   "source": [
+    "computed from thps12.speed.cruise and thps12.turning.heading_rate_in_carves, v / w"
+   ]
+  },
+  "thps12.derived.camera_catchup_63_frames": {
+   "mean": 17.4066,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "frames",
+   "source": [
+    "computed from thps12.camera.yaw_time_constant_cruise"
+   ]
+  },
+  "thps12.derived.camera_catchup_90_frames": {
+   "mean": 40.0801,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "frames",
+   "source": [
+    "computed from thps12.camera.yaw_time_constant_cruise, tau ln 10"
+   ]
+  },
+  "thps12.derived.landing_compression_share_of_hip_height": {
+   "mean": 0.2239,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "fraction of upright rolling hip height",
+   "source": [
+    "computed from thps12.landing.flat_hip_height_just_before_touchdown minus thps12.landing.flat_lowest_hip_height"
+   ]
+  },
+  "thps34.derived.camera_height_settle_time_constant": {
+   "mean": 0.395,
+   "min": 0.363,
+   "max": 0.424,
+   "n": 3,
+   "unit": "s",
+   "source": [
+    "computed from thps34.camera.ollie_cam_up_at_touchdown, ollie_height_10/20/30_frames_after_touchdown and height_above_ground_cruise"
+   ],
+   "note": "exponential to the cruise height; the 10-, 20- and 30-frame points have n = 3, 2 and 1 samples"
+  },
+  "thps34.derived.vert_gravity_share_of_ollie_gravity": {
+   "mean": 0.61,
+   "min": null,
+   "max": null,
+   "n": 1,
+   "unit": "ratio",
+   "source": [
+    "computed from thps34.vert.gravity and thps34.ollie.gravity"
+   ]
+  },
+  "thps34.landing.body_turn_in_one_frame_on_slopes": {
+   "mean": 54.5333,
+   "min": 36.9,
+   "max": 78.7,
+   "n": 3,
+   "unit": "deg",
+   "source": [
+    "S1 thps34-pc-c 6108->6109 (off the pool-edge rail onto the pool wall; usual step 1.2 deg)",
+    "S3 thps34-pc-c 1013->1014 (kickflip landing on the slide; usual step 0.6 deg)",
+    "S4 thps34-pc-c 5525->5526 (landing on a sloped deck beside the pool; usual step 2.1 deg)"
+   ],
+   "sd": 21.6523,
+   "note": "ankles-to-neck line in the picture, between two successive pictures; the worst cases found, not a share of all landings; +-6 deg"
+  },
+  "thps34.bail.body_turn_in_one_picture_at_start": {
+   "mean": 72.4,
+   "min": 72.4,
+   "max": 72.4,
+   "n": 1,
+   "unit": "deg",
+   "source": [
+    "S2 thps34-pc-c 6449->6450 (start of a bail at the pool edge, pillar beside him)"
+   ],
+   "note": "+-6 deg"
+  },
+  "thps34.grind.body_turn_in_one_picture_onto_coping_or_rail": {
+   "mean": 45.35,
+   "min": 30.3,
+   "max": 60.4,
+   "n": 2,
+   "unit": "deg",
+   "source": [
+    "S5 thps34-pc-a 6320->6321 (onto the bowl coping (50-50); 6320 repeats 6319, so two frames of game time)",
+    "S6 thps34-pc-a 2416->2417 (on the fence rail above the bowl, one picture after the camera jump 2415->2416 that puts him there)"
+   ],
+   "note": "S5 covers two frames of game time"
+  },
+  "thps34.camera.camera_jumps_per_minute": {
+   "mean": 2.13,
+   "min": null,
+   "max": null,
+   "n": 15,
+   "unit": "per minute of play (7.0 min searched)",
+   "source": [
+    "thps34-pc-a 2415->2416",
+    "thps34-pc-a 6320->6321",
+    "thps34-pc-a 7797->7800",
+    "thps34-pc-b 1729->1730",
+    "thps34-pc-b 2207->2208",
+    "thps34-pc-b 7788->7792",
+    "thps34-pc-b 8011->8012",
+    "thps34-pc-b 8023->8027",
+    "thps34-pc-b 8512->8513",
+    "thps34-pc-c 1013->1014",
+    "thps34-pc-c 4559->4560",
+    "thps34-pc-c 5525->5526",
+    "thps34-pc-c 6108->6109",
+    "thps34-pc-c 7147->7148",
+    "thps34-pc-c 8764->8765"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  },
+  "thps34.camera.doorways_per_minute": {
+   "mean": 0.57,
+   "min": null,
+   "max": null,
+   "n": 4,
+   "unit": "per minute of play (7.0 min searched)",
+   "source": [
+    "thps34-pc-b 2858->2859",
+    "thps34-pc-c 875->876",
+    "thps34-pc-c 1793->1794",
+    "thps34-pc-c 4317->4318"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  },
+  "thps34.camera.effect_pops_per_minute": {
+   "mean": 0.28,
+   "min": null,
+   "max": null,
+   "n": 2,
+   "unit": "per minute of play (7.0 min searched)",
+   "source": [
+    "thps34-pc-a 1036->1037",
+    "thps34-pc-b 6069->6070"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  },
+  "thps12.camera.camera_jumps_per_minute": {
+   "mean": 0.0,
+   "min": null,
+   "max": null,
+   "n": 0,
+   "unit": "per minute of play (4.1 min searched)",
+   "source": [
+    "none found among the candidates of camera_jumps.py in thps12-pc-a, thps12-pc-b"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  },
+  "thps12.camera.doorways_per_minute": {
+   "mean": 0.0,
+   "min": null,
+   "max": null,
+   "n": 0,
+   "unit": "per minute of play (4.1 min searched)",
+   "source": [
+    "none found among the candidates of camera_jumps.py in thps12-pc-a, thps12-pc-b"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  },
+  "thps12.camera.effect_pops_per_minute": {
+   "mean": 0.0,
+   "min": null,
+   "max": null,
+   "n": 0,
+   "unit": "per minute of play (4.1 min searched)",
+   "source": [
+    "none found among the candidates of camera_jumps.py in thps12-pc-a, thps12-pc-b"
+   ],
+   "note": "candidates from camera_jumps.py, each looked at; jumps.csv"
+  }
+ }
+}

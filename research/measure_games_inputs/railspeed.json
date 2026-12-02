@@ -1,0 +1,154 @@
+[
+ {
+  "id": "GR5",
+  "clip": "thps34-pc-b",
+  "frames": "5060-5128",
+  "what": "grind, kinked pole, Kona",
+  "speed": 16.588546609051637,
+  "resid": 0.4936348211959108,
+  "n": 35,
+  "first_third": 15.279607806268551,
+  "last_third": 15.028767312165476,
+  "camera_speed": 16.52747822893852,
+  "plane": "44/50",
+  "link": [
+   2.189343053694878,
+   0.0033815503695954663,
+   26
+  ],
+  "scale_spread": [
+   0.9777506179600155,
+   1.0516054656382499
+  ]
+ },
+ {
+  "id": "GR5roll",
+  "clip": "thps34-pc-b",
+  "frames": "5008-5046",
+  "what": "rolling just before that grind",
+  "speed": 18.025988621438348,
+  "resid": 0.43668552954283424,
+  "n": 20,
+  "first_third": null,
+  "last_third": null,
+  "camera_speed": 17.769074368672378,
+  "plane": "44/50",
+  "link": [
+   2.189343053694878,
+   0.0033815503695954663,
+   26
+  ],
+  "scale_spread": [
+   0.9777506179600155,
+   1.0516054656382499
+  ]
+ },
+ {
+  "id": "GR7",
+  "clip": "thps34-pc-b",
+  "frames": "2592-2636",
+  "what": "grind, arcade rail (curved)",
+  "speed": 17.802058930824227,
+  "resid": 0.9041869687818307,
+  "n": 23,
+  "first_third": 19.08971919557638,
+  "last_third": 19.392160882230076,
+  "camera_speed": 14.36924371636215,
+  "plane": "41/50",
+  "link": null,
+  "scale_spread": [
+   0.9965999132731012,
+   1.0270091338907392
+  ]
+ },
+ {
+  "id": "GR7roll",
+  "clip": "thps34-pc-b",
+  "frames": "2658-2680",
+  "what": "rolling after it",
+  "speed": 14.984932432491396,
+  "resid": 0.21833082445664942,
+  "n": 12,
+  "first_third": null,
+  "last_third": null,
+  "camera_speed": 13.377825503399338,
+  "plane": "41/50",
+  "link": null,
+  "scale_spread": [
+   0.9965999132731012,
+   1.0270091338907392
+  ]
+ },
+ {
+  "id": "MA-B5180",
+  "clip": "thps34-pc-b",
+  "frames": "5180-5216",
+  "what": "manual, flat ground",
+  "speed": 16.22763204712729,
+  "resid": 0.18597947484037858,
+  "n": 19,
+  "first_third": null,
+  "last_third": null,
+  "camera_speed": 16.023227951334224,
+  "plane": "102/126",
+  "link": null,
+  "scale_spread": [
+   0.9451434460843567,
+   1.0564861560952188
+  ]
+ },
+ {
+  "id": "GH1",
+  "clip": "thps12-pc-a",
+  "frames": "240-308",
+  "what": "grind, Warehouse rail",
+  "speed": 19.357580313889883,
+  "resid": 0.1893378243165792,
+  "n": 35,
+  "first_third": 17.971734715075254,
+  "last_third": 19.13399183407356,
+  "camera_speed": 19.45487604244638,
+  "plane": "49/87",
+  "link": null,
+  "scale_spread": [
+   0.9277665306702952,
+   1.0358119478951426
+  ]
+ },
+ {
+  "id": "GH3",
+  "clip": "thps12-pc-b",
+  "frames": "440-470",
+  "what": "nosegrind on a helicopter blade, Hangar",
+  "speed": 16.592963593233637,
+  "resid": 0.30536037627621687,
+  "n": 16,
+  "first_third": null,
+  "last_third": null,
+  "camera_speed": 17.73460913044265,
+  "plane": "11/20",
+  "link": null,
+  "scale_spread": [
+   0.9608902269861208,
+   1.010835111261915
+  ]
+ },
+ {
+  "id": "GH3roll",
+  "clip": "thps12-pc-b",
+  "frames": "480-500",
+  "what": "rolling after it",
+  "speed": 16.163857184875305,
+  "resid": 0.2856329524951638,
+  "n": 11,
+  "first_third": null,
+  "last_third": null,
+  "camera_speed": 14.317606602301472,
+  "plane": "11/20",
+  "link": null,
+  "scale_spread": [
+   0.9608902269861208,
+   1.010835111261915
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+SEEN AND SOLID  level dd8acc0ace, picture ff5ef7fa: 402837 solid triangles, 4978620 drawn (of every placed model the nearest of its kinds); 182 s
+within reach of somebody who rides (at most 2 m over ground that can be rolled to, not inside anything):
+solid and not drawn within 5 cm (an invisible wall): 886537 points looked at; things: 0
+drawn and nothing solid within 5.6 cm (ridden through): 203945 points looked at (and 72547 of what gives way: plants, stains, water, light); things: 0
+lines that can be ground: 258, looked at in 8320 points; half of them within 0.2 cm of something drawn, 95 in 100 within 0.5 cm, all within 1.0 cm; more than 2.5 cm off: 0

@@ -1,0 +1,23 @@
+# Ground windows for metric camera/speed/turning numbers. clip | solve | ground frame ranges | state | place
+# state: cruise = rolling at speed on flat; slow = turning or rolling slowly; pool = curved floor (heading only indicative); grind = on a rail (plane = rail height ignored, speed only)
+thps34-pc-a|thps34-pc-a_6400_f|6400-6500|cruise|Canada, skate park floor
+thps34-pc-a|thps34-pc-a_7290_f|7316-7400|cruise|Canada, dirt and ice
+thps34-pc-a|thps34-pc-a_7960_f|7964-8060|cruise|Canada, street
+thps34-pc-a|thps34-pc-a_1100_f|1100-1150|slow|Canada, after a stop
+thps34-pc-b|thps34-pc-b_6642_f|6642-6730|cruise|Kona
+thps34-pc-b|thps34-pc-b_5004_f|5004-5048|cruise|Kona
+thps34-pc-b|thps34-pc-b_5688_f|5688-5730|cruise|Kona
+thps34-pc-b|thps34-pc-b_6240_f|6262-6330|cruise|Kona, grass
+thps34-pc-b|thps34-pc-b_1440_f|1440-1530|pool|Waterpark pool
+thps34-pc-b|thps34-pc-b_400_f|400-480|slow|Waterpark, start of run
+thps34-pc-c|thps34-pc-c_1230_f|1230-1340|slow|Waterpark, turning round on a deck
+thps34-pc-c|thps34-pc-c_7186_f|7186-7202|cruise|Waterpark plaza
+thps34-pc-c|thps34-pc-c_5590_f|5590-5608|cruise|Waterpark plaza
+thps12-pc-a|thps12-pc-a_3560_f|3590-3674|cruise|Warehouse floor, upright
+thps12-pc-a|thps12-pc-a_600_f|600-690|cruise|Warehouse
+thps12-pc-a|thps12-pc-a_7690_f|7690-7780|cruise|School
+thps12-pc-a|thps12-pc-a_8820_f|8820-8900|cruise|School
+thps12-pc-a|thps12-pc-a_8240_f|8250-8340|slow|School, turning round
+thps12-pc-b|thps12-pc-b_330_f|332-394|cruise|Hangar
+thps12-pc-b|thps12-pc-b_696_f|696-776|cruise|Hangar, upright
+thps12-pc-b|thps12-pc-b_5820_f|5820-5900|cruise|Hangar, plane wrong (speed swings 1 to 50 m/s), kept only to show the rejection

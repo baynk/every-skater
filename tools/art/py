@@ -1,0 +1,3 @@
+#!/bin/zsh
+# the pipeline's Python, its memory written down (tools/art/peak)
+exec "${0:A:h}/peak" "${0:A:h}/../../.venv/bin/python" "$@"

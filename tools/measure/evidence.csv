@@ -1,0 +1,31 @@
+# Rows of the evidence sheets (evidence.py). id|clip|frames|crop x,y,w,h in 1280x720|caption. Checked with landing_repeats.py: no repeated picture inside the jump unless the caption says so.
+E01|thps12-pc-b|400,401,402,404|400,180,440,440|Pulled onto the rail: board 1.1 m from the blade at 401, on it at 404 (three frames)
+E02|thps34-pc-b|3120,3121,3122,3123|400,180,440,440|Wallie to ledge: whole pose replaced between 3121 and 3122, head moves 107 px
+E03|thps34-pc-b|2909,2911,2912,2914|400,180,440,440|Boardslide: body and board turn 90 degrees between 2910 and 2914
+E04|thps34-pc-b|5469,5470,5471,5472|400,180,440,440|Shove-it landing: the arm jumps overhead between 5470 and 5471
+E05|thps34-pc-a|2629,2630,2631,2632|400,180,440,440|Flip landing into a manual: pose replaced between 2630 and 2631
+E06|thps34-pc-c|6963,6964,6965,6966|400,180,440,440|Vert landing: pose replaced between 6964 and 6965
+E07|thps12-pc-a|792,793,794,795|400,180,440,440|THPS 1+2 vert landing: pose replaced between 793 and 794
+E08|thps12-pc-b|4858,4859,4860,4862|400,180,440,440|THPS 1+2: crouched in the air, standing upright two frames after touchdown; nothing absorbs the landing
+E09|thps34-pc-b|6852,6854,6856,6858|400,180,440,440|Ollie: board near vertical, nose up, for 7 frames
+E10|thps34-pc-b|508,511,514,516|400,240,440,440|First push: the foot on the ground slides forward (58 % of the board's travel)
+E11|thps34-pc-a|1110,1122,1134,1146|400,180,440,440|Speed rises from 10.6 to 19.8 m/s (frames 1106 to 1154) with both feet on the board and no push
+E12|thps34-pc-b|8334,8340,8346,8352|400,180,440,440|The 900: the same pose is held from 8334 to 8346
+E13|thps34-pc-b|5694,5704,5714,5724|400,180,440,440|Hard carve (camera turns 121 deg/s at 18 m/s): the body hardly leans
+E14|thps34-pc-a|2087,2110,2140,2168|300,120,640,560|Bail: limp body, tearing effect, upright again with no get-up
+E15|thps34-pc-c|464,960,1560,3312|300,120,640,560|Cyan pickup bursts over the skater (464, 960, 3312); hidden behind a ledge (1560)
+E16|thps34-pc-a|1016,1024,1256,1300|300,120,640,560|White burst over the skater (1016, 1024); goal text over the skater (1256, 1300)
+E17|thps12-pc-a|660,2080,5220,8095|300,120,640,560|THPS 1+2: skater near black in shade (660); hidden by flash and beams (2080) and by debris (5220); gold flash (8095)
+E18|thps34-pc-c|7208,7210,7212,7214|400,180,440,440|Ollie over a rail: board near vertical, then the feet catch it
+E19|thps34-pc-c|6107,6108,6109,6110|400,180,440,440|Off a rail onto the pool wall: body axis turns 79 degrees and the camera jumps between 6108 and 6109
+E20|thps34-pc-c|6448,6449,6450,6451|300,120,640,560|A bail starts: body axis turns 72 degrees and the camera jumps between 6449 and 6450
+E21|thps34-pc-c|5524,5525,5526,5527|400,180,440,440|Landing on a sloped deck: body axis turns 48 degrees between 5525 and 5526
+E22|thps34-pc-c|1012,1013,1014,1015|400,180,440,440|Kickflip landing on the slide: 37 degrees between 1013 and 1014
+E23|thps34-pc-a|6318,6319,6321,6322|300,120,640,560|Onto the coping: board below it at 6319, standing on it at 6321 (6320 repeats 6319); the camera jumps up too
+E24|thps34-pc-b|7788,7789,7791,7792|300,120,640,560|Camera jumps to his back for three pictures, then out again so that the ramp edge hides him
+E25|thps34-pc-b|8011,8012,8024,8025|300,120,640,560|Camera jumps to a close-up (8012), is inside a wooden floor for one picture (8024), then under a roof
+E26|thps34-pc-c|7146,7147,7148,7149|300,120,640,560|Pillar hides half of him, then the camera jumps past it (7147 to 7148)
+E27|thps34-pc-b|1725,1727,1729,1730|300,120,640,560|Camera goes through a pillar: black picture 1727 to 1729
+E28|thps34-pc-c|874,875,876,877|300,120,640,560|A doorway moves the player: the picture is replaced between 875 and 876
+E29|thps34-pc-b|6066,6068,6069,6070|300,120,640,560|White smoke fills the picture and is gone in one frame (6069 to 6070)
+E30|thps34-pc-a|7797,7798,7799,7800|300,120,640,560|Camera inside a wooden beam (7799)

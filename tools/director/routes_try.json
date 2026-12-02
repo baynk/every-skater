@@ -1,0 +1,4 @@
+[
+ {"name": "free", "start": "Headworks", "goals": []},
+ {"name": "tour", "start": "Headworks", "goals": [{"spot": "Guide Wall", "by": 8}, {"zone": "Forebay basin", "by": 16, "r": 3}, {"zone": "Spillway", "by": 40, "r": 2}, {"zone": "Outfall and levee", "by": 56, "r": 2}, {"zone": "Undercroft", "by": 76}, {"zone": "Turbine hall", "by": 90, "r": 3}]}
+]

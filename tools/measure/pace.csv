@@ -1,0 +1,96 @@
+# Named tricks read from the trick string (sampled once a second, multiplier cross-checked with score/multiplier).
+# clip | first frame (about) | last frame (about) | items in order; (g) = named gap, not a trick; ? = not fully legible | landed or bailed
+thps34-pc-a|150|180|360 Indy|landed
+thps34-pc-a|375|1006|FS 50-50,Impossible,FS 50-50,180 Heelflip,FS Lipslide,Laserflip,FS Nosegrind,The 900,Manual,Hardflip,FS Nosegrind,The Old Wing Dam(g),Kickflip|landed
+thps34-pc-a|1228|1338|BS Nosegrind,The Old Wing Dam(g),Impossible|landed
+thps34-pc-a|1374|1476|FS 50-50,Hardflip|landed
+thps34-pc-a|1760|1800|Boneless|landed
+thps34-pc-a|1946|2087|540 Indy,FS 50-50|bailed
+thps34-pc-a|2259|2997|360 Indy,FS Revert,Manual,FS 50-50,Heelflip,Fence Transfer(g),Go Long And Grind(g),BS 50-50?,Pop Shove-It,Manual,FS 50-50,Grind?,Pants Gap(g),Grind?,Trick?|landed
+thps34-pc-a|3250|3401|BS 50-50,Pop Shove-It,Over The Hump(g),Kickflip|landed
+thps34-pc-a|3504|4540|540 Spine Transfer,Indy,FS Revert,Manual,FS 50-50,Hardflip,Manual,360 Indy,BS Revert,Manual,FS Nosegrind,Manual?,FS Tailslide,FS Nosegrind,FS Bluntslide,Impossible,Manual,360 Indy,FS Revert|landed
+thps34-pc-a|5050|5133|Impossible,Light It Up(g)|landed
+thps34-pc-a|6320|6393|FS 50-50,Impossible|landed
+thps34-pc-a|6550|6756|BS 50-50,Tree To Corral Grind(g),FS 50-50,Heelflip|landed
+thps34-pc-a|6904|7022|540 Indy,Corral Gap Transfer(g)|landed
+thps34-pc-a|7176|7277|360 Indy,Corral Gap Transfer(g)|landed
+thps34-pc-a|8180|8200|Boneless|landed
+thps34-pc-a|8475|8583|Boneless,Hardflip,Gap Slapper(g),Kissed the Rail,Impossible,Air Gap(g)|landed
+thps34-pc-a|8950|8990|BS Nosegrind|in progress
+thps34-pc-b|784|930|BS 50-50,Kickflip|landed
+thps34-pc-b|2480|2545|Boneless|landed
+thps34-pc-b|2590|2665|BS 50-50|landed
+thps34-pc-b|2910|3080|FS Boardslide,Heelflip|landed
+thps34-pc-b|3105|3300|FS Wallride,Wallie,FS 50-50,Pop Shove-It|landed
+thps34-pc-b|3610|3970|FS 50-50,Heelflip,BS 50-50,360 Inward Heelflip,Inward Heelflip|landed
+thps34-pc-b|5057|5640|BS 50-50,Monty Grind,Hardflip,Manual,360 Varial McTwist,BS Revert,Manual,Pop Shove-It,Manual,540 Indy|landed
+thps34-pc-b|5960|6205|720 Spine Transfer,Melon,FS Revert,Manual,Impossible|landed
+thps34-pc-b|6380|6490|Spine Transfer,Tailgrab,Pop Shove-It,Pop Shove-It|landed
+thps34-pc-b|7040|7150|720 Double Heelflip,Stiffy|landed
+thps34-pc-b|7330|7510|Highwire Act(g),FS 50-50|landed
+thps34-pc-b|7910|8050|BS 50-50|landed
+thps34-pc-b|8235|8990|Boneless,The 900,BS Revert,720 Japan,FS Revert,Manual,540 Double Heelflip,Indy,FS Revert,Manual,BS 50-50,Kickflip,Manual|in progress
+thps34-pc-c|0|140|BS 50-50,Pop Shove-It|landed (first item before the clip)
+thps34-pc-c|200|260|360 Double Heelflip|landed
+thps34-pc-c|430|815|BS 50-50,Impossible,Manual,FS 50-50,Pop Shove-It,BS 50-50,Kickflip|landed
+thps34-pc-c|935|1010|FS 50-50,Kickflip|landed
+thps34-pc-c|1040|1200|BS 50-50,360 Double Heelflip|landed
+thps34-pc-c|1395|1430|Impossible|landed
+thps34-pc-c|1870|1930|FS 50-50,Kickflip|bailed
+thps34-pc-c|2480|2550|FS 50-50,Hardflip|bailed
+thps34-pc-c|3010|3560|FS 50-50,Impossible,Milquetoast(g),BS 50-50,Pop Shove-It,Milquetoast(g),FS Nosegrind,Impossible?,Manual|landed
+thps34-pc-c|3900|4620|Boneless,BS 50-50,Pop Shove-It,Manual,FS 50-50,Impossible,BS 50-50,Kickflip,Manual,FS 50-50,Pop Shove-It,Manual,360 Double Kickflip|landed
+thps34-pc-c|5269|5400|540 Cannonball|landed
+thps34-pc-c|5500|5545|180 Ollie|landed
+thps34-pc-c|5832|5960|540 Cannonball|landed
+thps34-pc-c|6060|6130|FS 50-50,180 Varial Kickflip|landed
+thps34-pc-c|6560|6680|360 Cannonball,FS Revert|landed
+thps34-pc-c|6735|6860|Boneless,BS 50-50,Acid Bomb|landed
+thps34-pc-c|6870|6966|540 Japan|landed
+thps34-pc-c|7630|7740|Boneless,BS Noseslide|landed
+thps34-pc-c|7780|7895|540 Cannonball|landed
+thps34-pc-c|8304|8412|540 Cannonball|landed
+thps34-pc-c|8650|8780|Boneless,FS Boardslide|landed
+thps34-pc-c|8830|8890|180 Cannonball|bailed
+thps12-pc-a|234|380|BS 50-50,Big Rail(g)|landed
+thps12-pc-a|390|520|540 Melon,FS Revert|landed
+thps12-pc-a|707|793|The 900|landed
+thps12-pc-a|960|1041|360 Double Impossible|bailed
+thps12-pc-a|1270|1380|Impossible,Pop Shove-It,FS Revert|landed
+thps12-pc-a|1480|1565|360 Indy,FS Revert|landed
+thps12-pc-a|1630|1700|Hardflip,Pop Shove-It|landed
+thps12-pc-a|1900|1940|Channel Gap(g)|landed
+thps12-pc-a|2014|2062|180 Kickflip|landed
+thps12-pc-a|2198|2320|The 900,BS Revert|landed
+thps12-pc-a|2400|2577|Impossible,360 Shove-It,BS Revert,Nose Manual,360 Varial McTwist|bailed
+thps12-pc-a|2700|3265|360 Indy,FS Revert,Nose Manual,FS 50-50,FS Tailslide,Impossible,Nose Manual,FS Boardslide,Wallplant,Double Impossible,FS 50-50,Pop Shove-It,Channel Gap(g),Hardflip,Channel Gap(g),Trick?|landed
+thps12-pc-a|3290|3350|Wallplant,360 Shove-It|landed
+thps12-pc-a|4468|4553|Indy|landed
+thps12-pc-a|4664|5208|540 Melon,FS Revert,Nose Manual,BS 50-50,Wallplant,Pop Shove-It,BS 50-50,Impossible,Manual,Pop Shove-It|bailed
+thps12-pc-a|7640|7690|Kissed the Rail|landed
+thps12-pc-a|7876|8065|BS Nosegrind,BS Tailslide,BS Nosebluntslide,All Access Gap(g)|landed
+thps12-pc-a|8162|8225|Heelflip,Kicker Gap(g)|landed
+thps12-pc-a|8380|8410|Grind?|in progress at the pause
+thps12-pc-a|8540|8600|BS Boardslide|landed
+thps12-pc-a|8600|8650|Impossible|landed
+thps12-pc-a|8704|8800|Pop Shove-It,Impossible|landed
+thps12-pc-b|202|310|360 Shove-It|landed
+thps12-pc-b|402|480|FS Nosegrind|landed
+thps12-pc-b|559|700|540 Indy,FS Revert|landed
+thps12-pc-b|816|925|540 Indy,Chopper Hop(g)|landed
+thps12-pc-b|1312|1440|540 Indy|landed
+thps12-pc-b|1536|1650|540 Indy|landed
+thps12-pc-b|2008|2080|The 900,Chopper Hop(g)|bailed
+thps12-pc-b|2281|2400|540 Melon,FS Revert|landed
+thps12-pc-b|2459|2545|Double Impossible,Hangtime(g)|landed
+thps12-pc-b|2744|2860|540 Melon|landed
+thps12-pc-b|3732|3810|No Comply,Chopper Hop(g),Double Impossible|landed
+thps12-pc-b|4215|4400|Boneless,Chopper Hop(g),Big Light Hopper(g),FS 50-50|bailed
+thps12-pc-b|4792|5060|Impossible,Manual,FS Nosegrind,FS Tailslide,Halfpipe Grind(g)|landed
+thps12-pc-b|5176|5272|The 900,Chopper Hop(g)|bailed
+thps12-pc-b|5410|5480|BS Nosegrind|landed
+thps12-pc-b|5590|5720|540 Indy,Chopper Hop(g),FS Revert|landed
+thps12-pc-b|6080|6380|Boneless,Chopper Hop(g),Big Light Hopper(g),FS 50-50,Light Corner(g),Impossible,FS 50-50,360 Triple Kickflip|landed
+thps12-pc-b|6435|6540|The 900,Chopper Hop(g)|bailed
+thps12-pc-b|6768|7300|540 Melon,FS Revert,The 900,FS Revert,360 Varial McTwist,BS Revert,540 Triple Heelflip,FS Revert|landed
+thps12-pc-b|8033|8125|Boneless,Impossible,Halfpipe Hangtime(g)|landed

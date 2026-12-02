@@ -1,0 +1,15 @@
+# How far the board is moved onto the rail in the snap frames, read from step-1 zoomed strips with pixel grid (tools/measure/strip.py --px).
+# px = distance of the board centre from its place on the rail, perpendicular to the rail, in the 1280-wide frame, that disappears in 'frames' picture frames.
+# The distance includes the natural motion of one frame (up to about 0.25 m, 0.3 board, when he is rising or falling fast).
+# m = px / (707 / 4.55 m) = px / 155; board = m / 0.80. Error about +-8 px (0.05 m) for clean views, +-20 px for GH2-GH4.
+id|clip|from|to|frames|px|note
+GR1|thps34-pc-b|784|785|1|14|already above the rail
+GR2|thps34-pc-a|1228|1229|1|19|17-21 px
+GR3|thps34-pc-b|2910|2911|1|8|under 10 px sideways, but body and board turn 90 deg by 2914
+GR4|thps34-pc-b|3121|3122|1|57|board 57 px from the pipe at 3121, about 0 at 3123; the head moves 107 px in the one frame 3121->3122 (whole pose replaced)
+# GR5 (thps34-pc-b 5057->5058, 108 px) left out: 5057 repeats 5056, so the jump covers two frames, and about 0.45 m of it is the natural rise of the ollie
+GR6|thps34-pc-c|730|731|1|32|47 -> 15 px
+GH1|thps12-pc-a|233|234|1|73|
+GH2|thps12-pc-a|7875|7876|1|97|
+GH3|thps12-pc-b|401|404|3|170|170 -> 98 -> 0 over three frames, towards a helicopter blade
+GH4|thps12-pc-b|4959|4960|1|45|sideways

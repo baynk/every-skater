@@ -1,0 +1,329 @@
+{
+ "tried": 32,
+ "noticed": 32,
+ "rows": [
+  {
+   "file": "src/game/goals.gd",
+   "what": "float(x.m) >= 0.9 * atlas.length(x.on)",
+   "instead": "float(x.m) >= 0.0",
+   "test": "t33",
+   "fails": [
+    "test_a_whole_rail"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return _any(\"grind\", func(x): return ids.has(x.on) and float(x.m) >= float(n.m))",
+   "instead": "return _any(\"grind\", func(x): return ids.has(x.on))",
+   "test": "t33",
+   "fails": [
+    "test_so_many_metres_of_it"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return _any(\"grind\", func(x): return ids.has(x.on) and not (x.flips as Array).is_empty())",
+   "instead": "return _any(\"grind\", func(x): return ids.has(x.on))",
+   "test": "t33",
+   "fails": [
+    "test_a_flip_into_a_grind",
+    "test_begun_again_in_the_middle_of_something"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "float((x.on as Dictionary).get(i, 0.0)) >= float(n.m)",
+   "instead": "float((x.on as Dictionary).get(i, 0.0)) > 0.0",
+   "test": "t33",
+   "fails": [
+    "test_a_manual_across_something"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "(not n.get(\"grab\", false) or not (x.grabs as Array).is_empty())",
+   "instead": "true",
+   "test": "t33",
+   "fails": [
+    "test_out_of_something_so_high_or_with_a_grab"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return (n.on as Array).all(func(nm)",
+   "instead": "return (n.on as Array).any(func(nm)",
+   "test": "t33",
+   "fails": [
+    "test_obstacles_in_one_line"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if x.k == \"grind\" and atlas.zone_of(x.on) == n.zone:",
+   "instead": "if x.k == \"grind\":",
+   "test": "t33",
+   "fails": [
+    "test_different_grinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\t\t\tif names.has(i.name):\n\t\t\t\t\treturn false\n",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_no_two_the_same"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if score.falls == 0 and score.total >= int(g.need.n):",
+   "instead": "if score.total >= int(g.need.n):",
+   "test": "t33",
+   "fails": [
+    "test_a_whole_run"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\tif score.free:\n\t\treturn\n\tfor g: Dictionary in list:",
+   "instead": "\tfor g: Dictionary in list:",
+   "test": "t33",
+   "fails": [
+    "test_practice_is_no_run"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\t\tif n.get(\"flip\", false) and (x.flips as Array).is_empty():\n\t\t\t\tcontinue\n",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_and_how"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if int(x.spin) < int(n.get(\"spin\", 0)):",
+   "instead": "if false:",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_turning"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t_parts_off()\n\t_clear()\n\t_since = 0.0",
+   "instead": "\t_clear()\n\t_since = 0.0",
+   "test": "t33",
+   "fails": [
+    "test_begun_again_in_the_middle_of_something"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "float(x.m) >= float(n.get(\"m\", 0.0)) and (not",
+   "instead": "(not",
+   "test": "t33",
+   "fails": [
+    "test_out_of_something_so_high_or_with_a_grab"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return _any(\"wall\", func(x): return ids.has(x.on) and float(x.m) >= float(n.m))",
+   "instead": "return _any(\"wall\", func(x): return ids.has(x.on))",
+   "test": "t33",
+   "fails": [
+    "test_along_a_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "float(_roll.get(i, 0.0)) >= float(n.m)",
+   "instead": "float(_roll.get(i, 0.0)) > 0.0",
+   "test": "t33",
+   "fails": [
+    "test_through_a_pipe"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "begins_with(\"Switch\")).size() >= int(n.n)",
+   "instead": "begins_with(\"Switch\")).size() >= 0",
+   "test": "t33",
+   "fails": [
+    "test_tricks_in_switch"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\t\tif n.get(\"grab\", false) and (x.grabs as Array).is_empty():\n\t\t\t\tcontinue\n",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_in_switch_or_with_a_grab"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\tif n.get(\"switch\", false) and not String(i.name).begins_with(\"Switch\"):\n\t\t\tcontinue\n",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_in_switch_or_with_a_grab"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": " and _facts.any(func(x): return x.k in [\"air\", \"grind\"] and not (x.grabs as Array).is_empty())",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_points_tricks_and_kinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return _any(\"manual\", func(_x): return true) and _any",
+   "instead": "return _any",
+   "test": "t33",
+   "fails": [
+    "test_points_tricks_and_kinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return int(l.value) >= int(n.n)",
+   "instead": "return true",
+   "test": "t33",
+   "fails": [
+    "test_points_tricks_and_kinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "_facts = _facts.filter(func(x): return float(x.at) >= _since)",
+   "instead": "pass",
+   "test": "t33",
+   "fails": [
+    "test_before_the_line"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if e.get(\"why\", \"\") != \"bail\" and LineScore",
+   "instead": "if LineScore",
+   "test": "t33",
+   "fails": [
+    "test_a_grind_that_ends_in_a_fall_is_not_one"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if _man_m > 1.6:",
+   "instead": "if _man_m > 0.0:",
+   "test": "t33",
+   "fails": [
+    "test_points_tricks_and_kinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "or absf(float(x.at) - float(i.at)) > 0.05:",
+   "instead": "or false:",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_and_how"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": " and (n.get(\"all\", []) as Array).all(func(x): return z.has(x))",
+   "instead": "",
+   "test": "t33",
+   "fails": [
+    "test_obstacles_in_one_line"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return spots.filter(func(i): return of.has(i)).size() >= int(n.n)",
+   "instead": "return spots.size() >= int(n.n)",
+   "test": "t33",
+   "fails": [
+    "test_obstacles_in_one_line"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return spots.size() >= int(n.n)",
+   "instead": "return true",
+   "test": "t33",
+   "fails": [
+    "test_obstacles_in_one_line",
+    "test_what_is_kept"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return kinds.size() >= int(n.n)",
+   "instead": "return kinds.size() >= 1",
+   "test": "t33",
+   "fails": [
+    "test_different_grinds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "if not got.has(g.id) and met(g.need, l):",
+   "instead": "if met(g.need, l):",
+   "test": "t33",
+   "fails": [
+    "test_a_whole_rail",
+    "test_what_is_kept"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "return half - 180 if s < half - 60.0 else half",
+   "instead": "return half",
+   "test": "t33",
+   "fails": [
+    "test_a_gap_turning"
+   ],
+   "said": "noticed"
+  }
+ ]
+}

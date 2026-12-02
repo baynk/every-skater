@@ -1,0 +1,1585 @@
+[
+ {
+  "name": "film_a",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 9,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 14.5,
+    "worth": 1.6
+   },
+   {
+    "pos": [
+     3,
+     5,
+     -36.5
+    ],
+    "r": 4.0,
+    "by": 20
+   },
+   {
+    "spot": "The Weighbridge",
+    "kind": "manual",
+    "by": 23
+   },
+   {
+    "spot": "Screens Quarter",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 28.5,
+    "worth": 1.4
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 41,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 47,
+    "worth": 1.2
+   },
+   {
+    "pos": [
+     17,
+     2.4,
+     -25.5
+    ],
+    "r": 2.5,
+    "by": 53
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 57
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 62,
+    "worth": 1.2
+   },
+   {
+    "spot": "Number Three",
+    "by": 66
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 71,
+    "worth": 1.3
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 81,
+    "worth": 1.3
+   },
+   {
+    "spot": "The Weir",
+    "by": 87
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 92,
+    "worth": 1.2
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 101,
+    "worth": 1.4
+   },
+   {
+    "spot": "River Parapet 6",
+    "kind": "grind",
+    "by": 113,
+    "worth": 1.3
+   }
+  ]
+ },
+ {
+  "name": "film_b",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 9,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 14.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 20,
+    "worth": 1.2
+   },
+   {
+    "spot": "Overflow Sill",
+    "by": 26,
+    "worth": 1.2
+   },
+   {
+    "spot": "Walk Ledge North",
+    "kind": "grind",
+    "secs": 3.0,
+    "by": 31,
+    "worth": 1.6
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 41
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 45,
+    "worth": 1.3
+   },
+   {
+    "spot": "Number Three",
+    "by": 49
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 54,
+    "worth": 1.2
+   },
+   {
+    "pos": [
+     -7,
+     2.6,
+     0
+    ],
+    "r": 4.0,
+    "by": 61
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 65
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 72,
+    "worth": 1.3
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 78
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 82,
+    "worth": 1.2
+   },
+   {
+    "spot": "The Weir",
+    "by": 87
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 94,
+    "worth": 1.2
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 100,
+    "worth": 1.3
+   },
+   {
+    "spot": "River Parapet 2",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 113,
+    "worth": 1.4
+   }
+  ]
+ },
+ {
+  "name": "film_d",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 9,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 14.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Overflow Sill",
+    "by": 22,
+    "worth": 1.2
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 31,
+    "worth": 1.6
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 38,
+    "worth": 1.4
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 44,
+    "worth": 1.3
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 49,
+    "worth": 1.2
+   },
+   {
+    "spot": "East Draft Bank",
+    "by": 58
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 62
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 66,
+    "worth": 1.3
+   },
+   {
+    "spot": "Number Three",
+    "by": 70
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 75,
+    "worth": 1.2
+   },
+   {
+    "pos": [
+     -7,
+     2.6,
+     0
+    ],
+    "r": 4.0,
+    "by": 82
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 86
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 94,
+    "worth": 1.4
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 101
+   },
+   {
+    "spot": "River Parapet 4",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 113,
+    "worth": 1.4
+   }
+  ]
+ },
+ {
+  "name": "film_g",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 9,
+    "worth": 1.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.45,
+    "by": 13,
+    "worth": 2.0,
+    "give_up": 4
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "kind": "air",
+    "secs": 1.4,
+    "by": 19,
+    "worth": 1.8,
+    "give_up": 4
+   },
+   {
+    "spot": "Overflow Sill",
+    "by": 25,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Walk Ledge North",
+    "kind": "grind",
+    "secs": 5.0,
+    "by": 34,
+    "worth": 2.5
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 40
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 45,
+    "worth": 1.5
+   },
+   {
+    "spot": "Number Three",
+    "by": 49
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 53,
+    "worth": 1.3
+   },
+   {
+    "pos": [
+     -7,
+     2.6,
+     0
+    ],
+    "r": 4.0,
+    "by": 59
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 63
+   },
+   {
+    "spot": "Gable Quarter",
+    "kind": "air",
+    "secs": 1.4,
+    "by": 70,
+    "worth": 1.8
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 78,
+    "worth": 1.4
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 85,
+    "worth": 1.6
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 94
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 99,
+    "worth": 1.2
+   },
+   {
+    "spot": "The Weir",
+    "by": 103
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "by": 107
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.4,
+    "not_before": 113,
+    "by": 117.5,
+    "worth": 2.5
+   }
+  ]
+ },
+ {
+  "name": "film_e",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 9,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 14.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 20,
+    "worth": 1.2
+   },
+   {
+    "spot": "Sluice Gates",
+    "kind": "wall",
+    "by": 27
+   },
+   {
+    "spot": "Training Wall",
+    "kind": "grind",
+    "by": 33
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 37,
+    "worth": 1.4
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 44,
+    "worth": 1.3
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 52
+   },
+   {
+    "spot": "Number Three",
+    "by": 57
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "secs": 1.2,
+    "by": 60
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 66
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 73,
+    "worth": 1.6
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 80,
+    "worth": 1.6
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 90
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 95,
+    "worth": 1.4
+   },
+   {
+    "spot": "The Weir",
+    "by": 98
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 107,
+    "worth": 1.4
+   },
+   {
+    "spot": "River Parapet 2",
+    "kind": "grind",
+    "secs": 2.0,
+    "not_before": 118.5,
+    "by": 120.0,
+    "worth": 2.0
+   }
+  ]
+ },
+ {
+  "name": "film_f",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 4
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 9,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "by": 14.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 20,
+    "worth": 1.2
+   },
+   {
+    "spot": "Sluice Gates",
+    "kind": "wall",
+    "by": 27
+   },
+   {
+    "spot": "Training Wall",
+    "kind": "grind",
+    "by": 33
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 37,
+    "worth": 1.4
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 44,
+    "worth": 1.3
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 52
+   },
+   {
+    "spot": "Number Three",
+    "by": 57
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "secs": 1.2,
+    "by": 60
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 66
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 73,
+    "worth": 1.6
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 80,
+    "worth": 1.6
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 90
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 95,
+    "worth": 1.4
+   },
+   {
+    "spot": "The Weir",
+    "by": 98
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 103
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "not_before": 118.5,
+    "by": 120.0,
+    "worth": 2.0
+   }
+  ]
+ },
+ {
+  "name": "film_c",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "The Slip",
+    "by": 9
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "by": 20
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 52
+   },
+   {
+    "spot": "Walk Ledge North",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 68
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 90
+   },
+   {
+    "zone": "Outfall and levee",
+    "r": 1,
+    "by": 97
+   }
+  ]
+ },
+ {
+  "name": "water",
+  "start": "The Wave",
+  "goals": [
+   {
+    "spot": "The Wave",
+    "by": 4
+   },
+   {
+    "spot": "Gauge Rail",
+    "kind": "grind",
+    "by": 9
+   },
+   {
+    "spot": "gap Over the Pool",
+    "by": 17,
+    "worth": 1.3
+   },
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 25,
+    "worth": 1.3
+   },
+   {
+    "spot": "Basin North Wall",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 31,
+    "worth": 1.2
+   },
+   {
+    "pos": [
+     29,
+     2.4,
+     -25.5
+    ],
+    "r": 2.5,
+    "by": 39
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 43
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 48,
+    "worth": 1.2
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 58,
+    "worth": 1.2
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 63
+   },
+   {
+    "zone": "Undercroft",
+    "r": 2,
+    "by": 73
+   },
+   {
+    "spot": "The Weir",
+    "by": 86
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 93
+   },
+   {
+    "spot": "Landing Stage",
+    "by": 103
+   },
+   {
+    "spot": "River Parapet 6",
+    "kind": "grind",
+    "by": 113
+   }
+  ]
+ },
+ {
+  "name": "steps",
+  "start": "Head of the steps",
+  "goals": [
+   {
+    "spot": "Upper Handrail",
+    "kind": "grind",
+    "by": 3.5
+   },
+   {
+    "spot": "Lower Handrail",
+    "kind": "grind",
+    "by": 7.5
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 12
+   },
+   {
+    "spot": "Bus Rail",
+    "kind": "grind",
+    "by": 19
+   },
+   {
+    "spot": "Gable Quarter",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 27,
+    "worth": 1.2
+   },
+   {
+    "pos": [
+     -7,
+     2.6,
+     0
+    ],
+    "r": 4.0,
+    "by": 33
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "by": 38
+   },
+   {
+    "spot": "Crane Rail",
+    "kind": "grind",
+    "by": 44
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 51,
+    "worth": 1.2
+   },
+   {
+    "spot": "Generator Plinth",
+    "by": 60
+   },
+   {
+    "spot": "Walk Ledge South",
+    "kind": "grind",
+    "by": 68
+   },
+   {
+    "spot": "East Wing Wall",
+    "by": 73
+   },
+   {
+    "spot": "Outfall North Wall",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 81,
+    "worth": 1.2
+   },
+   {
+    "spot": "Landing Parapet",
+    "by": 90
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "by": 99
+   },
+   {
+    "spot": "River Parapet 2",
+    "kind": "grind",
+    "by": 112
+   }
+  ]
+ },
+ {
+  "name": "forecourt",
+  "start": "Forecourt",
+  "goals": [
+   {
+    "spot": "Pallets",
+    "by": 5
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 11
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 19,
+    "worth": 1.3
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 31,
+    "worth": 1.3
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 37
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 42
+   },
+   {
+    "spot": "West Draft Bank",
+    "by": 56
+   },
+   {
+    "spot": "Terrace Ledge One",
+    "by": 61
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 68
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "by": 72
+   },
+   {
+    "spot": "Crane Rail",
+    "kind": "grind",
+    "by": 77
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 84,
+    "worth": 1.2
+   },
+   {
+    "spot": "Pit One Spout",
+    "by": 91
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 100
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 107
+   }
+  ]
+ },
+ {
+  "name": "basin",
+  "start": "Basin rim",
+  "goals": [
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 7
+   },
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 14,
+    "worth": 1.3
+   },
+   {
+    "spot": "Gate Pier",
+    "kind": "air",
+    "by": 20
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 27,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "by": 34
+   },
+   {
+    "spot": "Basin North Wall",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 41,
+    "worth": 1.2
+   },
+   {
+    "spot": "Intake Nose",
+    "by": 48
+   },
+   {
+    "pos": [
+     3,
+     5,
+     -36.5
+    ],
+    "r": 4.0,
+    "by": 58
+   },
+   {
+    "spot": "Planter Two",
+    "by": 62
+   },
+   {
+    "spot": "The Weighbridge",
+    "by": 66
+   },
+   {
+    "spot": "Planter One",
+    "by": 71
+   },
+   {
+    "spot": "Screens Quarter",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 77,
+    "worth": 1.4
+   },
+   {
+    "spot": "Gauge Rail",
+    "kind": "grind",
+    "by": 84
+   },
+   {
+    "spot": "gap Over the Pool",
+    "by": 91,
+    "worth": 1.3
+   },
+   {
+    "spot": "Basin North-west Corner",
+    "by": 97
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 106
+   }
+  ]
+ },
+ {
+  "name": "hall",
+  "start": "Control balcony",
+  "goals": [
+   {
+    "spot": "Balcony Handrail",
+    "kind": "grind",
+    "by": 4.5
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "by": 12
+   },
+   {
+    "spot": "Number Three",
+    "by": 18
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 25,
+    "worth": 1.2
+   },
+   {
+    "spot": "The Headrace",
+    "by": 33
+   },
+   {
+    "spot": "Bus Gallery",
+    "by": 40
+   },
+   {
+    "spot": "Generator Plinth",
+    "by": 48
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 55,
+    "worth": 1.3
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 66,
+    "worth": 1.3
+   },
+   {
+    "spot": "Terrace Ledge Two",
+    "by": 73
+   },
+   {
+    "spot": "Middle Draft Hubba East",
+    "kind": "grind",
+    "by": 79
+   },
+   {
+    "spot": "The Weir",
+    "by": 85
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 90
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 100,
+    "worth": 1.3
+   },
+   {
+    "spot": "Landing Stage",
+    "by": 110
+   }
+  ]
+ },
+ {
+  "name": "terrace",
+  "start": "Undercroft",
+  "goals": [
+   {
+    "spot": "Undercroft Ledge East",
+    "by": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 13
+   },
+   {
+    "spot": "Baffle 5",
+    "by": 20
+   },
+   {
+    "spot": "East Draft Bank",
+    "by": 30
+   },
+   {
+    "spot": "Terrace Ledge Three",
+    "kind": "grind",
+    "by": 35
+   },
+   {
+    "spot": "Terrace Ledge Four",
+    "kind": "grind",
+    "by": 41
+   },
+   {
+    "spot": "Walk Ledge South",
+    "kind": "grind",
+    "by": 48
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 56
+   },
+   {
+    "spot": "Marble Two",
+    "kind": "grind",
+    "by": 60
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 66,
+    "worth": 1.3
+   },
+   {
+    "spot": "Number Three",
+    "by": 71
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 81,
+    "worth": 1.2
+   },
+   {
+    "zone": "Undercroft",
+    "r": 2,
+    "by": 90
+   },
+   {
+    "spot": "The Weir",
+    "by": 100
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "by": 106
+   }
+  ]
+ },
+ {
+  "name": "channel",
+  "start": "Channel west",
+  "goals": [
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 6
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 12
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 16
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 21,
+    "worth": 1.3
+   },
+   {
+    "spot": "Baffle 5",
+    "by": 30
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 36
+   },
+   {
+    "spot": "Outfall Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 43,
+    "worth": 1.3
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 52,
+    "worth": 1.3
+   },
+   {
+    "spot": "Haul Parapet Bottom",
+    "kind": "grind",
+    "by": 62
+   },
+   {
+    "spot": "gap Haul Road Drop",
+    "by": 74,
+    "worth": 1.4
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 82,
+    "worth": 1.3
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 89
+   },
+   {
+    "spot": "River Parapet 1",
+    "kind": "grind",
+    "by": 103
+   },
+   {
+    "spot": "River Parapet 2",
+    "kind": "grind",
+    "by": 110
+   }
+  ]
+ },
+ {
+  "name": "crest",
+  "start": "Crest",
+  "goals": [
+   {
+    "spot": "gap Off the Sill",
+    "by": 6,
+    "worth": 1.4
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 14,
+    "worth": 1.3
+   },
+   {
+    "spot": "Outfall South Wall",
+    "kind": "air",
+    "by": 21
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 28
+   },
+   {
+    "spot": "Haul Parapet Bottom",
+    "kind": "grind",
+    "by": 42
+   },
+   {
+    "spot": "Haul Kerb",
+    "kind": "grind",
+    "by": 50
+   },
+   {
+    "spot": "Hoist Plinth",
+    "by": 60
+   },
+   {
+    "spot": "Training Wall",
+    "kind": "grind",
+    "secs": 2.0,
+    "by": 68,
+    "worth": 1.4
+   },
+   {
+    "spot": "Lane Ledge",
+    "kind": "grind",
+    "by": 75
+   },
+   {
+    "spot": "Landing Ledge",
+    "kind": "grind",
+    "by": 81
+   },
+   {
+    "spot": "Outfall Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 88,
+    "worth": 1.2
+   },
+   {
+    "spot": "River Parapet 1",
+    "kind": "grind",
+    "by": 102
+   },
+   {
+    "spot": "River Parapet 3",
+    "kind": "grind",
+    "by": 112
+   }
+  ]
+ },
+ {
+  "name": "outfall",
+  "start": "Levee path",
+  "goals": [
+   {
+    "spot": "River Parapet 1",
+    "kind": "grind",
+    "by": 6
+   },
+   {
+    "spot": "River Parapet 2",
+    "kind": "grind",
+    "by": 12
+   },
+   {
+    "spot": "Levee Bank One",
+    "by": 20
+   },
+   {
+    "spot": "Outfall South Wall",
+    "kind": "air",
+    "by": 28
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 35,
+    "worth": 1.2
+   },
+   {
+    "spot": "Outfall North Wall",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 42,
+    "worth": 1.2
+   },
+   {
+    "spot": "Road Barriers",
+    "by": 49
+   },
+   {
+    "spot": "Landing Parapet",
+    "by": 56
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 64
+   },
+   {
+    "spot": "Baffle 3",
+    "by": 69
+   },
+   {
+    "spot": "The Weir",
+    "by": 78
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 84
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 89
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 98,
+    "worth": 1.3
+   },
+   {
+    "spot": "Landing Stage",
+    "by": 108
+   }
+  ]
+ },
+ {
+  "name": "ladder",
+  "start": "Head of the fish ladder",
+  "goals": [
+   {
+    "spot": "Eel Rail",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 6,
+    "worth": 1.3
+   },
+   {
+    "spot": "Fish Steps Three",
+    "by": 14
+   },
+   {
+    "spot": "Pool Wall East",
+    "kind": "grind",
+    "by": 20
+   },
+   {
+    "spot": "Fish Steps Six",
+    "by": 27
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 35
+   },
+   {
+    "spot": "Landing Stage",
+    "by": 42
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 50
+   },
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 59,
+    "worth": 1.3
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 68
+   },
+   {
+    "spot": "Bus Rail",
+    "kind": "grind",
+    "by": 74
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 80
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 88,
+    "worth": 1.3
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "kind": "air",
+    "secs": 0.9,
+    "by": 95
+   },
+   {
+    "spot": "The Weir",
+    "by": 100
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "by": 106
+   }
+  ]
+ }
+]

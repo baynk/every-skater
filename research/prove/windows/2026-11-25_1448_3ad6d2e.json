@@ -1,0 +1,1926 @@
+{
+ "level": "59c14bd9f9",
+ "sim": "f8343c10",
+ "programs": "3b26",
+ "lines": 62,
+ "covering_every_obstacle": 38,
+ "replayed_exactly": 11,
+ "same": {
+  "plain": 0.0,
+  "steered": 0.09596774193548387,
+  "sight": 0.15161290322580645
+ },
+ "line": {
+  "plain": 0.0,
+  "steered": 0.14677419354838708,
+  "sight": 0.2467741935483871
+ },
+ "tricks_in_order": {
+  "plain": 0.0,
+  "steered": 0.30158730158730157,
+  "sight": 0.3328042328042328
+ },
+ "worst": [
+  {
+   "key": "4>3>145>161",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Backside 180",
+     "no": 9,
+     "of": 11,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the edge",
+     "n": 12,
+     "tick": 2737.0
+    },
+    {
+     "trick": "Pop Shove-It",
+     "no": 8,
+     "of": 11,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the wall",
+     "n": 3,
+     "tick": 2259
+    },
+    {
+     "trick": "Backside Crooked Grind",
+     "no": 4,
+     "of": 11,
+     "state": "AIR",
+     "what": "no grind: he had not jumped, or not come down",
+     "n": 1,
+     "tick": 1631
+    }
+   ]
+  },
+  {
+   "key": "146>147>148>149>150>151>135",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Fish Steps One",
+     "no": 1,
+     "of": 10,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 6,
+     "tick": 233.0
+    },
+    {
+     "trick": "Fish Steps Two",
+     "no": 2,
+     "of": 10,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 471.5
+    },
+    {
+     "trick": "Fish Steps Three",
+     "no": 3,
+     "of": 10,
+     "state": "RIDE",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 3,
+     "tick": 739
+    }
+   ]
+  },
+  {
+   "key": "146>147>148>149>150>151>135>108>52",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Fish Steps Two",
+     "no": 2,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 7,
+     "tick": 472
+    },
+    {
+     "trick": "Fish Steps Three",
+     "no": 3,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 723.0
+    },
+    {
+     "trick": "Fish Steps One",
+     "no": 1,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 3,
+     "tick": 233
+    }
+   ]
+  },
+  {
+   "key": "140>141>143>144",
+   "sight": [
+    0,
+    20
+   ],
+   "steered": [
+    1,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Pop Shove-It",
+     "no": 2,
+     "of": 8,
+     "state": "AIR",
+     "what": "fell: In the river",
+     "n": 4,
+     "tick": 1075.5
+    },
+    {
+     "trick": "Frontside 180 to Switch Backside Smith Grind",
+     "no": 3,
+     "of": 8,
+     "state": "AIR",
+     "what": "stumbled: Clipped the edge",
+     "n": 4,
+     "tick": 1533.5
+    },
+    {
+     "trick": "Frontside 180 to Switch Backside Smith Grind",
+     "no": 3,
+     "of": 8,
+     "state": "AIR",
+     "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+     "n": 2,
+     "tick": 1572.5
+    }
+   ]
+  },
+  {
+   "key": "21>10023>95>134",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Heelflip to Backside Crooked Grind",
+     "no": 1,
+     "of": 6,
+     "state": "AIR",
+     "what": "stumbled: Rattled on the stairs",
+     "n": 7,
+     "tick": 184
+    },
+    {
+     "trick": "Off the Terrace",
+     "no": 4,
+     "of": 6,
+     "state": "RIDE",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 1003.0
+    },
+    {
+     "trick": "Heelflip to Backside Crooked Grind",
+     "no": 1,
+     "of": 6,
+     "state": "AIR",
+     "what": "fell: Hung up",
+     "n": 3,
+     "tick": 170
+    }
+   ]
+  },
+  {
+   "key": "111>115>173",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Inward Heelflip to Switch Frontside Lipslide",
+     "no": 3,
+     "of": 7,
+     "state": "AIR",
+     "what": "stumbled: Clipped the edge",
+     "n": 9,
+     "tick": 709
+    },
+    {
+     "trick": "Switch Kickflip",
+     "no": 6,
+     "of": 7,
+     "state": "RIDE",
+     "what": "the line closed",
+     "n": 2,
+     "tick": 1187.5
+    },
+    {
+     "trick": "Switch Pop Shove-It to Switch Frontside 5-0",
+     "no": 7,
+     "of": 7,
+     "state": "RIDE",
+     "what": "no flip or spin into a grind: he landed beside it or on it and did not lock",
+     "n": 2,
+     "tick": 1572.0
+    }
+   ]
+  },
+  {
+   "key": "146>147>148>149>150>151>175>133",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Fish Steps One",
+     "no": 1,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 233.0
+    },
+    {
+     "trick": "Fish Steps Three",
+     "no": 3,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 4,
+     "tick": 719.0
+    },
+    {
+     "trick": "Fish Steps Two",
+     "no": 2,
+     "of": 15,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 3,
+     "tick": 472
+    }
+   ]
+  },
+  {
+   "key": "50>84>82>94>106",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Switch Backside Smith Grind",
+     "no": 4,
+     "of": 7,
+     "state": "RIDE",
+     "what": "the line closed",
+     "n": 12,
+     "tick": 1016.0
+    },
+    {
+     "trick": "Backside Smith Grind",
+     "no": 2,
+     "of": 7,
+     "state": "AIR",
+     "what": "stumbled: Clipped the edge",
+     "n": 4,
+     "tick": 529.5
+    },
+    {
+     "trick": "Switch Backside Smith Grind",
+     "no": 4,
+     "of": 7,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the edge",
+     "n": 3,
+     "tick": 711
+    }
+   ]
+  },
+  {
+   "key": "95>10013>96>97>119",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Manual",
+     "no": 2,
+     "of": 11,
+     "state": "RIDE",
+     "what": "no manual: he landed beside it or on it and did not lock",
+     "n": 15,
+     "tick": 740
+    },
+    {
+     "trick": "Over the Weir",
+     "no": 4,
+     "of": 11,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 3,
+     "tick": 1294
+    },
+    {
+     "trick": "Over the Weir",
+     "no": 4,
+     "of": 11,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the edge",
+     "n": 1,
+     "tick": 1194
+    }
+   ]
+  },
+  {
+   "key": "146>147>148>149>150>151>175>133>77",
+   "sight": [
+    1,
+    20
+   ],
+   "steered": [
+    0,
+    20
+   ],
+   "first": [
+    {
+     "trick": "Fish Steps Two",
+     "no": 2,
+     "of": 16,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 5,
+     "tick": 472
+    },
+    {
+     "trick": "Fish Steps Three",
+     "no": 3,
+     "of": 16,
+     "state": "AIR",
+     "what": "no air: he landed beside it or on it and did not lock",
+     "n": 5,
+     "tick": 722
+    },
+    {
+     "trick": "Fish Steps Three",
+     "no": 3,
+     "of": 16,
+     "state": "RIDE",
+     "what": "stumbled: Knocked the edge",
+     "n": 2,
+     "tick": 557.5
+    }
+   ]
+  }
+ ],
+ "median_line": {
+  "steered": 0.1,
+  "sight": 0.2
+ },
+ "again": {
+  "by tape": 11,
+  "by place": 28,
+  "by plan": 23,
+  "dropped": 29
+ },
+ "dropped": [
+  {
+   "key": "4>30>39",
+   "why": "by place: the line closed; by plan: move 5 of 6 (up)"
+  },
+  {
+   "key": "126>97>96",
+   "why": "by place: fell: Caught a ledge; by plan: move 3 of 3 (lip)"
+  },
+  {
+   "key": "40>43>42",
+   "why": "by place: stumbled: Rattled on the stairs; by plan: move 3 of 3 (grind)"
+  },
+  {
+   "key": "25>166>150",
+   "why": "by place: fell: Hit the wall; by plan: move 3 of 3 (gap)"
+  },
+  {
+   "key": "68>77>96>10013>129",
+   "why": "by place: fell: Board still turning; by plan: flat 5 of 9 ()"
+  },
+  {
+   "key": "141>175>94>95>10013>104>97>114",
+   "why": "by place: the line closed; by plan: move 4 of 11 (up)"
+  },
+  {
+   "key": "93>49>10019>38",
+   "why": "by place: fell: Hung up; by plan: an obstacle is not in the line"
+  },
+  {
+   "key": "103>96>10013>95>102>97>79>92",
+   "why": "by place: fell: Hit the wall; by plan: move 12 of 13 (up)"
+  },
+  {
+   "key": "68>77>96>10013>95>99>97>115>114>87",
+   "why": "by place: fell: Board still turning; by plan: flat 5 of 14 ()"
+  },
+  {
+   "key": "104>97>115>87",
+   "why": "by place: fell: Hit the wall; by plan: move 5 of 6 (pad)"
+  },
+  {
+   "key": "115>114>113>87",
+   "why": "by place: stumbled: Knocked the wall; by plan: move 5 of 8 (grind)"
+  },
+  {
+   "key": "165>147>152>151>175>161",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 3 of 7 (gap)"
+  },
+  {
+   "key": "13>25>22",
+   "why": "by place: fell: Hit the wall; by plan: an obstacle is not in the line"
+  },
+  {
+   "key": "146>148>149>162>175",
+   "why": "by place: stumbled: Knocked the wall; by plan: move 6 of 6 (lip)"
+  },
+  {
+   "key": "10012>10023>96>97>114>119>115",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 4 of 11 (up)"
+  },
+  {
+   "key": "146>147>148>149>150>151>94",
+   "why": "by place: stumbled: Knocked the wall; by plan: move 7 of 7 (lip)"
+  },
+  {
+   "key": "100>97>124>10027>111",
+   "why": "by place: an obstacle was missed; by plan: move 3 of 6 (pad)"
+  },
+  {
+   "key": "132>95>10013>96>103",
+   "why": "by place: fell: Caught a ledge; by plan: move 3 of 5 (gap)"
+  },
+  {
+   "key": "146>148>149>151>175>135>27>95>96",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 10 of 11 (pad)"
+  },
+  {
+   "key": "69>55>10023",
+   "why": "by place: fell: Hit the wall; by plan: move 2 of 2 (grind)"
+  },
+  {
+   "key": "98>96>97",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 2 of 3 (pad)"
+  },
+  {
+   "key": "58>79>10013",
+   "why": "by place: the line closed; by plan: move 4 of 4 (gap)"
+  },
+  {
+   "key": "24>105>135>10013>96>95>97>173>88",
+   "why": "by place: fell: Caught a ledge; by plan: move 6 of 15 (gap)"
+  },
+  {
+   "key": "165>149>151>175>135>95>10013>97>115>87>114",
+   "why": "by place: fell: Hit the wall; by plan: move 2 of 15 (gap)"
+  },
+  {
+   "key": "10023>95>108>83",
+   "why": "by place: stumbled: Clipped the edge; by plan: move 7 of 8 (up)"
+  },
+  {
+   "key": "146>147>149>162>175",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 6 of 6 (up)"
+  },
+  {
+   "key": "165>147>152>151",
+   "why": "by place: stumbled: Knocked the edge; by plan: move 3 of 5 (gap)"
+  },
+  {
+   "key": "104>97>115>114>113>119>10011",
+   "why": "by place: stumbled: Knocked the wall; by plan: move 3 of 9 (grind)"
+  },
+  {
+   "key": "101>97>114>113",
+   "why": "by place: the line closed; by plan: move 3 of 7 (grind)"
+  }
+ ],
+ "still": {
+  "sight": [
+   62,
+   62
+  ],
+  "steered": [
+   62,
+   62
+  ]
+ },
+ "lines_that_land_mostly": [
+  7,
+  62
+ ],
+ "shift": {},
+ "kinds": {
+  "flip or spin into a grind": {
+   "times": 452,
+   "landed": 239,
+   "share": 0.5287610619469026
+  },
+  "grind": {
+   "times": 382,
+   "landed": 223,
+   "share": 0.5837696335078534
+  },
+  "manual": {
+   "times": 200,
+   "landed": 126,
+   "share": 0.63
+  },
+  "slide": {
+   "times": 90,
+   "landed": 59,
+   "share": 0.6555555555555556
+  },
+  "grab": {
+   "times": 288,
+   "landed": 191,
+   "share": 0.6631944444444444
+  },
+  "air": {
+   "times": 998,
+   "landed": 719,
+   "share": 0.720440881763527
+  },
+  "flip": {
+   "times": 610,
+   "landed": 494,
+   "share": 0.8098360655737705
+  },
+  "spin": {
+   "times": 411,
+   "landed": 338,
+   "share": 0.8223844282238443
+  },
+  "revert": {
+   "times": 23,
+   "landed": 19,
+   "share": 0.8260869565217391
+  },
+  "lip stall": {
+   "times": 6,
+   "landed": 5,
+   "share": 0.8333333333333334
+  },
+  "wall": {
+   "times": 108,
+   "landed": 103,
+   "share": 0.9537037037037037
+  }
+ },
+ "broke_on": {
+  "Nose Manual": 50,
+  "Ollie": 50,
+  "Backside 50-50": 38,
+  "Backside Smith Grind": 37,
+  "Fish Steps Three": 33,
+  "Fish Steps Two": 32,
+  "Switch Ollie": 31,
+  "Backside 180 to Switch Frontside 50-50": 29,
+  "Off the Terrace": 25,
+  "Manual": 24,
+  "Air": 24,
+  "Switch Backside 360": 24,
+  "Switch Inward Heelflip to Switch Frontside Lipslide": 23,
+  "Frontside Boardslide": 23,
+  "Frontside 50-50": 20,
+  "Fish Steps One": 18,
+  "Backside Crooked Grind": 17,
+  "Stalefish, Basin Seventeen": 16,
+  "Switch Inward Heelflip to Switch Backside Smith Grind": 15,
+  "Inward Heelflip": 15,
+  "Kickflip, Fish Steps Six": 14,
+  "Kickflip to Frontside Boardslide": 14,
+  "Frontside 180": 13,
+  "Nosegrab, Upper Eight": 13,
+  "Switch Backside Smith Grind": 13,
+  "Inward Heelflip, Balcony Sixteen": 13,
+  "Heelflip to Backside Boardslide": 12,
+  "Pop Shove-It": 12,
+  "Hardflip, Fish Steps Two": 12,
+  "Frontside Nosegrind": 11
+ },
+ "whys": {
+  "another air instead of that one": 141,
+  "another grab instead of that one": 73,
+  "flip instead of flip or spin into a grind": 70,
+  "air instead of grind": 70,
+  "another flip instead of that one": 55,
+  "another flip or spin into a grind instead of that one": 55,
+  "the line closed": 51,
+  "another manual instead of that one": 48,
+  "another spin instead of that one": 45,
+  "spin instead of flip or spin into a grind": 42,
+  "grind instead of air": 32,
+  "fell: Hung up": 30,
+  "flip instead of air": 28,
+  "another grind instead of that one": 26,
+  "air instead of slide": 20,
+  "stumbled: Clipped the edge": 19,
+  "flip or spin into a grind instead of flip": 18,
+  "fell: Clipped the edge": 18,
+  "slide instead of grind": 16,
+  "fell: Caught a ledge": 15,
+  "nothing more landed": 14,
+  "stumbled: Rattled on the stairs": 12,
+  "stumbled: Knocked the edge": 12,
+  "grind instead of flip or spin into a grind": 11,
+  "flip or spin into a grind instead of air": 9,
+  "spin instead of air": 9,
+  "flip or spin into a grind instead of grab": 9,
+  "revert instead of flip": 8,
+  "air instead of spin": 7,
+  "flip instead of manual": 7
+ },
+ "breaks": {
+  "an obstacle was missed": 340,
+  "the line closed": 213,
+  "stumbled: Knocked the edge": 82,
+  "stumbled: Clipped the edge": 80,
+  "fell: Caught a ledge": 66,
+  "fell: Hung up": 39,
+  "fell: Clipped the edge": 30,
+  "stumbled: Knocked the wall": 29,
+  "stumbled: Rattled on the stairs": 21,
+  "fell: In the river": 11,
+  "fell: Hit the wall": 8,
+  "fell: Landed sideways": 8,
+  "fell: Board still turning": 4,
+  "fell: Landed before the catch": 2,
+  "fell: Came down crooked": 1
+ },
+ "by_tricks_in_line": {
+  "3": 0.361,
+  "4": 0.258,
+  "5": 0.308,
+  "6": 0.25,
+  "7": 0.15,
+  "8": 0.333,
+  "9": 0.125,
+  "10": 0.05,
+  "11": 0.025,
+  "15": 0.025,
+  "16": 0.05
+ },
+ "windows": {
+  "POP up|slide": {
+   "n": 5,
+   "same": {
+    "-12": 0.2,
+    "-6": 0.4,
+    "6": 0.8,
+    "12": 0.2
+   },
+   "up": {
+    "-12": 0.2,
+    "-6": 0.4,
+    "6": 0.8,
+    "12": 0.2
+   },
+   "why": {
+    "early: air instead of slide": 4,
+    "late: air instead of slide": 4,
+    "early: fell: Clipped the edge": 3,
+    "late: fell: Caught a ledge": 1
+   }
+  },
+  "LEFT down|revert": {
+   "n": 2,
+   "same": {
+    "-12": 0.0,
+    "-6": 0.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.0,
+    "-6": 0.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 4
+   }
+  },
+  "RIGHT down|revert": {
+   "n": 1,
+   "same": {
+    "-12": 0.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 1
+   }
+  },
+  "POP down|slide": {
+   "n": 5,
+   "same": {
+    "-12": 0.6,
+    "-6": 1.0,
+    "6": 0.8,
+    "12": 0.6
+   },
+   "up": {
+    "-12": 0.6,
+    "-6": 1.0,
+    "6": 0.8,
+    "12": 0.6
+   },
+   "why": {
+    "late: air instead of slide": 3,
+    "early: air instead of slide": 1,
+    "early: fell: Clipped the edge": 1
+   }
+  },
+  "POP up|flip or spin into a grind": {
+   "n": 55,
+   "same": {
+    "-12": 0.4,
+    "-6": 0.4909090909090909,
+    "6": 0.4909090909090909,
+    "12": 0.4
+   },
+   "up": {
+    "-12": 0.4727272727272727,
+    "-6": 0.6909090909090909,
+    "6": 0.7818181818181819,
+    "12": 0.7818181818181819
+   },
+   "why": {
+    "early: flip instead of flip or spin into a grind": 23,
+    "early: spin instead of flip or spin into a grind": 13,
+    "late: flip instead of flip or spin into a grind": 8,
+    "late: spin instead of flip or spin into a grind": 7,
+    "late: grind instead of flip or spin into a grind": 6
+   }
+  },
+  "POP up|air": {
+   "n": 60,
+   "same": {
+    "-12": 0.8666666666666667,
+    "-6": 0.9,
+    "6": 0.6333333333333333,
+    "12": 0.4166666666666667
+   },
+   "up": {
+    "-12": 0.9166666666666666,
+    "-6": 0.9333333333333333,
+    "6": 0.65,
+    "12": 0.45
+   },
+   "why": {
+    "late: another air instead of that one": 43,
+    "early: another air instead of that one": 7,
+    "late: stumbled: Clipped the edge": 3,
+    "late: nothing more landed": 2,
+    "late: fell: Clipped the edge": 2
+   }
+  },
+  "POP up|grab": {
+   "n": 24,
+   "same": {
+    "-12": 1.0,
+    "-6": 0.9583333333333334,
+    "6": 0.5,
+    "12": 0.16666666666666666
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 0.9583333333333334,
+    "6": 0.5416666666666666,
+    "12": 0.4166666666666667
+   },
+   "why": {
+    "late: another grab instead of that one": 16,
+    "late: nothing more landed": 4,
+    "late: fell: Caught a ledge": 3,
+    "late: air instead of grab": 2,
+    "early: nothing more landed": 1
+   }
+  },
+  "POP up|grind": {
+   "n": 33,
+   "same": {
+    "-12": 0.6363636363636364,
+    "-6": 0.7878787878787878,
+    "6": 0.8787878787878788,
+    "12": 0.6060606060606061
+   },
+   "up": {
+    "-12": 0.696969696969697,
+    "-6": 0.8484848484848485,
+    "6": 0.9393939393939394,
+    "12": 0.7878787878787878
+   },
+   "why": {
+    "early: air instead of grind": 15,
+    "late: air instead of grind": 8,
+    "late: nothing more landed": 1
+   }
+  },
+  "FLIP down|flip or spin into a grind": {
+   "n": 30,
+   "same": {
+    "-12": 0.43333333333333335,
+    "-6": 0.6,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.5,
+    "-6": 0.8333333333333334,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: flip instead of flip or spin into a grind": 15,
+    "early: grind instead of flip or spin into a grind": 2,
+    "early: fell: Hung up": 1,
+    "early: stumbled: Rattled on the stairs": 1,
+    "early: fell: Caught a ledge": 1
+   }
+  },
+  "FLIP down|grind": {
+   "n": 2,
+   "same": {
+    "-12": 0.5,
+    "-6": 0.5,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.5,
+    "-6": 0.5,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: flip instead of grind": 2
+   }
+  },
+  "LOCK up|revert": {
+   "n": 2,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.5,
+    "12": 0.5
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.5,
+    "12": 0.5
+   },
+   "why": {
+    "late: nothing more landed": 2
+   }
+  },
+  "LOCK down|spin": {
+   "n": 12,
+   "same": {
+    "-12": 0.6666666666666666,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.6666666666666666,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 4
+   }
+  },
+  "POP up|spin": {
+   "n": 25,
+   "same": {
+    "-12": 0.72,
+    "-6": 0.76,
+    "6": 0.56,
+    "12": 0.4
+   },
+   "up": {
+    "-12": 0.96,
+    "-6": 1.0,
+    "6": 0.72,
+    "12": 0.72
+   },
+   "why": {
+    "late: nothing more landed": 8,
+    "late: another spin instead of that one": 5,
+    "early: another spin instead of that one": 1,
+    "late: fell: Caught a ledge": 1
+   }
+  },
+  "POP down|flip or spin into a grind": {
+   "n": 57,
+   "same": {
+    "-12": 0.9298245614035088,
+    "-6": 0.9649122807017544,
+    "6": 0.9473684210526315,
+    "12": 0.7894736842105263
+   },
+   "up": {
+    "-12": 0.9298245614035088,
+    "-6": 0.9649122807017544,
+    "6": 0.9473684210526315,
+    "12": 0.7894736842105263
+   },
+   "why": {
+    "late: flip instead of flip or spin into a grind": 6,
+    "late: spin instead of flip or spin into a grind": 4,
+    "early: spin instead of flip or spin into a grind": 4,
+    "late: fell: Hung up": 3,
+    "late: stumbled: Clipped the edge": 2
+   }
+  },
+  "LOCK down|grind": {
+   "n": 24,
+   "same": {
+    "-12": 0.9583333333333334,
+    "-6": 0.9583333333333334,
+    "6": 0.75,
+    "12": 0.75
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.75,
+    "12": 0.75
+   },
+   "why": {
+    "late: air instead of grind": 12
+   }
+  },
+  "POP up|flip": {
+   "n": 28,
+   "same": {
+    "-12": 0.17857142857142858,
+    "-6": 0.17857142857142858,
+    "6": 0.14285714285714285,
+    "12": 0.14285714285714285
+   },
+   "up": {
+    "-12": 0.8928571428571429,
+    "-6": 1.0,
+    "6": 0.8928571428571429,
+    "12": 0.8928571428571429
+   },
+   "why": {
+    "late: nothing more landed": 4,
+    "early: stumbled: Clipped the edge": 2,
+    "late: another flip instead of that one": 2,
+    "early: nothing more landed": 1
+   }
+  },
+  "LOCK down|flip or spin into a grind": {
+   "n": 40,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.9,
+    "12": 0.825
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.9,
+    "12": 0.825
+   },
+   "why": {
+    "late: flip instead of flip or spin into a grind": 5,
+    "late: spin instead of flip or spin into a grind": 4,
+    "late: stumbled: Clipped the edge": 2
+   }
+  },
+  "POP down|spin": {
+   "n": 25,
+   "same": {
+    "-12": 0.84,
+    "-6": 1.0,
+    "6": 0.92,
+    "12": 0.88
+   },
+   "up": {
+    "-12": 0.84,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: stumbled: Clipped the edge": 4
+   }
+  },
+  "POP down|air": {
+   "n": 60,
+   "same": {
+    "-12": 0.9666666666666667,
+    "-6": 0.9833333333333333,
+    "6": 0.9,
+    "12": 0.8666666666666667
+   },
+   "up": {
+    "-12": 0.9833333333333333,
+    "-6": 1.0,
+    "6": 0.9166666666666666,
+    "12": 0.8833333333333333
+   },
+   "why": {
+    "late: another air instead of that one": 11,
+    "late: stumbled: Rattled on the stairs": 1,
+    "early: stumbled: Clipped the edge": 1
+   }
+  },
+  "POP up|manual": {
+   "n": 8,
+   "same": {
+    "-12": 0.75,
+    "-6": 0.75,
+    "6": 1.0,
+    "12": 0.875
+   },
+   "up": {
+    "-12": 0.875,
+    "-6": 0.875,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 2
+   }
+  },
+  "LOCK down|grab": {
+   "n": 8,
+   "same": {
+    "-12": 0.875,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.875,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 1
+   }
+  },
+  "LOCK up|air": {
+   "n": 42,
+   "same": {
+    "-12": 0.9285714285714286,
+    "-6": 0.9285714285714286,
+    "6": 0.9285714285714286,
+    "12": 0.9285714285714286
+   },
+   "up": {
+    "-12": 0.9285714285714286,
+    "-6": 0.9285714285714286,
+    "6": 0.9523809523809523,
+    "12": 0.9523809523809523
+   },
+   "why": {
+    "late: nothing more landed": 4,
+    "early: nothing more landed": 4,
+    "early: another air instead of that one": 1,
+    "early: fell: Clipped the edge": 1
+   }
+  },
+  "LOCK down|wall": {
+   "n": 9,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 0.8888888888888888
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 0.8888888888888888
+   },
+   "why": {
+    "late: air instead of wall": 1
+   }
+  },
+  "LOCK up|grind": {
+   "n": 10,
+   "same": {
+    "-12": 0.9,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.9,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: air instead of grind": 1
+   }
+  },
+  "POP up|wall": {
+   "n": 11,
+   "same": {
+    "-12": 0.9090909090909091,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.9090909090909091,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: air instead of wall": 1
+   }
+  },
+  "POP down|grind": {
+   "n": 34,
+   "same": {
+    "-12": 0.9705882352941176,
+    "-6": 0.9705882352941176,
+    "6": 0.8823529411764706,
+    "12": 0.8529411764705882
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.8823529411764706,
+    "12": 0.9117647058823529
+   },
+   "why": {
+    "late: air instead of grind": 7
+   }
+  },
+  "POP down|grab": {
+   "n": 24,
+   "same": {
+    "-12": 0.9166666666666666,
+    "-6": 1.0,
+    "6": 0.9583333333333334,
+    "12": 0.9583333333333334
+   },
+   "up": {
+    "-12": 0.9583333333333334,
+    "-6": 1.0,
+    "6": 0.9583333333333334,
+    "12": 0.9583333333333334
+   },
+   "why": {
+    "late: nothing more landed": 2,
+    "early: nothing more landed": 1
+   }
+  },
+  "POP down|flip": {
+   "n": 28,
+   "same": {
+    "-12": 0.9642857142857143,
+    "-6": 0.9642857142857143,
+    "6": 0.9285714285714286,
+    "12": 0.8928571428571429
+   },
+   "up": {
+    "-12": 0.9642857142857143,
+    "-6": 0.9642857142857143,
+    "6": 0.9642857142857143,
+    "12": 0.9642857142857143
+   },
+   "why": {
+    "early: fell: Hung up": 1,
+    "early: nothing more landed": 1,
+    "late: stumbled: Clipped the edge": 1,
+    "late: stumbled: Knocked the edge": 1
+   }
+  },
+  "LOCK down|flip": {
+   "n": 14,
+   "same": {
+    "-12": 0.8571428571428571,
+    "-6": 0.9285714285714286,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.9285714285714286,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 1
+   }
+  },
+  "LEFT up|spin": {
+   "n": 46,
+   "same": {
+    "-12": 0.9347826086956522,
+    "-6": 0.9565217391304348,
+    "6": 1.0,
+    "12": 0.9782608695652174
+   },
+   "up": {
+    "-12": 0.9347826086956522,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: fell: Landed sideways": 3
+   }
+  },
+  "LOCK up|flip": {
+   "n": 25,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.96,
+    "12": 0.96
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.96,
+    "12": 0.96
+   },
+   "why": {
+    "late: flip or spin into a grind instead of flip": 2
+   }
+  },
+  "RIGHT up|spin": {
+   "n": 41,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.975609756097561,
+    "12": 0.975609756097561
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 0.975609756097561,
+    "12": 0.975609756097561
+   },
+   "why": {
+    "late: fell: Landed sideways": 2
+   }
+  },
+  "LEFT down|spin": {
+   "n": 46,
+   "same": {
+    "-12": 1.0,
+    "-6": 0.9782608695652174,
+    "6": 0.9565217391304348,
+    "12": 0.9347826086956522
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 0.9782608695652174,
+    "6": 1.0,
+    "12": 0.9782608695652174
+   },
+   "why": {
+    "early: fell: Landed sideways": 1,
+    "late: flip instead of spin": 1
+   }
+  },
+  "FLIP down|flip": {
+   "n": 82,
+   "same": {
+    "-12": 0.8658536585365854,
+    "-6": 0.8780487804878049,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 0.9878048780487805,
+    "-6": 0.9878048780487805,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: nothing more landed": 1,
+    "early: fell: Hung up": 1
+   }
+  },
+  "LOCK down|air": {
+   "n": 19,
+   "same": {
+    "-12": 0.8947368421052632,
+    "-6": 0.8947368421052632,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK up|spin": {
+   "n": 10,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP up|flip": {
+   "n": 90,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP up|flip or spin into a grind": {
+   "n": 23,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK up|manual": {
+   "n": 16,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "GRAB down|grab": {
+   "n": 29,
+   "same": {
+    "-12": 0.13793103448275862,
+    "-6": 0.9655172413793104,
+    "6": 1.0,
+    "12": 0.9655172413793104
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "GRAB up|grab": {
+   "n": 28,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK down|manual": {
+   "n": 7,
+   "same": {
+    "-12": 0.14285714285714285,
+    "-6": 0.14285714285714285,
+    "6": 0.14285714285714285,
+    "12": 0.14285714285714285
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT down|spin": {
+   "n": 41,
+   "same": {
+    "-12": 0.9512195121951219,
+    "-6": 0.975609756097561,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 0.975609756097561,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {
+    "early: fell: Landed sideways": 1
+   }
+  },
+  "POP down|manual": {
+   "n": 7,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "POP down|wall": {
+   "n": 11,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT down|flip or spin into a grind": {
+   "n": 10,
+   "same": {
+    "-12": 0.9,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT up|flip or spin into a grind": {
+   "n": 10,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP down|air": {
+   "n": 2,
+   "same": {
+    "-12": 0.0,
+    "-6": 0.0,
+    "6": 0.5,
+    "12": 0.5
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP up|air": {
+   "n": 2,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "GRAB down|flip or spin into a grind": {
+   "n": 3,
+   "same": {
+    "-12": 0.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "GRAB up|flip or spin into a grind": {
+   "n": 3,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LEFT down|flip or spin into a grind": {
+   "n": 22,
+   "same": {
+    "-12": 0.8181818181818182,
+    "-6": 0.9545454545454546,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LEFT up|flip or spin into a grind": {
+   "n": 21,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 0.9523809523809523
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP down|spin": {
+   "n": 10,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "FLIP up|spin": {
+   "n": 10,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK up|flip or spin into a grind": {
+   "n": 9,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK down|slide": {
+   "n": 6,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK up|wall": {
+   "n": 3,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LEFT up|revert": {
+   "n": 2,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK up|grab": {
+   "n": 2,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT down|air": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT up|air": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "RIGHT up|revert": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LEFT down|flip": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LEFT up|flip": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "LOCK down|lip stall": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "POP down|lip stall": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  },
+  "POP up|lip stall": {
+   "n": 1,
+   "same": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "up": {
+    "-12": 1.0,
+    "-6": 1.0,
+    "6": 1.0,
+    "12": 1.0
+   },
+   "why": {}
+  }
+ },
+ "practised": null
+}

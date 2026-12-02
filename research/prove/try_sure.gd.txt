@@ -1,0 +1,41 @@
+extends "res://tests/prove/run_prove_tests.gd"
+const Lines := preload("res://tests/prove/lib/lines.gd")
+const Jitter := preload("res://tests/prove/lib/jitter.gd")
+func _run() -> void:
+	await process_frame
+	var tc = load("res://tests/prove/cases/p3_lines.gd").new()
+	tc.tree = self
+	tc.begin()
+	var lot = tc._lot()
+	lot.group = 0
+	lot.part("fence", "steel")
+	lot.box(Vector3(-0.1, 0.3, 3.0), Vector3(0.1, 2.6, 7.5))
+	var w = await tc._world(lot)
+	for sd: int in [int(OS.get_cmdline_user_args()[1])]:
+		var sure := 6
+		var ln := Lines.new()
+		ln.setup(w, sd)
+		ln.sure = sure
+		ln.left = 1.0
+		ln.each = 12
+		ln.explore(1500)
+		print("seed ", sd, " sure ", sure, " nodes ", ln.nodes.size(), " lines ", ln.lines.size())
+		for l: Dictionary in ln.lines.values().slice(0, 10):
+			var t := ln.tape_of(l)
+			var j := Jitter.new()
+			j.setup(w)
+			j.line_of(l.seq)
+			j._record(l.start, t)
+			j.begin_at = j.begin_of(int(l.line_tick))
+			j.quick = true
+			var all := []
+			var why := {}
+			for s in [7, 1, 2, 3, 4, 5, 6, 8]:
+				var q: Dictionary = j.shake(l, l.start, t, 12, s, Jitter.MOST, [Jitter.SIGHT], [])
+				all.append(int(q.line_sight[0]))
+				for f: Array in q.first_sight:
+					why[f[2]] = int(why.get(f[2], 0)) + 1
+			print(l.seq, " ", j.truth, " ", all, " ", all.reduce(func(a, b): return a + b, 0) / 96.0, " ", why)
+		print(ln.lines.values().size(), " ", ln.by_sure)
+	tc.finish()
+	quit()

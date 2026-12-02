@@ -1,0 +1,76 @@
+JITTER  91 lines (46 of them cover every obstacle that is in one), as they are on their tapes: 91
+a fixed set of 91 lines skated again: by tape 91
+with nothing moved the line lands: by place 91 of 91, by the clock 91 of 91
+every press and release moved by up to 0.1 s on its own, 20 times a line; the line lands = nobody falls or stumbles, all its obstacles in one line
+  the middle line lands in 8.3% by place (hands that press when they get there), 0.0% by the clock, steering and balance corrected
+  of all plays: 16.7%, 9.9%; lines that land in more than half of their plays: 5 of 91 (by place)
+  the same tricks by the same names: 8.9%, 6.0%; tricks landed in order before the first that was not: 26.4%, 24.7%
+what ended the line (by sight): an obstacle was missed 238, the line closed 228, stumbled: Knocked the edge 93, stumbled: Clipped the edge 75, fell: Hung up 64, fell: Caught a ledge 60, fell: Landed sideways 60, fell: Clipped the edge 30, stumbled: Rattled on the stairs 21, fell: Hit the wall 12, stumbled: Knocked the wall 9, fell: In the river 6, fell: Landed before the catch 5, fell: Board still turning 4
+what came instead of the first trick that was not the same: another air instead of that one 91, flip instead of flip or spin into a grind 74, air instead of grind 65, another grab instead of that one 58, the line closed 58, another flip instead of that one 55, another manual instead of that one 44, spin instead of flip or spin into a grind 44, fell: Landed sideways 43, another spin instead of that one 42, fell: Hung up 41, another flip or spin into a grind instead of that one 40, grind instead of air 27, grind instead of flip or spin into a grind 25
+most fragile first (by sight, share of the times the trick was landed when all before it was):
+  flip or spin into a grind     46.1%  of 425
+  slide                         59.2%  of 98
+  grind                         59.8%  of 316
+  manual                        63.1%  of 149
+  grab                          66.2%  of 234
+  spin                          70.0%  of 390
+  air                           72.5%  of 799
+  revert                        75.0%  of 16
+  flip                          77.7%  of 539
+  wall                          94.1%  of 68
+  lip stall                    100.0%  of 2
+windows: one press moved alone, everything else on time: share that stays up (and in the line) at -0.10, -0.05, +0.05, +0.10 s; the same trick; what went wrong
+  POP up         before slide                           9    22%  33%  56%  33%   same  22%  33%  56%  22%   late: air instead of slide 6, early: fell: Clipped the edge 5, early: air instead of slide 5
+  LEFT down      before air                             1   100% 100%   0%   0%   same 100% 100%   0%   0%   late: fell: Landed sideways 2
+  LEFT down      before revert                          2     0%   0% 100% 100%   same   0%   0% 100% 100%   early: nothing more landed 4
+  POP down       before slide                           9    67% 100%  67%  44%   same  67% 100%  67%  44%   late: air instead of slide 4, early: nothing more landed 2, late: fell: Hung up 2
+  POP up         before flip or spin into a grind      89    43%  70%  80%  78%   same  35%  45%  48%  39%   early: flip instead of flip or spin into a grind 39, early: spin instead of flip or spin into a grind 14, late: grind instead of flip or spin into a grind 13
+  RIGHT down     before revert                          4    25%  25% 100% 100%   same  25%  25% 100% 100%   early: nothing more landed 6
+  POP up         before air                           100    84%  92%  64%  44%   same  82%  89%  63%  41%   late: another air instead of that one 59, late: nothing more landed 13, early: another air instead of that one 7
+  POP up         before grind                          59    61%  76%  86%  68%   same  53%  71%  85%  47%   early: air instead of grind 30, late: air instead of grind 16, early: fell: Clipped the edge 4
+  POP up         before spin                           46    83%  93%  67%  57%   same  59%  70%  50%  35%   late: another spin instead of that one 18, late: nothing more landed 10, early: flip or spin into a grind instead of spin 4
+  FLIP down      before grind                           5    40%  60% 100% 100%   same  40%  60% 100% 100%   early: flip instead of grind 3, early: flip or spin into a grind instead of grind 2
+  POP up         before grab                           33   100% 100%  55%  42%   same 100% 100%  48%  21%   late: another grab instead of that one 28, late: fell: Caught a ledge 5, late: air instead of grab 1
+  FLIP down      before flip or spin into a grind      55    45%  89% 100% 100%   same  35%  64% 100% 100%   early: flip instead of flip or spin into a grind 24, early: grind instead of flip or spin into a grind 6, early: stumbled: Rattled on the stairs 2
+  POP down       before flip or spin into a grind      94    85%  91%  97%  87%   same  85%  91%  97%  85%   early: spin instead of flip or spin into a grind 7, late: stumbled: Clipped the edge 6, early: flip instead of flip or spin into a grind 6
+  POP up         before flip                           45    80%  87%  93%  93%   same  18%  18%  13%  13%   early: nothing more landed 6, late: another flip instead of that one 4, early: flip or spin into a grind instead of flip 4
+  POP down       before grind                          60    93%  97%  93%  80%   same  92%  95%  93%  78%   late: air instead of grind 12, late: fell: Hung up 4, early: air instead of grind 3
+  LOCK down      before flip                           19    84% 100% 100% 100%   same  79%  95% 100% 100%   early: nothing more landed 3
+  LOCK down      before grind                          48   100% 100%  85%  85%   same 100% 100%  85%  85%   late: air instead of grind 14
+  POP down       before air                            99    97%  99%  91%  90%   same  96%  98%  89%  89%   late: another air instead of that one 13, late: nothing more landed 4, early: nothing more landed 3
+  POP down       before flip                           43    93% 100%  95%  95%   same  86%  93%  93%  91%   late: nothing more landed 4, early: flip or spin into a grind instead of flip 2, early: nothing more landed 1
+  LEFT up        before spin                          107    96%  98%  96%  93%   same  96%  98%  96%  93%   late: fell: Landed sideways 12, early: fell: Landed sideways 6
+  LOCK up        before flip or spin into a grind       9    89%  89% 100% 100%   same  89%  89% 100% 100%   early: spin instead of flip or spin into a grind 2
+  LOCK down      before air                            38    89%  92% 100% 100%   same  76%  84% 100% 100%   early: nothing more landed 7
+  LOCK down      before slide                          10   100% 100%  90%  90%   same 100% 100%  90%  90%   late: fell: Hung up 2
+  LOCK up        before grind                          21    90% 100% 100% 100%   same  90% 100% 100%  95%   early: air instead of grind 2
+  LOCK down      before manual                         11   100% 100% 100%  91%   same  27%  27%  27%  18%   late: nothing more landed 1
+  FLIP down      before flip                          147    92%  96% 100% 100%   same  81%  85% 100% 100%   early: nothing more landed 9, early: fell: Board still turning 4, early: flip or spin into a grind instead of flip 4
+  LOCK up        before air                            62    95%  95%  97%  97%   same  92%  95%  89%  90%   early: nothing more landed 4, early: fell: Caught a ledge 2, late: nothing more landed 2
+  LOCK down      before flip or spin into a grind      67   100% 100%  93%  93%   same 100% 100%  93%  93%   late: stumbled: Clipped the edge 4, late: flip instead of flip or spin into a grind 4, late: spin instead of flip or spin into a grind 2
+  RIGHT up       before spin                           69    99% 100%  97%  94%   same  99% 100%  97%  94%   late: fell: Landed sideways 6, early: fell: Landed sideways 1
+  LEFT down      before spin                          107    99%  93%  96%  95%   same  96%  93%  96%  95%   late: fell: Landed sideways 9, early: fell: Landed sideways 8
+  POP up         before wall                           19    95% 100% 100% 100%   same  95% 100% 100% 100%   early: air instead of wall 1
+  LOCK up        before spin                           21   100% 100%  95%  95%   same 100% 100%  95%  95%   late: nothing more landed 2
+  RIGHT down     before spin                           69    99%  94%  99%  97%   same  96%  94%  99%  97%   early: fell: Landed sideways 5, late: fell: Landed sideways 3
+  LOCK up        before manual                         25    96% 100% 100% 100%   same  96% 100% 100% 100%   early: nothing more landed 1
+  LEFT up        before flip or spin into a grind      27   100% 100%  96%  96%   same 100% 100%  96%  93%   late: spin instead of flip or spin into a grind 2
+  POP down       before spin                           45   100% 100%  96%  98%   same 100% 100%  96%  93%   late: fell: Landed sideways 3
+  FLIP up        before flip                          164   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  FLIP up        before flip or spin into a grind      41   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  GRAB down      before grab                           43   100% 100% 100% 100%   same  16%  95% 100% 100%   
+  GRAB up        before grab                           43   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP down       before grab                           33   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK down      before spin                           18   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK up        before flip                           51   100% 100%  98% 100%   same 100%  98%  94%  96%   late: fell: Hung up 1
+  POP down       before manual                          8   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP up         before manual                          8   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LOCK down      before wall                           16   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  POP down       before wall                           20   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  RIGHT down     before flip or spin into a grind      17   100% 100% 100% 100%   same  82% 100% 100% 100%   
+  RIGHT up       before flip or spin into a grind      17   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  LEFT down      before flip or spin into a grind      27   100% 100% 100% 100%   same  78%  96% 100% 100%   
+  LOCK down      before grab                            8   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  FLIP down      before spin                           17   100% 100% 100% 100%   same 100% 100% 100% 100%   
+  FLIP up        before spin                           18   100% 100% 100% 100%   same 100% 100% 100% 100%   
+broke on: Nose Manual 48, Ollie 48, Frontside 50-50 26, Switch Ollie 25, Backside 180 to Switch Frontside 50-50 24, Fish Steps Three 23, Fish Steps Two 21, Backside 180 20, Backside Smith Grind 20, Switch Air 20, Switch Inward Heelflip to Switch Backside Smith Grind 20, Backside 50-50 19

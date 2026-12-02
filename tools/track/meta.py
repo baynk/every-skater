@@ -1,0 +1,77 @@
+"""What each fitted segment shows, how far it can be trusted, and what is known to be wrong with it.
+
+Grades: A = the 2D overlay is right on every frame looked at and the 3D looks right from all sides.
+        B = the overlay is right, but some depth (an arm, the lean along the view, the board in the air) is a best guess.
+        C = timing, or one idea of a pose, only.        reject = not exported.
+"""
+META = {
+    "kickflip_c": dict(moves=["crouch", "kickflip", "landing", "rollaway"], grade="A", view="side, toe side, static camera",
+                       notes="Front leg, hips and board read cleanly. Flip angle (board.flip) read by eye from the film. Head yaw is noisy while he looks down."),
+    "ollie_c1": dict(moves=["crouch", "ollie", "landing"], grade="A", view="side, heel side, static camera",
+                     notes="Filmed goofy. Starts already crouched. The left arm's depth is uncertain for a few frames round the pop."),
+    "ollie_c2": dict(moves=["crouch", "ollie", "landing"], grade="A", view="side, toe side, static camera",
+                     notes="A higher ollie. Arms blurred for two frames after the pop."),
+    "shoveit_c": dict(moves=["ride", "crouch", "shoveit", "landing", "rollaway"], grade="B", view="three quarter from behind, board nearly end on, panning",
+                      notes="Pop shove-it. The board is seen nearly end on and reads about 10 % short, so the back foot looks as if it hangs off the tail; really it is on the end of the tail, with the front foot in the middle of the board. The board's yaw while it spins is in board.spin (read by eye), not in board.yaw. The film repeats every sixth frame; the repeats are dropped (true rate 25 a second)."),
+    "kenya_push": dict(moves=["push"], grade="A", view="three quarter front, follow camera",
+                       notes="Filmed goofy. One full push and the recovery of the one before. Left arm partly hidden in frames 6 to 10. Head direction wrong in frames 19 to 24 (he looks down and back)."),
+    "kenya_manual": dict(moves=["ride", "crouch", "flip_to_manual", "manual", "drop_off", "rollaway"], grade="B", view="three quarter from the side and behind, follow camera",
+                         notes="Flip on to a low pad, manual across it, off the end. Frames 71 to 82 (board in the air) are grade C: the board is only followed roughly. Arm depths uncertain in the manual."),
+    "par_static_ledge": dict(moves=["crouch", "grind"], grade="B", unsure=["trunk_along"], unsure_in={"crouch:pop": ["board_pitch", "knee", "hipflex", "foot"]}, view="three quarter front, static camera",
+                             notes="Popped from the leading end (nollie or fakie), so use the crouch and the grind, not the pop. Lean along the board is uncertain: the trunk reads 36 degrees towards the tail, which is too much."),
+    "par_ledge_land": dict(moves=["landing", "rollaway"], grade="B", view="three quarter front, static camera", unsure=["trunk_along"], unsure_in=dict(landing=["shoulder_yaw", "hip_yaw"]),
+                           notes="The landing of par_static_ledge after a half turn, left foot leading. The chest lags behind the turn (shoulders and hips 30 to 45 degrees closed), so those two are left out of the landing statistics. Lean along the board reads 25 to 50 degrees towards the tail, which is too much (same camera as par_static_ledge)."),
+    "par_push2": dict(moves=["push"], grade="B", view="three quarter from behind, follow camera, wide lens",
+                      unsure=["trunk", "shoulder", "elbow", "hand", "head", "hipflex", "com"],
+                      notes="Two pushes. LEGS AND HIPS ONLY: head and shoulders are out of the picture before frame 1118, and the trunk is squashed and wrong all through. Board ends read by eye."),
+    "ele_ledge_man": dict(moves=["crouch", "ollie_up", "manual"], grade="A", view="side, heel side, slow pan",
+                          notes="Filmed goofy. Ollie up on to a block, manual across it. The block slopes about 5.7 degrees down in the picture; take that off the board pitch."),
+    "ele_man_land": dict(moves=["ride_fakie"], grade="B", view="three quarter, pan", notes="The rider of ele_ledge_man (goofy) has turned half round off the block and rolls away backwards (fakie), so the left foot leads and nothing is mirrored. Shoulders and hips are closed (turned towards the tail) as they are when riding fakie: do not use it for a normal stance."),
+    "ele_rail_ollie": dict(moves=["ride", "crouch", "ollie", "fifty_fifty", "landing", "rollaway"], grade="A", view="side, toe side, pan",
+                           unsure_in={k: ["board_yaw", "shoulder_yaw", "hip_yaw", "toe_"] for k in ("ollie", "fifty_fifty", "crouch:pop")},
+                           notes="Filmed goofy. Ollie to a 50-50 down a handrail, then a drop to flat. Feet are seen through the rails of the bridge before the pop. Dark from 3069 to 3090; ankles good to about 4 cm there. "
+                                 "The board's yaw from 3052 to 3084 is uncertain by 30 to 45 degrees (so are shoulders and hips against the board; left out of the statistics there). On the rail the deck lies about 10 degrees flatter "
+                                 "than the rail with the weight on the back truck, so it is between a 50-50 and a 5-0. Board pitch there is against level ground; the rail drops 28 degrees in the picture."),
+    "ele_rail_push": dict(moves=["push"], grade="B", view="side, toe side, pan, legs behind railings",
+                          notes="Filmed goofy. One push by the same rider. The railing hides the shins part of the time; the board's yaw is a guess."),
+    "ele_tailslide": dict(moves=["crouch", "ollie_up", "tailslide", "landing", "rollaway"], grade="B", view="three quarter front, pan", unsure_in=dict(tailslide=["board_pitch"]),
+                          notes="Filmed goofy. Frontside tailslide: tail on the ledge at the toe side, nose out in the air, rider facing forward, board turned 50 to 75 degrees. The chest is nearly square to the direction of travel all the way in. "
+                                "Board ends on the ledge were worked out from the wheels, so its tilt is good to about 10 degrees only (left out of the statistics)."),
+    "ele_white_man": dict(moves=["crouch", "ollie_up", "manual"], grade="B", view="three quarter from behind, pan",
+                          notes="Filmed goofy. Ollie up on to a block and manual. Left elbow guessed while it is behind the body."),
+    "ele_white_kfout": dict(moves=["manual", "kickflip", "landing", "rollaway"], grade="B", view="three quarter from behind, pan",
+                            notes="Filmed goofy. Kickflip out of the manual, down one block. Board in the air is a rough guess; the flip angle (board.flip) was read by eye."),
+    "may_white_kf50": dict(moves=["crouch", "kickflip", "fifty_fifty"], grade="B", view="side, toe side, static camera",
+                           notes="Filmed goofy. Up a bank, kickflip, 50-50 on top of a fence. Legs were labelled the wrong way round by the trackers and swapped back by rule. The bank is about 35 degrees; crouch is on the flat before it. Feet are too blurred to read: which way the toes point is wrong in places, and the back knee falls inwards in the crouch. The deck is tipped 20 to 30 degrees toe side down on the fence, which the data has as flat.",
+                           unsure=["toe_", "board_roll", "board_height"]),
+    "may_white_dropin": dict(moves=["drop_in", "landing_sketchy", "rollaway"], grade="B", view="side, toe side, static camera",
+                             notes="Off the fence and back into the bank, caught very low with the feet side by side, then set right. Board yaw while the feet are side by side is held to the direction of travel."),
+    "par_barrel1": dict(moves=["crouch", "ollie_high"], grade="B", view="side, toe side, static camera",
+                        notes="High ollie over bollards that is NOT landed (the front foot comes down on the nose). Use up to the apex. The board is dark on dark: its pitch is from the feet before 2402."),
+    "par_barrel2": dict(moves=["crouch", "ollie_high", "landing", "rollaway"], grade="A", view="side, toe side, static camera",
+                        notes="The same ollie, landed. Board pitch from the feet until 2492. Feet hidden behind a bollard 2498 to 2500."),
+    "may_lip_dropin": dict(moves=["bowl_wall", "lip_stall", "drop_in", "ride"], grade="B", view="from behind going up, from in front coming down",
+                           notes="Up a wall, over the lip, sits on it, drops back in and rolls out standing. On the wall the heights are measured along the deck normal, which is taken from the feet to the centre of mass."),
+    "may_pump_roll": dict(moves=["pump", "ride"], grade="B", view="from behind", notes="Deep pump through the bottom of a bowl, then rolling. Knee bend is mostly along the view, so it comes from limb lengths."),
+    "may_bowl_air1": dict(moves=["bowl_wall", "air_grab", "reentry"], grade="B", view="from behind going up, from in front coming down",
+                          notes="Frontside air, front hand on the heel edge (melon). Right arm hidden behind the body 1172 to 1184. Legs swapped back by rule after the turn."),
+    "may_bowl_slam": dict(moves=["crouch", "bowl_wall", "air_grab"], grade="B", view="from behind", notes="The same air, which goes wrong: see may_slam_bail. Good up to the grab; the far leg is hidden after 942."),
+    "may_slam_bail": dict(moves=["bail", "get_up", "stand"], grade="B", view="side and behind", notes="No board. Origin is on the ground under the pelvis. Feet first, hands, shoulder, slide, push up, stand. Frames 975 to 990 are blurred: limbs good to about 8 cm."),
+    "may_boardslide": dict(moves=["crouch", "ollie_up", "boardslide", "landing", "rollaway"], grade="A", view="side on to the rail, low camera, pan",
+                           notes="Slide across a handrail, rider facing forward, board turned about 75 degrees, 1.3 s on the rail, out to regular. The nose stays 20 to 28 degrees up and the rail sits close to the back truck, so this is nearer to a slide on the tail than to a flat boardslide; the body position is the one a backside boardslide has. Head direction from 5926 on is unreliable (face hidden)."),
+    "may_boardslide2": dict(moves=["crouch", "ollie_up", "boardslide"], grade="B", view="from in front, down a handrail",
+                            notes="Backside boardslide down a handrail, 1.0 s, out to fakie (see may_rail_fakie). Depth along the rail is the view direction, so lean forward and back is uncertain. The board reads 50 to 60 degrees across the rail; by the picture it is nearer 70."),
+    "may_rail_fakie": dict(moves=["landing_sketchy"], grade="C", view="from in front and above", notes="Landing of may_boardslide2, riding fakie (mirrored so the leading foot is the left). Very low, a hand near the ground."),
+    "may_stair_land": dict(moves=["landing_big", "rollaway"], grade="B", view="from in front",
+                           notes="Drop down about eleven stairs to flat. Chest comes down on to the thighs. Right knee and foot are lost in dust 573 to 583."),
+    "may_relax_goofy": dict(moves=["ride"], grade="A", view="from in front (toe side)", notes="Filmed goofy. Standing easy and rolling, arms hanging."),
+    "may_carve_close": dict(moves=["bowl_wall", "carve_wall", "lip_turn"], grade="B", view="side and behind", notes="Carve up a bowl wall, kick the board round at the lip, back down. Board ends read by eye."),
+    "may_carve_flat": dict(moves=["ride", "carve"], grade="B", view="from behind, then side", notes="Out of the wall, easy roll, then a carve up a bank leaning back on the heels. Board ends read by eye every three frames; on the bank from 2969 to 2990 heights are measured along the deck normal."),
+    "ilo_save": dict(moves=["landing_sketchy"], grade="C", view="from behind, interlaced film", notes="Hand down on landing and up again. Key points are rough on this film; timing and the idea of the pose only."),
+    "h8_push3": dict(moves=["push"], grade="C", view="from behind, wide lens, 480 lines", notes="One push, upper body small and blurred."),
+    "may_sit": dict(grade="reject"),
+    "may_hip_ollie": dict(grade="reject"), "may_pump_crouch": dict(grade="reject"),
+}
+
+from meta_open import OPEN_META                                   # noqa: E402
+META.update(OPEN_META)

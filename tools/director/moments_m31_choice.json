@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "big vert airs",
+  "tape": "rounds/02/director/m31/m01_basin.json",
+  "start": 0.2,
+  "shows": "against the sky over the basin: 2.9 m with a heelflip Indy, a Stalefish, a 540 Method of 2.7 m, all in one pumping line",
+  "else": "rounds/02/director/m31/m01_vert.json from 3.6: Pit One, three airs of 3.3 to 3.5 m one straight after the other (heelflip Indy, 720, 360 tailgrab), but against a dark roof; rounds/02/director/m31/m01b_vert.json from 1.0: the Outfall, a Method and a 720 of 3.0 m each, little after them"
+ },
+ {
+  "kind": "pool",
+  "tape": "rounds/02/director/m31/m02_gauge.json",
+  "start": 5.5,
+  "shows": "the gauge pool's coping with a 5-0 and a laser flip out, down into the basin: 180, Melon, manual, a 540, a 540 Indy of 3.3 m, a hardflip Stalefish of 2.4 m (its landing is 0.7 s after the ten)",
+  "else": "rounds/02/director/m31/m02d_basin.json from 0.2: nose manual, 540 Stalefish 2.4 m, 360 flip Mute 3.1 m, 360 Indy over the hip; rounds/02/director/m31/m01_vert.json from 0.5"
+ },
+ {
+  "kind": "a long rail line",
+  "tape": "rounds/02/director/m31/m03_rail.json",
+  "start": 1.3,
+  "shows": "the kinked Eel Rail from its beginning, two flips down steps, a boardslide and a smith on the pool's wall"
+ },
+ {
+  "kind": "manuals, transition, box",
+  "tape": "rounds/02/director/m31/m04_box.json",
+  "start": 1.5,
+  "shows": "shove-it, a 360 tailgrab of 2.8 m off the Gable Quarter with his shadow on the bricks, nosegrind on the Mosaic, pads with a manual, flips out, a bank"
+ },
+ {
+  "kind": "a wallride that counts",
+  "tape": "rounds/02/director/m31/m05_wall.json",
+  "start": 0.8,
+  "shows": "a manual along the sill, 0.91 s of wallride on the sluice gates, off the Sill with a 360 nosegrab (3.1 m down), a smith grind with a heelflip out"
+ },
+ {
+  "kind": "hall airs",
+  "tape": "rounds/02/director/m31/m06_hall.json",
+  "start": 1.3,
+  "shows": "sixteen stairs with a laser flip Crail, a kickflip, the Headrace with a Method, then Pit One: a 360 tailgrab of 3.1 m, a heelflip Stalefish of 3.4 m (dark against the roof)"
+ },
+ {
+  "kind": "from the sun into a lit dark place and out",
+  "tape": "rounds/02/director/m31/m07_light.json",
+  "start": 4.3,
+  "shows": "out of the hall's sunlit pit with a 540 tailgrab of 2.7 m, down through the draft trench with a heelflip, the rectifier's violet light on him, a 180, out by the arch into the sun with a Method"
+ },
+ {
+  "kind": "the biggest gap",
+  "tape": "rounds/02/director/m31/m08_gap.json",
+  "start": 0.2,
+  "shows": "a heelflip of 12.8 m down the spillway, nose manual, manual, the Flip Gap with a shove-it Mute (10.3 m), a laser flip on to the parapet, the hip transfer with a Stalefish"
+ },
+ {
+  "kind": "street at ground level",
+  "tape": "rounds/02/director/m31/m09_street.json",
+  "start": 0.4,
+  "shows": "shove-it, nose manual, laser flip to 5-0, ollie, manual, noseslide, hardflip, rolls, manual",
+  "else": "rounds/02/director/m31/m09b_street.json from 1.6: hardflip to nosegrind of 1.8 s on the Gauge Rail, kickflip out, manual, inward heelflip, rolls for 2.7 s, laser flip to 50-50"
+ },
+ {
+  "kind": "stairs, rail, hubba",
+  "tape": "rounds/02/director/m31/m10_stairs.json",
+  "start": 1.3,
+  "shows": "360 flip to lipslide down the hubba, hardflip, manual, 360 flip down eight, kickflip on to the Mosaic, 360 flip off, manual, a 360 heelflip off the bank, a nosegrab of 2.0 m"
+ }
+]

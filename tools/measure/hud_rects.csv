@@ -1,0 +1,29 @@
+# HUD rectangles, x,y,w,h in pixels of the 1280x720 dump; src_* multiplies to the file's own pixels (THPS 3+4 x2 = 2560x1440, THPS 1+2 x1.5 = 1920x1080). Read on frames given.
+# game|what|x|y|w|h|read on
+thps34|total score and special meter (always)|28|18|318|84|thps34-pc-b 5430
+thps34|timer (always)|582|26|108|52|thps34-pc-b 5430
+thps34|stance icon (always)|1196|18|80|98|thps34-pc-b 5430
+thps34|trick score and string, up to 3 lines (combo)|225|560|825|120|thps34-pc-c 470
+thps34|trick score and string, 1 line|300|560|680|62|thps34-pc-a 1260
+thps34|goal banner|480|90|310|110|thps34-pc-a 1260
+thps34|notices at right|920|66|360|50|thps34-pc-a 1260
+thps34|COMBO letters at right|1200|235|60|320|thps34-pc-c 4600
+thps34|pickup text in the centre|555|378|170|32|thps34-pc-c 470
+thps34|grind balance arc above the skater|520|198|242|82|thps34-pc-b 5430
+thps34|manual balance arc left of the skater|432|270|84|246|thps34-pc-b 5200
+thps34|voice subtitle|420|672|440|24|thps34-pc-a 4500
+thps12|total score and special meter (always)|36|22|282|56|thps12-pc-a 2990
+thps12|timer (always)|600|34|76|36|thps12-pc-a 2990
+thps12|stance icon (always)|1205|10|67|85|thps12-pc-a 2990
+thps12|trick score and string, 1 line (2-3 lines reach y 675)|285|585|710|45|thps12-pc-a 2990
+thps12|manual balance arc left of the skater|445|278|65|232|thps12-pc-a 2990
+thps12|grind balance arc above the skater|515|206|250|78|thps12-pc-a 270
+thps12|goal progress text|465|112|350|42|thps12-pc-a 7700
+thps12|level-up card|1140|190|140|355|thps12-pc-a 8100
+# The contrast clips, same 1280x720 basis (Skate 3 source is 640x360 = x0.5; Skater XL trailer source is 1280x720 = x1; the Skater XL clip has no HUD).
+skate3|watermark BENEDICT (whole clip)|1160|0|120|40|skate3-x360-360p 840-1140
+skate3|stick diagram (during the challenge)|1068|50|120|120|skate3-x360-360p 930
+skate3|challenge box|976|600|224|80|skate3-x360-360p 840
+skate3|distance text over the skater's feet|586|616|112|48|skate3-x360-360p 930
+skate3|trick name, multiplier and score|40|510|380|150|skate3-x360-360p 1125
+sxl-trailer|IGN watermark (whole clip)|1050|590|215|100|skater-xl-trailer 1019-1319

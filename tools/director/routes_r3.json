@@ -1,0 +1,148 @@
+[
+ {
+  "name": "p_light",
+  "start": "Turbine hall",
+  "secs": 20,
+  "points": 0.3,
+  "likes": {
+   "big": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Pit Two",
+    "by": 6,
+    "worth": 2.0,
+    "kind": "air",
+    "give_up": 3
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 9.5,
+    "worth": 2.5,
+    "give_up": 4
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 11,
+    "worth": 2.0,
+    "give_up": 4
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 15,
+    "worth": 1.5,
+    "give_up": 5
+   }
+  ]
+ },
+ {
+  "name": "p_light2",
+  "start": "Control balcony",
+  "secs": 22,
+  "points": 0.3,
+  "likes": {
+   "big": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "gap Balcony Sixteen",
+    "by": 4,
+    "worth": 1.5,
+    "give_up": 3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 8,
+    "worth": 2.0,
+    "kind": "air",
+    "give_up": 3
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 11.5,
+    "worth": 2.5,
+    "give_up": 4
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 13,
+    "worth": 2.0,
+    "give_up": 4
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 17,
+    "worth": 1.5,
+    "give_up": 5
+   }
+  ]
+ },
+ {
+  "name": "p_slow",
+  "start": "Headworks",
+  "secs": 14,
+  "v": 4.4,
+  "walk": 0.05,
+  "points": 0.2,
+  "likes": {
+   "flat": 2.0,
+   "manual": 1.6,
+   "big": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.5,
+    "kind": "grind",
+    "give_up": 3
+   }
+  ]
+ },
+ {
+  "name": "p_slow2",
+  "start": "The Wave",
+  "secs": 14,
+  "v": 4.4,
+  "walk": 0.05,
+  "points": 0.2,
+  "likes": {
+   "flat": 1.5,
+   "manual": 1.6,
+   "big": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Planter Two",
+    "by": 7,
+    "worth": 1.5,
+    "kind": "grind",
+    "give_up": 4
+   }
+  ]
+ }
+]

@@ -1,0 +1,50 @@
+WILD PLAYERS  level dd8acc0ace  sim 51ce85da  programs 7eed
+200 of 200 runs, 400 minutes, 2877149 ticks; they were over 9347 of the 9560 square metres that have a floor (97.8%)
+ticks: AIR 937707, RIDE 1732836, GRIND 45508, WALL 9571, BAIL 151527; at 30 pictures a second 994696, 60 pictures a second 842683, 120 pictures a second 1039770
+what they did: pop 13053, land 11900, lock 1072, wall 319, bail 2057, respawn 2012, respawn far 153, fell again 112
+what went wrong: went through: hips 1, put back: not free to stand 1; told, not judged: went through: 1.6 m 7
+  went through: hips             1 times in 1 runs  hall/Hall Drums at [43.253, 3.437, 2.66]  e.g. run 53 tick 1202, AIR>AIR, v [1.067, 1.152, -1.451] up [-0.826, 0.564, 0.0], 30 pictures
+  put back: not free to stand    1 times in 1 runs   at [-30.64, 2.6, 1.827]  e.g. run 162 tick 0, RIDE>RIDE, v [0.078, 0.0, 2.999] up [0.0, 1.0, 0.0], 120 pictures, not free to stand
+  went through: 1.6 m            6 times in 4 runs  terrace/Undercroft wall at [46.882, 0.4, 8.317]  e.g. run 96 tick 2105, RIDE>RIDE, v [-5.373, 0.0, 3.053] up [0.0, 1.0, 0.0], 120 pictures
+  went through: 1.6 m            1 times in 1 runs  haulroad/Road Barriers at [66.998, 1.03, 13.398]  e.g. run 47 tick 1605, WALL>WALL, v [0.0, 0.67, -4.567] up [-1.0, 0.022, -0.002], 60 pictures
+  (one again: show_wild.gd -- --file work/prove/<..>/wild_<..>.jsonl --run N --event K)
+
+FALLS ON EVERY SQUARE METRE  programs 18d6: 90348 falls (flung 40558, off an edge 2780, riding 30194, riding steep 13476, riding vert 3340) on 55545 of 55545 patches and off the edges, 20836390 ticks
+left out: a wall 11346, no room to be flung from 10509, no room to ride 720, nobody gets there 22179, over the border from high up 82
+what went wrong: out of the place 1, got up: outside the place 20
+  out of the place                1  fishladder/Works Van               flung 1  e.g. flung from [-49.546, 6.043, -47.728] at [-3.023, 9.669, -8.292], tick 132
+  got up: outside the place       7  plaza/Gatehouse                    flung 6, riding steep 1  e.g. flung from [0.442, 14.49, -50.828] at [-4.343, 4.582, -3.399], tick 315
+  got up: outside the place       4  spillway/Sluice Gates              flung 3, riding 1  e.g. flung from [55.95, 9.007, -51.713] at [0.341, 5.238, -4.792], tick 315
+  got up: outside the place       3  bounds/Boundary coping             flung 2, riding steep 1  e.g. riding steep from [-51.529, 9.646, -49.5] at [-3.037, 4.772, -5.657], tick 315
+  got up: outside the place       3  bounds/Boundary screen             flung 2, riding steep 1  e.g. flung from [-51.244, 11.77, 27.313] at [-12.944, -0.84, -0.381], tick 315
+  got up: outside the place       1  bounds/Boundary wall               flung 1  e.g. flung from [-48.432, 7.314, -49.532] at [-7.501, 7.858, -7.434], tick 315
+  got up: outside the place       1  plaza/Gatehouse eaves              flung 1  e.g. flung from [0.465, 14.939, -54.667] at [-5.548, -0.427, -4.963], tick 315
+  got up: outside the place       1  plaza/Tree                         riding vert 1  e.g. riding vert from [-31.974, 9.827, -41.617] at [-4.244, 8.479, -7.354], tick 314
+  (one again: prove_falls.gd -- --show work/prove/<..>/falls_<..>.jsonl --match "check|object")
+
+LOCK AT EVERY WALL  programs 1de9: 19777 runs (along 7618, at 7651, from the ground 4508, in a slot 1902) at 7362 of 25543 upright square metres, 201 of them in front of something less than 1.8 m off, 2386611 ticks
+got on: plant 3378, ride 2866; left by: blocked 177, end 1007, ground 584, plant 2532, pop 1927
+left out: higher than anybody gets 2534, no floor to come from 147, no room to come from 2160, nobody gets there 13084, over nothing 2002, over the border from high up 2, too narrow for a board 69
+what went wrong: nothing
+  (one again: prove_walls.gd -- --show work/prove/<..>/walls_<..>.jsonl --match "check|object")
+
+STANDING STILL  programs b994: 300 places (corner 90, kerb foot 30, kerb top 30, open 30, wall 120) of 300, 0 not found; stood 294, got away 293; 30: 100, 60: 100, 120: 100 frames a second
+turned 720 degrees both ways on the spot, the least of it 0; moved off it at most 0.40 m; told: cannot turn right round 2
+what went wrong: cannot turn on the spot 12, did not come to stand 6, fell 1, fell in turn 1 1
+  cannot turn on the spot         6  wall       30 fps 2, 60 fps 2, 120 fps 2  e.g. place 155, 120 frames, turn 1
+  cannot turn on the spot         4  corner     30 fps 2, 60 fps 1, 120 fps 1  e.g. place 192, 30 frames, turn 1
+  did not come to stand           3  kerb foot  30 fps 1, 60 fps 2  e.g. place 226, 60 frames, brake
+  cannot turn on the spot         2  kerb foot  30 fps 1, 120 fps 1  e.g. place 56, 120 frames, turn 1
+  did not come to stand           2  kerb top   60 fps 1, 120 fps 1  e.g. place 127, 60 frames, brake
+  fell                            1  kerb foot  30 fps 1  e.g. place 186, 30 frames, turn 1
+  fell in turn 1                  1  kerb foot  30 fps 1  e.g. place 186, 30 frames, brake
+  did not come to stand           1  wall       60 fps 1  e.g. place 151, 60 frames, brake
+  (one again: prove_stand.gd -- --show work/prove/<..>/stand_<..>.jsonl --match "check|kind")
+
+IN THE GAME'S OWN SESSION  programs and body 7aba (hero): 120 of 120 runs of wild players, 240 minutes, 1726318 ticks; 1091 falls with the body that gets up in its own time, looked at in 127620 pictures
+up by himself 527, by POP 459, after 7.5 s 0, still down when his time was over 105; put back somewhere else 72 (in the water 32, on a slope 17, nothing under him 14, no room 9)
+fell: Landed sideways 160, Landed before the catch 155, Hit the wall 137, Board still turning 122, Still holding the board 90, Caught the ledge 71, Fell off the ledge 48, Clipped the ledge 32, In the river 31, Hit the ledge 29, Looped out of the manual 25, Caught the hubba 23, Hit the hubba 18, Hit the rail 18, Caught the steps 16, Hung up on the rail 11, Clipped the hubba 10, Hit the ramp 10, Hung up on the ledge 10, Too far to flat 9, Came down on the stairs 7, Clipped the edge 7, Fell off the coping 7, Clipped the block 6, Clipped the ramp 6, Caught the block 5, Hit the block 5, Hit the post 5, Fell off the rail 4, Caught the ramp 3, Caught the bank 2, Caught the rail 2, Hung up on the hubba 2, Caught in the tree 1, Clipped the steps 1, Clipped the wall 1, Fell down the stairs 1, Hit the pipe 1
+down for 1.9 s in the middle, 95 in 100 no longer than 4.2 s, the longest 5.3 s; rolls again so far from where he lay: 0.1 m in the middle, 95 in 100 within 1.9 m
+what went wrong: nothing; told, not judged: went through: 1.6 m 5
+  went through: 1.6 m            5 times in 3 runs  terrace/Undercroft wall at [46.715, 0.4, 5.699]  e.g. run 105 tick 404
+  (one again: prove_session.gd -- --show work/prove/<..>/session_<..>.jsonl --run N --event K)

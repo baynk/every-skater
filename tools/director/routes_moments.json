@@ -1,0 +1,914 @@
+[
+ {
+  "name": "m_bowl",
+  "start": "Headworks",
+  "secs": 34,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "gap Off the Slip",
+    "by": 7.5
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.4,
+    "spin": 360,
+    "by": 11.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Basin South-west Corner",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 15.5,
+    "worth": 1.3
+   },
+   {
+    "spot": "Basin North-east Corner",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 20,
+    "worth": 1.3
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 24
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 28
+   }
+  ]
+ },
+ {
+  "name": "m_bowl2",
+  "start": "Basin rim",
+  "secs": 34,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 8,
+    "worth": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.3,
+    "spin": 360,
+    "by": 14,
+    "worth": 1.5
+   },
+   {
+    "spot": "Basin Hip",
+    "kind": "air",
+    "by": 20
+   },
+   {
+    "spot": "Gate Pier",
+    "kind": "grind",
+    "by": 25
+   },
+   {
+    "spot": "Basin North Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 30
+   }
+  ]
+ },
+ {
+  "name": "m_ledge",
+  "start": "Headworks",
+  "secs": 24,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 3.5
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 3.0,
+    "by": 8.5,
+    "worth": 1.8
+   },
+   {
+    "spot": "Basin East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 13.5
+   }
+  ]
+ },
+ {
+  "name": "m_walk",
+  "start": {
+   "pos": [
+    47.6,
+    5.0,
+    -49.5
+   ],
+   "dir": [
+    -0.05,
+    0,
+    1.0
+   ],
+   "speed": 5.5
+  },
+  "secs": 24,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Walk Ledge North",
+    "kind": "grind",
+    "secs": 4.5,
+    "by": 8,
+    "worth": 2.0
+   },
+   {
+    "spot": "Walk Ledge South",
+    "kind": "grind",
+    "by": 15
+   },
+   {
+    "spot": "East Wing Wall",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_haul",
+  "start": "Crest",
+  "secs": 24,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Haul Parapet Middle",
+    "kind": "grind",
+    "secs": 3.0,
+    "by": 7,
+    "worth": 1.8
+   },
+   {
+    "spot": "Haul Parapet Bottom",
+    "kind": "grind",
+    "secs": 1.0,
+    "by": 13
+   },
+   {
+    "spot": "Landing Parapet",
+    "kind": "grind",
+    "by": 18
+   }
+  ]
+ },
+ {
+  "name": "m_street",
+  "start": "Head of the steps",
+  "secs": 26,
+  "likes": {
+   "grind": 1.3
+  },
+  "goals": [
+   {
+    "spot": "East Hubba",
+    "kind": "grind",
+    "secs": 1.2,
+    "by": 6,
+    "worth": 1.5
+   },
+   {
+    "spot": "The Mosaic",
+    "kind": "grind",
+    "by": 11
+   },
+   {
+    "spot": "Transformer Pads",
+    "kind": "grind",
+    "by": 16
+   },
+   {
+    "spot": "Bus Rail",
+    "kind": "grind",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_marble",
+  "start": "West door",
+  "secs": 26,
+  "likes": {
+   "grind": 1.3
+  },
+  "goals": [
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "by": 6
+   },
+   {
+    "spot": "Crane Rail",
+    "kind": "grind",
+    "by": 12
+   },
+   {
+    "spot": "Marble Two",
+    "kind": "grind",
+    "by": 18
+   }
+  ]
+ },
+ {
+  "name": "m_stairs",
+  "start": "Head of the steps",
+  "secs": 20,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "gap Upper Eight",
+    "kind": "air",
+    "by": 4,
+    "worth": 1.6
+   },
+   {
+    "spot": "gap Lower Eight",
+    "kind": "air",
+    "by": 9,
+    "worth": 1.6
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 14
+   }
+  ]
+ },
+ {
+  "name": "m_sixteen",
+  "start": "Control balcony",
+  "secs": 20,
+  "likes": {
+   "air": 1.2
+  },
+  "goals": [
+   {
+    "spot": "gap Balcony Sixteen",
+    "kind": "air",
+    "by": 4,
+    "worth": 1.8
+   },
+   {
+    "spot": "Marble One",
+    "kind": "grind",
+    "by": 12
+   }
+  ]
+ },
+ {
+  "name": "m_rail",
+  "start": "Head of the steps",
+  "secs": 22,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Upper Handrail",
+    "kind": "grind",
+    "by": 4,
+    "worth": 1.8
+   },
+   {
+    "spot": "Lower Handrail",
+    "kind": "grind",
+    "by": 9,
+    "worth": 1.8
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 14
+   }
+  ]
+ },
+ {
+  "name": "m_eel",
+  "start": "Head of the fish ladder",
+  "secs": 26,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Eel Rail",
+    "kind": "grind",
+    "secs": 2.5,
+    "by": 6,
+    "worth": 2.0
+   },
+   {
+    "spot": "Fish Steps Six",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_manual",
+  "start": "The Wave",
+  "secs": 26,
+  "likes": {
+   "manual": 3.0,
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "The Weighbridge",
+    "kind": "manual",
+    "by": 16,
+    "worth": 1.8
+   },
+   {
+    "spot": "Planter Two",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_manual2",
+  "start": "Headworks",
+  "secs": 26,
+  "likes": {
+   "manual": 3.0,
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "Planter One",
+    "kind": "manual",
+    "by": 3.5,
+    "worth": 1.4
+   },
+   {
+    "spot": "The Weighbridge",
+    "kind": "manual",
+    "by": 6.5,
+    "worth": 1.6
+   },
+   {
+    "spot": "Planter Two",
+    "kind": "manual",
+    "by": 9.5,
+    "worth": 1.4
+   }
+  ]
+ },
+ {
+  "name": "m_wall",
+  "start": {
+   "pos": [
+    -36.5,
+    5.0,
+    -33.0
+   ],
+   "dir": [
+    0.94,
+    0,
+    -0.34
+   ],
+   "speed": 6.2
+  },
+  "secs": 22,
+  "likes": {
+   "wall": 2.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Rack Wall",
+    "kind": "wall",
+    "by": 4,
+    "worth": 2.0
+   },
+   {
+    "spot": "Rake Kerb",
+    "kind": "grind",
+    "by": 6,
+    "worth": 1.5
+   },
+   {
+    "spot": "Guide Wall",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 10
+   }
+  ]
+ },
+ {
+  "name": "m_gates",
+  "start": "Crest",
+  "secs": 22,
+  "likes": {
+   "wall": 2.0
+  },
+  "goals": [
+   {
+    "spot": "Sluice Gates",
+    "kind": "wall",
+    "secs": 0.4,
+    "by": 5,
+    "worth": 2.0
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 9
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 15
+   }
+  ]
+ },
+ {
+  "name": "m_pool",
+  "start": "The Wave",
+  "secs": 24,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "Valve Cap",
+    "by": 12
+   },
+   {
+    "spot": "gap Over the Pool",
+    "kind": "air",
+    "by": 16,
+    "worth": 2.0
+   },
+   {
+    "spot": "Basin North-west Corner",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_sill",
+  "start": "Crest",
+  "secs": 24,
+  "likes": {
+   "air": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "gap Off the Sill",
+    "kind": "air",
+    "by": 5,
+    "worth": 2.0
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 17
+   }
+  ]
+ },
+ {
+  "name": "m_flipgap",
+  "start": "Crest",
+  "secs": 26,
+  "likes": {
+   "air": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Crest Sill",
+    "by": 4
+   },
+   {
+    "spot": "gap Flip Gap",
+    "kind": "air",
+    "by": 11,
+    "worth": 2.0
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 16,
+    "worth": 1.5
+   }
+  ]
+ },
+ {
+  "name": "m_terrace",
+  "start": "Turbine hall",
+  "secs": 24,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "by": 6
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "kind": "air",
+    "by": 13,
+    "worth": 2.0
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "kind": "air",
+    "by": 18
+   }
+  ]
+ },
+ {
+  "name": "m_elbow",
+  "start": {
+   "pos": [
+    -12,
+    0.4,
+    22.0
+   ],
+   "dir": [
+    -0.95,
+    0,
+    -0.3
+   ],
+   "speed": 7.0
+  },
+  "secs": 22,
+  "likes": {
+   "air": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "The Elbow",
+    "kind": "air",
+    "secs": 1.4,
+    "spin": 540,
+    "by": 5,
+    "worth": 2.0
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "kind": "air",
+    "by": 11
+   },
+   {
+    "spot": "Pipe Bridge",
+    "kind": "grind",
+    "by": 16
+   }
+  ]
+ },
+ {
+  "name": "m_screens",
+  "start": {
+   "pos": [
+    -10,
+    5.0,
+    -37.5
+   ],
+   "dir": [
+    -1.0,
+    0,
+    0.0
+   ],
+   "speed": 6.8
+  },
+  "secs": 22,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "Screens Quarter",
+    "kind": "air",
+    "secs": 1.3,
+    "spin": 360,
+    "by": 6,
+    "worth": 2.0
+   },
+   {
+    "spot": "Gauge Rail",
+    "kind": "grind",
+    "by": 13
+   },
+   {
+    "spot": "Valve Cap",
+    "by": 17
+   }
+  ]
+ },
+ {
+  "name": "m_pits",
+  "start": "Turbine hall",
+  "secs": 34,
+  "likes": {
+   "air": 1.3,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 8,
+    "worth": 1.6
+   },
+   {
+    "spot": "Number Three",
+    "by": 13
+   },
+   {
+    "spot": "Pit One",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 18,
+    "worth": 1.4
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 24
+   },
+   {
+    "spot": "Crane Rail",
+    "kind": "grind",
+    "by": 29
+   }
+  ]
+ },
+ {
+  "name": "m_dark",
+  "start": "Basin floor",
+  "secs": 30,
+  "likes": {
+   "flat": 0.6
+  },
+  "goals": [
+   {
+    "spot": "Basin South-east Corner",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 6
+   },
+   {
+    "pos": [
+     29,
+     2.4,
+     -25.5
+    ],
+    "r": 2.5,
+    "by": 12
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 16
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "secs": 1.1,
+    "by": 20,
+    "worth": 1.6
+   },
+   {
+    "spot": "Number Three",
+    "by": 25
+   }
+  ]
+ },
+ {
+  "name": "m_undercroft",
+  "start": "Undercroft",
+  "secs": 30,
+  "likes": {
+   "flat": 0.7
+  },
+  "goals": [
+   {
+    "spot": "Undercroft Ledge East",
+    "kind": "grind",
+    "by": 6
+   },
+   {
+    "spot": "Draft Trench East",
+    "by": 12
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 16
+   },
+   {
+    "spot": "Pit Two",
+    "kind": "air",
+    "by": 20
+   }
+  ]
+ },
+ {
+  "name": "m_flat",
+  "start": "Forecourt",
+  "secs": 22,
+  "likes": {
+   "flat": 2.6,
+   "grind": 0.6,
+   "manual": 0.5
+  },
+  "goals": [
+   {
+    "pos": [
+     -30,
+     2.6,
+     -5
+    ],
+    "r": 4.0,
+    "by": 6
+   },
+   {
+    "pos": [
+     -12,
+     2.6,
+     4
+    ],
+    "r": 4.0,
+    "by": 12
+   },
+   {
+    "pos": [
+     -28,
+     2.6,
+     4
+    ],
+    "r": 4.0,
+    "by": 18
+   }
+  ]
+ },
+ {
+  "name": "m_flat2",
+  "start": "Headworks",
+  "secs": 22,
+  "likes": {
+   "flat": 2.6,
+   "grind": 0.6,
+   "manual": 0.5
+  },
+  "goals": [
+   {
+    "pos": [
+     -16,
+     5.0,
+     -31
+    ],
+    "r": 3.0,
+    "by": 5
+   },
+   {
+    "pos": [
+     0,
+     5.0,
+     -30
+    ],
+    "r": 4.0,
+    "by": 9
+   }
+  ]
+ },
+ {
+  "name": "m_speed",
+  "start": "Crest",
+  "secs": 32,
+  "likes": {
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Training Wall",
+    "kind": "grind",
+    "secs": 1.5,
+    "by": 6,
+    "worth": 1.6
+   },
+   {
+    "spot": "gap Flip Gap",
+    "kind": "air",
+    "by": 13,
+    "worth": 1.5
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 18,
+    "worth": 1.5
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "kind": "air",
+    "by": 23
+   }
+  ]
+ },
+ {
+  "name": "m_transfer",
+  "start": {
+   "pos": [
+    24,
+    2.4,
+    -38
+   ],
+   "dir": [
+    -0.5,
+    0,
+    -1.0
+   ],
+   "speed": 7.5
+  },
+  "secs": 22,
+  "likes": {
+   "air": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 5,
+    "worth": 2.0
+   },
+   {
+    "spot": "Basin North Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 10
+   }
+  ]
+ },
+ {
+  "name": "m_outfall",
+  "start": "Outfall",
+  "secs": 28,
+  "likes": {
+   "air": 1.4,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Outfall Corner",
+    "kind": "air",
+    "secs": 1.0,
+    "by": 8
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 14,
+    "worth": 2.0
+   },
+   {
+    "spot": "Outfall East Wall",
+    "kind": "air",
+    "secs": 1.2,
+    "by": 20
+   }
+  ]
+ }
+]

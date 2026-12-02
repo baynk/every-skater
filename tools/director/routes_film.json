@@ -1,0 +1,1588 @@
+[
+ {
+  "name": "film3",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 14,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 19,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.6
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Walk Ledge North",
+    "by": 41,
+    "worth": 2.8,
+    "give_up": 7,
+    "kind": "grind",
+    "secs": 4.0
+   },
+   {
+    "spot": "Pit One",
+    "by": 52,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 60,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 65,
+    "worth": 2.2,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 67,
+    "worth": 2.0,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 117.4,
+    "worth": 3.5,
+    "give_up": 3,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 115.5
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film4",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 14,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 19,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.6
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Walk Ledge North",
+    "by": 42,
+    "worth": 6.0,
+    "give_up": 10,
+    "kind": "grind",
+    "secs": 4.0
+   },
+   {
+    "spot": "Pit One",
+    "by": 52,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 60,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 65,
+    "worth": 2.2,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 67,
+    "worth": 2.0,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 88,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 100,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 109,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 117.4,
+    "worth": 7.0,
+    "give_up": 3,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 115.0
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film5",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 14,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 19,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.6
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Walk Ledge North",
+    "by": 41,
+    "worth": 2.8,
+    "give_up": 7,
+    "kind": "grind",
+    "secs": 4.0
+   },
+   {
+    "spot": "Pit One",
+    "by": 52,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 60,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 65,
+    "worth": 2.2,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 67,
+    "worth": 2.0,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 118.0,
+    "worth": 3.5,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 116.4,
+    "last": true
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film6",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "gap Off the Slip",
+    "by": 14,
+    "worth": 1.6,
+    "give_up": 5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 19,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.6
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Walk Ledge North",
+    "by": 42,
+    "worth": 6.0,
+    "give_up": 10,
+    "kind": "grind",
+    "secs": 4.0,
+    "most": 5.2
+   },
+   {
+    "spot": "Pit One",
+    "by": 52,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 60,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 65,
+    "worth": 2.2,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 67,
+    "worth": 2.0,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 88,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 100,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 109,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 118.0,
+    "worth": 7.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 116.4,
+    "last": true
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film7",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 118.0,
+    "worth": 5.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.7,
+    "not_before": 116.4,
+    "last": true
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film8a",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 117.5,
+    "worth": 6.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film8b",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 117.5,
+    "worth": 6.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film9",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 117.5,
+    "worth": 6.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.6,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film10",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 117.0,
+    "worth": 14.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.5,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film11a",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 117.2,
+    "worth": 10.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.5,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film11b",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "The Elbow",
+    "by": 117.2,
+    "worth": 10.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.5,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ },
+ {
+  "name": "film11c",
+  "start": "Headworks",
+  "slow": [
+   0.0,
+   8.5
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 1.6,
+    "give_up": 3,
+    "kind": "grind",
+    "secs": 0.9
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12.5,
+    "worth": 2.6,
+    "give_up": 4,
+    "kind": "grind",
+    "secs": 3.0,
+    "most": 4.6
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.0,
+    "give_up": 4,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 32,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Pit One",
+    "by": 49,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit Two",
+    "by": 56,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.2
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     0.8
+    ],
+    "r": 2.6,
+    "by": 61,
+    "worth": 2.6,
+    "give_up": 6
+   },
+   {
+    "pos": [
+     29.0,
+     -0.6,
+     6.5
+    ],
+    "r": 3.0,
+    "by": 63,
+    "worth": 2.4,
+    "give_up": 6
+   },
+   {
+    "zone": "Tailrace channel",
+    "r": 0,
+    "by": 71,
+    "worth": 1.5,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier Three",
+    "by": 78,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "gap Over the Weir",
+    "by": 84,
+    "worth": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 90,
+    "worth": 1.4,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 100,
+    "worth": 1.8,
+    "give_up": 5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Landing Stage",
+    "by": 117.2,
+    "worth": 10.0,
+    "give_up": 1.9,
+    "kind": "air",
+    "secs": 1.5,
+    "not_before": 116.4,
+    "last": true,
+    "not_after": 118.1
+   }
+  ],
+  "ban": [
+   "Sluice Gates",
+   "Retaining Bank"
+  ]
+ }
+]

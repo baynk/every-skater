@@ -1,0 +1,203 @@
+# Moments in films of real skating whose sound is the camera's own microphone and nothing else, read off the pictures (frames 0.04 to 0.1 s apart), not off
+# the sound. Only these times are ours; the films stay in refs/clips (study only where its README says so) and nothing of their sound is used.
+# Read by tools/audio/hit_levels.py. Times are seconds in the file. One line each:
+#   FILM  KIND  T  [END]  key=value ...
+# KIND  pop | land | lock | grind | catch | bail ;  grind has an END (lock to leaving)
+# roll=A-B   when he rolls before it (what the hit is measured over); without it: 0.60 to 0.12 s before
+# after      he rolls on after it, undisturbed for 0.8 s
+# on=        what a lock or a grind is on: steel stone brick;   cls= how a landing is:
+#            flat (same level) half (0.3-0.8 m lower) big (about 1 m lower or more) bank (a bank, a hip or a curve after a jump) vert (back into the bowl
+#            after an air) up (onto a ledge)
+# far        more than about 10 m from the camera: left out of the middles
+# (Left out: pops from a bank or a lip, where the bump of the wheels onto the bank is louder than the tail; catches, which are a tenth of a second or less
+# before the landing in every film here and cannot be told from it.)
+# tracked    the time is research/track's
+# What is heard is 0.02 to 0.15 s after the picture (distance, and the films' own delay: OFFSET in hit_levels.py).
+#
+# --- raw-element-spain-2008
+spain pop 9.70 roll=9.25-9.62
+spain land 10.00 cls=up roll=9.25-9.62
+spain land 11.37 cls=half roll=9.25-9.62 after
+spain pop 14.90 roll=14.2-14.82 tracked
+spain land 15.20 cls=up roll=14.2-14.82 tracked
+spain land 16.50 cls=half roll=14.2-14.82 after tracked
+spain pop 22.66 roll=22.1-22.58
+spain land 23.46 cls=big roll=22.1-22.58 after
+spain pop 76.85 roll=76.2-76.75
+spain lock 77.00 on=stone roll=76.2-76.75
+spain grind 77.00 77.60 on=stone roll=76.2-76.75 slides
+spain land 77.88 cls=half roll=76.2-76.75 after
+spain pop 93.95 roll=93.3-93.86
+spain lock 94.15 on=stone roll=93.3-93.86
+spain grind 94.15 94.75 on=stone roll=93.3-93.86
+spain land 95.20 cls=half roll=93.3-93.86 after
+spain pop 101.89 roll=100.95-101.5 tracked
+spain lock 102.32 on=steel roll=100.95-101.5 tracked
+spain grind 102.32 102.79 on=steel roll=100.95-101.5 tracked
+spain land 102.95 cls=big roll=100.95-101.5 after tracked
+spain lock 124.15 on=steel roll=122.9-123.5
+spain grind 124.15 124.53 on=steel roll=122.9-123.5 slides
+spain land 124.63 cls=half roll=122.9-123.5 after
+spain lock 130.53 on=steel roll=129.4-130.0
+spain grind 130.53 130.92 on=steel roll=129.4-130.0 slides
+spain land 131.03 cls=half roll=129.4-130.0
+spain pop 137.07 roll=136.4-136.95
+spain lock 137.28 on=brick roll=136.4-136.95
+spain grind 137.28 138.12 on=brick roll=136.4-136.95
+spain pop 162.86 roll=162.2-162.76 tracked
+spain lock 163.16 on=stone roll=162.2-162.76 tracked
+spain grind 163.16 163.68 on=stone roll=162.2-162.76 slides tracked
+spain land 163.88 cls=half roll=162.2-162.76 after tracked
+spain pop 168.60 roll=167.9-168.5
+spain lock 168.95 on=stone roll=167.9-168.5
+spain grind 168.95 169.45 on=stone roll=167.9-168.5
+spain land 169.68 cls=half roll=167.9-168.5 after
+spain pop 177.27 roll=176.6-177.15
+spain land 177.57 cls=up roll=176.6-177.15
+spain pop 182.83 roll=182.2-182.72 tracked
+spain land 183.05 cls=up roll=182.2-182.72 tracked
+spain pop 190.28 roll=189.75-190.2
+spain lock 190.60 on=stone roll=189.75-190.2
+spain grind 190.60 191.55 on=stone roll=189.75-190.2 slides
+spain pop 197.55 roll=196.95-197.47
+spain lock 197.87 on=stone roll=196.95-197.47
+spain grind 197.87 198.62 on=stone roll=196.95-197.47 slides
+# --- raw-mayhem-2021: a street (asphalt), a round rail down stairs, a concrete bowl, a bank with a rail along its top, a rail over a low wall
+mayhem pop 2.07 roll=1.4-1.95
+mayhem land 2.55 cls=flat roll=1.4-1.95
+mayhem bail 3.38 roll=1.4-1.95
+mayhem bail 6.55 roll=4.2-4.8
+mayhem lock 13.13 on=steel roll=12.3-12.85 far
+mayhem grind 13.13 14.33 on=steel roll=12.3-12.85 far
+mayhem land 14.47 cls=big after
+mayhem lock 17.55 on=steel roll=16.6-17.2 far
+mayhem land 19.00 cls=big roll=16.6-17.2 after tracked
+mayhem pop 22.83 roll=22.2-22.7
+mayhem land 23.29 cls=flat roll=22.2-22.7 after
+mayhem bail 32.56 roll=30.6-31.1 tracked
+mayhem land 39.99 cls=vert roll=38.3-38.78 after tracked
+mayhem land 42.22 cls=bank after
+mayhem land 44.52 cls=vert after
+mayhem land 46.57 cls=bank roll=45.2-45.75 after
+mayhem land 53.42 cls=bank after
+mayhem land 60.64 cls=vert after
+mayhem land 62.97 cls=vert after
+mayhem land 65.78 cls=vert after
+mayhem land 68.65 cls=bank roll=67.3-67.87 after
+mayhem land 71.55 cls=bank far
+mayhem land 72.95 cls=bank after far
+mayhem land 83.15 cls=bank far
+mayhem land 83.58 cls=bank after far
+mayhem land 89.48 cls=bank roll=87.95-88.45 after
+mayhem land 92.40 cls=bank roll=90.7-91.37 after
+mayhem land 95.03 cls=vert after
+mayhem land 97.72 cls=vert after tracked
+mayhem land 101.95 cls=vert after
+mayhem land 108.07 cls=vert after
+mayhem lock 114.75 on=steel roll=113.4-113.95
+mayhem grind 114.75 115.18 on=steel roll=113.4-113.95
+mayhem land 115.57 cls=bank roll=113.4-113.95 after
+mayhem lock 121.76 on=steel roll=120.5-120.95 tracked
+mayhem grind 121.76 122.19 on=steel roll=120.5-120.95 tracked
+mayhem land 122.67 cls=bank roll=120.5-120.95 after tracked
+mayhem lock 126.20 on=steel roll=125.2-125.65
+mayhem grind 126.20 126.62 on=steel roll=125.2-125.65
+mayhem lock 127.50 on=steel roll=126.72-126.95
+mayhem grind 127.50 128.20 on=steel roll=126.72-126.95
+mayhem land 128.57 cls=bank roll=126.72-126.95 after
+mayhem lock 132.25 on=steel roll=131.1-131.7
+mayhem grind 132.25 133.10 on=steel roll=131.1-131.7
+mayhem land 133.42 cls=bank roll=131.1-131.7 after
+mayhem lock 139.40 on=steel
+mayhem land 150.55 cls=bank after
+mayhem land 153.97 cls=bank after
+mayhem land 156.62 cls=bank after far
+mayhem pop 159.72 roll=159.05-159.62
+mayhem land 160.20 cls=flat roll=159.05-159.62
+mayhem lock 165.35 on=steel roll=164.2-164.87
+mayhem land 167.65 cls=big after
+mayhem land 176.42 cls=big after
+mayhem pop 179.70 roll=179.0-179.6
+mayhem lock 179.95 on=steel roll=179.0-179.6
+mayhem grind 179.95 181.20 on=steel roll=179.0-179.6
+mayhem land 181.55 cls=big roll=179.0-179.6
+mayhem land 185.72 cls=big roll=183.9-184.35 far
+mayhem pop 187.62 roll=186.9-187.5 tracked
+mayhem lock 187.91 on=steel roll=186.9-187.5 tracked
+mayhem grind 187.91 188.96 on=steel roll=186.9-187.5 slides tracked
+mayhem land 189.28 cls=big roll=186.9-187.5 after tracked
+mayhem pop 196.85 roll=196.2-196.75 tracked
+mayhem lock 197.03 on=steel roll=196.2-196.75 tracked
+mayhem grind 197.03 198.33 on=steel roll=196.2-196.75 slides tracked
+mayhem land 198.67 cls=big roll=196.2-196.75 after tracked
+# --- raw-hi8-late90s-b (a camcorder: its own gain goes up and down)
+hi8b pop 33.42 roll=33.08-33.34
+hi8b lock 33.75 on=stone roll=33.08-33.34
+hi8b grind 33.75 34.13 on=stone roll=33.08-33.34
+hi8b land 34.42 cls=half roll=33.08-33.34 after
+hi8b lock 64.80 on=stone roll=63.9-64.45
+hi8b grind 64.80 65.50 on=stone roll=63.9-64.45
+hi8b land 65.87 cls=big roll=63.9-64.45 after
+hi8b lock 138.50 on=stone roll=137.6-138.2
+hi8b grind 138.50 138.95 on=stone roll=137.6-138.2
+hi8b land 139.28 cls=big roll=137.6-138.2 after
+# --- short clips
+kickflip pop 3.12 roll=2.3-3.02 tracked
+kickflip land 3.60 cls=flat roll=2.3-3.02 after tracked
+ollie1 pop 1.29 roll=0.5-1.2 tracked
+ollie1 land 1.73 cls=flat roll=0.5-1.2 after tracked
+ollie2 pop 2.12 roll=1.4-2.02 tracked
+ollie2 land 2.56 cls=flat roll=1.4-2.02 after tracked
+kenya pop 2.35 roll=1.6-2.25 tracked
+kenya land 2.77 cls=up roll=1.6-2.25 tracked
+kenya land 4.10 cls=half roll=1.6-2.25 after tracked
+man33 pop 2.60 roll=1.9-2.5 tracked
+man34 pop 13.98 roll=13.3-13.88 tracked
+man34 land 14.40 cls=flat roll=13.3-13.88 tracked
+man36 pop 8.75 roll=8.0-8.65 tracked
+man36 land 9.25 cls=flat roll=8.0-8.65 tracked
+man37 pop 0.50 roll=0.05-0.42 tracked
+man37 land 0.93 cls=flat roll=0.05-0.42 tracked
+man38 pop 1.83 roll=1.1-1.73 tracked
+man38 land 2.30 cls=flat roll=1.1-1.73 after tracked
+# --- commons-ilosaarirock-best-trick: a crowd and a commentator over it (kept out of the middles: noisy)
+ilo pop 82.13 noisy tracked
+ilo catch 82.54 noisy tracked
+ilo land 82.80 cls=vert noisy tracked
+ilo pop 5.98 noisy tracked
+ilo catch 6.37 noisy tracked
+ilo land 6.43 cls=half noisy tracked
+ilo bail 15.98 noisy tracked
+ilo bail 35.30 noisy tracked
+ilo bail 53.46 noisy tracked
+ilo bail 83.20 noisy tracked
+# --- game-of-skate.mpg (wmav2, cut off at 5 kHz, its level held: squashed, by itself)
+gos pop 27.18 tracked
+gos catch 27.60 tracked
+gos land 27.63 cls=flat tracked
+gos pop 48.15 tracked
+gos land 48.53 cls=flat tracked
+gos pop 90.27 tracked
+gos land 90.62 cls=flat tracked
+gos pop 94.60 tracked
+gos catch 94.92 tracked
+gos land 94.97 cls=flat tracked
+gos pop 126.73 tracked
+gos catch 127.10 tracked
+gos land 127.17 cls=flat tracked
+gos bail 176.23 tracked
+gos pop 197.20 tracked
+gos catch 197.53 tracked
+gos land 197.62 cls=flat tracked
+gos pop 246.05 tracked
+gos land 246.57 cls=flat tracked
+gos pop 268.80 tracked
+gos catch 269.10 tracked
+gos land 269.17 cls=flat tracked
+gos pop 299.53 tracked
+gos land 299.83 cls=flat tracked
+gos pop 303.03 tracked
+gos land 303.40 cls=flat tracked
+gos pop 312.32 tracked
+gos catch 312.63 tracked
+gos land 312.67 cls=flat tracked

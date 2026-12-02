@@ -1,0 +1,67 @@
+[
+ {
+  "kind": "big vert airs",
+  "tape": "rounds/02/director/m44/m01_outfall.json",
+  "start": 3.6,
+  "shows": "against the sky over the Outfall and the viaduct: a 180 Melon of 1.6 m, a 540 Method of 3.1 m (1.86 s), a Tailgrab of 3.8 m off Pier Four (1.87 s), each another turn and another hand (180, 540, none)",
+  "else": "rounds/02/director/m44/m01_basin.json from 1.5: against trees and sky over the basin: a 540 Stalefish of 2.7 m, a laser flip of 1.9 m off the Gate Pier, a 180 Indy transfer over the north wall, an inward heelflip; every wall another turn and another hand; rounds/02/director/m44/m01b_basin.json from 2.2: 540 Indy of 2.6 m, 360 flip 2.0 m, a 180 Indy of 9.4 m (out of the middle for a moment); rounds/02/director/m44/m01d_old.json from 0.2 (the tape of m31); rounds/02/director/m44/m01c_elbow.json from 6.2: a 360 Mute of 2.5 m, a 540 of 2.3 m, then rolling and a small Crail"
+ },
+ {
+  "kind": "pool",
+  "tape": "rounds/02/director/m44/m02_gauge.json",
+  "start": 5.5,
+  "shows": "the gauge pool's coping with a 5-0 and a laser flip out, down into the basin: 180, Melon, manual, a 540, a 540 Indy of 3.3 m, a hardflip Stalefish of 2.4 m (its landing is 0.7 s after the ten)"
+ },
+ {
+  "kind": "a long rail line",
+  "tape": "rounds/02/director/m44/m03_steps_rail.json",
+  "start": 1.3,
+  "shows": "the kinked Eel Rail with a hardflip to boardslide of 1.6 s, then a flip down every one of five stair sets (two, three, four, five, six) and a shove-it on the pool's wall",
+  "else": "rounds/02/director/m44/m03_rail.json from 1.3 (the tape of m31: boardslide and smith on the pool's wall)"
+ },
+ {
+  "kind": "manuals, transition, box",
+  "tape": "rounds/02/director/m44/m04_yard.json",
+  "start": 0.0,
+  "shows": "a hardflip, a manual, a 180 tailgrab of 2.7 m off the Gable Quarter at the red wall, a crooked grind on the Mosaic, laser flip out, pads, nose manual, laser flip, nose manual; not off the Retaining Bank: it ends as he comes to the bank"
+ },
+ {
+  "kind": "a wallride that counts",
+  "tape": "rounds/02/director/m44/m05_hallwall.json",
+  "start": 0.6,
+  "shows": "1.01 s of wallride on the hall's brick wall (not in the overflow yard), nose manual, 360 flip, manual, a nollie heelflip, a 180, a 540 Indy of 2.7 m at the Elbow"
+ },
+ {
+  "kind": "hall airs",
+  "tape": "rounds/02/director/m44/m06_hall.json",
+  "start": 4.4,
+  "shows": "Pit One three times (a 540 of 1.5 m, a heelflip Indy of 3.0 m, a 720 of 3.8 m), then a Stalefish of 2.9 m off the Headrace that is landed 0.4 s after the ten (dark against the roof)",
+  "else": "rounds/02/director/m44/m06b_old.json from 1.3 (the tape of m31)"
+ },
+ {
+  "kind": "from the sun into a lit dark place and out",
+  "tape": "rounds/02/director/m44/m07_light.json",
+  "start": 4.3,
+  "shows": "out of the hall's sunlit pit with a 540 tailgrab of 2.7 m, down through the draft trench with a heelflip, the rectifier's violet light on him, a 180, out by the arch into the sun with a Method"
+ },
+ {
+  "kind": "the biggest gap",
+  "tape": "rounds/02/director/m44/m08_gap.json",
+  "start": 3.0,
+  "shows": "1.4 s of nose manual down the chute, the Flip Gap with a 360 Stalefish of 12.5 m, a tailgrab transfer over the hip, a Method to fakie of 3.3 m on Pier Four"
+ },
+ {
+  "kind": "street at ground level",
+  "tape": "rounds/02/director/m44/m09_street.json",
+  "start": 2.2,
+  "shows": "a kickflip over the Wave, an inward heelflip over the Gauge Rail, ollie on to the Weighbridge, a heelflip off it, and from 7.2 s on a 50-50 of the Guide Wall for 2.96 s that ends 0.2 s after the ten; a nollie shove-it and a manual before the Wave",
+  "else": "rounds/02/director/m44/m09b_street.json from 3.6: a noseslide, the Slip with a 360 Indy, then the basin"
+ },
+ {
+  "kind": "stairs, rail, hubba",
+  "tape": "rounds/02/director/m44/m10_steps.json",
+  "start": 1.4,
+  "shows": "down the two eights with a 180 shove-it and a 180 laser flip, a manual, a crooked grind on the Mosaic, a 360 off the forecourt, a 540 Indy of 2.0 m against the sky",
+  "else": "rounds/02/director/m44/m10b_hubba.json from 1.2: 1.9 s of smith on the West Hubba (11.8 m), a laser flip down the eight, a smith on the Mosaic, a nosegrab of 3.0 m on Pier One"
+ }
+]

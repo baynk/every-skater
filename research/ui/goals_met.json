@@ -1,0 +1,530 @@
+{
+ "level": "59c14bd9f9",
+ "lines_searched": 2263,
+ "goals": [
+  {
+   "id": "plaza_rail",
+   "zone": "plaza",
+   "text": "Grind the Gauge Rail end to end",
+   "tapes": 0,
+   "try": "try 10: grind Gauge Rail",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "plaza_into",
+   "zone": "plaza",
+   "text": "Flip into a grind on a planter",
+   "tapes": 2,
+   "try": "try 1: grind Planter Two",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "plaza_manual",
+   "zone": "plaza",
+   "text": "Manual across the Weighbridge",
+   "tapes": 0,
+   "try": "try 1: pad The Weighbridge",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "set_flip",
+   "zone": "doubleset",
+   "text": "Flip down the Upper Eight",
+   "tapes": 0,
+   "try": "try 1: gap gap Upper Eight",
+   "lines": 0,
+   "jumped": 278,
+   "seen": true
+  },
+  {
+   "id": "set_both",
+   "zone": "doubleset",
+   "text": "Both eights in one line",
+   "tapes": 2,
+   "try": "",
+   "lines": 55,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "set_hubba",
+   "zone": "doubleset",
+   "text": "A hubba, top to bottom",
+   "tapes": 0,
+   "try": "try 7: grind East Hubba",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "court_manual",
+   "zone": "forecourt",
+   "text": "Manual across the Mosaic",
+   "tapes": 0,
+   "try": "try 8: pad The Mosaic",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "court_rail",
+   "zone": "forecourt",
+   "text": "The Bus Rail end to end",
+   "tapes": 0,
+   "try": "try 1: grind Bus Rail",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "court_line",
+   "zone": "forecourt",
+   "text": "Both eights and the Mosaic in one line",
+   "tapes": 1,
+   "try": "",
+   "lines": 12,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "basin_stairs",
+   "zone": "basin",
+   "text": "Flip down the Basin Seventeen",
+   "tapes": 3,
+   "try": "try 1: gap gap Basin Seventeen",
+   "lines": 0,
+   "jumped": 20,
+   "seen": true
+  },
+  {
+   "id": "basin_hip",
+   "zone": "basin",
+   "text": "Grab the hip, face to face",
+   "tapes": 0,
+   "try": "try 15: lip Basin Shoulder",
+   "lines": 0,
+   "jumped": 20,
+   "seen": true
+  },
+  {
+   "id": "basin_walls",
+   "zone": "basin",
+   "text": "Three of the basin's walls in one line",
+   "tapes": 3,
+   "try": "",
+   "lines": 11,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "pipe_through",
+   "zone": "penstocks",
+   "text": "Through a penstock in the middle of a line",
+   "tapes": 3,
+   "try": "",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "pipe_drop",
+   "zone": "penstocks",
+   "text": "Off a headwall into the basin",
+   "tapes": 0,
+   "try": "try 12: grind gap Headwall Drop",
+   "lines": 0,
+   "jumped": 29,
+   "seen": true
+  },
+  {
+   "id": "hall_marble",
+   "zone": "hall",
+   "text": "Marble, Crane Rail, marble",
+   "tapes": 0,
+   "try": "",
+   "lines": 16,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "hall_balcony",
+   "zone": "hall",
+   "text": "Down the Balcony Sixteen and into Pit One",
+   "tapes": 0,
+   "try": "",
+   "lines": 3,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "hall_spout",
+   "zone": "hall",
+   "text": "Out of Pit One by the spout",
+   "tapes": 0,
+   "try": "try 15: up Pit One Spout",
+   "lines": 0,
+   "jumped": 22,
+   "seen": true
+  },
+  {
+   "id": "hall_air",
+   "zone": "hall",
+   "text": "A metre and a half above Pit Two",
+   "tapes": 0,
+   "try": "try 12: up Pit Two",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "terrace_flip",
+   "zone": "terrace",
+   "text": "Flip off the terrace",
+   "tapes": 1,
+   "try": "try 1: gap gap Off the Terrace",
+   "lines": 0,
+   "jumped": 359,
+   "seen": true
+  },
+  {
+   "id": "terrace_hubba",
+   "zone": "terrace",
+   "text": "A draft hubba, top to bottom",
+   "tapes": 0,
+   "try": "try 4: grind West Draft Hubba West",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "terrace_under",
+   "zone": "terrace",
+   "text": "Both undercroft ledges in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 3,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "channel_weir",
+   "zone": "channel",
+   "text": "Over the Weir in switch",
+   "tapes": 3,
+   "try": "try 1: gap gap Over the Weir",
+   "lines": 0,
+   "jumped": 589,
+   "seen": true
+  },
+  {
+   "id": "channel_piers",
+   "zone": "channel",
+   "text": "Three viaduct piers in one line",
+   "tapes": 1,
+   "try": "",
+   "lines": 316,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "channel_pipe",
+   "zone": "channel",
+   "text": "The Pipe Bridge end to end",
+   "tapes": 0,
+   "try": "try 48: grind Pipe Bridge",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "channel_baffles",
+   "zone": "channel",
+   "text": "Two baffles in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 121,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "elbow_steps",
+   "zone": "elbow",
+   "text": "From the Elbow's deck to the steps",
+   "tapes": 0,
+   "try": "",
+   "lines": 0,
+   "jumped": 25,
+   "seen": true
+  },
+  {
+   "id": "elbow_grab",
+   "zone": "elbow",
+   "text": "A grab out of the Elbow",
+   "tapes": 0,
+   "try": "try 1: up The Elbow",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "spill_flip",
+   "zone": "spillway",
+   "text": "Flip across the Flip Gap",
+   "tapes": 1,
+   "try": "try 1: up Flip Bucket",
+   "lines": 0,
+   "jumped": 16,
+   "seen": true
+  },
+  {
+   "id": "spill_ledges",
+   "zone": "spillway",
+   "text": "Training Wall, Lane Ledge, Landing Ledge",
+   "tapes": 1,
+   "try": "",
+   "lines": 33,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "spill_wall",
+   "zone": "spillway",
+   "text": "Ride the Sluice Gates",
+   "tapes": 3,
+   "try": "try 1: wall Sluice Gates",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "haul_grinds",
+   "zone": "haulroad",
+   "text": "Three different grinds on the Haul Road",
+   "tapes": 0,
+   "try": "",
+   "lines": 0,
+   "jumped": null,
+   "seen": false
+  },
+  {
+   "id": "haul_drop",
+   "zone": "haulroad",
+   "text": "Off the Haul Road, turning",
+   "tapes": 1,
+   "try": "try 18: gap gap Haul Road Drop",
+   "lines": 0,
+   "jumped": 32,
+   "seen": true
+  },
+  {
+   "id": "haul_long",
+   "zone": "haulroad",
+   "text": "Ten metres of parapet in one grind",
+   "tapes": 0,
+   "try": "try 3: grind Haul Kerb",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "out_hip",
+   "zone": "outfall",
+   "text": "The outfall's hip, face to face",
+   "tapes": 0,
+   "try": "try 26: up gap Outfall Hip Transfer",
+   "lines": 0,
+   "jumped": 17,
+   "seen": true
+  },
+  {
+   "id": "out_spans",
+   "zone": "outfall",
+   "text": "Three spans of the River Parapet in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 10,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "out_stage",
+   "zone": "outfall",
+   "text": "The Landing Stage and the Fish Steps",
+   "tapes": 1,
+   "try": "",
+   "lines": 215,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "fish_steps",
+   "zone": "fishladder",
+   "text": "The Fish Steps, one to six, in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 43,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "fish_rail",
+   "zone": "fishladder",
+   "text": "The whole Eel Rail, every kink of it",
+   "tapes": 0,
+   "try": "try 5: grind Eel Rail",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "fish_walls",
+   "zone": "fishladder",
+   "text": "Both pool walls in one line",
+   "tapes": 1,
+   "try": "",
+   "lines": 18,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "places_5",
+   "zone": "",
+   "text": "A line of five obstacles",
+   "tapes": 3,
+   "try": "",
+   "lines": 1100,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "places_8",
+   "zone": "",
+   "text": "A line of eight obstacles",
+   "tapes": 0,
+   "try": "",
+   "lines": 394,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "places_11",
+   "zone": "",
+   "text": "A line of eleven obstacles",
+   "tapes": 0,
+   "try": "",
+   "lines": 67,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "line_5k",
+   "zone": "",
+   "text": "5,000 in one line",
+   "tapes": 3,
+   "try": "",
+   "lines": 1201,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "line_15k",
+   "zone": "",
+   "text": "15,000 in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 438,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "run_30k",
+   "zone": "",
+   "text": "30,000 in two minutes",
+   "tapes": 0,
+   "try": "",
+   "lines": 103,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "link_basin",
+   "zone": "",
+   "text": "Link the plaza to the basin",
+   "tapes": 3,
+   "try": "",
+   "lines": 109,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "link_river",
+   "zone": "",
+   "text": "Link the basin to the channel",
+   "tapes": 0,
+   "try": "",
+   "lines": 20,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "zones_4",
+   "zone": "",
+   "text": "Four districts in one line",
+   "tapes": 0,
+   "try": "",
+   "lines": 555,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "mix",
+   "zone": "",
+   "text": "A flip, a grab, a grind, a manual: one line",
+   "tapes": 3,
+   "try": "",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "switch_4",
+   "zone": "",
+   "text": "Four tricks in switch in one line",
+   "tapes": 3,
+   "try": "",
+   "lines": 0,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "differ_10",
+   "zone": "",
+   "text": "Ten tricks in a line, no two the same",
+   "tapes": 0,
+   "try": "",
+   "lines": 160,
+   "jumped": null,
+   "seen": true
+  },
+  {
+   "id": "clean",
+   "zone": "",
+   "text": "Two minutes without a fall, 3,000 or more",
+   "tapes": 0,
+   "try": "",
+   "lines": 0,
+   "jumped": null,
+   "seen": false
+  }
+ ],
+ "not_seen": [
+  "haul_grinds",
+  "clean"
+ ]
+}

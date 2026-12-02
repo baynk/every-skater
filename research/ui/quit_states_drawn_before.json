@@ -1,0 +1,47 @@
+{
+ "game": "work/snap/screens",
+ "stage": "level",
+ "when": "2026-11-26 19:11",
+ "load": [
+  59.93310546875,
+  54.76318359375,
+  54.2900390625
+ ],
+ "bad": 2,
+ "rows": [
+  {
+   "state": "loading",
+   "twice": false,
+   "code": 0,
+   "start_s": 45.3,
+   "said": [],
+   "engine": 1,
+   "ms": 32633,
+   "pictures": 4,
+   "drawn": 5,
+   "gone_ms": 32824,
+   "asked": true,
+   "lost": [
+    "it went on drawing after it was told to leave: 5 pictures"
+   ],
+   "ok": false
+  },
+  {
+   "state": "loading",
+   "twice": true,
+   "code": 0,
+   "start_s": 62.9,
+   "said": [],
+   "engine": 1,
+   "ms": 42110,
+   "pictures": 2,
+   "drawn": 3,
+   "gone_ms": 42739,
+   "asked": true,
+   "lost": [
+    "it went on drawing after it was told to leave: 3 pictures"
+   ],
+   "ok": false
+  }
+ ]
+}

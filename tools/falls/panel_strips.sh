@@ -1,0 +1,3 @@
+# s12.sh V "names": the falls of the panel, in the place itself with the game's camera
+V=$1; mkdir -p work/falls2/r5/panel_raw
+exec .venv/bin/python tools/gpu.py run --what "falls: strips of the panel, $V" --wait 1800 -- timeout 420 godot --embedded -d --ignore-error-breaks --audio-driver Dummy --fixed-fps 60 --resolution 800x450 --path work/falls2/g/$V -s res://tests/t26_strip.gd -- --out $PWD/work/falls2/r5/panel_raw --tag _$V --only "${2:-flat,back,ledge,rail,stairs,transition,wall,bank,crooked,nose,flip}" --every 6 --cols 8 --cell 400x225 --from -0.35 --to 2.9 --after 0 < /dev/null 2>&1 | grep "saved\|SCRIPT\|Parse\|fence"

@@ -1,0 +1,7988 @@
+{
+ "about": "Cuts of the segments by move, best first. open: true when the footage is openly licensed, so the motion may go into the game; false is for study only. t0, t1: clock of the segment. events: seconds from t0. arms: share of the frames in which that elbow or wrist is a guess (left out when none).",
+ "moves": {
+  "ride": [
+   {
+    "segment": "may_relax_goofy",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {},
+    "frame0": 2203,
+    "frame1": 2222,
+    "t0": 0.0,
+    "t1": 0.6256,
+    "seconds": 0.626,
+    "frames": 16,
+    "events": {
+     "relaxed": 0.2085
+    },
+    "note": "standing easy, arms hanging"
+   },
+   {
+    "segment": "pa2_easy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {},
+    "frame0": 2057,
+    "frame1": 2098,
+    "t0": 1.0,
+    "t1": 2.64,
+    "seconds": 1.64,
+    "frames": 42,
+    "events": {
+     "roll_easy": 0.28,
+     "look_up": 1.24
+    },
+    "note": "standing easy while rolling, right foot leading; looks up once; 25 pictures a second"
+   },
+   {
+    "segment": "rus_easy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5717,
+    "frame1": 5727,
+    "t0": 0.0,
+    "t1": 1.0,
+    "seconds": 1.0,
+    "frames": 11,
+    "events": {
+     "roll_easy": 0.5
+    },
+    "note": "standing easy after a run, arms hanging; photographs ten a second"
+   },
+   {
+    "segment": "man_easy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.04
+    },
+    "frame0": 674,
+    "frame1": 746,
+    "t0": 0.0,
+    "t1": 2.3994,
+    "seconds": 2.399,
+    "frames": 73,
+    "events": {
+     "roll": 1.1997
+    },
+    "note": "standing easy on the flat, two and a half seconds"
+   },
+   {
+    "segment": "oda_flip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 2949,
+    "frame1": 2955,
+    "t0": 0.8,
+    "t1": 1.4,
+    "seconds": 0.6,
+    "frames": 7,
+    "events": {
+     "upright": 0.0,
+     "roll_easy": 0.3
+    },
+    "note": "standing easy; photographs"
+   },
+   {
+    "segment": "rus_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.1,
+     "wrist_r": 0.8
+    },
+    "frame0": 5632,
+    "frame1": 5641,
+    "t0": 1.2,
+    "t1": 2.1,
+    "seconds": 0.9,
+    "frames": 10,
+    "events": {
+     "upright": 0.0,
+     "roll_easy": 0.2,
+     "crouch": 0.9
+    },
+    "note": "rolls easy and goes down into the next crouch; photographs"
+   },
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {},
+    "frame0": 3018,
+    "frame1": 3036,
+    "t0": 0.0,
+    "t1": 0.6006,
+    "seconds": 0.601,
+    "frames": 19,
+    "events": {},
+    "note": "easy roll before a trick"
+   },
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.36
+    },
+    "frame0": 3108,
+    "frame1": 3129,
+    "t0": 3.003,
+    "t1": 3.7037,
+    "seconds": 0.701,
+    "frames": 22,
+    "events": {
+     "upright": 0.3337
+    },
+    "note": "upright after landing"
+   },
+   {
+    "segment": "kickflip_c",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Kickflip.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kickflip.ogv"
+    },
+    "arms": {},
+    "frame0": 97,
+    "frame1": 112,
+    "t0": 1.3333,
+    "t1": 1.9583,
+    "seconds": 0.625,
+    "frames": 16,
+    "events": {
+     "upright": 0.0
+    },
+    "note": "low roll-away"
+   },
+   {
+    "segment": "may_lip_dropin",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 1551,
+    "frame1": 1568,
+    "t0": 2.1688,
+    "t1": 2.7528,
+    "seconds": 0.584,
+    "frames": 15,
+    "events": {
+     "flat": 0.0,
+     "upright": 0.292
+    },
+    "note": "out of a bowl"
+   },
+   {
+    "segment": "kenya_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {},
+    "frame0": 42,
+    "frame1": 50,
+    "t0": 0.0,
+    "t1": 0.2667,
+    "seconds": 0.267,
+    "frames": 9,
+    "events": {
+     "crouch_start": 0.2667
+    },
+    "note": ""
+   },
+   {
+    "segment": "shoveit_c",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Shove it.webm",
+     "author": "TheContreOfficial",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Shove_it.webm"
+    },
+    "arms": {},
+    "frame0": 30,
+    "frame1": 41,
+    "t0": 0.0,
+    "t1": 0.36,
+    "seconds": 0.36,
+    "frames": 10,
+    "events": {
+     "crouch_start": 0.34
+    },
+    "note": "feet close together"
+   },
+   {
+    "segment": "shoveit_c",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Shove it.webm",
+     "author": "TheContreOfficial",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Shove_it.webm"
+    },
+    "arms": {},
+    "frame0": 96,
+    "frame1": 104,
+    "t0": 2.2,
+    "t1": 2.48,
+    "seconds": 0.28,
+    "frames": 8,
+    "events": {
+     "upright": 0.0
+    },
+    "note": ""
+   },
+   {
+    "segment": "ele_white_kfout",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 522,
+    "frame1": 526,
+    "t0": 1.6016,
+    "t1": 1.7351,
+    "seconds": 0.134,
+    "frames": 5,
+    "events": {
+     "upright": 0.0
+    },
+    "note": ""
+   }
+  ],
+  "ride_fakie": [
+   {
+    "segment": "ele_man_land",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 5556,
+    "frame1": 5600,
+    "t0": 0.6006,
+    "t1": 2.0687,
+    "seconds": 1.468,
+    "frames": 45,
+    "events": {},
+    "note": "goofy rider rolling backwards"
+   },
+   {
+    "segment": "pol_fak",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.29,
+     "wrist_l": 0.55,
+     "elbow_r": 0.35,
+     "wrist_r": 0.58
+    },
+    "frame0": 996,
+    "frame1": 1026,
+    "t0": 0.0,
+    "t1": 1.2,
+    "seconds": 1.2,
+    "frames": 31,
+    "events": {
+     "top": 0.12,
+     "extend_start": 0.32,
+     "bottom": 0.7,
+     "straight": 0.8,
+     "fold_start": 1.0
+    },
+    "note": "fakie down one wall and up the other, pumping; small picture"
+   }
+  ],
+  "push": [
+   {
+    "segment": "kenya_push",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {
+     "elbow_l": 0.11,
+     "wrist_l": 0.14,
+     "elbow_r": 0.04,
+     "wrist_r": 0.11
+    },
+    "frame0": 6,
+    "frame1": 33,
+    "t0": 0.0,
+    "t1": 0.9,
+    "seconds": 0.9,
+    "frames": 28,
+    "events": {
+     "push_swing": 0.2,
+     "push_pass": 0.4,
+     "push_plant": 0.55,
+     "push_toe_off": 0.7167,
+     "push_recover": 0.9
+    },
+    "note": "one full push; best body"
+   },
+   {
+    "segment": "iso_push",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Iso-Villunen Skatepark, Tampere, Finland.webm",
+     "author": "Mikael Maffei",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Iso-Villunen_Skatepark,_Tampere,_Finland.webm"
+    },
+    "arms": {
+     "elbow_l": 0.04,
+     "elbow_r": 0.04
+    },
+    "frame0": 1136,
+    "frame1": 1160,
+    "t0": 0.0,
+    "t1": 0.96,
+    "seconds": 0.96,
+    "frames": 25,
+    "events": {
+     "foot_down": 0.0,
+     "push_off": 0.36,
+     "foot_back": 0.8
+    },
+    "note": "one push from the side, still camera: foot down to foot back on"
+   },
+   {
+    "segment": "pa2_push",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.65,
+     "wrist_l": 0.57
+    },
+    "frame0": 2002,
+    "frame1": 2024,
+    "t0": 0.0,
+    "t1": 0.88,
+    "seconds": 0.88,
+    "frames": 23,
+    "events": {
+     "foot_off": 0.3,
+     "foot_down": 0.388,
+     "push_off": 0.612,
+     "leg_back": 0.66,
+     "foot_passes": 0.86
+    },
+    "note": "one push from behind and the side, the foot then goes down in front; front arm a guess"
+   },
+   {
+    "segment": "rus_360shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_r": 0.08
+    },
+    "frame0": 5602,
+    "frame1": 5613,
+    "t0": 1.1,
+    "t1": 2.2,
+    "seconds": 1.1,
+    "frames": 12,
+    "events": {
+     "upright": 0.0,
+     "foot_off": 0.07,
+     "foot_down": 0.34,
+     "push_off": 0.53,
+     "leg_back": 0.7,
+     "foot_back": 1.1
+    },
+    "note": "one push after a landing; photographs ten a second"
+   },
+   {
+    "segment": "dp_push",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "da phat promo",
+     "author": "daphat",
+     "licence": "Public domain (CC dedication)",
+     "licence_url": "http://creativecommons.org/licenses/publicdomain/",
+     "page": "https://archive.org/details/daphatdaphatpromoDaPhat05mpeg"
+    },
+    "arms": {
+     "elbow_l": 0.12,
+     "wrist_l": 0.42,
+     "elbow_r": 0.02
+    },
+    "frame0": 4700,
+    "frame1": 4758,
+    "t0": 0.0,
+    "t1": 2.32,
+    "seconds": 2.32,
+    "frames": 59,
+    "events": {
+     "foot_off": 0.24,
+     "foot_down": 0.34,
+     "push_off": 0.56,
+     "leg_back": 0.68,
+     "foot_down_2": 1.0,
+     "push_off_2": 1.28,
+     "leg_back_2": 1.44,
+     "foot_back": 1.64
+    },
+    "note": "two pushes from the side; small film"
+   },
+   {
+    "segment": "rus_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.56,
+     "wrist_r": 0.56
+    },
+    "frame0": 5577,
+    "frame1": 5585,
+    "t0": 1.5,
+    "t1": 2.3,
+    "seconds": 0.8,
+    "frames": 9,
+    "events": {
+     "upright": 0.0,
+     "foot_off": 0.06,
+     "foot_down": 0.27,
+     "push_off": 0.46,
+     "leg_back": 0.6
+    },
+    "note": "push after a landing; photographs"
+   },
+   {
+    "segment": "ele_rail_push",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 2996,
+    "frame1": 3020,
+    "t0": 0.0,
+    "t1": 0.8008,
+    "seconds": 0.801,
+    "frames": 25,
+    "events": {
+     "push_plant": 0.1168,
+     "push_toe_off": 0.317,
+     "push_recover": 0.5339,
+     "push_foot_on": 0.7341
+    },
+    "note": "one push, foot back on the board"
+   },
+   {
+    "segment": "par_push2",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.09,
+     "elbow_r": 0.64,
+     "wrist_r": 0.82
+    },
+    "frame0": 1096,
+    "frame1": 1128,
+    "t0": 0.0,
+    "t1": 1.28,
+    "seconds": 1.28,
+    "frames": 33,
+    "events": {
+     "push_plant": 0.12,
+     "push_toe_off": 0.36,
+     "push_recover": 0.64,
+     "push_plant2": 0.92,
+     "push_toe_off2": 1.16
+    },
+    "note": "two pushes, legs and hips only"
+   },
+   {
+    "segment": "h8_push3",
+    "open": false,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.15,
+     "wrist_r": 0.27
+    },
+    "frame0": 5088,
+    "frame1": 5120,
+    "t0": 0.0,
+    "t1": 1.0677,
+    "seconds": 1.068,
+    "frames": 33,
+    "events": {
+     "push_plant": 0.3337,
+     "push_toe_off": 0.5672,
+     "push_recover": 0.8008,
+     "push_foot_on": 0.9676
+    },
+    "note": "timing only"
+   }
+  ],
+  "carve": [
+   {
+    "segment": "may_carve_flat",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.02,
+     "wrist_r": 0.09
+    },
+    "frame0": 2943,
+    "frame1": 2996,
+    "t0": 0.0417,
+    "t1": 1.7935,
+    "seconds": 1.752,
+    "frames": 43,
+    "events": {
+     "flat": 0.0,
+     "carve_start": 0.8342,
+     "carve_low": 1.0219,
+     "carve_out": 1.5432
+    },
+    "note": "easy roll, then heelside carve up a bank"
+   },
+   {
+    "segment": "iso_carve",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Iso-Villunen Skatepark, Tampere, Finland.webm",
+     "author": "Mikael Maffei",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Iso-Villunen_Skatepark,_Tampere,_Finland.webm"
+    },
+    "arms": {
+     "wrist_l": 0.05,
+     "elbow_r": 0.27,
+     "wrist_r": 0.35
+    },
+    "frame0": 974,
+    "frame1": 1028,
+    "t0": 0.0,
+    "t1": 2.16,
+    "seconds": 2.16,
+    "frames": 55,
+    "events": {
+     "up": 0.52,
+     "high": 1.08,
+     "turn": 1.22,
+     "down": 1.36,
+     "flat": 1.68
+    },
+    "note": "up a bank, round on the toes, down; still camera"
+   },
+   {
+    "segment": "may_carve_close",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.23,
+     "wrist_l": 0.23
+    },
+    "frame0": 2891,
+    "frame1": 2943,
+    "t0": 0.0417,
+    "t1": 1.7935,
+    "seconds": 1.752,
+    "frames": 43,
+    "events": {
+     "wall_enter": 0.0,
+     "vertical": 0.4171,
+     "lip": 0.7091,
+     "pivot": 1.0427,
+     "reentry": 1.2513,
+     "flat": 1.7518
+    },
+    "note": "carve up a bowl wall, kickturn at the lip, down"
+   }
+  ],
+  "crouch": [
+   {
+    "segment": "ollie_c2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 2.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_2.ogv"
+    },
+    "arms": {
+     "wrist_r": 0.29
+    },
+    "frame0": 38,
+    "frame1": 51,
+    "t0": 0.0,
+    "t1": 0.5417,
+    "seconds": 0.542,
+    "frames": 14,
+    "events": {
+     "crouch_low": 0.1667,
+     "extend_start": 0.2917,
+     "pop": 0.5417
+    },
+    "note": ""
+   },
+   {
+    "segment": "kickflip_c",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Kickflip.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kickflip.ogv"
+    },
+    "arms": {
+     "wrist_r": 0.27
+    },
+    "frame0": 65,
+    "frame1": 75,
+    "t0": 0.0,
+    "t1": 0.4167,
+    "seconds": 0.417,
+    "frames": 11,
+    "events": {
+     "crouch_low": 0.0417,
+     "extend_start": 0.1667,
+     "pop": 0.4167
+    },
+    "note": ""
+   },
+   {
+    "segment": "pa2_flip",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.1,
+     "wrist_l": 0.24,
+     "elbow_r": 0.1,
+     "wrist_r": 0.1
+    },
+    "frame0": 1946,
+    "frame1": 1974,
+    "t0": 0.4,
+    "t1": 1.52,
+    "seconds": 1.12,
+    "frames": 29,
+    "events": {
+     "crouch_low": 0.6,
+     "extend_start": 0.84,
+     "pop": 1.104
+    },
+    "note": "for a heelflip, from standing; 25 pictures a second"
+   },
+   {
+    "segment": "rus_kf50",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_l": 0.12
+    },
+    "frame0": 5669,
+    "frame1": 5676,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.2,
+     "extend_start": 0.45,
+     "pop": 0.68,
+     "feet_off": 0.72
+    },
+    "note": "for a kickflip; photographs ten a second"
+   },
+   {
+    "segment": "gos_tre",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.02,
+     "elbow_r": 0.33,
+     "wrist_r": 0.56
+    },
+    "frame0": 528,
+    "frame1": 575,
+    "t0": 0.0,
+    "t1": 1.5667,
+    "seconds": 1.567,
+    "frames": 48,
+    "events": {
+     "crouch_low": 1.1333,
+     "extend_start": 1.3333,
+     "pop": 1.55
+    },
+    "note": "for a 360 flip"
+   },
+   {
+    "segment": "gos_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {},
+    "frame0": 5150,
+    "frame1": 5187,
+    "t0": 0.0,
+    "t1": 1.2333,
+    "seconds": 1.233,
+    "frames": 38,
+    "events": {
+     "crouch_low": 0.8,
+     "extend_start": 0.9667,
+     "pop": 1.2333
+    },
+    "note": "for an inward heelflip, from standing"
+   },
+   {
+    "segment": "gos_fsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "wrist_r": 0.25
+    },
+    "frame0": 7312,
+    "frame1": 7335,
+    "t0": 0.0,
+    "t1": 0.7667,
+    "seconds": 0.767,
+    "frames": 24,
+    "events": {
+     "crouch_low": 0.3333,
+     "extend_start": 0.5333,
+     "pop": 0.7667
+    },
+    "note": "for a frontside flip"
+   },
+   {
+    "segment": "gos_bsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.85,
+     "wrist_l": 0.54
+    },
+    "frame0": 3536,
+    "frame1": 3561,
+    "t0": 0.0,
+    "t1": 0.8333,
+    "seconds": 0.833,
+    "frames": 26,
+    "events": {
+     "crouch_low": 0.5333,
+     "extend_start": 0.6667,
+     "pop": 0.8333
+    },
+    "note": "for a backside flip"
+   },
+   {
+    "segment": "gos_fs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "wrist_l": 0.44,
+     "elbow_r": 0.03,
+     "wrist_r": 0.14
+    },
+    "frame0": 8222,
+    "frame1": 8257,
+    "t0": 0.0,
+    "t1": 1.1667,
+    "seconds": 1.167,
+    "frames": 36,
+    "events": {
+     "crouch_low": 0.8,
+     "extend_start": 1.0,
+     "pop": 1.1667
+    },
+    "note": "for a frontside 180"
+   },
+   {
+    "segment": "gos_fs180b",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "wrist_l": 0.03,
+     "wrist_r": 0.15
+    },
+    "frame0": 8330,
+    "frame1": 8362,
+    "t0": 0.0,
+    "t1": 1.0667,
+    "seconds": 1.067,
+    "frames": 33,
+    "events": {
+     "crouch_low": 0.6667,
+     "extend_start": 0.8667,
+     "pop": 1.0667
+    },
+    "note": "for a frontside 180"
+   },
+   {
+    "segment": "gos_bs180rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.17,
+     "wrist_l": 0.12,
+     "elbow_r": 0.25,
+     "wrist_r": 0.21
+    },
+    "frame0": 2444,
+    "frame1": 2467,
+    "t0": 0.0,
+    "t1": 0.7667,
+    "seconds": 0.767,
+    "frames": 24,
+    "events": {
+     "crouch_low": 0.3667,
+     "extend_start": 0.6,
+     "pop": 0.7667
+    },
+    "note": "for a backside 180"
+   },
+   {
+    "segment": "gos_fbs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.1,
+     "wrist_r": 0.14
+    },
+    "frame0": 1176,
+    "frame1": 1204,
+    "t0": 0.0,
+    "t1": 0.9333,
+    "seconds": 0.933,
+    "frames": 29,
+    "events": {
+     "crouch_low": 0.6,
+     "extend_start": 0.7667,
+     "pop": 0.9167
+    },
+    "note": "fakie, on the leading foot"
+   },
+   {
+    "segment": "gos_3shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.86,
+     "wrist_l": 0.73
+    },
+    "frame0": 2576,
+    "frame1": 2597,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 22,
+    "events": {
+     "crouch_low": 0.4,
+     "extend_start": 0.5333,
+     "pop": 0.7
+    },
+    "note": "for a 360 shove-it"
+   },
+   {
+    "segment": "gos_rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.07,
+     "wrist_l": 0.18,
+     "wrist_r": 0.14
+    },
+    "frame0": 8614,
+    "frame1": 8641,
+    "t0": 0.0,
+    "t1": 0.9,
+    "seconds": 0.9,
+    "frames": 28,
+    "events": {
+     "crouch_low": 0.5,
+     "extend_start": 0.6667,
+     "pop": 0.8833
+    },
+    "note": "for a shove-it"
+   },
+   {
+    "segment": "gos_indy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "wrist_r": 0.04
+    },
+    "frame0": 6628,
+    "frame1": 6658,
+    "t0": 0.0,
+    "t1": 0.8333,
+    "seconds": 0.833,
+    "frames": 26,
+    "events": {
+     "crouch_low": 0.5,
+     "extend_start": 0.6333,
+     "pop": 0.8167
+    },
+    "note": "very low, for a grab"
+   },
+   {
+    "segment": "man_vkf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.33,
+     "wrist_l": 0.25
+    },
+    "frame0": 20,
+    "frame1": 55,
+    "t0": 0.0,
+    "t1": 1.1664,
+    "seconds": 1.166,
+    "frames": 36,
+    "events": {
+     "crouch_low": 0.8664,
+     "extend_start": 1.0331,
+     "pop": 1.1664
+    },
+    "note": "for a varial kickflip"
+   },
+   {
+    "segment": "man_kf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.13,
+     "wrist_l": 0.13
+    },
+    "frame0": 225,
+    "frame1": 263,
+    "t0": 0.0,
+    "t1": 1.2663,
+    "seconds": 1.266,
+    "frames": 39,
+    "events": {
+     "crouch_low": 0.9331,
+     "extend_start": 1.133,
+     "pop": 1.2497
+    },
+    "note": "for a varial kickflip"
+   },
+   {
+    "segment": "man_sketchy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {},
+    "frame0": 385,
+    "frame1": 420,
+    "t0": 0.0,
+    "t1": 1.1664,
+    "seconds": 1.166,
+    "frames": 36,
+    "events": {
+     "crouch_low": 0.7998,
+     "extend_start": 0.9664,
+     "pop": 1.1497
+    },
+    "note": "for a varial kickflip"
+   },
+   {
+    "segment": "man_side",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.81,
+     "wrist_l": 0.81
+    },
+    "frame0": 0,
+    "frame1": 15,
+    "t0": 0.0,
+    "t1": 0.4999,
+    "seconds": 0.5,
+    "frames": 16,
+    "events": {
+     "crouch_low": 0.2,
+     "extend_start": 0.3666,
+     "pop": 0.4999
+    },
+    "note": "for a varial kickflip"
+   },
+   {
+    "segment": "tok_a",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04183-04229 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_04183-04229_video.webm"
+    },
+    "arms": {
+     "wrist_l": 0.25,
+     "elbow_r": 0.75,
+     "wrist_r": 0.62
+    },
+    "frame0": 14,
+    "frame1": 217,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.4,
+     "extend_start": 0.5379,
+     "pop": 0.6517
+    },
+    "note": "before big stairs; photographs"
+   },
+   {
+    "segment": "tok_c_in",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09889-09972_video.webm"
+    },
+    "arms": {
+     "elbow_r": 0.25,
+     "wrist_r": 0.25
+    },
+    "frame0": 60,
+    "frame1": 228,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.375,
+     "extend_start": 0.5417,
+     "pop": 0.65
+    },
+    "note": "before big stairs; photographs"
+   },
+   {
+    "segment": "oda_crook",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_l": 0.12,
+     "elbow_r": 0.25,
+     "wrist_r": 0.62
+    },
+    "frame0": 2986,
+    "frame1": 2993,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.2,
+     "extend_start": 0.4,
+     "pop": 0.66,
+     "feet_off": 0.72
+    },
+    "note": "before a ledge; photographs"
+   },
+   {
+    "segment": "nis5_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04475.jpg to 04507",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.33,
+     "wrist_r": 0.5
+    },
+    "frame0": 4475,
+    "frame1": 4480,
+    "t0": 0.0,
+    "t1": 0.5,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "crouch_low": 0.1,
+     "pop": 0.43,
+     "feet_off": 0.5
+    },
+    "note": "before stairs; photographs"
+   },
+   {
+    "segment": "brc_stair_kf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Re-Bruce",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by/2.5/",
+     "page": "https://archive.org/details/ReBruce"
+    },
+    "arms": {
+     "wrist_r": 0.11
+    },
+    "frame0": 1066,
+    "frame1": 1092,
+    "t0": 0.0,
+    "t1": 0.8675,
+    "seconds": 0.868,
+    "frames": 27,
+    "events": {
+     "crouch_low": 0.5005,
+     "extend_start": 0.6673,
+     "pop": 0.8509
+    },
+    "note": "before stairs, from ahead"
+   },
+   {
+    "segment": "pa2_fsnose",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 1.0,
+     "wrist_l": 1.0,
+     "elbow_r": 0.15,
+     "wrist_r": 0.08
+    },
+    "frame0": 1797,
+    "frame1": 1809,
+    "t0": 0.0,
+    "t1": 0.48,
+    "seconds": 0.48,
+    "frames": 13,
+    "events": {
+     "crouch_low": 0.16,
+     "extend_start": 0.36,
+     "pop": 0.468
+    },
+    "note": "before a ledge; front arm a guess"
+   },
+   {
+    "segment": "ilo_hm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "wrist_l": 0.05,
+     "elbow_r": 0.86,
+     "wrist_r": 0.91
+    },
+    "frame0": 5880,
+    "frame1": 5923,
+    "t0": 0.36,
+    "t1": 1.22,
+    "seconds": 0.86,
+    "frames": 44,
+    "events": {
+     "crouch_low": 0.5,
+     "extend_start": 0.62,
+     "pop": 0.854
+    },
+    "note": "before three tiers, back to the camera; back arm a guess"
+   },
+   {
+    "segment": "ilo_h3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_r": 0.75,
+     "wrist_r": 0.92
+    },
+    "frame0": 4084,
+    "frame1": 4107,
+    "t0": 0.0,
+    "t1": 0.46,
+    "seconds": 0.46,
+    "frames": 24,
+    "events": {
+     "crouch_low": 0.12,
+     "extend_start": 0.22,
+     "pop": 0.45
+    },
+    "note": "before three tiers, back to the camera; back arm a guess"
+   },
+   {
+    "segment": "high_ollie",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "My pulling off my highest ollie",
+     "author": "Samuel Walton",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/SamuelWaltonMypullingoffmyhighestollie"
+    },
+    "arms": {
+     "wrist_l": 0.07,
+     "elbow_r": 0.4,
+     "wrist_r": 0.2
+    },
+    "frame0": 937,
+    "frame1": 966,
+    "t0": 0.0,
+    "t1": 0.28,
+    "seconds": 0.28,
+    "frames": 15,
+    "events": {
+     "crouch_low": 0.04,
+     "extend_start": 0.08,
+     "pop": 0.275
+    },
+    "note": "for a high ollie"
+   },
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.04
+    },
+    "frame0": 3030,
+    "frame1": 3054,
+    "t0": 0.4004,
+    "t1": 1.2012,
+    "seconds": 0.801,
+    "frames": 25,
+    "events": {
+     "crouch_low": 0.4338,
+     "extend_start": 0.5672,
+     "pop": 0.7841
+    },
+    "note": "from standing"
+   },
+   {
+    "segment": "ele_ledge_man",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.33,
+     "wrist_l": 0.71
+    },
+    "frame0": 5460,
+    "frame1": 5480,
+    "t0": 0.0,
+    "t1": 0.6673,
+    "seconds": 0.667,
+    "frames": 21,
+    "events": {
+     "crouch_low": 0.367,
+     "extend_start": 0.5005,
+     "pop": 0.6507
+    },
+    "note": ""
+   },
+   {
+    "segment": "par_barrel2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.9,
+     "wrist_l": 0.9
+    },
+    "frame0": 2478,
+    "frame1": 2487,
+    "t0": 0.0,
+    "t1": 0.36,
+    "seconds": 0.36,
+    "frames": 10,
+    "events": {
+     "crouch_low": 0.06,
+     "extend_start": 0.14,
+     "pop": 0.34,
+     "wheels_off": 0.38
+    },
+    "note": "for a high ollie"
+   },
+   {
+    "segment": "ollie_c1",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 1.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_1.ogv"
+    },
+    "arms": {
+     "elbow_r": 0.3,
+     "wrist_r": 0.3
+    },
+    "frame0": 22,
+    "frame1": 31,
+    "t0": 0.0,
+    "t1": 0.375,
+    "seconds": 0.375,
+    "frames": 10,
+    "events": {
+     "crouch_low": 0.0833,
+     "extend_start": 0.1667,
+     "pop": 0.375
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_boardslide",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {},
+    "frame0": 5885,
+    "frame1": 5900,
+    "t0": 0.0,
+    "t1": 0.5005,
+    "seconds": 0.5,
+    "frames": 13,
+    "events": {
+     "crouch_low": 0.146,
+     "extend_start": 0.292,
+     "pop": 0.4901
+    },
+    "note": "chest square to travel"
+   },
+   {
+    "segment": "ele_tailslide",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 4852,
+    "frame1": 4881,
+    "t0": 0.0667,
+    "t1": 1.0344,
+    "seconds": 0.968,
+    "frames": 30,
+    "events": {
+     "crouch_start": 0.0,
+     "crouch_low": 0.634,
+     "extend_start": 0.7675,
+     "pop": 0.9677
+    },
+    "note": "from standing, chest square to travel"
+   },
+   {
+    "segment": "kenya_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {
+     "elbow_l": 0.09,
+     "wrist_l": 0.45,
+     "wrist_r": 0.14
+    },
+    "frame0": 50,
+    "frame1": 71,
+    "t0": 0.2667,
+    "t1": 0.9667,
+    "seconds": 0.7,
+    "frames": 22,
+    "events": {
+     "crouch_start": 0.0,
+     "crouch_low": 0.4333,
+     "extend_start": 0.5333,
+     "pop": 0.6833
+    },
+    "note": "from standing"
+   },
+   {
+    "segment": "shoveit_c",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Shove it.webm",
+     "author": "TheContreOfficial",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Shove_it.webm"
+    },
+    "arms": {
+     "wrist_r": 0.12
+    },
+    "frame0": 39,
+    "frame1": 67,
+    "t0": 0.32,
+    "t1": 1.24,
+    "seconds": 0.92,
+    "frames": 24,
+    "events": {
+     "crouch_start": 0.02,
+     "crouch_low": 0.56,
+     "extend_start": 0.68,
+     "pop": 0.9,
+     "feet_off": 0.92
+    },
+    "note": "from standing"
+   },
+   {
+    "segment": "par_static_ledge",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.35,
+     "wrist_l": 0.48,
+     "elbow_r": 0.04,
+     "wrist_r": 0.13
+    },
+    "frame0": 2884,
+    "frame1": 2906,
+    "t0": 0.16,
+    "t1": 1.04,
+    "seconds": 0.88,
+    "frames": 23,
+    "events": {
+     "crouch_start": 0.0,
+     "crouch_low": 0.56,
+     "extend_start": 0.72,
+     "pop": 0.86,
+     "wheels_off": 0.9
+    },
+    "note": "from standing; popped off the leading end"
+   },
+   {
+    "segment": "ele_white_man",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_r": 0.25
+    },
+    "frame0": 424,
+    "frame1": 447,
+    "t0": 0.0,
+    "t1": 0.7674,
+    "seconds": 0.767,
+    "frames": 24,
+    "events": {
+     "crouch_low": 0.3337,
+     "extend_start": 0.5672,
+     "pop": 0.7508,
+     "wheels_off": 0.7841
+    },
+    "note": ""
+   },
+   {
+    "segment": "par_barrel1",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.75,
+     "wrist_l": 0.75,
+     "wrist_r": 0.12
+    },
+    "frame0": 2390,
+    "frame1": 2397,
+    "t0": 0.0,
+    "t1": 0.28,
+    "seconds": 0.28,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.02,
+     "extend_start": 0.08,
+     "pop": 0.26,
+     "wheels_off": 0.3
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_boardslide2",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 5608,
+    "frame1": 5623,
+    "t0": 0.0,
+    "t1": 0.5005,
+    "seconds": 0.5,
+    "frames": 13,
+    "events": {
+     "crouch_low": 0.1668,
+     "extend_start": 0.292,
+     "pop": 0.5005
+    },
+    "note": ""
+   }
+  ],
+  "ollie": [
+   {
+    "segment": "ollie_c2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 2.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_2.ogv"
+    },
+    "arms": {
+     "wrist_r": 0.23
+    },
+    "frame0": 42,
+    "frame1": 67,
+    "t0": 0.1667,
+    "t1": 1.2083,
+    "seconds": 1.042,
+    "frames": 26,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.125,
+     "pop": 0.375,
+     "apex": 0.6458,
+     "touchdown": 0.8125,
+     "low": 1.0416
+    },
+    "note": "board 0.50 m up"
+   },
+   {
+    "segment": "par_barrel2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.32,
+     "wrist_l": 0.32,
+     "wrist_r": 0.07
+    },
+    "frame0": 2479,
+    "frame1": 2506,
+    "t0": 0.04,
+    "t1": 1.12,
+    "seconds": 1.08,
+    "frames": 28,
+    "events": {
+     "crouch_low": 0.02,
+     "extend_start": 0.1,
+     "pop": 0.3,
+     "wheels_off": 0.34,
+     "apex": 0.56,
+     "touchdown": 0.84,
+     "low": 1.08
+    },
+    "note": "0.60 m, over bollards, at speed"
+   },
+   {
+    "segment": "ollie_c1",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 1.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_1.ogv"
+    },
+    "arms": {
+     "elbow_r": 0.04,
+     "wrist_r": 0.04
+    },
+    "frame0": 24,
+    "frame1": 46,
+    "t0": 0.0833,
+    "t1": 1.0,
+    "seconds": 0.917,
+    "frames": 23,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.0834,
+     "pop": 0.2917,
+     "apex": 0.5209,
+     "touchdown": 0.7292,
+     "low": 0.9167
+    },
+    "note": "0.53 m"
+   },
+   {
+    "segment": "high_ollie",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "My pulling off my highest ollie",
+     "author": "Samuel Walton",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/SamuelWaltonMypullingoffmyhighestollie"
+    },
+    "arms": {
+     "elbow_l": 0.2,
+     "wrist_l": 0.23,
+     "elbow_r": 0.23,
+     "wrist_r": 0.03
+    },
+    "frame0": 939,
+    "frame1": 1026,
+    "t0": 0.04,
+    "t1": 0.82,
+    "seconds": 0.78,
+    "frames": 40,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.04,
+     "pop": 0.235,
+     "apex": 0.45,
+     "touchdown": 0.7
+    },
+    "note": "over a cone, still camera; front arm a guess from 1010"
+   },
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {},
+    "frame0": 3043,
+    "frame1": 3067,
+    "t0": 0.8342,
+    "t1": 1.635,
+    "seconds": 0.801,
+    "frames": 25,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1334,
+     "pop": 0.3503,
+     "wheels_off": 0.4004,
+     "apex": 0.5672,
+     "lock_in": 0.7841
+    },
+    "note": "on to a handrail"
+   },
+   {
+    "segment": "ele_ledge_man",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.19,
+     "wrist_l": 0.25
+    },
+    "frame0": 5471,
+    "frame1": 5486,
+    "t0": 0.367,
+    "t1": 0.8675,
+    "seconds": 0.501,
+    "frames": 16,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1335,
+     "pop": 0.2837,
+     "wheels_off": 0.3337,
+     "apex": 0.4338,
+     "touchdown": 0.5005
+    },
+    "note": "up on to a block"
+   },
+   {
+    "segment": "ele_white_man",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_r": 0.3
+    },
+    "frame0": 434,
+    "frame1": 456,
+    "t0": 0.3337,
+    "t1": 1.0677,
+    "seconds": 0.734,
+    "frames": 23,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2335,
+     "pop": 0.4171,
+     "wheels_off": 0.4504,
+     "apex": 0.6172,
+     "touchdown": 0.7174,
+     "manual_start": 0.734
+    },
+    "note": "up on to a block"
+   },
+   {
+    "segment": "par_barrel1",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.54,
+     "wrist_l": 0.54,
+     "wrist_r": 0.08
+    },
+    "frame0": 2390,
+    "frame1": 2402,
+    "t0": 0.0,
+    "t1": 0.48,
+    "seconds": 0.48,
+    "frames": 13,
+    "events": {
+     "crouch_low": 0.02,
+     "extend_start": 0.08,
+     "pop": 0.26,
+     "wheels_off": 0.3,
+     "apex": 0.48
+    },
+    "note": "not landed: up to the apex"
+   }
+  ],
+  "kickflip": [
+   {
+    "segment": "kickflip_c",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Kickflip.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kickflip.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "wrist_l": 0.06,
+     "wrist_r": 0.06
+    },
+    "frame0": 66,
+    "frame1": 97,
+    "t0": 0.0417,
+    "t1": 1.3333,
+    "seconds": 1.292,
+    "frames": 32,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.125,
+     "pop": 0.375,
+     "feet_off": 0.4583,
+     "apex": 0.625,
+     "catch": 0.75,
+     "touchdown": 0.8541,
+     "low": 1.0,
+     "upright": 1.2916
+    },
+    "note": "flat ground, best"
+   },
+   {
+    "segment": "rus_kf50",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_l": 0.09
+    },
+    "frame0": 5671,
+    "frame1": 5681,
+    "t0": 0.2,
+    "t1": 1.2,
+    "seconds": 1.0,
+    "frames": 11,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.25,
+     "pop": 0.48,
+     "feet_off": 0.52,
+     "apex": 0.7,
+     "catch": 0.93,
+     "lock_in": 0.98
+    },
+    "note": "on to a ledge; photographs"
+   },
+   {
+    "segment": "brc_stair_kf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Re-Bruce",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by/2.5/",
+     "page": "https://archive.org/details/ReBruce"
+    },
+    "arms": {
+     "wrist_l": 0.13,
+     "elbow_r": 0.37,
+     "wrist_r": 0.46
+    },
+    "frame0": 1081,
+    "frame1": 1126,
+    "t0": 0.5005,
+    "t1": 2.002,
+    "seconds": 1.501,
+    "frames": 46,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1668,
+     "pop": 0.3504,
+     "feet_off": 0.4004,
+     "apex": 0.6006,
+     "catch": 0.8008,
+     "touchdown": 1.1445,
+     "low": 1.5015
+    },
+    "note": "down six stairs, from ahead"
+   },
+   {
+    "segment": "tok_a",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04183-04229 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_04183-04229_video.webm"
+    },
+    "arms": {
+     "wrist_l": 0.25,
+     "elbow_r": 0.25,
+     "wrist_r": 0.25
+    },
+    "frame0": 130,
+    "frame1": 333,
+    "t0": 0.4,
+    "t1": 1.1,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1379,
+     "pop": 0.2517,
+     "feet_off": 0.3276,
+     "apex": 0.5,
+     "catch": 0.5862,
+     "lock_in": 0.6621
+    },
+    "note": "on to a handrail; photographs"
+   },
+   {
+    "segment": "gos_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.12,
+     "wrist_r": 0.2
+    },
+    "frame0": 4526,
+    "frame1": 4573,
+    "t0": 0.0,
+    "t1": 0.8,
+    "seconds": 0.8,
+    "frames": 25,
+    "events": {
+     "pop": 0.25,
+     "feet_off": 0.2833,
+     "apex": 0.4833,
+     "catch": 0.7,
+     "touchdown": 0.7833
+    },
+    "note": "flat ground, leaning back: goes wrong after it"
+   },
+   {
+    "segment": "vans_bs",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Vans Shop Riot 2014 - Czech Rep. & Slovakia - Teaser.webm",
+     "author": "Vans Europe",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vans_Shop_Riot_2014_-_Czech_Rep._%26_Slovakia_-_Teaser.webm"
+    },
+    "arms": {
+     "elbow_l": 1.0,
+     "wrist_l": 0.86
+    },
+    "frame0": 828,
+    "frame1": 841,
+    "t0": 0.0,
+    "t1": 0.52,
+    "seconds": 0.52,
+    "frames": 14,
+    "events": {
+     "pop": 0.06,
+     "feet_off": 0.12,
+     "apex": 0.32,
+     "catch": 0.4,
+     "lock_in": 0.52
+    },
+    "note": "on to a flat bar; arms partly hidden"
+   },
+   {
+    "segment": "oda_flip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 2941,
+    "frame1": 2949,
+    "t0": 0.0,
+    "t1": 0.8,
+    "seconds": 0.8,
+    "frames": 9,
+    "events": {
+     "catch": 0.1,
+     "touchdown": 0.33,
+     "low": 0.5,
+     "upright": 0.8
+    },
+    "note": "from the catch; photographs"
+   },
+   {
+    "segment": "ele_white_kfout",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_r": 0.04
+    },
+    "frame0": 474,
+    "frame1": 522,
+    "t0": 0.0,
+    "t1": 1.6016,
+    "seconds": 1.602,
+    "frames": 49,
+    "events": {
+     "pop": 0.1835,
+     "feet_off": 0.2503,
+     "apex": 0.367,
+     "catch": 0.5505,
+     "touchdown": 0.684,
+     "low": 0.9676,
+     "upright": 1.6016
+    },
+    "note": "out of a manual, down one block"
+   },
+   {
+    "segment": "may_white_kf50",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.05,
+     "wrist_l": 0.09
+    },
+    "frame0": 3623,
+    "frame1": 3650,
+    "t0": 0.2085,
+    "t1": 1.0844,
+    "seconds": 0.876,
+    "frames": 22,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1252,
+     "pop": 0.3546,
+     "feet_off": 0.3963,
+     "apex": 0.6257,
+     "catch": 0.7508,
+     "lock_in": 0.8655
+    },
+    "note": "off a bank on to a fence"
+   }
+  ],
+  "flip_to_manual": [
+   {
+    "segment": "kenya_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {
+     "elbow_l": 0.27,
+     "wrist_l": 0.55
+    },
+    "frame0": 63,
+    "frame1": 84,
+    "t0": 0.7,
+    "t1": 1.4,
+    "seconds": 0.7,
+    "frames": 22,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1,
+     "pop": 0.25,
+     "feet_off": 0.3333,
+     "catch": 0.6167,
+     "touchdown": 0.6667,
+     "manual_start": 0.7
+    },
+    "note": "on to a low pad; the board in the air is grade C"
+   }
+  ],
+  "shoveit": [
+   {
+    "segment": "shoveit_c",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Shove it.webm",
+     "author": "TheContreOfficial",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Shove_it.webm"
+    },
+    "arms": {
+     "wrist_r": 0.12
+    },
+    "frame0": 39,
+    "frame1": 96,
+    "t0": 0.32,
+    "t1": 2.2,
+    "seconds": 1.88,
+    "frames": 48,
+    "events": {
+     "crouch_start": 0.02,
+     "crouch_low": 0.56,
+     "extend_start": 0.68,
+     "pop": 0.9,
+     "feet_off": 0.92,
+     "apex": 1.08,
+     "catch": 1.2,
+     "touchdown": 1.28,
+     "back_foot_on": 1.34,
+     "low": 1.48,
+     "upright": 1.88
+    },
+    "note": "pop shove-it"
+   },
+   {
+    "segment": "gos_rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.07,
+     "wrist_l": 0.19,
+     "elbow_r": 0.04,
+     "wrist_r": 0.26
+    },
+    "frame0": 8629,
+    "frame1": 8655,
+    "t0": 0.5,
+    "t1": 1.3667,
+    "seconds": 0.867,
+    "frames": 27,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1667,
+     "pop": 0.3833,
+     "feet_off": 0.4333,
+     "apex": 0.5333,
+     "catch": 0.7,
+     "touchdown": 0.7333,
+     "revert_start": 0.8667
+    },
+    "note": "backside pop shove-it, landed tail first"
+   }
+  ],
+  "landing": [
+   {
+    "segment": "ollie_c2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 2.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_2.ogv"
+    },
+    "arms": {},
+    "frame0": 61,
+    "frame1": 75,
+    "t0": 0.9583,
+    "t1": 1.5417,
+    "seconds": 0.583,
+    "frames": 15,
+    "events": {
+     "touchdown": 0.0209,
+     "low": 0.25
+    },
+    "note": ""
+   },
+   {
+    "segment": "kickflip_c",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Kickflip.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kickflip.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.17
+    },
+    "frame0": 86,
+    "frame1": 97,
+    "t0": 0.875,
+    "t1": 1.3333,
+    "seconds": 0.458,
+    "frames": 12,
+    "events": {
+     "touchdown": 0.0208,
+     "low": 0.1667,
+     "upright": 0.4583
+    },
+    "note": ""
+   },
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.56,
+     "wrist_l": 0.74,
+     "elbow_r": 0.09,
+     "wrist_r": 0.12
+    },
+    "frame0": 3085,
+    "frame1": 3118,
+    "t0": 2.2356,
+    "t1": 3.3367,
+    "seconds": 1.101,
+    "frames": 34,
+    "events": {
+     "touchdown": 0.0167,
+     "low": 0.2335,
+     "upright": 1.1011
+    },
+    "note": "drop from a rail"
+   },
+   {
+    "segment": "par_barrel2",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {},
+    "frame0": 2500,
+    "frame1": 2514,
+    "t0": 0.88,
+    "t1": 1.44,
+    "seconds": 0.56,
+    "frames": 15,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.24,
+     "upright": 0.56
+    },
+    "note": "looks back at the camera"
+   },
+   {
+    "segment": "pa2_flip",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.13
+    },
+    "frame0": 1985,
+    "frame1": 1999,
+    "t0": 1.96,
+    "t1": 2.52,
+    "seconds": 0.56,
+    "frames": 15,
+    "events": {
+     "touchdown": 0.032,
+     "low": 0.2,
+     "upright": 0.56
+    },
+    "note": "heelflip, flat ground; both arms seen"
+   },
+   {
+    "segment": "pa2_ntail",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_r": 0.07,
+     "wrist_r": 0.5
+    },
+    "frame0": 2136,
+    "frame1": 2149,
+    "t0": 1.76,
+    "t1": 2.28,
+    "seconds": 0.52,
+    "frames": 14,
+    "events": {
+     "touchdown": 0.024,
+     "low": 0.16,
+     "upright": 0.52
+    },
+    "note": "off a ledge"
+   },
+   {
+    "segment": "pa2_fsnose",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.5,
+     "wrist_l": 0.75,
+     "wrist_r": 0.06
+    },
+    "frame0": 1827,
+    "frame1": 1842,
+    "t0": 1.2,
+    "t1": 1.8,
+    "seconds": 0.6,
+    "frames": 16,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.12,
+     "upright": 0.6
+    },
+    "note": "off a ledge; front arm a guess"
+   },
+   {
+    "segment": "man_vkf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {},
+    "frame0": 69,
+    "frame1": 84,
+    "t0": 1.6329,
+    "t1": 2.1328,
+    "seconds": 0.5,
+    "frames": 16,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.1,
+     "upright": 0.4999
+    },
+    "note": "varial kickflip, flat ground"
+   },
+   {
+    "segment": "gos_fs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.18,
+     "wrist_r": 0.12
+    },
+    "frame0": 8266,
+    "frame1": 8282,
+    "t0": 1.4667,
+    "t1": 2.0,
+    "seconds": 0.533,
+    "frames": 17,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.1666,
+     "upright": 0.5333
+    },
+    "note": "rides away fakie"
+   },
+   {
+    "segment": "gos_fsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.27,
+     "wrist_l": 0.55
+    },
+    "frame0": 7346,
+    "frame1": 7356,
+    "t0": 1.1333,
+    "t1": 1.4667,
+    "seconds": 0.333,
+    "frames": 11,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.1334,
+     "upright": 0.3334
+    },
+    "note": "rides away fakie"
+   },
+   {
+    "segment": "gos_tre",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.33,
+     "wrist_r": 0.4
+    },
+    "frame0": 588,
+    "frame1": 602,
+    "t0": 2.0,
+    "t1": 2.4667,
+    "seconds": 0.467,
+    "frames": 15,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.1333,
+     "upright": 0.4667
+    },
+    "note": ""
+   },
+   {
+    "segment": "gos_fbs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.17,
+     "wrist_r": 0.25
+    },
+    "frame0": 1215,
+    "frame1": 1226,
+    "t0": 1.3,
+    "t1": 1.6667,
+    "seconds": 0.367,
+    "frames": 12,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.1333,
+     "upright": 0.3667
+    },
+    "note": "half cab"
+   },
+   {
+    "segment": "oda_crook",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.1,
+     "wrist_r": 0.4
+    },
+    "frame0": 3000,
+    "frame1": 3009,
+    "t0": 1.4,
+    "t1": 2.3,
+    "seconds": 0.9,
+    "frames": 10,
+    "events": {
+     "touchdown": 0.08,
+     "low": 0.35,
+     "upright": 0.9
+    },
+    "note": "off a ledge; photographs"
+   },
+   {
+    "segment": "oda_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 2977,
+    "frame1": 2981,
+    "t0": 0.7,
+    "t1": 1.1,
+    "seconds": 0.4,
+    "frames": 5,
+    "events": {
+     "touchdown": 0.02,
+     "low": 0.15,
+     "upright": 0.4
+    },
+    "note": "off a ledge; photographs"
+   },
+   {
+    "segment": "rus_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.62,
+     "wrist_r": 0.5
+    },
+    "frame0": 5570,
+    "frame1": 5577,
+    "t0": 0.8,
+    "t1": 1.5,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "touchdown": 0.07,
+     "low": 0.35,
+     "upright": 0.7
+    },
+    "note": "off a ledge; photographs"
+   },
+   {
+    "segment": "rus_tail",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_r": 0.25
+    },
+    "frame0": 5707,
+    "frame1": 5714,
+    "t0": 0.4,
+    "t1": 1.1,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "touchdown": 0.04,
+     "low": 0.25,
+     "hand_down": 0.25,
+     "upright": 0.7
+    },
+    "note": "off a ledge, hand down; photographs"
+   },
+   {
+    "segment": "rus_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_r": 0.43
+    },
+    "frame0": 5626,
+    "frame1": 5632,
+    "t0": 0.6,
+    "t1": 1.2,
+    "seconds": 0.6,
+    "frames": 7,
+    "events": {
+     "touchdown": 0.07,
+     "low": 0.25,
+     "upright": 0.6
+    },
+    "note": "on a bank; photographs"
+   },
+   {
+    "segment": "oda_flip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 2944,
+    "frame1": 2949,
+    "t0": 0.3,
+    "t1": 0.8,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "touchdown": 0.03,
+     "low": 0.2,
+     "upright": 0.5
+    },
+    "note": "kickflip; photographs"
+   },
+   {
+    "segment": "gos_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "wrist_l": 0.17,
+     "wrist_r": 0.11
+    },
+    "frame0": 5199,
+    "frame1": 5216,
+    "t0": 1.6333,
+    "t1": 2.2,
+    "seconds": 0.567,
+    "frames": 18,
+    "events": {
+     "touchdown": 0.0167,
+     "low": 0.2,
+     "upright": 0.5667
+    },
+    "note": ""
+   },
+   {
+    "segment": "gos_bsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.55,
+     "wrist_r": 0.55
+    },
+    "frame0": 3574,
+    "frame1": 3604,
+    "t0": 1.2667,
+    "t1": 2.2667,
+    "seconds": 1.0,
+    "frames": 31,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.4,
+     "upright": 1.0
+    },
+    "note": "rides away fakie"
+   },
+   {
+    "segment": "gos_3shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.19,
+     "wrist_l": 0.33
+    },
+    "frame0": 2608,
+    "frame1": 2634,
+    "t0": 1.0667,
+    "t1": 1.9333,
+    "seconds": 0.867,
+    "frames": 27,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.2,
+     "upright": 0.8666
+    },
+    "note": ""
+   },
+   {
+    "segment": "gos_indy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {},
+    "frame0": 6688,
+    "frame1": 6732,
+    "t0": 1.3333,
+    "t1": 2.0667,
+    "seconds": 0.733,
+    "frames": 23,
+    "events": {
+     "release": -0.0166,
+     "touchdown": 0.0,
+     "low": 0.1834,
+     "upright": 0.7334
+    },
+    "note": "low, hand released on landing"
+   },
+   {
+    "segment": "vans_bs",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Vans Shop Riot 2014 - Czech Rep. & Slovakia - Teaser.webm",
+     "author": "Vans Europe",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vans_Shop_Riot_2014_-_Czech_Rep._%26_Slovakia_-_Teaser.webm"
+    },
+    "arms": {
+     "elbow_l": 0.38,
+     "wrist_l": 0.38,
+     "elbow_r": 0.23,
+     "wrist_r": 0.31
+    },
+    "frame0": 852,
+    "frame1": 864,
+    "t0": 0.96,
+    "t1": 1.44,
+    "seconds": 0.48,
+    "frames": 13,
+    "events": {
+     "touchdown": 0.02,
+     "low": 0.2,
+     "upright": 0.48
+    },
+    "note": "off a bar"
+   },
+   {
+    "segment": "dt96_ride",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0096.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0096.webm"
+    },
+    "arms": {
+     "elbow_l": 0.06,
+     "elbow_r": 0.06
+    },
+    "frame0": 365,
+    "frame1": 381,
+    "t0": 0.04,
+    "t1": 0.68,
+    "seconds": 0.64,
+    "frames": 17,
+    "events": {
+     "touchdown": 0.02,
+     "low": 0.48
+    },
+    "note": "down the slope of a spine, arms out wide, low in the transition"
+   },
+   {
+    "segment": "dt22_melon",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_l": 0.8,
+     "wrist_l": 0.35,
+     "wrist_r": 0.05
+    },
+    "frame0": 126,
+    "frame1": 145,
+    "t0": 0.6,
+    "t1": 1.36,
+    "seconds": 0.76,
+    "frames": 20,
+    "events": {
+     "touchdown": 0.02,
+     "low": 0.28,
+     "upright": 0.76
+    },
+    "note": "down a wall after an air, very low"
+   },
+   {
+    "segment": "ollie_c1",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ollie 1.ogv",
+     "author": "Medvedev",
+     "licence": "CC BY-SA 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ollie_1.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.22,
+     "wrist_l": 0.22
+    },
+    "frame0": 41,
+    "frame1": 49,
+    "t0": 0.7917,
+    "t1": 1.125,
+    "seconds": 0.333,
+    "frames": 9,
+    "events": {
+     "touchdown": 0.0208,
+     "low": 0.2083
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_boardslide",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.06,
+     "elbow_r": 0.62,
+     "wrist_r": 0.44
+    },
+    "frame0": 5953,
+    "frame1": 5972,
+    "t0": 2.294,
+    "t1": 2.9196,
+    "seconds": 0.626,
+    "frames": 16,
+    "events": {
+     "touchdown": 0.0104,
+     "low": 0.3545,
+     "upright": 0.6256
+    },
+    "note": ""
+   },
+   {
+    "segment": "ele_white_kfout",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_r": 0.03
+    },
+    "frame0": 494,
+    "frame1": 522,
+    "t0": 0.6673,
+    "t1": 1.6016,
+    "seconds": 0.934,
+    "frames": 29,
+    "events": {
+     "touchdown": 0.0167,
+     "low": 0.3003,
+     "upright": 0.9343
+    },
+    "note": ""
+   },
+   {
+    "segment": "ele_tailslide",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_r": 0.14
+    },
+    "frame0": 4911,
+    "frame1": 4932,
+    "t0": 2.0354,
+    "t1": 2.7361,
+    "seconds": 0.701,
+    "frames": 22,
+    "events": {
+     "touchdown": 0.0166,
+     "low": 0.3003,
+     "upright": 0.7007
+    },
+    "note": ""
+   },
+   {
+    "segment": "shoveit_c",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Shove it.webm",
+     "author": "TheContreOfficial",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Shove_it.webm"
+    },
+    "arms": {},
+    "frame0": 78,
+    "frame1": 96,
+    "t0": 1.6,
+    "t1": 2.2,
+    "seconds": 0.6,
+    "frames": 16,
+    "events": {
+     "touchdown": 0.0,
+     "back_foot_on": 0.06,
+     "low": 0.2,
+     "upright": 0.6
+    },
+    "note": ""
+   },
+   {
+    "segment": "kenya_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {
+     "elbow_l": 0.19,
+     "wrist_l": 0.19,
+     "wrist_r": 0.06
+    },
+    "frame0": 123,
+    "frame1": 138,
+    "t0": 2.7,
+    "t1": 3.2,
+    "seconds": 0.5,
+    "frames": 16,
+    "events": {
+     "drop_touchdown": 0.0,
+     "low": 0.1333
+    },
+    "note": "small drop"
+   },
+   {
+    "segment": "par_ledge_land",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_r": 0.14,
+     "wrist_r": 0.18
+    },
+    "frame0": 2945,
+    "frame1": 2966,
+    "t0": 0.0,
+    "t1": 0.84,
+    "seconds": 0.84,
+    "frames": 22,
+    "events": {
+     "touchdown": 0.02,
+     "low": 0.24,
+     "upright": 0.84
+    },
+    "note": "after a half turn"
+   }
+  ],
+  "landing_big": [
+   {
+    "segment": "tok_c_out",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09889-09972_video.webm"
+    },
+    "arms": {
+     "wrist_r": 0.25
+    },
+    "frame0": 492,
+    "frame1": 660,
+    "t0": 0.0,
+    "t1": 0.7,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "low": 0.1,
+     "hand_near_ground": 0.1,
+     "upright": 0.6167
+    },
+    "note": "down stairs, very low, hand near the ground; photographs"
+   },
+   {
+    "segment": "tok_a",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04183-04229 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_04183-04229_video.webm"
+    },
+    "arms": {
+     "elbow_r": 0.17,
+     "wrist_r": 0.5
+    },
+    "frame0": 449,
+    "frame1": 768,
+    "t0": 1.5,
+    "t1": 2.6,
+    "seconds": 1.1,
+    "frames": 12,
+    "events": {
+     "touchdown": 0.0241,
+     "low": 0.3,
+     "upright": 1.0034,
+     "arms_up": 0.6
+    },
+    "note": "down stairs off a handrail; photographs"
+   },
+   {
+    "segment": "rus_kf50",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5685,
+    "frame1": 5692,
+    "t0": 1.6,
+    "t1": 2.3,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "touchdown": 0.04,
+     "low": 0.25,
+     "upright": 0.7
+    },
+    "note": "off a hubba; photographs"
+   },
+   {
+    "segment": "rus_360shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5594,
+    "frame1": 5602,
+    "t0": 0.3,
+    "t1": 1.1,
+    "seconds": 0.8,
+    "frames": 9,
+    "events": {
+     "touchdown": 0.08,
+     "low": 0.45,
+     "upright": 0.8
+    },
+    "note": "down stairs; photographs"
+   },
+   {
+    "segment": "oda_land",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.33,
+     "wrist_r": 0.67
+    },
+    "frame0": 2925,
+    "frame1": 2936,
+    "t0": 0.0,
+    "t1": 1.1,
+    "seconds": 1.1,
+    "frames": 12,
+    "events": {
+     "fall": 0.1,
+     "touchdown": 0.29,
+     "low": 0.53,
+     "upright": 0.95
+    },
+    "note": "down stairs; photographs"
+   },
+   {
+    "segment": "oda_stair",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_l": 0.57,
+     "elbow_r": 0.14,
+     "wrist_r": 0.14
+    },
+    "frame0": 2959,
+    "frame1": 2965,
+    "t0": 0.0,
+    "t1": 0.6,
+    "seconds": 0.6,
+    "frames": 7,
+    "events": {
+     "touchdown": 0.03,
+     "low": 0.3
+    },
+    "note": "down stairs, off-axis; photographs"
+   },
+   {
+    "segment": "tok_b_out",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09322-09370 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09322-09370_video.webm"
+    },
+    "arms": {
+     "wrist_l": 0.14,
+     "wrist_r": 0.14
+    },
+    "frame0": 300,
+    "frame1": 444,
+    "t0": 0.0,
+    "t1": 0.6,
+    "seconds": 0.6,
+    "frames": 7,
+    "events": {
+     "low": 0.075,
+     "carve_toe": 0.3
+    },
+    "note": "off a hubba; photographs"
+   },
+   {
+    "segment": "nis5_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04475.jpg to 04507",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_r": 0.2
+    },
+    "frame0": 4486,
+    "frame1": 4490,
+    "t0": 1.1,
+    "t1": 1.5,
+    "seconds": 0.4,
+    "frames": 5,
+    "events": {
+     "touchdown": 0.08,
+     "low": 0.3,
+     "board_tips": 0.4
+    },
+    "note": "down stairs, tips over; photographs"
+   },
+   {
+    "segment": "brc_stair_kf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Re-Bruce",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by/2.5/",
+     "page": "https://archive.org/details/ReBruce"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "wrist_l": 0.5,
+     "elbow_r": 0.41,
+     "wrist_r": 0.41
+    },
+    "frame0": 1115,
+    "frame1": 1146,
+    "t0": 1.635,
+    "t1": 2.6693,
+    "seconds": 1.034,
+    "frames": 32,
+    "events": {
+     "touchdown": 0.01,
+     "low": 0.367,
+     "hand_down": 0.4671
+    },
+    "note": "six stairs, very low, hand behind"
+   },
+   {
+    "segment": "ilo_nm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.68,
+     "wrist_l": 0.64,
+     "elbow_r": 0.04
+    },
+    "frame0": 321,
+    "frame1": 345,
+    "t0": 2.38,
+    "t1": 2.86,
+    "seconds": 0.48,
+    "frames": 25,
+    "events": {
+     "touchdown": 0.01,
+     "low": 0.26
+    },
+    "note": "down a tier after a nollie kickflip, low; 50 pictures a second; film ends at the bottom"
+   },
+   {
+    "segment": "ilo_h3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.82,
+     "wrist_l": 0.91,
+     "elbow_r": 0.27,
+     "wrist_r": 0.09
+    },
+    "frame0": 4140,
+    "frame1": 4150,
+    "t0": 1.12,
+    "t1": 1.32,
+    "seconds": 0.2,
+    "frames": 11,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.2
+    },
+    "note": "down three tiers: straight legs, then down; slides out after it; 50 pictures a second"
+   },
+   {
+    "segment": "may_stair_land",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.06,
+     "wrist_l": 0.09
+    },
+    "frame0": 560,
+    "frame1": 598,
+    "t0": 0.0,
+    "t1": 1.293,
+    "seconds": 1.293,
+    "frames": 32,
+    "events": {
+     "air": 0.0,
+     "touchdown": 0.3337,
+     "low": 0.6256,
+     "upright": 1.293
+    },
+    "note": "down about eleven stairs, last metre of the fall included"
+   }
+  ],
+  "landing_sketchy": [
+   {
+    "segment": "may_white_dropin",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.22
+    },
+    "frame0": 3662,
+    "frame1": 3706,
+    "t0": 0.0834,
+    "t1": 1.5432,
+    "seconds": 1.46,
+    "frames": 36,
+    "events": {
+     "off": 0.0,
+     "reentry": 0.4171,
+     "touchdown": 0.5005,
+     "low": 0.7925,
+     "upright": 1.4598
+    },
+    "note": "back into a bank off a fence, feet side by side, then set right"
+   },
+   {
+    "segment": "ilo_hm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.63,
+     "wrist_l": 0.3,
+     "elbow_r": 0.08,
+     "wrist_r": 0.08
+    },
+    "frame0": 5955,
+    "frame1": 6052,
+    "t0": 1.86,
+    "t1": 3.8,
+    "seconds": 1.94,
+    "frames": 98,
+    "events": {
+     "touchdown": 0.016,
+     "hand_down": 0.22,
+     "low": 0.38,
+     "hand_off": 0.76,
+     "upright": 1.82
+    },
+    "note": "both hands go down, round on the toe side on all fours, rises, rolls on; 50 pictures a second"
+   },
+   {
+    "segment": "man_sketchy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.23,
+     "wrist_l": 0.23
+    },
+    "frame0": 432,
+    "frame1": 444,
+    "t0": 1.5663,
+    "t1": 1.9662,
+    "seconds": 0.4,
+    "frames": 13,
+    "events": {
+     "touchdown": 0.0,
+     "foot_slips": 0.1666,
+     "board_tips": 0.3666
+    },
+    "note": "the front foot slips off the board"
+   },
+   {
+    "segment": "man_side",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.25
+    },
+    "frame0": 28,
+    "frame1": 31,
+    "t0": 0.9331,
+    "t1": 1.0331,
+    "seconds": 0.1,
+    "frames": 4,
+    "events": {
+     "touchdown": 0.0
+    },
+    "note": "the front foot goes to the ground"
+   },
+   {
+    "segment": "gos_slip",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.8,
+     "wrist_l": 0.4
+    },
+    "frame0": 1574,
+    "frame1": 1578,
+    "t0": 1.1333,
+    "t1": 1.2667,
+    "seconds": 0.133,
+    "frames": 5,
+    "events": {
+     "touchdown": 0.0
+    },
+    "note": "the back foot slips; timing only"
+   },
+   {
+    "segment": "may_rail_fakie",
+    "open": false,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.15
+    },
+    "frame0": 5673,
+    "frame1": 5688,
+    "t0": 0.1251,
+    "t1": 0.6256,
+    "seconds": 0.501,
+    "frames": 13,
+    "events": {
+     "touchdown": 0.0,
+     "low": 0.2503
+    },
+    "note": "very low"
+   },
+   {
+    "segment": "ilo_save",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.78,
+     "wrist_l": 0.57,
+     "elbow_r": 0.11,
+     "wrist_r": 0.11
+    },
+    "frame0": 2983,
+    "frame1": 3019,
+    "t0": 0.0,
+    "t1": 1.44,
+    "seconds": 1.44,
+    "frames": 37,
+    "events": {
+     "hand_down": 0.2,
+     "hand_up": 0.6,
+     "upright": 1.44
+    },
+    "note": "hand down and up; rough"
+   }
+  ],
+  "fifty_fifty": [
+   {
+    "segment": "ele_rail_ollie",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.12,
+     "wrist_l": 0.12
+    },
+    "frame0": 3066,
+    "frame1": 3081,
+    "t0": 1.6016,
+    "t1": 2.1021,
+    "seconds": 0.501,
+    "frames": 16,
+    "events": {
+     "lock_in": 0.0167,
+     "grind_low": 0.2002,
+     "off": 0.4838
+    },
+    "note": "down a handrail"
+   },
+   {
+    "segment": "may_white_kf50",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {},
+    "frame0": 3648,
+    "frame1": 3662,
+    "t0": 1.0427,
+    "t1": 1.5015,
+    "seconds": 0.459,
+    "frames": 12,
+    "events": {
+     "lock_in": 0.0313,
+     "grind_mid": 0.2086,
+     "off": 0.4588
+    },
+    "note": "along a fence"
+   },
+   {
+    "segment": "rus_kf50",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5680,
+    "frame1": 5684,
+    "t0": 1.1,
+    "t1": 1.5,
+    "seconds": 0.4,
+    "frames": 5,
+    "events": {
+     "catch": 0.03,
+     "lock_in": 0.08,
+     "grind_mid": 0.2,
+     "off": 0.36
+    },
+    "note": "down a hubba, from a kickflip; photographs"
+   },
+   {
+    "segment": "oda_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_l": 0.4,
+     "wrist_l": 0.2
+    },
+    "frame0": 2972,
+    "frame1": 2976,
+    "t0": 0.2,
+    "t1": 0.6,
+    "seconds": 0.4,
+    "frames": 5,
+    "events": {
+     "lock_in": 0.0,
+     "grind_mid": 0.15,
+     "off": 0.36
+    },
+    "note": "backside, on a ledge; photographs"
+   },
+   {
+    "segment": "dt99_grind",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0099.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0099.webm"
+    },
+    "arms": {
+     "elbow_r": 0.23,
+     "wrist_r": 0.77
+    },
+    "frame0": 113,
+    "frame1": 125,
+    "t0": 0.6,
+    "t1": 1.08,
+    "seconds": 0.48,
+    "frames": 13,
+    "events": {
+     "lock_in": 0.0,
+     "grind_mid": 0.2,
+     "nose_lift": 0.48
+    },
+    "note": "frontside, along a ledge; back arm a guess"
+   },
+   {
+    "segment": "rus_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_l": 0.25,
+     "wrist_l": 0.25,
+     "elbow_r": 0.25,
+     "wrist_r": 0.25
+    },
+    "frame0": 5562,
+    "frame1": 5565,
+    "t0": 0.0,
+    "t1": 0.3,
+    "seconds": 0.3,
+    "frames": 4,
+    "events": {
+     "grind_mid": 0.1,
+     "nose_lift": 0.26
+    },
+    "note": "frontside, up a ledge; photographs"
+   },
+   {
+    "segment": "tok_c_grind",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09889-09972_video.webm"
+    },
+    "arms": {},
+    "frame0": 348,
+    "frame1": 420,
+    "t0": 0.2,
+    "t1": 0.5,
+    "seconds": 0.3,
+    "frames": 4,
+    "events": {
+     "lock_in": 0.0083,
+     "grind_mid": 0.15,
+     "off": 0.2792
+    },
+    "note": "backwards, down a ledge; photographs"
+   },
+   {
+    "segment": "par_static_ledge",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.39,
+     "wrist_l": 0.3
+    },
+    "frame0": 2912,
+    "frame1": 2934,
+    "t0": 1.28,
+    "t1": 2.16,
+    "seconds": 0.88,
+    "frames": 23,
+    "events": {
+     "lock_in": 0.02,
+     "grind_low": 0.16,
+     "exit_pop": 0.88
+    },
+    "note": "along a ledge"
+   }
+  ],
+  "boardslide": [
+   {
+    "segment": "tok_b_slide",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09322-09370 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09322-09370_video.webm"
+    },
+    "arms": {},
+    "frame0": 156,
+    "frame1": 228,
+    "t0": 0.0,
+    "t1": 0.3,
+    "seconds": 0.3,
+    "frames": 4,
+    "events": {
+     "slide": 0.0375,
+     "turn_out": 0.2,
+     "off": 0.2875
+    },
+    "note": "pivots all the way; photographs"
+   },
+   {
+    "segment": "vans_bs",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Vans Shop Riot 2014 - Czech Rep. & Slovakia - Teaser.webm",
+     "author": "Vans Europe",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vans_Shop_Riot_2014_-_Czech_Rep._%26_Slovakia_-_Teaser.webm"
+    },
+    "arms": {
+     "elbow_l": 0.76,
+     "wrist_l": 0.72,
+     "elbow_r": 0.44,
+     "wrist_r": 0.44
+    },
+    "frame0": 829,
+    "frame1": 853,
+    "t0": 0.04,
+    "t1": 1.0,
+    "seconds": 0.96,
+    "frames": 25,
+    "events": {
+     "pop": 0.02,
+     "feet_off": 0.08,
+     "apex": 0.28,
+     "catch": 0.36,
+     "lock_in": 0.48,
+     "slide_mid": 0.68,
+     "off": 0.86,
+     "touchdown": 0.94
+    },
+    "note": "kickflip in and half turn out; head and arms out of the picture on the bar"
+   },
+   {
+    "segment": "may_boardslide",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.02,
+     "elbow_r": 0.02
+    },
+    "frame0": 5898,
+    "frame1": 5955,
+    "t0": 0.4588,
+    "t1": 2.3357,
+    "seconds": 1.877,
+    "frames": 46,
+    "events": {
+     "pop": 0.0313,
+     "wheels_off": 0.0626,
+     "lock_in": 0.2085,
+     "slide_mid": 0.7925,
+     "off": 1.5119,
+     "touchdown": 1.8456
+    },
+    "note": "across a handrail, pop to landing"
+   },
+   {
+    "segment": "may_boardslide2",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.03
+    },
+    "frame0": 5623,
+    "frame1": 5663,
+    "t0": 0.5005,
+    "t1": 1.8352,
+    "seconds": 1.335,
+    "frames": 33,
+    "events": {
+     "pop": 0.0,
+     "wheels_off": 0.0209,
+     "apex": 0.1668,
+     "lock_in": 0.292,
+     "slide_mid": 0.7925,
+     "off": 1.3347
+    },
+    "note": "down a handrail, pop to leaving it"
+   }
+  ],
+  "tailslide": [
+   {
+    "segment": "ele_tailslide",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.12,
+     "wrist_r": 0.19
+    },
+    "frame0": 4881,
+    "frame1": 4912,
+    "t0": 1.0344,
+    "t1": 2.0687,
+    "seconds": 1.034,
+    "frames": 32,
+    "events": {
+     "pop": 0.0,
+     "wheels_off": 0.0333,
+     "lock_in": 0.3003,
+     "off": 0.8174,
+     "touchdown": 1.0176
+    },
+    "note": "frontside"
+   },
+   {
+    "segment": "pa2_ntail",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "wrist_r": 0.12
+    },
+    "frame0": 2121,
+    "frame1": 2137,
+    "t0": 1.16,
+    "t1": 1.8,
+    "seconds": 0.64,
+    "frames": 17,
+    "events": {
+     "pop": 0.024,
+     "feet_off": 0.088,
+     "apex": 0.18,
+     "lock_in": 0.24,
+     "slide_mid": 0.36,
+     "off": 0.528,
+     "touchdown": 0.624
+    },
+    "note": "backside, popped from the leading end (nollie); whole, off straight; both arms seen"
+   },
+   {
+    "segment": "rus_tail",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5703,
+    "frame1": 5708,
+    "t0": 0.0,
+    "t1": 0.5,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "slide_mid": 0.05,
+     "turn_out": 0.16,
+     "off": 0.3,
+     "touchdown": 0.44
+    },
+    "note": "the end of a backside tailslide, from the last two photographs of the slide to the landing"
+   }
+  ],
+  "manual": [
+   {
+    "segment": "ele_ledge_man",
+    "open": false,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": null,
+    "arms": {},
+    "frame0": 5487,
+    "frame1": 5520,
+    "t0": 0.9009,
+    "t1": 2.002,
+    "seconds": 1.101,
+    "frames": 34,
+    "events": {
+     "manual_start": 0.0,
+     "manual_end": 1.1011
+    },
+    "note": ""
+   },
+   {
+    "segment": "ele_white_man",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.08,
+     "wrist_r": 0.38
+    },
+    "frame0": 456,
+    "frame1": 479,
+    "t0": 1.0677,
+    "t1": 1.8352,
+    "seconds": 0.767,
+    "frames": 24,
+    "events": {
+     "touchdown": -0.0166,
+     "manual_start": 0.0,
+     "manual_end": 0.7675
+    },
+    "note": ""
+   },
+   {
+    "segment": "kenya_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Kenyan skateboarding.webm",
+     "author": "Drewperez1",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Kenyan_skateboarding.webm"
+    },
+    "arms": {
+     "elbow_l": 0.41,
+     "wrist_l": 0.38,
+     "elbow_r": 0.12,
+     "wrist_r": 0.15
+    },
+    "frame0": 84,
+    "frame1": 117,
+    "t0": 1.4,
+    "t1": 2.5,
+    "seconds": 1.1,
+    "frames": 34,
+    "events": {
+     "manual_start": 0.0,
+     "manual_end": 1.1
+    },
+    "note": ""
+   }
+  ],
+  "wall": [
+   {
+    "segment": "ore_cope",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "wrist_r": 0.07
+    },
+    "frame0": 1814,
+    "frame1": 1827,
+    "t0": 0.0,
+    "t1": 0.5422,
+    "seconds": 0.542,
+    "frames": 14,
+    "events": {
+     "up": 0.0834,
+     "grab": 0.3754,
+     "coping": 0.5422
+    },
+    "note": "up a wall to the coping"
+   },
+   {
+    "segment": "ore_red",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "wrist_r": 0.06
+    },
+    "frame0": 1140,
+    "frame1": 1155,
+    "t0": 0.0,
+    "t1": 0.6256,
+    "seconds": 0.626,
+    "frames": 16,
+    "events": {
+     "up": 0.2502,
+     "coping": 0.6256
+    },
+    "note": "up a wall to the coping"
+   },
+   {
+    "segment": "ore_lip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_r": 0.17,
+     "wrist_r": 0.33
+    },
+    "frame0": 1038,
+    "frame1": 1049,
+    "t0": 0.0,
+    "t1": 0.4588,
+    "seconds": 0.459,
+    "frames": 12,
+    "events": {
+     "up": 0.0834,
+     "lip": 0.4588
+    },
+    "note": "up a wall to the lip"
+   },
+   {
+    "segment": "ore_air",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.33,
+     "wrist_l": 0.57
+    },
+    "frame0": 1918,
+    "frame1": 1938,
+    "t0": 0.0,
+    "t1": 0.8342,
+    "seconds": 0.834,
+    "frames": 21,
+    "events": {
+     "up": 0.2085,
+     "front_foot_off": 0.6256,
+     "foot_plant": 0.8342
+    },
+    "note": "up a wall to the coping"
+   },
+   {
+    "segment": "ore_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {},
+    "frame0": 2138,
+    "frame1": 2150,
+    "t0": 0.0,
+    "t1": 0.5005,
+    "seconds": 0.5,
+    "frames": 13,
+    "events": {
+     "up": 0.1668,
+     "coping": 0.5005
+    },
+    "note": "up a wall to the coping; arms guessed"
+   },
+   {
+    "segment": "dt22_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_l": 0.11,
+     "wrist_l": 0.11,
+     "elbow_r": 0.44,
+     "wrist_r": 0.33
+    },
+    "frame0": 209,
+    "frame1": 217,
+    "t0": 0.0,
+    "t1": 0.32,
+    "seconds": 0.32,
+    "frames": 9,
+    "events": {
+     "up": 0.0,
+     "coping": 0.32
+    },
+    "note": "up the wall of a mini ramp, from the front"
+   },
+   {
+    "segment": "dt96_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0096.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0096.webm"
+    },
+    "arms": {},
+    "frame0": 217,
+    "frame1": 221,
+    "t0": 0.0,
+    "t1": 0.16,
+    "seconds": 0.16,
+    "frames": 5,
+    "events": {
+     "up": 0.0,
+     "coping": 0.16
+    },
+    "note": "up the wall of a mini ramp"
+   },
+   {
+    "segment": "dt22_slash",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_r": 1.0,
+     "wrist_r": 1.0
+    },
+    "frame0": 386,
+    "frame1": 392,
+    "t0": 0.0,
+    "t1": 0.24,
+    "seconds": 0.24,
+    "frames": 7,
+    "events": {
+     "up": 0.0,
+     "coping": 0.22
+    },
+    "note": "up the wall of a mini ramp, from behind; back arm a guess"
+   },
+   {
+    "segment": "pol_fwd",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.5,
+     "wrist_l": 0.5,
+     "elbow_r": 0.5,
+     "wrist_r": 0.44
+    },
+    "frame0": 981,
+    "frame1": 996,
+    "t0": 1.08,
+    "t1": 1.68,
+    "seconds": 0.6,
+    "frames": 16,
+    "events": {
+     "straight": 0.0,
+     "fold_start": 0.16,
+     "top_2": 0.6
+    },
+    "note": "up a wall after pumping, forwards; small picture"
+   },
+   {
+    "segment": "pol_fak",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.64,
+     "wrist_l": 0.91,
+     "elbow_r": 0.36,
+     "wrist_r": 0.36
+    },
+    "frame0": 1016,
+    "frame1": 1026,
+    "t0": 0.8,
+    "t1": 1.2,
+    "seconds": 0.4,
+    "frames": 11,
+    "events": {
+     "straight": 0.0,
+     "fold_start": 0.2
+    },
+    "note": "up a wall after pumping, fakie; small picture"
+   },
+   {
+    "segment": "may_carve_close",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.28,
+     "wrist_l": 0.22
+    },
+    "frame0": 2891,
+    "frame1": 2912,
+    "t0": 0.0417,
+    "t1": 0.7508,
+    "seconds": 0.709,
+    "frames": 18,
+    "events": {
+     "wall_enter": 0.0,
+     "vertical": 0.4171,
+     "lip": 0.7091
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_lip_dropin",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.14,
+     "wrist_r": 0.14
+    },
+    "frame0": 1490,
+    "frame1": 1506,
+    "t0": 0.1251,
+    "t1": 0.6673,
+    "seconds": 0.542,
+    "frames": 14,
+    "events": {
+     "wall_enter": 0.0,
+     "lip": 0.5422
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_bowl_air1",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.15,
+     "wrist_r": 0.23
+    },
+    "frame0": 1150,
+    "frame1": 1165,
+    "t0": 0.4588,
+    "t1": 0.9593,
+    "seconds": 0.501,
+    "frames": 13,
+    "events": {
+     "wall_enter": 0.0,
+     "lip": 0.4901
+    },
+    "note": ""
+   },
+   {
+    "segment": "may_bowl_slam",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.17,
+     "wrist_r": 0.25
+    },
+    "frame0": 921,
+    "frame1": 935,
+    "t0": 0.5422,
+    "t1": 1.001,
+    "seconds": 0.459,
+    "frames": 12,
+    "events": {
+     "wall_enter": 0.0,
+     "lip": 0.4484
+    },
+    "note": ""
+   }
+  ],
+  "pump": [
+   {
+    "segment": "may_pump_roll",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.24,
+     "wrist_r": 0.38
+    },
+    "frame0": 1440,
+    "frame1": 1475,
+    "t0": 0.0,
+    "t1": 1.1678,
+    "seconds": 1.168,
+    "frames": 29,
+    "events": {
+     "pump_start": 0.2085,
+     "pump_low": 0.5839,
+     "extend": 0.7925,
+     "relaxed": 1.147
+    },
+    "note": "through the bottom of a bowl"
+   },
+   {
+    "segment": "pol_fwd",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.28,
+     "wrist_l": 0.26,
+     "elbow_r": 0.44,
+     "wrist_r": 0.51
+    },
+    "frame0": 954,
+    "frame1": 996,
+    "t0": 0.0,
+    "t1": 1.68,
+    "seconds": 1.68,
+    "frames": 43,
+    "events": {
+     "top": 0.08,
+     "extend_start": 0.32,
+     "bottom": 0.8,
+     "straight": 1.08,
+     "fold_start": 1.24,
+     "top_2": 1.68
+    },
+    "note": "one crossing of a half pipe, forwards, wall to wall; still camera, small picture"
+   },
+   {
+    "segment": "pol_fak",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.29,
+     "wrist_l": 0.55,
+     "elbow_r": 0.35,
+     "wrist_r": 0.58
+    },
+    "frame0": 996,
+    "frame1": 1026,
+    "t0": 0.0,
+    "t1": 1.2,
+    "seconds": 1.2,
+    "frames": 31,
+    "events": {
+     "top": 0.12,
+     "extend_start": 0.32,
+     "bottom": 0.7,
+     "straight": 0.8,
+     "fold_start": 1.0
+    },
+    "note": "the way back, fakie"
+   },
+   {
+    "segment": "pol_fwd2",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboard-wedstrijden-527161.ogv",
+     "author": "Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder)",
+     "licence": "CC BY-SA 3.0 nl",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboard-wedstrijden-527161.ogv"
+    },
+    "arms": {
+     "elbow_l": 0.11,
+     "wrist_l": 0.19,
+     "elbow_r": 0.3,
+     "wrist_r": 0.33
+    },
+    "frame0": 1044,
+    "frame1": 1070,
+    "t0": 0.0,
+    "t1": 1.04,
+    "seconds": 1.04,
+    "frames": 27,
+    "events": {
+     "extend_start": 0.08,
+     "bottom": 0.44,
+     "straight": 0.68,
+     "fold_start": 0.8
+    },
+    "note": "the next crossing"
+   }
+  ],
+  "drop_in": [
+   {
+    "segment": "may_lip_dropin",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "wrist_l": 0.05,
+     "elbow_r": 0.32,
+     "wrist_r": 0.21
+    },
+    "frame0": 1513,
+    "frame1": 1560,
+    "t0": 0.9176,
+    "t1": 2.4608,
+    "seconds": 1.543,
+    "frames": 38,
+    "events": {
+     "stall": 0.0,
+     "drop_start": 0.3337,
+     "vertical": 0.709,
+     "compress": 0.9593,
+     "flat": 1.2512,
+     "upright": 1.5432
+    },
+    "note": "sitting on the lip, tips in, rolls out"
+   },
+   {
+    "segment": "dt22_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {},
+    "frame0": 226,
+    "frame1": 241,
+    "t0": 0.68,
+    "t1": 1.28,
+    "seconds": 0.6,
+    "frames": 16,
+    "events": {
+     "stand": 0.0,
+     "drop_in": 0.14,
+     "down": 0.4
+    },
+    "note": "into a mini ramp from an axle stall, both arms seen"
+   },
+   {
+    "segment": "ore_cope",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {},
+    "frame0": 1835,
+    "frame1": 1848,
+    "t0": 0.8759,
+    "t1": 1.4181,
+    "seconds": 0.542,
+    "frames": 14,
+    "events": {
+     "drop_in": 0.0,
+     "release": 0.1042,
+     "low": 0.4171,
+     "flat": 0.5422
+    },
+    "note": "into a bowl, forwards, from a stall"
+   },
+   {
+    "segment": "dt96_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0096.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0096.webm"
+    },
+    "arms": {
+     "elbow_l": 0.09,
+     "elbow_r": 0.45,
+     "wrist_r": 1.0
+    },
+    "frame0": 233,
+    "frame1": 243,
+    "t0": 0.64,
+    "t1": 1.04,
+    "seconds": 0.4,
+    "frames": 11,
+    "events": {
+     "stand": 0.0,
+     "drop_in": 0.28
+    },
+    "note": "into a mini ramp from an axle stall; back wrist a guess"
+   },
+   {
+    "segment": "ore_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "C",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 1.0,
+     "wrist_l": 1.0,
+     "elbow_r": 0.64,
+     "wrist_r": 0.45
+    },
+    "frame0": 2167,
+    "frame1": 2188,
+    "t0": 1.2095,
+    "t1": 2.0854,
+    "seconds": 0.876,
+    "frames": 22,
+    "events": {
+     "drop_in": 0.0,
+     "down": 0.3337,
+     "flat": 0.8759
+    },
+    "note": "into a bowl; arms guessed"
+   },
+   {
+    "segment": "ore_red",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.2,
+     "wrist_l": 0.3
+    },
+    "frame0": 1168,
+    "frame1": 1177,
+    "t0": 1.1678,
+    "t1": 1.5432,
+    "seconds": 0.375,
+    "frames": 10,
+    "events": {
+     "off": 0.0,
+     "down": 0.1669,
+     "roll": 0.3754
+    },
+    "note": "off the coping and down"
+   }
+  ],
+  "grab": [
+   {
+    "segment": "dt22_melon",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_l": 0.63,
+     "wrist_l": 0.2,
+     "wrist_r": 0.03
+    },
+    "frame0": 111,
+    "frame1": 145,
+    "t0": 0.0,
+    "t1": 1.36,
+    "seconds": 1.36,
+    "frames": 35,
+    "events": {
+     "up": 0.0,
+     "pop": 0.16,
+     "back_foot_off": 0.08,
+     "grab": 0.32,
+     "apex": 0.372,
+     "release": 0.46,
+     "touchdown": 0.62,
+     "low": 0.88,
+     "upright": 1.36
+    },
+    "note": "melon, backside air out of a mini ramp"
+   },
+   {
+    "segment": "gos_indy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "wrist_r": 0.02
+    },
+    "frame0": 6643,
+    "frame1": 6732,
+    "t0": 0.5,
+    "t1": 2.0667,
+    "seconds": 1.567,
+    "frames": 48,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1333,
+     "pop": 0.3167,
+     "feet_off": 0.3667,
+     "grab": 0.55,
+     "apex": 0.6,
+     "release": 0.8167,
+     "touchdown": 0.8333,
+     "low": 1.0167,
+     "upright": 1.5667
+    },
+    "note": "indy, ollie on flat ground"
+   },
+   {
+    "segment": "may_bowl_air1",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.09,
+     "wrist_l": 0.06,
+     "elbow_r": 0.43,
+     "wrist_r": 0.4
+    },
+    "frame0": 1150,
+    "frame1": 1207,
+    "t0": 0.4588,
+    "t1": 2.3774,
+    "seconds": 1.919,
+    "frames": 47,
+    "events": {
+     "wall_enter": 0.0,
+     "lip": 0.4901,
+     "grab": 0.6256,
+     "apex": 0.9593,
+     "release": 1.2512,
+     "reentry": 1.6266,
+     "flat": 1.9186
+    },
+    "note": "melon, wall to flat"
+   },
+   {
+    "segment": "may_bowl_slam",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.09,
+     "wrist_l": 0.06,
+     "elbow_r": 0.44,
+     "wrist_r": 0.47
+    },
+    "frame0": 921,
+    "frame1": 960,
+    "t0": 0.5422,
+    "t1": 1.8352,
+    "seconds": 1.293,
+    "frames": 32,
+    "events": {
+     "wall_enter": 0.0,
+     "lip": 0.4484,
+     "grab": 0.6673,
+     "apex": 0.9176,
+     "release": 1.293
+    },
+    "note": "the same air that goes wrong"
+   }
+  ],
+  "bail": [
+   {
+    "segment": "may_slam_bail",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_l": 0.41,
+     "wrist_l": 0.31,
+     "elbow_r": 0.52,
+     "wrist_r": 0.38
+    },
+    "frame0": 957,
+    "frame1": 992,
+    "t0": 0.0,
+    "t1": 1.1678,
+    "seconds": 1.168,
+    "frames": 29,
+    "events": {
+     "board_lost": 0.1251,
+     "first_foot": 0.3337,
+     "hand_impact": 0.5631,
+     "body_impact": 0.7299,
+     "slide_end": 1.1678
+    },
+    "note": "board lost in the air to the end of the slide"
+   },
+   {
+    "segment": "ilo_j3_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.11,
+     "wrist_l": 0.11,
+     "elbow_r": 0.06,
+     "wrist_r": 0.06
+    },
+    "frame0": 4148,
+    "frame1": 4182,
+    "t0": 0.0,
+    "t1": 0.68,
+    "seconds": 0.68,
+    "frames": 18,
+    "events": {
+     "slip": 0.02,
+     "hand_down": 0.1,
+     "hip_down": 0.3,
+     "legs_down": 0.4,
+     "sit": 0.56
+    },
+    "note": "feet slide away after a landing: hand, hip, sits; both arms seen"
+   },
+   {
+    "segment": "ilo_j1_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.1
+    },
+    "frame0": 786,
+    "frame1": 862,
+    "t0": 0.0,
+    "t1": 1.52,
+    "seconds": 1.52,
+    "frames": 39,
+    "events": {
+     "hip_down": 0.26,
+     "legs_out": 0.4,
+     "lean_back": 0.72,
+     "knee_up": 1.12
+    },
+    "note": "slides out on one hand, on to the hip, sits back"
+   },
+   {
+    "segment": "ilo_j2_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.27,
+     "wrist_l": 0.29,
+     "elbow_r": 0.15,
+     "wrist_r": 0.15
+    },
+    "frame0": 2664,
+    "frame1": 2758,
+    "t0": 0.0,
+    "t1": 1.88,
+    "seconds": 1.88,
+    "frames": 48,
+    "events": {
+     "hip_down": 0.18,
+     "sit": 0.32,
+     "roll_back": 0.56,
+     "back_down": 0.96,
+     "lie": 1.52
+    },
+    "note": "slides out, sits, rolls back, lies on his side"
+   },
+   {
+    "segment": "ilo_nb_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.06,
+     "wrist_l": 0.06,
+     "elbow_r": 0.35,
+     "wrist_r": 0.43
+    },
+    "frame0": 1724,
+    "frame1": 1820,
+    "t0": 0.0,
+    "t1": 1.92,
+    "seconds": 1.92,
+    "frames": 49,
+    "events": {
+     "board_out": 0.04,
+     "foot_down": 0.28,
+     "hand_down": 0.6,
+     "hip_down": 0.82,
+     "back_down": 1.12,
+     "legs_up": 1.36
+    },
+    "note": "board shoots out: foot, hand, hip, rolls on the back with the legs up; back arm a guess"
+   },
+   {
+    "segment": "br4_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "BR4 PROMO",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 3.0",
+     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
+     "page": "https://archive.org/details/theotherbrcBR4PROMO"
+    },
+    "arms": {
+     "elbow_l": 0.31,
+     "wrist_l": 0.38
+    },
+    "frame0": 893,
+    "frame1": 908,
+    "t0": 0.0,
+    "t1": 0.5005,
+    "seconds": 0.5,
+    "frames": 16,
+    "events": {
+     "feet_down": 0.0334,
+     "knees_bend": 0.1001,
+     "hands_down": 0.2002,
+     "on_hands": 0.3003,
+     "shoulder_down": 0.4671
+    },
+    "note": "feet, hands, shoulder; no board"
+   },
+   {
+    "segment": "gos_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.09,
+     "wrist_r": 0.12
+    },
+    "frame0": 4539,
+    "frame1": 4601,
+    "t0": 0.2333,
+    "t1": 1.2667,
+    "seconds": 1.033,
+    "frames": 32,
+    "events": {
+     "pop": 0.0167,
+     "feet_off": 0.05,
+     "apex": 0.25,
+     "catch": 0.4667,
+     "touchdown": 0.55,
+     "hand_down": 0.6334,
+     "second_hand_down": 0.8334,
+     "board_lost": 1.0334
+    },
+    "note": "kickflip, hand down, board goes"
+   },
+   {
+    "segment": "gos_fall_body",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.1,
+     "wrist_l": 0.34
+    },
+    "frame0": 4591,
+    "frame1": 4647,
+    "t0": 0.0,
+    "t1": 0.9333,
+    "seconds": 0.933,
+    "frames": 29,
+    "events": {
+     "second_hand_down": -0.0167,
+     "feet_off": 0.2,
+     "hip_impact": 0.4167,
+     "sit": 0.55,
+     "upright_sit": 0.6833
+    },
+    "note": "the rest of gos_fall: hands, hip, sits"
+   },
+   {
+    "segment": "nis5_fall",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04475.jpg to 04507",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_l": 0.17,
+     "wrist_r": 0.17
+    },
+    "frame0": 4489,
+    "frame1": 4494,
+    "t0": 0.0,
+    "t1": 0.5,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "low": 0.0,
+     "hand_down": 0.25,
+     "shoulder_roll": 0.4
+    },
+    "note": "hand down, over the shoulder; photographs"
+   },
+   {
+    "segment": "nis_sit",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 03820.jpg to 03848",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_r": 0.17
+    },
+    "frame0": 3828,
+    "frame1": 3833,
+    "t0": 0.0,
+    "t1": 0.5,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "squat": 0.1,
+     "sit": 0.3,
+     "slide_on_back": 0.5
+    },
+    "note": "sits down on the board and slides; photographs"
+   },
+   {
+    "segment": "br4_hands",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "BR4 PROMO",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 3.0",
+     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
+     "page": "https://archive.org/details/theotherbrcBR4PROMO"
+    },
+    "arms": {
+     "elbow_l": 0.17,
+     "wrist_l": 0.4,
+     "wrist_r": 0.29
+    },
+    "frame0": 743,
+    "frame1": 777,
+    "t0": 0.1335,
+    "t1": 1.2679,
+    "seconds": 1.134,
+    "frames": 35,
+    "events": {
+     "board_stops": 0.0,
+     "foot_down": 0.3003,
+     "hands_down": 0.5672,
+     "legs_over": 0.7674,
+     "first_foot": 1.1344
+    },
+    "note": "board stops, over the hands"
+   }
+  ],
+  "get_up": [
+   {
+    "segment": "may_slam_bail",
+    "open": false,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": null,
+    "arms": {
+     "elbow_r": 0.28,
+     "wrist_r": 0.22
+    },
+    "frame0": 992,
+    "frame1": 1048,
+    "t0": 1.1678,
+    "t1": 3.0447,
+    "seconds": 1.877,
+    "frames": 46,
+    "events": {
+     "slide_end": 0.0,
+     "push_up": 0.2503,
+     "one_foot_plant": 0.5422,
+     "rise": 0.7925,
+     "upright": 1.3764
+    },
+    "note": "slide to standing"
+   },
+   {
+    "segment": "ilo_nb_getup",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.02,
+     "wrist_l": 0.1,
+     "elbow_r": 0.34,
+     "wrist_r": 0.46
+    },
+    "frame0": 1818,
+    "frame1": 1996,
+    "t0": 0.0,
+    "t1": 3.56,
+    "seconds": 3.56,
+    "frames": 90,
+    "events": {
+     "legs_down": 0.4,
+     "sit": 0.96,
+     "foot_under": 1.44,
+     "on_feet": 1.88,
+     "rise": 2.04,
+     "upright": 2.52,
+     "step": 2.64
+    },
+    "note": "from flat on the back: legs swing down, sits, squats, rises, walks; back arm a guess to 1930"
+   },
+   {
+    "segment": "ilo_j2_getup",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "wrist_l": 0.05,
+     "elbow_r": 0.12,
+     "wrist_r": 0.14
+    },
+    "frame0": 2790,
+    "frame1": 2986,
+    "t0": 0.0,
+    "t1": 3.92,
+    "seconds": 3.92,
+    "frames": 99,
+    "events": {
+     "lie": 0.2,
+     "elbow_up": 0.56,
+     "sit": 0.96,
+     "on_feet": 1.72,
+     "hand_off": 2.36,
+     "upright": 2.92,
+     "step": 3.12,
+     "pick_up": 3.88
+    },
+    "note": "from lying on the side: elbow, hand, squats, rises, walks, bends for the board"
+   },
+   {
+    "segment": "ilo_j1_getup",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.01,
+     "wrist_l": 0.06,
+     "elbow_r": 0.09,
+     "wrist_r": 0.1
+    },
+    "frame0": 880,
+    "frame1": 1058,
+    "t0": 0.0,
+    "t1": 3.56,
+    "seconds": 3.56,
+    "frames": 90,
+    "events": {
+     "sit": 0.08,
+     "foot_under": 0.52,
+     "on_feet": 0.68,
+     "hand_off": 1.2,
+     "upright": 2.12,
+     "step": 3.12
+    },
+    "note": "from sitting: one hand, squats, rises, walks off"
+   },
+   {
+    "segment": "ilo_j3_getup",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "wrist_l": 0.04,
+     "elbow_r": 0.65,
+     "wrist_r": 0.61
+    },
+    "frame0": 4174,
+    "frame1": 4264,
+    "t0": 0.0,
+    "t1": 1.8,
+    "seconds": 1.8,
+    "frames": 46,
+    "events": {
+     "sit": 0.08,
+     "foot_under": 0.58,
+     "on_feet": 0.76,
+     "hand_off": 0.96,
+     "rise": 1.12,
+     "step": 1.36,
+     "upright": 1.76
+    },
+    "note": "from sitting in one go; back arm a guess"
+   },
+   {
+    "segment": "br4_getup",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "BR4 PROMO",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 3.0",
+     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
+     "page": "https://archive.org/details/theotherbrcBR4PROMO"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.04
+    },
+    "frame0": 923,
+    "frame1": 947,
+    "t0": 0.0,
+    "t1": 0.8008,
+    "seconds": 0.801,
+    "frames": 25,
+    "events": {
+     "on_one_hand": 0.0334,
+     "foot_down": 0.1001,
+     "hand_off": 0.2002,
+     "upright": 0.4338,
+     "step": 0.7674
+    },
+    "note": "up from one hand, no board"
+   },
+   {
+    "segment": "br4_hands",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "BR4 PROMO",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 3.0",
+     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
+     "page": "https://archive.org/details/theotherbrcBR4PROMO"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.25,
+     "elbow_r": 0.21,
+     "wrist_r": 0.08
+    },
+    "frame0": 777,
+    "frame1": 800,
+    "t0": 1.2679,
+    "t1": 2.0354,
+    "seconds": 0.768,
+    "frames": 24,
+    "events": {
+     "first_foot": 0.0,
+     "second_foot": 0.1669,
+     "upright": 0.3671,
+     "turn": 0.5005
+    },
+    "note": "up out of a cartwheel, turns"
+   },
+   {
+    "segment": "bak_getup",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "Baker 3-Not.",
+     "author": "Half Infamous",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/HalfInfamousBaker3Not"
+    },
+    "arms": {
+     "elbow_l": 0.28,
+     "wrist_l": 0.28,
+     "elbow_r": 0.08,
+     "wrist_r": 0.04
+    },
+    "frame0": 377,
+    "frame1": 412,
+    "t0": 0.0,
+    "t1": 2.4,
+    "seconds": 2.4,
+    "frames": 25,
+    "events": {
+     "push_up": 0.2,
+     "hands_and_knees": 0.6,
+     "kneel": 1.15,
+     "one_foot": 1.6,
+     "stand": 2.2
+    },
+    "note": "from lying on the front, knees, stands; rough"
+   }
+  ],
+  "carve_toeside": [
+   {
+    "segment": "pe_carve1",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Paris en skateboard \u00e9lectrique - Vimeo.webm",
+     "author": "Evolve Skateboards France",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Paris_en_skateboard_%C3%A9lectrique_-_Vimeo.webm"
+    },
+    "arms": {
+     "wrist_l": 0.07
+    },
+    "frame0": 2852,
+    "frame1": 2984,
+    "t0": 0.0,
+    "t1": 5.28,
+    "seconds": 5.28,
+    "frames": 133,
+    "events": {
+     "carve_toe": 1.44,
+     "straight": 3.72,
+     "carve_toe2": 5.12
+    },
+    "note": "one long toe-side turn, standing; motorised longboard"
+   },
+   {
+    "segment": "pe_carve2",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Paris en skateboard \u00e9lectrique - Vimeo.webm",
+     "author": "Evolve Skateboards France",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Paris_en_skateboard_%C3%A9lectrique_-_Vimeo.webm"
+    },
+    "arms": {},
+    "frame0": 4148,
+    "frame1": 4182,
+    "t0": 2.24,
+    "t1": 3.6,
+    "seconds": 1.36,
+    "frames": 35,
+    "events": {
+     "across": 0.0,
+     "toe_in": 0.32,
+     "carve_toe": 0.96,
+     "straight": 1.36
+    },
+    "note": "into a toe-side turn"
+   },
+   {
+    "segment": "fr_slide3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Freeride Skateboarding & Downhill Slides.webm",
+     "author": "GravitySkateboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Freeride_Skateboarding_%26_Downhill_Slides.webm"
+    },
+    "arms": {
+     "elbow_r": 0.71,
+     "wrist_r": 0.75
+    },
+    "frame0": 505,
+    "frame1": 528,
+    "t0": 0.0,
+    "t1": 0.7674,
+    "seconds": 0.767,
+    "frames": 24,
+    "events": {
+     "carve": 0.5005,
+     "turn_in": 0.7674
+    },
+    "note": "set-up for a slide; longboard"
+   },
+   {
+    "segment": "tok_b_out",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09322-09370 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09322-09370_video.webm"
+    },
+    "arms": {
+     "wrist_r": 0.22
+    },
+    "frame0": 348,
+    "frame1": 540,
+    "t0": 0.2,
+    "t1": 1.0,
+    "seconds": 0.8,
+    "frames": 9,
+    "events": {
+     "carve_toe": 0.1,
+     "carve_heel": 0.7167
+    },
+    "note": "after a big landing, low; photographs"
+   },
+   {
+    "segment": "ilo_hm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.56,
+     "wrist_l": 0.17
+    },
+    "frame0": 5993,
+    "frame1": 6046,
+    "t0": 2.62,
+    "t1": 3.68,
+    "seconds": 1.06,
+    "frames": 54,
+    "events": {
+     "hand_off": 0.0,
+     "upright": 1.06
+    },
+    "note": "rising out of a low toe-side turn after a landing"
+   }
+  ],
+  "carve_heelside": [
+   {
+    "segment": "pe_carve2",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Paris en skateboard \u00e9lectrique - Vimeo.webm",
+     "author": "Evolve Skateboards France",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Paris_en_skateboard_%C3%A9lectrique_-_Vimeo.webm"
+    },
+    "arms": {},
+    "frame0": 4092,
+    "frame1": 4148,
+    "t0": 0.0,
+    "t1": 2.24,
+    "seconds": 2.24,
+    "frames": 57,
+    "events": {
+     "heel_in": 0.48,
+     "carve_heel": 1.2,
+     "across": 2.24
+    },
+    "note": "one heel-side turn, standing; motorised longboard"
+   },
+   {
+    "segment": "tok_b_out",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09322-09370 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09322-09370_video.webm"
+    },
+    "arms": {
+     "wrist_r": 0.5
+    },
+    "frame0": 444,
+    "frame1": 612,
+    "t0": 0.6,
+    "t1": 1.3,
+    "seconds": 0.7,
+    "frames": 8,
+    "events": {
+     "carve_heel": 0.3167,
+     "upright": 0.65
+    },
+    "note": "low, coming up; feet hidden to 540; photographs"
+   }
+  ],
+  "heelflip": [
+   {
+    "segment": "pa2_flip",
+    "open": true,
+    "grade": "A",
+    "cut_grade": "A",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.13,
+     "wrist_l": 0.21,
+     "elbow_r": 0.03,
+     "wrist_r": 0.05
+    },
+    "frame0": 1961,
+    "frame1": 1999,
+    "t0": 1.0,
+    "t1": 2.52,
+    "seconds": 1.52,
+    "frames": 39,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.24,
+     "pop": 0.504,
+     "feet_off": 0.56,
+     "apex": 0.74,
+     "catch": 0.912,
+     "touchdown": 0.992,
+     "low": 1.16,
+     "upright": 1.52
+    },
+    "note": "flat ground, whole, landed; both arms seen but for the front wrist in the air"
+   },
+   {
+    "segment": "ilo_hm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.57,
+     "wrist_l": 0.39,
+     "elbow_r": 0.57,
+     "wrist_r": 0.69
+    },
+    "frame0": 5905,
+    "frame1": 5974,
+    "t0": 0.86,
+    "t1": 2.24,
+    "seconds": 1.38,
+    "frames": 70,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.12,
+     "pop": 0.354,
+     "feet_off": 0.392,
+     "apex": 0.58,
+     "catch": 0.8,
+     "touchdown": 1.016,
+     "hand_down": 1.22,
+     "low": 1.38
+    },
+    "note": "down three tiers, 50 pictures a second; back to the camera"
+   },
+   {
+    "segment": "ilo_h3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.51,
+     "wrist_l": 0.44,
+     "elbow_r": 0.31,
+     "wrist_r": 0.43
+    },
+    "frame0": 4090,
+    "frame1": 4150,
+    "t0": 0.12,
+    "t1": 1.32,
+    "seconds": 1.2,
+    "frames": 61,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1,
+     "pop": 0.33,
+     "feet_off": 0.374,
+     "apex": 0.56,
+     "catch": 0.74,
+     "touchdown": 1.0,
+     "low": 1.2
+    },
+    "note": "down three tiers, 50 pictures a second; slides out at the end"
+   },
+   {
+    "segment": "nis5_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04475.jpg to 04507",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.14,
+     "wrist_r": 0.21
+    },
+    "frame0": 4476,
+    "frame1": 4489,
+    "t0": 0.1,
+    "t1": 1.4,
+    "seconds": 1.3,
+    "frames": 14,
+    "events": {
+     "crouch_low": 0.0,
+     "pop": 0.33,
+     "feet_off": 0.4,
+     "apex": 0.6,
+     "catch": 0.8,
+     "touchdown": 1.08,
+     "low": 1.3
+    },
+    "note": "down stairs; photographs"
+   },
+   {
+    "segment": "nis_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 03820.jpg to 03848",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "wrist_l": 0.09,
+     "elbow_r": 0.36,
+     "wrist_r": 0.55
+    },
+    "frame0": 3820,
+    "frame1": 3830,
+    "t0": 0.0,
+    "t1": 1.0,
+    "seconds": 1.0,
+    "frames": 11,
+    "events": {
+     "pop": 0.0,
+     "apex": 0.2,
+     "catch": 0.4,
+     "touchdown": 0.77,
+     "front_foot_up": 0.95
+    },
+    "note": "down stairs, crouch not included; photographs"
+   },
+   {
+    "segment": "rus_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_r": 0.15,
+     "wrist_r": 0.62
+    },
+    "frame0": 5620,
+    "frame1": 5632,
+    "t0": 0.0,
+    "t1": 1.2,
+    "seconds": 1.2,
+    "frames": 13,
+    "events": {
+     "pop": -0.02,
+     "apex": 0.25,
+     "catch": 0.5,
+     "touchdown": 0.67,
+     "low": 0.85,
+     "upright": 1.2
+    },
+    "note": "on to a bank, from just after the pop; photographs"
+   }
+  ],
+  "inward_heelflip": [
+   {
+    "segment": "gos_heel",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.05,
+     "wrist_l": 0.12,
+     "wrist_r": 0.09
+    },
+    "frame0": 5174,
+    "frame1": 5216,
+    "t0": 0.8,
+    "t1": 2.2,
+    "seconds": 1.4,
+    "frames": 43,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1667,
+     "pop": 0.4333,
+     "feet_off": 0.5,
+     "apex": 0.6333,
+     "catch": 0.7667,
+     "touchdown": 0.85,
+     "low": 1.0333,
+     "upright": 1.4
+    },
+    "note": "flat ground; head out of the picture 5188 to 5200"
+   }
+  ],
+  "varial_kickflip": [
+   {
+    "segment": "man_vkf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.1,
+     "wrist_l": 0.15
+    },
+    "frame0": 46,
+    "frame1": 84,
+    "t0": 0.8664,
+    "t1": 2.1328,
+    "seconds": 1.266,
+    "frames": 39,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1667,
+     "pop": 0.3,
+     "feet_off": 0.3666,
+     "apex": 0.5332,
+     "catch": 0.6998,
+     "touchdown": 0.7665,
+     "low": 0.8665,
+     "upright": 1.2664
+    },
+    "note": "flat ground, landed"
+   },
+   {
+    "segment": "man_sketchy",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.09,
+     "wrist_l": 0.09
+    },
+    "frame0": 409,
+    "frame1": 443,
+    "t0": 0.7998,
+    "t1": 1.9329,
+    "seconds": 1.133,
+    "frames": 35,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1666,
+     "pop": 0.3499,
+     "feet_off": 0.4166,
+     "apex": 0.5332,
+     "catch": 0.6998,
+     "touchdown": 0.7665,
+     "foot_slips": 0.9331,
+     "board_tips": 1.1331
+    },
+    "note": "flat ground, sketchy"
+   },
+   {
+    "segment": "man_side",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.66,
+     "wrist_l": 0.62
+    },
+    "frame0": 0,
+    "frame1": 28,
+    "t0": 0.0,
+    "t1": 0.9331,
+    "seconds": 0.933,
+    "frames": 29,
+    "events": {
+     "crouch_low": 0.2,
+     "extend_start": 0.3666,
+     "pop": 0.4999,
+     "feet_off": 0.5665,
+     "apex": 0.6998,
+     "catch": 0.8665,
+     "touchdown": 0.9331
+    },
+    "note": "from the side"
+   },
+   {
+    "segment": "man_kf",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.19,
+     "wrist_l": 0.19,
+     "elbow_r": 0.08
+    },
+    "frame0": 253,
+    "frame1": 278,
+    "t0": 0.9331,
+    "t1": 1.7662,
+    "seconds": 0.833,
+    "frames": 26,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1999,
+     "pop": 0.3166,
+     "feet_off": 0.3999,
+     "apex": 0.5332,
+     "catch": 0.7665,
+     "touchdown": 0.8165
+    },
+    "note": "back foot only lands"
+   }
+  ],
+  "tre_flip": [
+   {
+    "segment": "gos_tre",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.02,
+     "elbow_r": 0.27,
+     "wrist_r": 0.41
+    },
+    "frame0": 562,
+    "frame1": 612,
+    "t0": 1.1333,
+    "t1": 2.8,
+    "seconds": 1.667,
+    "frames": 51,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2,
+     "pop": 0.4167,
+     "feet_off": 0.4667,
+     "apex": 0.6334,
+     "catch": 0.8334,
+     "touchdown": 0.8667,
+     "low": 1.0,
+     "upright": 1.3334,
+     "arms_up": 1.6667
+    },
+    "note": "360 flip, flat ground"
+   },
+   {
+    "segment": "gos_slip",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.21,
+     "wrist_l": 0.18,
+     "wrist_r": 0.04
+    },
+    "frame0": 1551,
+    "frame1": 1578,
+    "t0": 0.3667,
+    "t1": 1.2667,
+    "seconds": 0.9,
+    "frames": 28,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1666,
+     "pop": 0.3333,
+     "feet_off": 0.3833,
+     "apex": 0.5333,
+     "catch": 0.7,
+     "touchdown": 0.7666
+    },
+    "note": "not landed; timing only"
+   }
+  ],
+  "bs_flip": [
+   {
+    "segment": "gos_bsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.15,
+     "wrist_l": 0.13,
+     "elbow_r": 0.32,
+     "wrist_r": 0.32
+    },
+    "frame0": 3552,
+    "frame1": 3604,
+    "t0": 0.5333,
+    "t1": 2.2667,
+    "seconds": 1.733,
+    "frames": 53,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1334,
+     "pop": 0.3,
+     "feet_off": 0.3667,
+     "apex": 0.5,
+     "catch": 0.6667,
+     "touchdown": 0.7334,
+     "low": 1.1334,
+     "upright": 1.7334
+    },
+    "note": "backside flip, flat ground"
+   }
+  ],
+  "fs_flip": [
+   {
+    "segment": "gos_fsflip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.15,
+     "wrist_r": 0.03
+    },
+    "frame0": 7322,
+    "frame1": 7360,
+    "t0": 0.3333,
+    "t1": 1.6,
+    "seconds": 1.267,
+    "frames": 39,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2,
+     "pop": 0.4334,
+     "feet_off": 0.4834,
+     "apex": 0.6,
+     "catch": 0.7334,
+     "touchdown": 0.8,
+     "low": 0.9334,
+     "upright": 1.1334,
+     "arms_up": 1.2667
+    },
+    "note": "frontside flip, flat ground"
+   }
+  ],
+  "flip_turn": [
+   {
+    "segment": "tok_c_in",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09889-09972_video.webm"
+    },
+    "arms": {},
+    "frame0": 132,
+    "frame1": 276,
+    "t0": 0.3,
+    "t1": 0.9,
+    "seconds": 0.6,
+    "frames": 7,
+    "events": {
+     "crouch_low": 0.075,
+     "extend_start": 0.2417,
+     "pop": 0.35,
+     "feet_off": 0.45
+    },
+    "note": "flip with a half turn towards a ledge; photographs"
+   }
+  ],
+  "fs180": [
+   {
+    "segment": "gos_fs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "wrist_l": 0.11,
+     "elbow_r": 0.11,
+     "wrist_r": 0.24
+    },
+    "frame0": 8246,
+    "frame1": 8282,
+    "t0": 0.8,
+    "t1": 2.0,
+    "seconds": 1.2,
+    "frames": 37,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2,
+     "pop": 0.3667,
+     "feet_off": 0.4333,
+     "apex": 0.5,
+     "touchdown": 0.6667,
+     "low": 0.8333,
+     "upright": 1.2
+    },
+    "note": "frontside 180 ollie"
+   },
+   {
+    "segment": "gos_fs180b",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.08,
+     "wrist_l": 0.14,
+     "wrist_r": 0.08
+    },
+    "frame0": 8350,
+    "frame1": 8386,
+    "t0": 0.6667,
+    "t1": 1.8667,
+    "seconds": 1.2,
+    "frames": 37,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2,
+     "pop": 0.4,
+     "feet_off": 0.4666,
+     "apex": 0.5666,
+     "touchdown": 0.7666,
+     "low": 0.9,
+     "upright": 1.2
+    },
+    "note": "frontside 180 ollie"
+   }
+  ],
+  "bs180": [
+   {
+    "segment": "gos_bs180rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.15,
+     "wrist_l": 0.11,
+     "elbow_r": 0.26,
+     "wrist_r": 0.19
+    },
+    "frame0": 2455,
+    "frame1": 2481,
+    "t0": 0.3667,
+    "t1": 1.2333,
+    "seconds": 0.867,
+    "frames": 27,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.2333,
+     "pop": 0.4,
+     "feet_off": 0.5,
+     "apex": 0.5666,
+     "touchdown": 0.75,
+     "revert_start": 0.8666
+    },
+    "note": "backside 180 ollie, goes on into a revert"
+   }
+  ],
+  "nollie_fakie": [
+   {
+    "segment": "ilo_nm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "elbow_l": 0.31,
+     "wrist_l": 0.31,
+     "elbow_r": 0.17,
+     "wrist_r": 0.14
+    },
+    "frame0": 293,
+    "frame1": 334,
+    "t0": 1.82,
+    "t1": 2.64,
+    "seconds": 0.82,
+    "frames": 42,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.04,
+     "pop": 0.12,
+     "feet_off": 0.16,
+     "apex": 0.32,
+     "catch": 0.51,
+     "touchdown": 0.57,
+     "low": 0.82
+    },
+    "note": "nollie kickflip off a block, down a tier, 50 pictures a second"
+   },
+   {
+    "segment": "pa2_ntail",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_r": 0.07
+    },
+    "frame0": 2113,
+    "frame1": 2127,
+    "t0": 0.84,
+    "t1": 1.4,
+    "seconds": 0.56,
+    "frames": 15,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.16,
+     "pop": 0.344,
+     "feet_off": 0.408,
+     "apex": 0.5,
+     "lock_in": 0.56
+    },
+    "note": "nollie into a backside tailslide; both arms seen"
+   },
+   {
+    "segment": "gos_fbs180",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.03,
+     "elbow_r": 0.27,
+     "wrist_r": 0.36
+    },
+    "frame0": 1194,
+    "frame1": 1226,
+    "t0": 0.6,
+    "t1": 1.6667,
+    "seconds": 1.067,
+    "frames": 33,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1667,
+     "pop": 0.3167,
+     "feet_off": 0.4,
+     "apex": 0.5,
+     "touchdown": 0.7,
+     "low": 0.8333,
+     "upright": 1.0667
+    },
+    "note": "fakie backside 180 (half cab), same body motion as a nollie frontside 180"
+   },
+   {
+    "segment": "dp_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "da phat promo",
+     "author": "daphat",
+     "licence": "Public domain (CC dedication)",
+     "licence_url": "http://creativecommons.org/licenses/publicdomain/",
+     "page": "https://archive.org/details/daphatdaphatpromoDaPhat05mpeg"
+    },
+    "arms": {
+     "wrist_r": 0.07
+    },
+    "frame0": 1276,
+    "frame1": 1290,
+    "t0": 0.0,
+    "t1": 0.56,
+    "seconds": 0.56,
+    "frames": 15,
+    "events": {
+     "extend_start": 0.04,
+     "pop": 0.26,
+     "feet_off": 0.32,
+     "apex": 0.44,
+     "catch": 0.5,
+     "manual_start": 0.54
+    },
+    "note": "frontside pop shove-it popped off the leading end, up on to a platform"
+   },
+   {
+    "segment": "tok_b_in",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09322-09370 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09322-09370_video.webm"
+    },
+    "arms": {
+     "elbow_r": 0.17,
+     "wrist_r": 0.17
+    },
+    "frame0": 12,
+    "frame1": 132,
+    "t0": 0.0,
+    "t1": 0.5,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "crouch": 0.0,
+     "pop": 0.0917,
+     "feet_off": 0.325,
+     "apex": 0.4083
+    },
+    "note": "half cab; photographs"
+   }
+  ],
+  "shoveit_360": [
+   {
+    "segment": "gos_3shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.34,
+     "wrist_l": 0.36
+    },
+    "frame0": 2588,
+    "frame1": 2634,
+    "t0": 0.4,
+    "t1": 1.9333,
+    "seconds": 1.533,
+    "frames": 47,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1333,
+     "pop": 0.3,
+     "feet_off": 0.3833,
+     "apex": 0.5,
+     "catch": 0.6167,
+     "touchdown": 0.6667,
+     "low": 0.8667,
+     "upright": 1.5333
+    },
+    "note": "backside 360 shove-it, flat ground"
+   },
+   {
+    "segment": "rus_360shove",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {},
+    "frame0": 5591,
+    "frame1": 5602,
+    "t0": 0.0,
+    "t1": 1.1,
+    "seconds": 1.1,
+    "frames": 12,
+    "events": {
+     "catch": 0.0,
+     "touchdown": 0.38,
+     "low": 0.75,
+     "upright": 1.1
+    },
+    "note": "down stairs, from the catch; photographs"
+   }
+  ],
+  "revert": [
+   {
+    "segment": "gos_bs180rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.21,
+     "wrist_l": 0.46,
+     "elbow_r": 0.04,
+     "wrist_r": 0.11
+    },
+    "frame0": 2481,
+    "frame1": 2508,
+    "t0": 1.2333,
+    "t1": 2.1333,
+    "seconds": 0.9,
+    "frames": 28,
+    "events": {
+     "revert_start": 0.0,
+     "revert_end": 0.6,
+     "upright": 0.9
+    },
+    "note": "half turn on the wheels after a backside 180"
+   },
+   {
+    "segment": "gos_rev",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_r": 0.27,
+     "wrist_r": 0.3
+    },
+    "frame0": 8655,
+    "frame1": 8684,
+    "t0": 1.3667,
+    "t1": 2.3333,
+    "seconds": 0.967,
+    "frames": 30,
+    "events": {
+     "revert_start": 0.0,
+     "revert_end": 0.5,
+     "upright": 0.9666
+    },
+    "note": "half turn on the wheels after a shove-it"
+   }
+  ],
+  "stumble": [
+   {
+    "segment": "gos_stumble",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Game of SKATE",
+     "author": "Dan Callahan",
+     "licence": "CC BY-SA 2.5",
+     "licence_url": "http://creativecommons.org/licenses/by-sa/2.5/",
+     "page": "https://archive.org/details/DanCallahanAGameofSKATE"
+    },
+    "arms": {
+     "elbow_l": 0.24,
+     "wrist_l": 0.22,
+     "wrist_r": 0.01
+    },
+    "frame0": 1572,
+    "frame1": 1638,
+    "t0": 0.0,
+    "t1": 2.2,
+    "seconds": 2.2,
+    "frames": 67,
+    "events": {
+     "touchdown": 0.0667,
+     "slip": 0.1667,
+     "lean_back": 0.7333,
+     "back_foot_down": 1.1,
+     "kick_board": 1.2,
+     "step": 1.5667,
+     "upright": 2.0
+    },
+    "note": "slips off the back, one foot down, kicks the board away, steps, stands"
+   },
+   {
+    "segment": "man_side_off",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.1,
+     "wrist_l": 0.81
+    },
+    "frame0": 27,
+    "frame1": 57,
+    "t0": 0.0,
+    "t1": 0.9998,
+    "seconds": 1.0,
+    "frames": 31,
+    "events": {
+     "touchdown": 0.0333,
+     "front_foot_down": 0.2,
+     "back_foot_lifts": 0.4666,
+     "step": 0.8331
+    },
+    "note": "one foot to the ground, walks out"
+   },
+   {
+    "segment": "man_step_off",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.06,
+     "wrist_l": 0.12
+    },
+    "frame0": 76,
+    "frame1": 109,
+    "t0": 0.0,
+    "t1": 1.0997,
+    "seconds": 1.1,
+    "frames": 34,
+    "events": {
+     "pop": 0.0667,
+     "back_foot_down": 0.1333,
+     "front_foot_lifts": 0.1,
+     "front_foot_down": 0.5332,
+     "step": 0.7665,
+     "upright": 0.9998
+    },
+    "note": "steps off at once, walks"
+   },
+   {
+    "segment": "man_sketchy_off",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "elbow_l": 0.05,
+     "wrist_l": 0.07
+    },
+    "frame0": 434,
+    "frame1": 477,
+    "t0": 0.0,
+    "t1": 1.433,
+    "seconds": 1.433,
+    "frames": 44,
+    "events": {
+     "foot_slips": 0.1,
+     "front_foot_down": 0.2999,
+     "step": 0.4666,
+     "upright": 0.7998,
+     "second_foot_down": 1.2664
+    },
+    "note": "off a board that tips, one foot then the other"
+   },
+   {
+    "segment": "man_kf_off",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding",
+     "author": "maner76",
+     "licence": "CC0",
+     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "page": "https://archive.org/details/mov-0036-1"
+    },
+    "arms": {
+     "wrist_r": 0.02
+    },
+    "frame0": 276,
+    "frame1": 326,
+    "t0": 0.0,
+    "t1": 1.6662,
+    "seconds": 1.666,
+    "frames": 51,
+    "events": {
+     "touchdown": 0.05,
+     "back_foot_off": 0.2999,
+     "hop": 0.3999,
+     "feet_down": 0.5332,
+     "upright": 0.7998,
+     "look_round": 1.3996
+    },
+    "note": "hops off forwards, stands, looks round"
+   }
+  ],
+  "five_o": [
+   {
+    "segment": "dt99_grind",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0099.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0099.webm"
+    },
+    "arms": {
+     "elbow_r": 0.8,
+     "wrist_r": 1.0
+    },
+    "frame0": 125,
+    "frame1": 129,
+    "t0": 1.08,
+    "t1": 1.24,
+    "seconds": 0.16,
+    "frames": 5,
+    "events": {
+     "nose_lift": 0.0,
+     "off": 0.16
+    },
+    "note": "nose lifted at the end of a 50-50; back arm a guess"
+   },
+   {
+    "segment": "rus_5050",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_l": 0.67,
+     "wrist_l": 0.5,
+     "elbow_r": 0.67,
+     "wrist_r": 0.67
+    },
+    "frame0": 5564,
+    "frame1": 5569,
+    "t0": 0.2,
+    "t1": 0.7,
+    "seconds": 0.5,
+    "frames": 6,
+    "events": {
+     "nose_lift": 0.06,
+     "apex": 0.3,
+     "off": 0.43
+    },
+    "note": "nose lifted at the end of a 50-50; photographs; arms and head guessed"
+   },
+   {
+    "segment": "ore_red",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {},
+    "frame0": 1155,
+    "frame1": 1168,
+    "t0": 0.6256,
+    "t1": 1.1678,
+    "seconds": 0.542,
+    "frames": 14,
+    "events": {
+     "coping": 0.0,
+     "grind_mid": 0.2086,
+     "off": 0.5422
+    },
+    "note": "on a coping, frontside; on the wall"
+   },
+   {
+    "segment": "dp_ledge",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "da phat promo",
+     "author": "daphat",
+     "licence": "Public domain (CC dedication)",
+     "licence_url": "http://creativecommons.org/licenses/publicdomain/",
+     "page": "https://archive.org/details/daphatdaphatpromoDaPhat05mpeg"
+    },
+    "arms": {
+     "elbow_r": 1.0,
+     "wrist_r": 1.0
+    },
+    "frame0": 1742,
+    "frame1": 1759,
+    "t0": 0.0,
+    "t1": 0.68,
+    "seconds": 0.68,
+    "frames": 18,
+    "events": {
+     "lock_in": 0.06,
+     "grind_mid": 0.36,
+     "off": 0.68
+    },
+    "note": "backwards nosegrind, the same pose; arms guessed"
+   }
+  ],
+  "feeble": [
+   {
+    "segment": "tok_a",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04183-04229 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_04183-04229_video.webm"
+    },
+    "arms": {
+     "wrist_r": 0.09
+    },
+    "frame0": 188,
+    "frame1": 478,
+    "t0": 0.6,
+    "t1": 1.6,
+    "seconds": 1.0,
+    "frames": 11,
+    "events": {
+     "pop": 0.0517,
+     "feet_off": 0.1276,
+     "apex": 0.3,
+     "catch": 0.3862,
+     "lock_in": 0.4621,
+     "grind_mid": 0.6,
+     "off": 0.7172,
+     "touchdown": 0.9241
+    },
+    "note": "kickflip frontside feeble on a handrail: pop to touchdown; photographs"
+   }
+  ],
+  "crooked": [
+   {
+    "segment": "oda_crook",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by/4.0",
+     "page": "https://commons.wikimedia.org/wiki/Category:Skateboarding_Street_World_Championship_2023_Tokyo"
+    },
+    "arms": {
+     "elbow_l": 0.1
+    },
+    "frame0": 2992,
+    "frame1": 3001,
+    "t0": 0.6,
+    "t1": 1.5,
+    "seconds": 0.9,
+    "frames": 10,
+    "events": {
+     "pop": 0.06,
+     "feet_off": 0.12,
+     "apex": 0.25,
+     "lock_in": 0.37,
+     "grind_mid": 0.5,
+     "off": 0.67,
+     "touchdown": 0.88
+    },
+    "note": "backside, on a ledge; photographs"
+   },
+   {
+    "segment": "fcrook",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Frontside crook.gif",
+     "author": "Computer0001",
+     "licence": "CC0",
+     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "page": "https://commons.wikimedia.org/wiki/File:Frontside_crook.gif"
+    },
+    "arms": {
+     "elbow_l": 0.53,
+     "wrist_l": 0.24,
+     "elbow_r": 0.24,
+     "wrist_r": 0.53
+    },
+    "frame0": 3,
+    "frame1": 19,
+    "t0": 0.0,
+    "t1": 1.12,
+    "seconds": 1.12,
+    "frames": 17,
+    "events": {
+     "apex": 0.14,
+     "lock_in": 0.28,
+     "grind_mid": 0.63,
+     "off": 0.945,
+     "touchdown": 1.12
+    },
+    "note": "frontside, on a ledge, from behind; small film"
+   }
+  ],
+  "nosegrind": [
+   {
+    "segment": "tok_c_grind",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm",
+     "author": "RuinDig/Yuki Uchida",
+     "licence": "CC BY 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_09889-09972_video.webm"
+    },
+    "arms": {},
+    "frame0": 348,
+    "frame1": 420,
+    "t0": 0.2,
+    "t1": 0.5,
+    "seconds": 0.3,
+    "frames": 4,
+    "events": {
+     "lock_in": 0.0083,
+     "grind_mid": 0.15,
+     "off": 0.2792
+    },
+    "note": "backwards on a ledge, the trailing truck lifts a little at 396; photographs"
+   },
+   {
+    "segment": "dp_ledge",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "da phat promo",
+     "author": "daphat",
+     "licence": "Public domain (CC dedication)",
+     "licence_url": "http://creativecommons.org/licenses/publicdomain/",
+     "page": "https://archive.org/details/daphatdaphatpromoDaPhat05mpeg"
+    },
+    "arms": {
+     "elbow_r": 1.0,
+     "wrist_r": 1.0
+    },
+    "frame0": 1742,
+    "frame1": 1759,
+    "t0": 0.0,
+    "t1": 0.68,
+    "seconds": 0.68,
+    "frames": 18,
+    "events": {
+     "lock_in": 0.06,
+     "grind_mid": 0.36,
+     "off": 0.68
+    },
+    "note": "backwards nosegrind, arms guessed"
+   }
+  ],
+  "noseslide": [
+   {
+    "segment": "pa2_fsnose",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Skate montage from Paris - Vimeo.webm",
+     "author": "Dragos Hanciu",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Skate_montage_from_Paris_-_Vimeo.webm"
+    },
+    "arms": {
+     "elbow_l": 0.7,
+     "wrist_l": 0.55,
+     "elbow_r": 0.15,
+     "wrist_r": 0.1
+    },
+    "frame0": 1808,
+    "frame1": 1827,
+    "t0": 0.44,
+    "t1": 1.2,
+    "seconds": 0.76,
+    "frames": 20,
+    "events": {
+     "pop": 0.028,
+     "feet_off": 0.08,
+     "apex": 0.18,
+     "lock_in": 0.32,
+     "slide_mid": 0.44,
+     "off": 0.6,
+     "touchdown": 0.76
+    },
+    "note": "frontside, short, on the end of a ledge, between the nose and the middle of the board; front arm partly a guess"
+   }
+  ],
+  "nose_manual": [
+   {
+    "segment": "ilo_nm",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Ilosaarirock Skateboarding Competition- Best Trick.webm",
+     "author": "Antti Makkonen",
+     "licence": "CC BY 3.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Ilosaarirock_Skateboarding_Competition-_Best_Trick.webm"
+    },
+    "arms": {
+     "wrist_l": 0.01
+    },
+    "frame0": 202,
+    "frame1": 284,
+    "t0": 0.0,
+    "t1": 1.64,
+    "seconds": 1.64,
+    "frames": 83,
+    "events": {
+     "manual_start": 0.0,
+     "manual_mid": 0.76,
+     "manual_end": 1.64
+    },
+    "note": "1.6 s of it, both arms balancing (read off by eye); 50 pictures a second"
+   },
+   {
+    "segment": "dp_manual",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "da phat promo",
+     "author": "daphat",
+     "licence": "Public domain (CC dedication)",
+     "licence_url": "http://creativecommons.org/licenses/publicdomain/",
+     "page": "https://archive.org/details/daphatdaphatpromoDaPhat05mpeg"
+    },
+    "arms": {
+     "wrist_l": 0.08,
+     "elbow_r": 0.05,
+     "wrist_r": 0.38
+    },
+    "frame0": 1289,
+    "frame1": 1327,
+    "t0": 0.52,
+    "t1": 2.04,
+    "seconds": 1.52,
+    "frames": 39,
+    "events": {
+     "catch": -0.02,
+     "manual_start": 0.02,
+     "manual_mid": 0.56,
+     "manual_end": 1.28,
+     "off": 1.4,
+     "touchdown": 1.52
+    },
+    "note": "manual on the leading truck; film of 352 by 288"
+   }
+  ],
+  "powerslide": [
+   {
+    "segment": "fr_slide3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Freeride Skateboarding & Downhill Slides.webm",
+     "author": "GravitySkateboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Freeride_Skateboarding_%26_Downhill_Slides.webm"
+    },
+    "arms": {
+     "elbow_l": 0.2,
+     "wrist_l": 0.17,
+     "elbow_r": 0.03,
+     "wrist_r": 0.11
+    },
+    "frame0": 528,
+    "frame1": 562,
+    "t0": 0.7674,
+    "t1": 1.9019,
+    "seconds": 1.135,
+    "frames": 35,
+    "events": {
+     "turn_in": 0.0,
+     "slide_start": 0.2002,
+     "slide_mid": 0.4004,
+     "slide_end": 0.6006,
+     "low": 0.8008,
+     "upright": 1.1345
+    },
+    "note": "heel-side 180 slide; longboard"
+   },
+   {
+    "segment": "fr_slide2",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Freeride Skateboarding & Downhill Slides.webm",
+     "author": "GravitySkateboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Freeride_Skateboarding_%26_Downhill_Slides.webm"
+    },
+    "arms": {
+     "elbow_l": 0.32,
+     "wrist_l": 0.32,
+     "wrist_r": 0.04
+    },
+    "frame0": 2955,
+    "frame1": 2979,
+    "t0": 0.1668,
+    "t1": 0.9676,
+    "seconds": 0.801,
+    "frames": 25,
+    "events": {
+     "turn_in": 0.0,
+     "slide_start": 0.1335,
+     "slide_mid": 0.3003,
+     "slide_end": 0.5673
+    },
+    "note": "heel-side 180 slide; longboard"
+   },
+   {
+    "segment": "fr_slide1",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Freeride Skateboarding & Downhill Slides.webm",
+     "author": "GravitySkateboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Freeride_Skateboarding_%26_Downhill_Slides.webm"
+    },
+    "arms": {
+     "elbow_l": 0.13,
+     "wrist_l": 0.45,
+     "elbow_r": 0.16,
+     "wrist_r": 0.34
+    },
+    "frame0": 2080,
+    "frame1": 2137,
+    "t0": 0.4505,
+    "t1": 2.3023,
+    "seconds": 1.852,
+    "frames": 38,
+    "events": {
+     "turn_in": 0.0,
+     "slide_start": 0.2002,
+     "slide_mid": 0.5255,
+     "slide_end": 1.051,
+     "low": 1.3513
+    },
+    "note": "heel-side slide; longboard; weak after 2123"
+   }
+  ],
+  "air": [
+   {
+    "segment": "dt22_melon",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_l": 0.63,
+     "wrist_l": 0.2,
+     "wrist_r": 0.03
+    },
+    "frame0": 111,
+    "frame1": 145,
+    "t0": 0.0,
+    "t1": 1.36,
+    "seconds": 1.36,
+    "frames": 35,
+    "events": {
+     "up": 0.0,
+     "pop": 0.16,
+     "back_foot_off": 0.08,
+     "grab": 0.32,
+     "apex": 0.372,
+     "release": 0.46,
+     "touchdown": 0.62,
+     "low": 0.88,
+     "upright": 1.36
+    },
+    "note": "backside air with a melon grab out of a mini ramp, down on a higher part of the wall"
+   },
+   {
+    "segment": "dt96_spine",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0096.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0096.webm"
+    },
+    "arms": {
+     "elbow_r": 0.1
+    },
+    "frame0": 352,
+    "frame1": 380,
+    "t0": 0.0,
+    "t1": 1.12,
+    "seconds": 1.12,
+    "frames": 29,
+    "events": {
+     "pop": 0.0,
+     "apex": 0.32,
+     "touchdown": 0.54,
+     "low": 1.0
+    },
+    "note": "over a spine: up backwards, frontside half turn, down forwards; no grab"
+   },
+   {
+    "segment": "ore_air3",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.48,
+     "wrist_l": 0.52
+    },
+    "frame0": 2318,
+    "frame1": 2344,
+    "t0": 0.1668,
+    "t1": 1.2512,
+    "seconds": 1.084,
+    "frames": 27,
+    "events": {
+     "up": 0.0,
+     "pop": 0.2503,
+     "apex": 0.4588,
+     "touchdown": 0.6882,
+     "low": 0.8342,
+     "upright": 1.0844
+    },
+    "note": "frontside air out of a bowl corner, no grab; front arm a guess"
+   }
+  ],
+  "lip_turn": [
+   {
+    "segment": "ore_lip",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.06,
+     "wrist_l": 0.28,
+     "elbow_r": 0.06,
+     "wrist_r": 0.06
+    },
+    "frame0": 1040,
+    "frame1": 1071,
+    "t0": 0.0834,
+    "t1": 1.3764,
+    "seconds": 1.293,
+    "frames": 32,
+    "events": {
+     "up": 0.0,
+     "lip": 0.3754,
+     "turn": 0.5005,
+     "down": 0.7508,
+     "flat": 1.293
+    },
+    "note": "frontside kickturn at the lip, up and down"
+   },
+   {
+    "segment": "ore_cope",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {},
+    "frame0": 1823,
+    "frame1": 1838,
+    "t0": 0.3754,
+    "t1": 1.001,
+    "seconds": 0.626,
+    "frames": 16,
+    "events": {
+     "grab": 0.0,
+     "coping": 0.1668,
+     "stall": 0.3336,
+     "drop_in": 0.5005,
+     "release": 0.6047
+    },
+    "note": "hand on the nose, pivots on the coping and back"
+   },
+   {
+    "segment": "dt22_slash",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_r": 1.0,
+     "wrist_r": 1.0
+    },
+    "frame0": 386,
+    "frame1": 399,
+    "t0": 0.0,
+    "t1": 0.52,
+    "seconds": 0.52,
+    "frames": 14,
+    "events": {
+     "up": 0.0,
+     "coping": 0.22,
+     "stand": 0.28,
+     "drop_in": 0.32,
+     "down": 0.52
+    },
+    "note": "frontside 50-50 on the coping and in again, one movement; back arm a guess"
+   }
+  ],
+  "lip_stall": [
+   {
+    "segment": "ore_cope",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {},
+    "frame0": 1823,
+    "frame1": 1838,
+    "t0": 0.3754,
+    "t1": 1.001,
+    "seconds": 0.626,
+    "frames": 16,
+    "events": {
+     "grab": 0.0,
+     "coping": 0.1668,
+     "stall": 0.3336,
+     "drop_in": 0.5005,
+     "release": 0.6047
+    },
+    "note": "pivot and stall on the trailing truck"
+   },
+   {
+    "segment": "ore_air",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.33,
+     "wrist_l": 0.9
+    },
+    "frame0": 1933,
+    "frame1": 1953,
+    "t0": 0.6256,
+    "t1": 1.4598,
+    "seconds": 0.834,
+    "frames": 21,
+    "events": {
+     "front_foot_off": 0.0,
+     "foot_plant": 0.2086,
+     "foot_lifts": 0.6674,
+     "feet_on": 0.8342
+    },
+    "note": "foot plant on the coping, board in the hand"
+   }
+  ],
+  "axle_stall": [
+   {
+    "segment": "dt22_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0022.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0022.webm"
+    },
+    "arms": {
+     "elbow_l": 0.12,
+     "wrist_l": 0.15,
+     "elbow_r": 0.12,
+     "wrist_r": 0.09
+    },
+    "frame0": 209,
+    "frame1": 241,
+    "t0": 0.0,
+    "t1": 1.28,
+    "seconds": 1.28,
+    "frames": 33,
+    "events": {
+     "up": 0.0,
+     "coping": 0.32,
+     "stall": 0.48,
+     "stand": 0.68,
+     "drop_in": 0.82,
+     "down": 1.08
+    },
+    "note": "backside, mini ramp: up, stall, drop in; from the front, both arms seen"
+   },
+   {
+    "segment": "dt96_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "B",
+    "credit": {
+     "title": "Day of the Town (2017-09-09) - Skateboarding - 0096.webm",
+     "author": "Zelio007",
+     "licence": "CC BY-SA 4.0",
+     "licence_url": null,
+     "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Town_(2017-09-09)_-_Skateboarding_-_0096.webm"
+    },
+    "arms": {
+     "elbow_l": 0.11,
+     "elbow_r": 0.41,
+     "wrist_r": 0.63
+    },
+    "frame0": 217,
+    "frame1": 243,
+    "t0": 0.0,
+    "t1": 1.04,
+    "seconds": 1.04,
+    "frames": 27,
+    "events": {
+     "up": 0.0,
+     "coping": 0.16,
+     "stall": 0.34,
+     "nose_lift": 0.48,
+     "stand": 0.64,
+     "drop_in": 0.92
+    },
+    "note": "backside, mini ramp: up, stall, drop in; from the side; back wrist a guess from 227"
+   },
+   {
+    "segment": "ore_axle",
+    "open": true,
+    "grade": "B",
+    "cut_grade": "C",
+    "credit": {
+     "title": "A Weekend In Oregon.webm",
+     "author": "Salomon Snowboards",
+     "licence": "CC BY 3.0",
+     "licence_url": "https://creativecommons.org/licenses/by/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Weekend_In_Oregon.webm"
+    },
+    "arms": {
+     "elbow_l": 0.67,
+     "wrist_l": 0.61,
+     "elbow_r": 0.94,
+     "wrist_r": 0.78
+    },
+    "frame0": 2150,
+    "frame1": 2167,
+    "t0": 0.5005,
+    "t1": 1.2095,
+    "seconds": 0.709,
+    "frames": 18,
+    "events": {
+     "coping": 0.0,
+     "grind_mid": 0.2502,
+     "drop_in": 0.709
+    },
+    "note": "frontside 50-50 or axle stall; arms and head guessed"
+   }
+  ],
+  "wallride": [
+   {
+    "segment": "brc_wallride",
+    "open": true,
+    "grade": "C",
+    "cut_grade": "C",
+    "credit": {
+     "title": "BRC - Go Film Skate Day",
+     "author": "(no creator given; see the item page)",
+     "licence": "CC BY 3.0",
+     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
+     "page": "https://archive.org/details/BRCGoFilmSkateDay"
+    },
+    "arms": {
+     "elbow_l": 0.62,
+     "wrist_l": 0.83,
+     "elbow_r": 0.45,
+     "wrist_r": 0.49
+    },
+    "frame0": 4996,
+    "frame1": 5042,
+    "t0": 0.0667,
+    "t1": 1.6016,
+    "seconds": 1.535,
+    "frames": 47,
+    "events": {
+     "crouch_low": 0.0,
+     "extend_start": 0.1669,
+     "pop": 0.4004,
+     "on_wall": 0.7007,
+     "off_wall": 0.9343,
+     "touchdown": 0.9844
+    },
+    "note": "backside; head and arms guessed, legs and board only"
+   }
+  ]
+ }
+}

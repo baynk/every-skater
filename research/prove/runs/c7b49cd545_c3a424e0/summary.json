@@ -1,0 +1,295 @@
+{
+ "level": "c7b49cd545",
+ "sim": "c3a424e0",
+ "what": "commit 750408d3 (sim and score as committed, level c7b49cd545 of ./work/world2/lv/s10) frozen 2026-11-29 22:15",
+ "made": "2026-11-30 01:15",
+ "parts": {
+  "surfaces": {
+   "programs": "6b14",
+   "complete": true,
+   "runs": 1318015,
+   "failed_runs": {
+    "drawn apart": 1393,
+    "got out": 243,
+    "graze drawn board": 1569,
+    "hard landing": 1731,
+    "jump": 9064,
+    "lost the ground": 422,
+    "snap": 6349,
+    "turned in passing": 226,
+    "stall stop": 26,
+    "stopped": 436,
+    "turned at once": 121,
+    "through drawn board": 133,
+    "held up": 32,
+    "went up a kerb": 4,
+    "tree's top: through drawn body": 16,
+    "stuck": 8,
+    "tree's top: held up": 4,
+    "graze board": 373,
+    "swallowed lip": 3,
+    "tree's top: hang": 4,
+    "tree's top: graze drawn board": 4,
+    "graze legs": 3,
+    "through drawn body": 7,
+    "inside": 1,
+    "tree's top: through drawn board": 1,
+    "below": 2,
+    "hang": 1
+   }
+  },
+  "edges": {
+   "programs": "a898",
+   "complete": true,
+   "points_off_collision": 0,
+   "errors": 0,
+   "tries": {
+    "all": [
+     91430,
+     90997,
+     0
+    ],
+    "along": [
+     8458,
+     8426,
+     0
+    ],
+    "angle 0": [
+     8458,
+     8426,
+     0
+    ],
+    "angle 15": [
+     20688,
+     20649,
+     0
+    ],
+    "angle 30": [
+     21329,
+     21272,
+     0
+    ],
+    "angle 45": [
+     21305,
+     21126,
+     0
+    ],
+    "angle 5": [
+     19650,
+     19524,
+     0
+    ],
+    "behind": [
+     35247,
+     34945,
+     0
+    ],
+    "fall 1.6": [
+     16467,
+     16329,
+     0
+    ],
+    "fall 2.3": [
+     22164,
+     22087,
+     0
+    ],
+    "fall 3.2": [
+     22863,
+     22818,
+     0
+    ],
+    "fps 120": [
+     45795,
+     45565,
+     0
+    ],
+    "fps 30": [
+     45635,
+     45432,
+     0
+    ],
+    "left": [
+     2027,
+     2024,
+     0
+    ],
+    "ollie": [
+     29936,
+     29763,
+     0
+    ],
+    "open": [
+     43693,
+     43599,
+     0
+    ],
+    "right": [
+     2005,
+     2003,
+     0
+    ],
+    "sideways": [
+     7608,
+     7572,
+     0
+    ],
+    "speed 4.0": [
+     22411,
+     22356,
+     0
+    ],
+    "speed 6.5": [
+     23186,
+     23046,
+     0
+    ],
+    "speed 8.4": [
+     23156,
+     23053,
+     0
+    ],
+    "speed 9.7": [
+     22677,
+     22542,
+     0
+    ]
+   },
+   "verdicts": {
+    "good": 257,
+    "sometimes": 1
+   },
+   "whole_length": {
+    "n": 469,
+    "to_the_end_or_out_of_speed": 469,
+    "ends": {
+     "end": 360,
+     "slow": 75,
+     "held": 31,
+     "end: on to what it runs into": 3
+    }
+   },
+   "from_the_ground": {
+    "n": 882,
+    "locked": 790
+   },
+   "up_the_ramp": {
+    "n": 1652,
+    "locked": 1636
+   }
+  },
+  "seen and solid": "not run",
+  "lines": "not run",
+  "jitter": "not run",
+  "lines as a person plans them": "not run",
+  "jitter of lines as a person plans them": "not run",
+  "bots": "not run",
+  "outs": {
+   "times": 0
+  },
+  "ways out": {
+   "programs": "6b14",
+   "hours": 0.0,
+   "cells": 0,
+   "had": 0
+  },
+  "wild": "not run"
+ },
+ "glance": [
+  [
+   "no surface can be passed through",
+   "NOT met",
+   "1318015 runs (120 fps 161043, 30 fps 116336, hands still (any fps) 1040636): through drawn body 7, through drawn board 133, below 2, inside 1; 42912 of 54692 patches reached"
+  ],
+  [
+   "nobody is stuck or held fast",
+   "NOT met",
+   "stuck 8, hang 1, held up 32"
+  ],
+  [
+   "nothing is done that nobody asked for",
+   "NOT met",
+   "went up a kerb 4"
+  ],
+  [
+   "nothing stops, turns or holds down anybody who cannot see why",
+   "NOT met",
+   "turned at once 121, turned in passing 226, stopped 436, swallowed lip 3, lost the ground 422"
+  ],
+  [
+   "what is seen is solid, and what is solid is seen",
+   "not run",
+   ""
+  ],
+  [
+   "every edge that should grind does",
+   "met",
+   "258 edges: good 257, sometimes 1"
+  ],
+  [
+   "locks on from nearby, at a believable angle, and holds",
+   "NOT met",
+   "drawn apart|fishladder/Towpath Kerb|AIR>AIR 5, locked from further than its wood reaches 2, a lean that was asked for did not come 1, moved aside over 0.12 m 1, drawn apart|terrace/West Draft Hubba West|GRIND>AIR 1, drawn apart|terrace/West Draft Hubba East|GRIND>AIR 1, drawn apart|terrace/Middle Draft Hubba West|GRIND>AIR 1, drawn apart|terrace/Middle Draft Hubba East|GRIND>AIR 1, drawn apart|terrace/East Draft Hubba West|GRIND>AIR 1, drawn apart|terrace/East Draft Hubba East|GRIND>AIR 1, went up a kerb|fishladder/Retaining Wall Ledge|RIDE>RIDE 1; lock distance 95% 0.14 m, most 0.32 m, angle most 50"
+  ],
+  [
+   "nobody gets out of the place",
+   "not run",
+   ""
+  ],
+  [
+   "nobody goes through, into or under anything, however he plays or falls",
+   "not run",
+   ""
+  ],
+  [
+   "whoever stands still turns on the spot and gets away, and nothing goes through anything",
+   "not run",
+   ""
+  ],
+  [
+   "more lines than were planned",
+   "not run",
+   ""
+  ],
+  [
+   "every obstacle and every gap is landed on the way",
+   "not run",
+   ""
+  ],
+  [
+   "most planned lines land with every press up to 0.1 s off, pressed by place",
+   "not run",
+   ""
+  ],
+  [
+   "most found lines land with every press up to 0.1 s off, pressed by place",
+   "not run",
+   ""
+  ],
+  [
+   "most planned lines land with every press up to 0.1 s off, pressed by the clock",
+   "not run",
+   ""
+  ],
+  [
+   "most found lines land with every press up to 0.1 s off, pressed by the clock",
+   "not run",
+   ""
+  ],
+  [
+   "no cheap way to score (40% of what the best lines make)",
+   "not run",
+   ""
+  ],
+  [
+   "no cheap way to score (40% of a good varied run of the same hands)",
+   "not run",
+   ""
+  ],
+  [
+   "players of little skill score less than 40% of the one who skates round",
+   "not run",
+   ""
+  ]
+ ]
+}

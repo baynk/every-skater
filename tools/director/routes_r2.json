@@ -1,0 +1,366 @@
+[
+ {
+  "name": "stairs2",
+  "start": "Head of the steps",
+  "goals": [
+   {
+    "spot": "gap Upper Eight",
+    "by": 3.5,
+    "worth": 1.5
+   },
+   {
+    "kind": "grind",
+    "spot": "Lower Handrail",
+    "by": 8,
+    "worth": 1.4
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 13,
+    "worth": 1.2
+   },
+   {
+    "kind": "manual",
+    "spot": "Transformer Pads",
+    "by": 19,
+    "worth": 1.4
+   },
+   {
+    "kind": "grind",
+    "spot": "Bus Rail",
+    "by": 25,
+    "worth": 1.2
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "Gable Quarter",
+    "by": 33,
+    "worth": 2.2
+   },
+   {
+    "pos": [
+     -7.0,
+     2.6,
+     0.0
+    ],
+    "r": 4.0,
+    "by": 39
+   },
+   {
+    "secs": 1.5,
+    "kind": "grind",
+    "spot": "Marble One",
+    "by": 44,
+    "worth": 1.4
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 50,
+    "worth": 1.6
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "The Headrace",
+    "by": 57,
+    "worth": 1.8
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 63,
+    "worth": 1.8
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 70,
+    "worth": 2.0
+   },
+   {
+    "zone": "Undercroft",
+    "r": 1,
+    "by": 77,
+    "worth": 1.2
+   },
+   {
+    "kind": "grind",
+    "spot": "Undercroft Ledge West",
+    "by": 82,
+    "worth": 1.3
+   },
+   {
+    "kind": "grind",
+    "spot": "West Draft Hubba West",
+    "by": 89,
+    "worth": 1.5
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Viaduct Pier Two",
+    "by": 96,
+    "worth": 1.5
+   },
+   {
+    "kind": "grind",
+    "spot": "Pipe Bridge",
+    "by": 102,
+    "worth": 1.2
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "The Elbow",
+    "by": 110,
+    "worth": 2.0
+   },
+   {
+    "secs": 1.5,
+    "kind": "air",
+    "spot": "Viaduct Pier One",
+    "by": 117.5,
+    "worth": 2.8,
+    "not_before": 112
+   }
+  ]
+ },
+ {
+  "name": "balcony2",
+  "start": "Control balcony",
+  "goals": [
+   {
+    "kind": "grind",
+    "spot": "Balcony Handrail",
+    "by": 4.5,
+    "worth": 1.4
+   },
+   {
+    "secs": 1.5,
+    "kind": "grind",
+    "spot": "Marble One",
+    "by": 11,
+    "worth": 1.4
+   },
+   {
+    "kind": "manual",
+    "spot": "Number Three",
+    "by": 16,
+    "worth": 1.2
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Pit Two",
+    "by": 22,
+    "worth": 2.0
+   },
+   {
+    "spot": "Generator Plinth",
+    "by": 28
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "The Headrace",
+    "by": 35,
+    "worth": 2.0
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 41,
+    "worth": 1.8
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 48,
+    "worth": 2.0
+   },
+   {
+    "kind": "grind",
+    "spot": "Undercroft Ledge East",
+    "by": 55,
+    "worth": 1.3
+   },
+   {
+    "kind": "grind",
+    "spot": "Middle Draft Hubba West",
+    "by": 62,
+    "worth": 1.5
+   },
+   {
+    "spot": "The Weir",
+    "by": 68
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Three",
+    "by": 74,
+    "worth": 1.6
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 81,
+    "worth": 1.6
+   },
+   {
+    "secs": 1.4,
+    "kind": "air",
+    "spot": "Outfall East Wall",
+    "by": 88,
+    "worth": 2.0
+   },
+   {
+    "spot": "gap Outfall Hip Transfer",
+    "by": 94,
+    "worth": 1.6
+   },
+   {
+    "secs": 2.0,
+    "kind": "grind",
+    "spot": "Landing Parapet",
+    "by": 102,
+    "worth": 1.6
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Outfall South Wall",
+    "by": 109,
+    "worth": 1.5
+   },
+   {
+    "secs": 3.0,
+    "kind": "grind",
+    "spot": "River Parapet 2",
+    "by": 117.5,
+    "worth": 2.4,
+    "not_before": 110
+   }
+  ]
+ },
+ {
+  "name": "bowl2",
+  "start": "The Wave",
+  "goals": [
+   {
+    "kind": "grind",
+    "spot": "Gauge Rail",
+    "by": 6,
+    "worth": 1.2
+   },
+   {
+    "secs": 3.0,
+    "kind": "grind",
+    "spot": "Guide Wall",
+    "by": 14,
+    "worth": 2.2
+   },
+   {
+    "secs": 1.45,
+    "kind": "air",
+    "spot": "Basin East Wall",
+    "by": 20,
+    "worth": 2.2
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Gate Pier",
+    "by": 25,
+    "worth": 1.8
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Basin North-east Corner",
+    "by": 31,
+    "worth": 1.8
+   },
+   {
+    "spot": "gap Basin Hip Transfer",
+    "by": 37,
+    "worth": 1.8
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Basin South-east Corner",
+    "by": 43,
+    "worth": 1.8
+   },
+   {
+    "kind": "wall",
+    "spot": "Sluice Gates",
+    "by": 50,
+    "worth": 1.8
+   },
+   {
+    "secs": 3.0,
+    "kind": "grind",
+    "spot": "Training Wall",
+    "by": 58,
+    "worth": 2.2
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 65,
+    "worth": 1.8
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Outfall Corner",
+    "by": 72,
+    "worth": 1.8
+   },
+   {
+    "secs": 1.3,
+    "kind": "air",
+    "spot": "Viaduct Pier Four",
+    "by": 79,
+    "worth": 1.6
+   },
+   {
+    "kind": "grind",
+    "spot": "East Draft Hubba West",
+    "by": 86,
+    "worth": 1.5
+   },
+   {
+    "kind": "grind",
+    "spot": "Crane Rail",
+    "by": 93,
+    "worth": 1.2
+   },
+   {
+    "secs": 1.2,
+    "kind": "air",
+    "spot": "Pit One",
+    "by": 99,
+    "worth": 1.5
+   },
+   {
+    "secs": 2.0,
+    "kind": "grind",
+    "spot": "Walk Ledge South",
+    "by": 107,
+    "worth": 1.6
+   },
+   {
+    "spot": "gap Off the Terrace",
+    "by": 117,
+    "worth": 2.2,
+    "not_before": 110
+   }
+  ]
+ }
+]

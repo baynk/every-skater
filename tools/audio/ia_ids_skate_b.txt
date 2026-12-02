@@ -1,0 +1,59 @@
+RegistroSBB090Inauguracin11SkateparkPBlicoDeBahBaBlanca
+CostaneraSkatePark
+SkateParkPollancreda
+aporee_38545_44056 # child and skateboard
+aporee_61001_70126 # MACBA late evening
+aporee_57028_65229
+aporee_50697_57818 # Weimar station with skater
+aporee_70458_82144 # trains Chapelle skatepark
+aporee_2537_3527 # Lohmuehlenplatz
+aporee_5873_7358 # columbiadamm
+aporee_11141_13160 # Zakopane
+aporee_1930_2761 # Lippstadt
+aporee_9109_10974 # MACBA
+aporee_60982_70106 # Bogatell
+aporee_18967_22003 # Chiayi
+aporee_12990_15216 # Creteil
+aporee_1030_1486 # half pipe
+aporee_37260_42678 # Warschauerstr uni mic
+aporee_10255_12207 # Holme skate ramp
+aporee_1418_1946 # Domplatte
+aporee_17381_20227 # Wanhua
+aporee_72308_84439
+aporee_33697_38767 # Freedom Plaza
+aporee_33281_38269 # Zoobruecke
+aporee_37232_42647 # Rende Park skating rink
+aporee_4184_5545 # Sao Paulo under concrete roof
+aporee_12347_14443 # Gleisdreieck
+aporee_26010_52872 # Tempelhof
+aporee_26010_30083 # Tempelhof
+aporee_58437_67055 # Chambery
+aporee_48556_55267 # Berlin Buch
+aporee_7269_8993 # Lisbon
+aporee_44349_50436 # Vitra
+aporee_52347_59755 # Tempelhof
+aporee_33203_38175 # bandstand
+aporee_29268_33682 # Tempelhof
+aporee_38401_43906 # Melaka factory
+aporee_10528_12521 # Casa da Musica
+aporee_1455_1996 # Kiasma
+aporee_42854_48855 # An der Ostbahn
+aporee_8465_10253 # Porto Batalha
+aporee_44322_50406 # Poznan courtyard
+aporee_22381_25971 # Poznan empty pool
+aporee_17501_20378 # MACBA binaural
+aporee_17121_19931 # Trains contact mics
+aporee_17120_19930 # Brussels Felicity Ford
+aporee_3031_4102 # Domplatte
+aporee_13082_15312 # Den Haag
+aporee_20080_23386 # Taipei City Hospital
+aporee_17495_20372 # South Bank
+aporee_13582_15838 # Koeln Deutz
+aporee_43937_49999 # Copenhagen
+aporee_35173_40414 # Poble-sec
+aporee_56530_64659 # Brighton Level
+aporee_56529_64658 # Brighton Level
+aporee_13002_15229 # Binckhorst skater kid
+aporee_29863_34344 # Poznan binaural
+aporee_31912_36643 # Lisbon skaters
+aporee_59789_68637 # Monheim

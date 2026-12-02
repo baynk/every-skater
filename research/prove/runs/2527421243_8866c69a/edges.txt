@@ -1,0 +1,78 @@
+EDGES  level 2527421243  simulation 8866c69a  439 of 439 edges, 2319 m, 1862 points, 0 of them more than 3 cm from any collision
+flights onto them: 73654 clear (and 26894 skipped because something was in the way); locked 72701 (98.7%), on another edge in the same place 0
+edges: good 422, sometimes 17, rarely 0, never 0, untried 0   (good: 90% of clear flights lock or more; rarely: under 50%)
+
+  along           6657 flights  locked  99.8%
+  angle 0         6657 flights  locked  99.8%
+  angle 15       16447 flights  locked  98.7%
+  angle 30       17217 flights  locked  98.5%
+  angle 45       17616 flights  locked  98.1%
+  angle 5        15717 flights  locked  99.1%
+  behind         27255 flights  locked  97.2%
+  fall 1.6       19088 flights  locked  97.6%
+  fall 2.3       26260 flights  locked  98.9%
+  fall 3.2       28306 flights  locked  99.2%
+  fps 120        36989 flights  locked  98.7%
+  fps 30         36665 flights  locked  98.8%
+  left            1548 flights  locked  99.5%
+  open           36690 flights  locked  99.5%
+  right           1504 flights  locked  99.7%
+  sideways        6530 flights  locked  99.2%
+  speed 4.0      25114 flights  locked  99.1%
+  speed 6.5      24480 flights  locked  98.8%
+  speed 9.0      24060 flights  locked  98.2%
+  by kind: rail 8 edges 99.7%; ledge 246 edges 98.7%; coping 31 edges 99.1%; kerb 154 edges 97.9%
+lock distance: median 0.02 m, 95% 0.07 m, most 0.100 m; angle 95% 50, most 50.0; sideways help 95% 0.14 m, most 0.321 m
+held: held 59568, end 24060, slow 703
+whole length: 633 rides, 633 to the end or until the speed was gone; {'end': 534, 'slow': 79, 'held': 20}
+from the ground (5 m run-up, ollie, LOCK): 849 tries, locked 784 (92.3%)
+coping from the ramp with LOCK held: 1545 tries, locked 1383 (89.5%)
+
+why clear flights did not lock:
+     108  landed on terrace/Walk Ledge North   e.g. terrace/Walk Ledge North 108
+      93  landed on fishladder/Pool Wall East   e.g. fishladder/Pool Wall East 92, fishladder/Fish Pool Wall 2 1
+      44  landed on fishladder/Pool Wall West   e.g. fishladder/Pool Wall West 42, fishladder/Fish Pool Wall 3 1, fishladder/Fish Pool Wall 5 1
+      43  landed on haulroad/Haul Parapet Bottom   e.g. haulroad/Haul Parapet Bottom 43
+      36  fell: Landed sideways   e.g. plaza/Gauge Pool 13, terrace/Terrace Ledge One 4, basin/Basin Stairs 3, spillway/Flip Bucket 2
+      33  fell: Hung up   e.g. hall/Balcony Handrail 4, fishladder/Fish Steps One 4, fishladder/Fish Steps Six 4, fishladder/Fish Steps Two 3
+      33  landed on doubleset/East Hubba   e.g. doubleset/East Hubba 33
+      27  landed on basin/Forebay basin   e.g. basin/East Mouth 11, basin/West Mouth 7, basin/Basin Hip 3, basin/Basin South-west Corner 2
+      25  landed on hall/Turbine hall   e.g. hall/Pit Two 20, hall/Pit One Spout 3, hall/The Headrace 2
+      25  landed on doubleset/West Hubba   e.g. doubleset/West Hubba 24, doubleset/Lower Eight 1
+      23  landed on channel/The Weir   e.g. channel/The Weir 23
+      21  bumped into something   e.g. penstocks/West Headwall 3, penstocks/East Headwall 3, fishladder/Fish Steps Three 3, plaza/Gatehouse Sills 2
+faults:
+     168  the stated help did not come   e.g. basin/Basin Stairs 16, hall/Balcony Sixteen 11, fishladder/Pool Wall West 10, fishladder/Pool Wall East 10
+      24  eye jump|fishladder/Retaining Wall Ledge|GRIND>AIR   e.g. fishladder/Retaining Wall Ledge 24
+      12  eye jump|fishladder/Eel Rail|AIR>RIDE   e.g. fishladder/Eel Rail 12
+      10  eye jump|fishladder/Retaining Wall Ledge|AIR>WALL   e.g. fishladder/Retaining Wall Ledge 10
+       8  pulled up or down in flight   e.g. fishladder/Fish Steps Five 3, fishladder/Fish Steps Four 2, fishladder/Fish Steps Two 1, fishladder/Fish Steps Three 1
+       5  eye jump|fishladder/Pool Wall East|AIR>WALL   e.g. fishladder/Pool Wall East 5
+       4  pulled in from a distance   e.g. doubleset/Upper Handrail 2, doubleset/Lower Handrail 2
+       3  eye jump|terrace/Walk Ledge North|AIR>WALL   e.g. terrace/Walk Ledge North 3
+       2  eye jump|basin/Basin Hubba South|AIR>RIDE   e.g. basin/Basin Hubba South 2
+       2  eye jump|basin/Basin Hubba North|AIR>RIDE   e.g. basin/Basin Hubba North 2
+       2  eye jump|hall/Balcony Hubba|AIR>RIDE   e.g. hall/Balcony Hubba 2
+       2  eye jump|hall/Balcony Wall Hubba|AIR>RIDE   e.g. hall/Balcony Wall Hubba 2
+       1  eye jump|forecourt/Gable Quarter|AIR>WALL   e.g. forecourt/Gable Quarter 1
+       1  eye jump|basin/Basin Shoulder|AIR>WALL   e.g. basin/Basin Shoulder 1
+       1  eye jump|basin/Basin Hip|AIR>WALL   e.g. basin/Basin Hip 1
+       1  eye jump|basin/Basin North Wall|AIR>WALL   e.g. basin/Basin North Wall 1
+       1  eye jump|basin/Basin North-east Corner|AIR>WALL   e.g. basin/Basin North-east Corner 1
+       1  eye jump|basin/Basin East Wall|AIR>WALL   e.g. basin/Basin East Wall 1
+       1  eye jump|basin/Intake Nose|AIR>WALL   e.g. basin/Intake Nose 1
+       1  eye jump|basin/Gate Pier|AIR>WALL   e.g. basin/Gate Pier 1
+       1  eye jump|elbow/The Elbow|AIR>WALL   e.g. elbow/The Elbow 1
+       1  eye jump|outfall/Outfall North Wall|AIR>WALL   e.g. outfall/Outfall North Wall 1
+       1  eye jump|outfall/Outfall East Wall|AIR>WALL   e.g. outfall/Outfall East Wall 1
+       1  eye jump|outfall/Outfall Corner|AIR>WALL   e.g. outfall/Outfall Corner 1
+       1  eye jump|penstocks/West Headwall|AIR>RIDE   e.g. penstocks/West Headwall 1
+beside the edge (late: LOCK 0.15 s before; held: from the start of the flight):
+  held 0.25    1610 flights  locked 71.7%
+  held 0.40    1709 flights  locked 0.4%
+  held 0.60    1843 flights  locked 0.0%
+  late 0.25    1610 flights  locked 0.1%
+  late 0.40    1709 flights  locked 0.2%
+  late 0.60    1843 flights  locked 0.0%
+where locking stops (12 degrees, 6.5 m/s):
+  held 0.00 98.4%  held 0.05 99.0%  held 0.10 95.8%  held 0.15 94.7%  held 0.20 69.7%  held 0.25 65.4%  held 0.30 63.6%  held 0.35 0.0%  held 0.40 0.0%  held 0.50 0.0%  held 0.60 0.0%  held 0.80 0.0%  late 0.00 98.6%  late 0.05 99.4%  late 0.10 96.0%  late 0.15 68.7%  late 0.20 0.2%  late 0.25 0.0%  late 0.30 0.0%  late 0.35 0.0%  late 0.40 0.0%  late 0.50 0.0%  late 0.60 0.0%  late 0.80 0.0%

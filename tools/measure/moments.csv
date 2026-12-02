@@ -1,0 +1,23 @@
+# Ten-second moments for blind comparison. start/end are frame numbers; stats.py adds exact seconds from pts.csv. Checked on overview strips and with cuts.sh: no menu, pause, cutscene or cut inside.
+# id|clip|from|to|shows|watch out
+M01|thps34-pc-b|5035|5635|Kona, sun: kinked rail 50-50, hardflip to manual, varial McTwist in the quarter, shove-it to manual (flat tricks + rail + vert in one line)|red smoke passes at the left 5544-5596, skater visible
+M02|thps34-pc-b|695|1295|Waterpark: flat ollie over a rail, thin pool-lip 50-50, kickflip, teal pool in golden light|few tricks after 900
+M03|thps34-pc-b|3070|3670|Waterpark alley: wallride, wallie to ledge 50-50, shove-it, tight walls|pose and view change in one picture at 3104->3105 and 3121->3122
+M04|thps34-pc-b|2256|2856|Waterpark: shade and golden sun, boneless into the neon arcade, curved rail 50-50 among the machines, out into the sun again (light interior to exterior)|few tricks; the skater is moved through a doorway at 2859, so stop at 2856
+M05|thps34-pc-b|6072|6672|Kona grass: revert, manual, Impossible, cruise and carve, flat ollie over a pad|starts just after white smoke that fills the picture until 6069
+M06|thps34-pc-b|8230|8830|Kona quarter: The 900, 720 Japan, 540 (big vert)|held pose 8334-8346, view turns in one picture 8512->8513, timer runs out (red, then Overtime! text)
+M07|thps34-pc-a|404|1004|Canada snow: long rail line, big drop, manual, log grind, two flips to the ground|starts on the rail (contact is near 375); notice box at the right from about 768; log hides the take-off near 930
+M08|thps34-pc-a|2248|2848|Canada bowl: 360 Indy air, manual, funbox flip, lip slide|red text of the last bail at the start, camera jump 2415->2416
+M09|thps34-pc-a|3476|4076|Canada: spine transfer, long manual line, hardflip to manual, low bowl air|fast pose change 3784->3785, green money box at the right until about 3670
+M10|thps34-pc-a|1860|2460|Canada bowl: lip 50-50, bail at frame 2087, reset, 360 Indy (bail)|limp body from 2088, tearing effect 2137-2184, text over him, camera jump 2415->2416
+M11|thps34-pc-c|274|874|Waterpark pier: plaza, 50-50 on a tube under a roof, Impossible to manual, second tube, shove-it to pool-ledge 50-50, kickflip (camera in a tight space)|cyan burst over the skater 464; the skater is moved through a doorway at 876, so stop at 874
+M12|thps34-pc-c|7160|7760|Waterpark plaza: flat ollies over rails, pool carve in golden light|skater half behind a pillar and camera jump 7144-7149, so start at 7160
+M13|thps12-pc-a|230|830|Warehouse: big rail 50-50, 540 Melon, revert, The 900|pulled onto the rail 233->234, cyan burst beside him near 440, goal text at the top
+M14|thps12-pc-a|2698|3298|Warehouse, dim: lip grind, Impossible to manual, ledges (dark interior)|skater close to black in shade
+M15|thps12-pc-a|7560|8160|School: handrail nosegrind and noseblunt slides, flat ground line (street)|pulled onto the rail 7875->7876, level-up card from 8071, gold flash 8093-8106
+M16|thps12-pc-b|4780|5380|Hangar: roll-in, Impossible to manual, beam grind, under-rotated 900 bail|no compression at 4858-4862
+M17|thps12-pc-b|6720|7320|Hangar halfpipe: vert combo with reverts and manuals|red text of the last bail at the start, skater dark
+M18|thps12-pc-b|1040|1640|Hangar: purple-lit tunnel and grinds (coloured interior light)|dark, level-up card at the start, goal text until about 1160
+X01|skater-xl-clip|0|505|Skater XL replay, mega ramp gap, no HUD (8.4 s, the whole clip)|one trick, replay camera, playback speed unknown
+X02|skater-xl-trailer|1019|1319|Skater XL trailer, street lines, IGN watermark bottom right|edited, slow motion possible
+X03|skate3-x360-360p|840|1140|Skate 3 plaza: ledge 50-50 and flat ground; 360p|low resolution, HUD bottom

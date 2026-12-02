@@ -1,0 +1,79 @@
+EDGES  level 45fea00589  simulation a62be889  258 of 258 edges, 2055 m, 1554 points, 0 of them more than 3 cm from any collision
+flights onto them: 91424 clear (and 20464 skipped because something was in the way); locked 90991 (99.5%), on another edge in the same place 0
+edges: good 257, sometimes 1, rarely 0, never 0, untried 0   (good: 90% of clear flights lock or more; rarely: under 50%)
+
+  along           8458 flights  locked  99.6%
+  angle 0         8458 flights  locked  99.6%
+  angle 15       20687 flights  locked  99.8%
+  angle 30       21327 flights  locked  99.7%
+  angle 45       21304 flights  locked  99.2%
+  angle 5        19648 flights  locked  99.4%
+  behind         35247 flights  locked  99.1%
+  fall 1.6       16464 flights  locked  99.2%
+  fall 2.3       22162 flights  locked  99.7%
+  fall 3.2       22863 flights  locked  99.8%
+  fps 120        45793 flights  locked  99.5%
+  fps 30         45631 flights  locked  99.6%
+  left            2027 flights  locked  99.9%
+  ollie          29935 flights  locked  99.4%
+  open           43687 flights  locked  99.8%
+  right           2005 flights  locked  99.9%
+  sideways        7607 flights  locked  99.5%
+  speed 4.0      22411 flights  locked  99.8%
+  speed 6.5      23184 flights  locked  99.4%
+  speed 8.4      23153 flights  locked  99.6%
+  speed 9.7      22676 flights  locked  99.4%
+  by kind: ledge 196 edges 99.6%; rail 8 edges 99.9%; coping 33 edges 98.8%; kerb 21 edges 99.5%
+lock distance: median 0.04 m, 95% 0.14 m, most 0.323 m; angle 95% 50, most 49.9; sideways help 95% 0.04 m, most 0.382 m
+moved to the side in all, beyond its own flight, most: 0.136 m, drawn 0.114 m (0.12 m is the limit); locks with the board's middle over 0.10 m from the edge (told): 10728; left by himself where the ground beside has come up, at most 0.00 m before the edge's end
+taken from between 0.10 and 0.12 m over a bar (a truck on it first; told, not judged): 0 of 4982 locks on bars, at most 0.000 m
+held: held 77917, end 26928, end: on to what it runs into 511, slow 141
+whole length: 469 rides, 469 to the end or until the speed was gone; {'end': 360, 'slow': 75, 'held': 31, 'end: on to what it runs into': 3}
+from the ground (5 m run-up, ollie, LOCK): 882 tries, locked 790 (89.6%)
+coping from the ramp with LOCK held: 1652 tries, locked 1636 (99.0%)
+on to them with no finger on LOCK: 2609 flights, locked 0
+
+why clear flights did not lock:
+      82  landed on plaza/Gauge Pool   e.g. plaza/Gauge Pool 82
+      81  clipped something   e.g. terrace/East Draft Hubba East 10, terrace/West Draft Hubba East 9, terrace/East Draft Hubba West 8, terrace/East Wing Wall 6
+      30  rode a wall   e.g. plaza/Gauge Pool 15, basin/Basin East Wall 6, outfall/Landing Stage 3, basin/Basin South-east Corner 2
+      18  bumped into something   e.g. plaza/Gauge Pool 11, hall/Generator Plinth 1, channel/Pipe Bridge 1, haulroad/Haul Parapet Bottom 1
+      17  landed on fishladder/Retaining Wall Ledge   e.g. fishladder/Retaining Wall Ledge 17
+      10  landed on terrace/Walk Ledge North   e.g. terrace/Walk Ledge North 10
+      10  landed on fishladder/Plaza Parapet   e.g. fishladder/Plaza Parapet 10
+       9  landed on terrace/East Draft Hubba West   e.g. terrace/East Draft Hubba West 9
+       9  landed on terrace/East Wing Wall   e.g. terrace/East Wing Wall 9
+       9  landed on fishladder/Pool Wall West   e.g. fishladder/Pool Wall West 9
+       8  landed on forecourt/Wing Wall   e.g. forecourt/Wing Wall 8
+       8  landed on terrace/West Draft Hubba East   e.g. terrace/West Draft Hubba East 8
+faults:
+       5  drawn apart|fishladder/Towpath Kerb|AIR>AIR   e.g. fishladder/Towpath Kerb 5
+       2  locked from further than its wood reaches   e.g. plaza/Gauge Rail 2
+       1  a lean that was asked for did not come   e.g. plaza/Gauge Pool 1
+       1  moved aside over 0.12 m   e.g. hall/Generator Plinth 1
+       1  drawn apart|terrace/West Draft Hubba West|GRIND>AIR   e.g. terrace/West Draft Hubba West 1
+       1  drawn apart|terrace/West Draft Hubba East|GRIND>AIR   e.g. terrace/West Draft Hubba East 1
+       1  drawn apart|terrace/Middle Draft Hubba West|GRIND>AIR   e.g. terrace/Middle Draft Hubba West 1
+       1  drawn apart|terrace/Middle Draft Hubba East|GRIND>AIR   e.g. terrace/Middle Draft Hubba East 1
+       1  drawn apart|terrace/East Draft Hubba West|GRIND>AIR   e.g. terrace/East Draft Hubba West 1
+       1  drawn apart|terrace/East Draft Hubba East|GRIND>AIR   e.g. terrace/East Draft Hubba East 1
+       1  went up a kerb|fishladder/Retaining Wall Ledge|RIDE>RIDE   e.g. fishladder/Retaining Wall Ledge 1
+beside the edge (late: LOCK 0.15 s before; held: from the start of the flight):
+  held 0.25    1529 flights  locked 31.5%
+  held 0.40    1546 flights  locked 14.0%
+  held 0.60    1583 flights  locked 0.4%
+  held stick 0.25   1528 flights  locked 83.6%
+  held stick 0.40   1542 flights  locked 71.7%
+  held stick 0.60   1583 flights  locked 21.4%
+  late 0.25    1529 flights  locked 22.8%
+  late 0.40    1546 flights  locked 0.9%
+  late 0.60    1583 flights  locked 0.0%
+  late stick 0.25   1528 flights  locked 56.7%
+  late stick 0.40   1542 flights  locked 2.9%
+  late stick 0.60   1583 flights  locked 0.0%
+beside it on the ground, riding along it, a jump (pop: LOCK goes down with the jump; late: 0.2 s after it), so many metres to the side:
+  pop  0.15 m 0.0%  0.25 m 0.0%  0.30 m 0.0%  0.45 m 2.8%  0.60 m 0.0%  0.75 m 0.0%  0.90 m 0.0%  stick m 100.0%  stick m 100.0%  stick m 100.0%  stick m 99.1%  stick m 13.2%  stick m 24.3%  stick m 24.8%
+  late 0.15 m 0.0%  0.25 m 0.0%  0.30 m 0.0%  0.45 m 2.8%  0.60 m 0.0%  0.75 m 0.0%  0.90 m 0.0%  stick m 100.0%  stick m 92.9%  stick m 0.0%  stick m 3.8%  stick m 1.8%  stick m 1.4%  stick m 0.0%
+  pulled in from further than a jump or a lean goes: 0; the help that is promised did not come: 0 of 123; not tried: {'not between 10 and 70 cm over the ground': 272, 'run-up is not clear': 245, 'too near the end': 193, 'no level ground beside it': 167, 'the edge slopes': 131}
+where locking stops (12 degrees, 6.5 m/s):
+  held 0.00 100.0%  held 0.05 99.3%  held 0.10 99.8%  held 0.15 99.3%  held 0.20 65.3%  held 0.25 10.1%  held 0.30 5.7%  held 0.35 0.9%  held 0.40 0.0%  held 0.50 0.0%  held 0.60 0.0%  held 0.80 0.0%  late 0.00 100.0%  late 0.05 99.3%  late 0.10 100.0%  late 0.15 76.0%  late 0.20 12.2%  late 0.25 2.6%  late 0.30 2.0%  late 0.35 0.7%  late 0.40 0.0%  late 0.50 0.0%  late 0.60 0.0%  late 0.80 0.0%

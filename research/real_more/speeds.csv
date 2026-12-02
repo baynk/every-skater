@@ -1,0 +1,20 @@
+row,value,err,piece,film,from,to,how,table
+speed.on_rail,1.135,0.170,dp_ledge,open/da-phat/da-phat.mpeg,1748,1759,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.in_manual,2.325,0.232,dp_manual,open/da-phat/da-phat.mpeg,1292,1321,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.231,0.123,dp_manual,open/da-phat/da-phat.mpeg,1336,1351,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,0.958,0.096,dp_push,open/da-phat/da-phat.mpeg,4743,4757,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,3.968,0.397,ele_man_land,real/raw-element-spain-2008.mp4,5543,5552,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,3.725,0.373,ele_man_land,real/raw-element-spain-2008.mp4,5558,5578,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,4.447,0.445,ele_man_land,real/raw-element-spain-2008.mp4,5580,5599,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,4.895,0.489,ele_rail_ollie,real/raw-element-spain-2008.mp4,3107,3128,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.277,0.128,gos_fs180b,open/game-of-skate/game-of-skate.mpg,8330,8360,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.429,0.143,gos_fs180b,open/game-of-skate/game-of-skate.mpg,8379,8389,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.376,0.138,gos_fsflip,open/game-of-skate/game-of-skate.mpg,7312,7333,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.329,0.133,gos_rev,open/game-of-skate/game-of-skate.mpg,8614,8638,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.384,0.138,gos_tre,open/game-of-skate/game-of-skate.mpg,588,620,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,1.937,0.194,kickflip_c,tricks/commons-kickflip.ogv,87,111,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.on_rail,1.978,0.297,may_boardslide,real/raw-mayhem-2021.mp4,5905,5943,"metres of the track's fit, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,4.482,0.448,may_boardslide,real/raw-mayhem-2021.mp4,5955,5971,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,3.668,0.367,may_relax_goofy,real/raw-mayhem-2021.mp4,2203,2221,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,2.762,0.276,ollie_c2,tricks/commons-ollie-2.ogv,62,74,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv
+speed.cruise,0.998,0.100,par_ledge_land,real/commons-paris-montage.webm,2948,2960,"the board's own length (0.80 m) as the ruler, against the ground by it (real_speed.py)",speeds.csv

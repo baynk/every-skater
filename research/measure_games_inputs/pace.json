@@ -1,0 +1,232 @@
+{
+ "thps34-pc-a": {
+  "play_s": 136.1,
+  "tricks": 68,
+  "gaps": 12,
+  "obstacles": 34,
+  "bails_in_tricks": 1,
+  "combos": 17,
+  "tricks_per_10s": 5.0,
+  "s_per_obstacle": 4.0
+ },
+ "thps34-pc-b": {
+  "play_s": 136.8,
+  "tricks": 51,
+  "gaps": 1,
+  "obstacles": 25,
+  "bails_in_tricks": 0,
+  "combos": 13,
+  "tricks_per_10s": 3.73,
+  "s_per_obstacle": 5.47
+ },
+ "thps34-pc-c": {
+  "play_s": 149.2,
+  "tricks": 57,
+  "gaps": 2,
+  "obstacles": 29,
+  "bails_in_tricks": 3,
+  "combos": 22,
+  "tricks_per_10s": 3.82,
+  "s_per_obstacle": 5.15
+ },
+ "thps34": {
+  "play_s": 422.2,
+  "tricks": 176,
+  "gaps": 15,
+  "obstacles": 88,
+  "bails": 4,
+  "combos": 52,
+  "tricks_per_10s": 4.17,
+  "items_per_10s": 4.52,
+  "s_per_obstacle": 4.8,
+  "tricks_per_combo": 3.38
+ },
+ "thps12-pc-a": {
+  "play_s": 110.2,
+  "tricks": 57,
+  "gaps": 6,
+  "obstacles": 27,
+  "bails_in_tricks": 3,
+  "combos": 22,
+  "tricks_per_10s": 5.17,
+  "s_per_obstacle": 4.08
+ },
+ "thps12-pc-b": {
+  "play_s": 136.9,
+  "tricks": 40,
+  "gaps": 14,
+  "obstacles": 23,
+  "bails_in_tricks": 4,
+  "combos": 20,
+  "tricks_per_10s": 2.92,
+  "s_per_obstacle": 5.95
+ },
+ "thps12": {
+  "play_s": 247.1,
+  "tricks": 97,
+  "gaps": 20,
+  "obstacles": 50,
+  "bails": 7,
+  "combos": 42,
+  "tricks_per_10s": 3.93,
+  "items_per_10s": 4.73,
+  "s_per_obstacle": 4.94,
+  "tricks_per_combo": 2.31
+ },
+ "dense": {
+  "tricks_per_10s": {
+   "mean": 10.5,
+   "min": 7.6,
+   "max": 14.9,
+   "n": 14
+  },
+  "s_per_obstacle": {
+   "mean": 2.26,
+   "min": 1.57,
+   "max": 3.06,
+   "n": 14
+  },
+  "list": [
+   [
+    "thps34-pc-a",
+    375,
+    1006,
+    12,
+    11.4,
+    6,
+    1.75,
+    "landed"
+   ],
+   [
+    "thps34-pc-a",
+    2259,
+    2997,
+    12,
+    9.7,
+    6,
+    2.05,
+    "landed"
+   ],
+   [
+    "thps34-pc-a",
+    3504,
+    4540,
+    19,
+    11.0,
+    9,
+    1.92,
+    "landed"
+   ],
+   [
+    "thps34-pc-b",
+    3610,
+    3970,
+    5,
+    8.3,
+    2,
+    3.0,
+    "landed"
+   ],
+   [
+    "thps34-pc-b",
+    5057,
+    5640,
+    10,
+    10.3,
+    4,
+    2.43,
+    "landed"
+   ],
+   [
+    "thps34-pc-b",
+    5960,
+    6205,
+    5,
+    12.2,
+    2,
+    2.04,
+    "landed"
+   ],
+   [
+    "thps34-pc-b",
+    8235,
+    8990,
+    13,
+    10.3,
+    5,
+    2.52,
+    "in progress"
+   ],
+   [
+    "thps34-pc-c",
+    430,
+    815,
+    7,
+    10.9,
+    3,
+    2.14,
+    "landed"
+   ],
+   [
+    "thps34-pc-c",
+    3010,
+    3560,
+    7,
+    7.6,
+    3,
+    3.06,
+    "landed"
+   ],
+   [
+    "thps34-pc-c",
+    3900,
+    4620,
+    13,
+    10.8,
+    4,
+    3.0,
+    "landed"
+   ],
+   [
+    "thps12-pc-a",
+    2700,
+    3265,
+    14,
+    14.9,
+    6,
+    1.57,
+    "landed"
+   ],
+   [
+    "thps12-pc-a",
+    4664,
+    5208,
+    10,
+    11.0,
+    4,
+    2.27,
+    "bailed"
+   ],
+   [
+    "thps12-pc-b",
+    6080,
+    6380,
+    5,
+    10.0,
+    3,
+    1.67,
+    "landed"
+   ],
+   [
+    "thps12-pc-b",
+    6768,
+    7300,
+    8,
+    9.0,
+    4,
+    2.22,
+    "landed"
+   ]
+  ]
+ }
+}

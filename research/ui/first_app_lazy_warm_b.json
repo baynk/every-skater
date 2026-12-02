@@ -1,0 +1,21 @@
+{
+ "pack": "work/ui/bake/game_plain.pck",
+ "home": "L",
+ "name": "L",
+ "env": "GODOT_MTL_SHADER_LOAD_STRATEGY=lazy",
+ "engine_had_files": 178,
+ "bytes": 750282932,
+ "code": 0,
+ "loading_ms": 7478,
+ "longest_ms": 1179,
+ "pictures": 114,
+ "pipelines": 821,
+ "engine_made_files": 178,
+ "engine_made_bytes": 56291804,
+ "metal_made_bytes": 125104440,
+ "load": [
+  48.8,
+  48.4
+ ],
+ "whole_s": 13.5
+}

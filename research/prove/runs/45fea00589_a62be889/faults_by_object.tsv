@@ -1,0 +1,1203 @@
+check	object	faults	states
+through body	plaza/Tree	1	RIDE>AIR 1
+through board	plaza/Tree	5	AIR>RIDE 2, RIDE>RIDE 2, AIR>AIR 1
+through board	hall/Draft trench soffit	1	AIR>AIR 1
+through board	hall/Pit Two	1	AIR>AIR 1
+through legs	plaza/Tree	1	RIDE>AIR 1
+through drawn body	forecourt/Cable Drum	5	AIR>RIDE 3, RIDE>AIR 2
+through drawn body	plaza/Tree	4	AIR>AIR 3, AIR>RIDE 1
+through drawn body	hall/Pit Two	3	AIR>AIR 3
+through drawn board	doubleset/Upper Eight	9	RIDE>RIDE 7, AIR>AIR 1, AIR>RIDE 1
+through drawn board	hall/Generator	8	RIDE>RIDE 7, AIR>AIR 1
+through drawn board	hall/Pit Two	8	GRIND>GRIND 5, RIDE>GRIND 2, AIR>RIDE 1
+through drawn board	doubleset/Lower Eight	8	RIDE>RIDE 5, AIR>AIR 2, AIR>RIDE 1
+through drawn board	plaza/Rack Wall	6	RIDE>RIDE 6
+through drawn board	outfall/Gauge House	6	RIDE>RIDE 6
+through drawn board	fishladder/Fish Steps Three	6	RIDE>RIDE 3, AIR>AIR 3
+through drawn board	terrace/Walk Ledge North	6	AIR>RIDE 2, AIR>AIR 2, RIDE>RIDE 1, AIR>WALL 1
+through drawn board	fishladder/Fish Steps One	5	RIDE>RIDE 5
+through drawn board	basin/Basin Stairs	4	RIDE>RIDE 3, AIR>RIDE 1
+through drawn board	basin/Gate Pier	4	RIDE>GRIND 3, AIR>AIR 1
+through drawn board	plaza/Tree	4	RIDE>RIDE 3, AIR>RIDE 1
+through drawn board	fishladder/Fish Steps Five	3	RIDE>RIDE 2, AIR>AIR 1
+through drawn board	basin/Basin Hubba South	3	AIR>AIR 2, RIDE>RIDE 1
+through drawn board	haulroad/Landing Parapet	3	AIR>RIDE 1, AIR>AIR 1, RIDE>RIDE 1
+through drawn board	terrace/West Draft Hubba East	2	RIDE>RIDE 2
+through drawn board	fishladder/Fish Pool Weirs	2	RIDE>RIDE 2
+through drawn board	fishladder/Fish Steps Six	2	RIDE>RIDE 2
+through drawn board	fishladder/Fish Steps Two	2	RIDE>RIDE 2
+through drawn board	basin/Basin Hubba North	2	AIR>AIR 2
+through drawn board	hall/Roll-in	2	AIR>AIR 2
+through drawn board	hall/Pit One	2	AIR>RIDE 1, RIDE>RIDE 1
+through drawn board	penstocks/West Headwall	2	AIR>AIR 1, AIR>RIDE 1
+through drawn board	channel/Viaduct Pier Three	2	RIDE>GRIND 1, AIR>RIDE 1
+through drawn board	fishladder/Plaza Parapet	2	RIDE>RIDE 1, AIR>RIDE 1
+through drawn board	bounds/Boundary wall	2	RIDE>RIDE 1, AIR>RIDE 1
+through drawn board	hall/The Headrace	2	AIR>AIR 1, GRIND>AIR 1
+through drawn board	hall/Balcony Sixteen	2	AIR>RIDE 1, RIDE>RIDE 1
+through drawn board	plaza/Gatehouse Wall	2	AIR>AIR 1, AIR>RIDE 1
+through drawn board	channel/The Weir	1	AIR>RIDE 1
+through drawn board	channel/Viaduct Pier Two	1	AIR>RIDE 1
+through drawn board	outfall/River Parapet 4	1	RIDE>RIDE 1
+through drawn board	basin/West Mouth	1	AIR>AIR 1
+through drawn board	outfall/River Parapet 1	1	RIDE>RIDE 1
+through drawn board	penstocks/East Headwall	1	AIR>RIDE 1
+through drawn board	haulroad/Road Barriers	1	AIR>AIR 1
+through drawn board	basin/The Slip	1	AIR>RIDE 1
+through drawn board	fishladder/Fish Steps Four	1	RIDE>RIDE 1
+through drawn board	doubleset/East Hubba	1	AIR>AIR 1
+through drawn board	fishladder/Counting House	1	RIDE>RIDE 1
+through drawn board	spillway/Training Wall	1	AIR>RIDE 1
+through drawn board	fishladder/Pool Wall West	1	RIDE>RIDE 1
+through drawn board	fishladder/Screens Quarter	1	AIR>AIR 1
+through drawn board	hall/Hall South Wall	1	AIR>AIR 1
+through drawn board	hall/Marble Two	1	RIDE>RIDE 1
+through drawn board	forecourt/Wing Wall	1	AIR>AIR 1
+through drawn board	channel/Baffle 5	1	AIR>AIR 1
+through drawn board	hall/Bus Gallery	1	AIR>AIR 1
+through drawn board	outfall/River Parapet 3	1	RIDE>RIDE 1
+through drawn board	fishladder/Towpath Kerb	1	RIDE>RIDE 1
+through drawn board	outfall/Outfall Hip	1	RIDE>GRIND 1
+through drawn board	spillway/Landing Ledge	1	AIR>AIR 1
+through drawn board	basin/Basin South-east Corner	1	GRIND>AIR 1
+through drawn board	basin/Basin North Wall	1	GRIND>AIR 1
+through drawn board	hall/Balcony Hubba	1	AIR>AIR 1
+through drawn board	fishladder/Pool Wall East	1	AIR>RIDE 1
+through drawn board	basin/Basin North-east Corner	1	RIDE>RIDE 1
+through drawn board	plaza/Guide Wall	1	AIR>AIR 1
+through drawn board	forecourt/Yard Drums	1	AIR>AIR 1
+through drawn board	hall/Number Three	1	AIR>AIR 1
+through drawn board	hall/Switch Cabinet	1	AIR>AIR 1
+through drawn board	channel/Viaduct Pier One	1	AIR>AIR 1
+through drawn board	hall/Hall West Gable	1	RIDE>RIDE 1
+through drawn board	outfall/Outfall Corner	1	RIDE>RIDE 1
+through drawn board	hall/Hall North Wall	1	AIR>AIR 1
+through drawn board	outfall/Landing Stage	1	AIR>RIDE 1
+below	plaza/Gatehouse Wall	7	AIR>AIR 5, RIDE>RIDE 2
+below	plaza/Gatehouse	2	AIR>AIR 2
+below	bounds/Boundary wall	2	AIR>AIR 2
+inside	fell in there: Hit the wall	4	AIR>BAIL 4
+sunk	basin/The Slip	1	RIDE>RIDE 1
+got out	plaza/Gatehouse Wall	141	AIR>AIR 138, RIDE>RIDE 3
+got out	basin/Basin Shoulder	64	AIR>AIR 48, RIDE>RIDE 16
+got out	outfall/Outfall North Wall	50	AIR>AIR 47, RIDE>RIDE 3
+got out	basin/Basin Hip	37	AIR>AIR 26, RIDE>RIDE 11
+got out	basin/Basin North-east Corner	36	RIDE>RIDE 28, AIR>AIR 8
+got out	outfall/Outfall Hip	35	AIR>AIR 31, RIDE>RIDE 4
+got out	outfall/Landing Stage	30	AIR>AIR 20, RIDE>RIDE 10
+got out	spillway/Sluice Gates	18	AIR>AIR 14, RIDE>RIDE 4
+got out	basin/Basin East Wall	9	RIDE>RIDE 6, AIR>AIR 3
+got out	fishladder/Pipe Stack	8	AIR>AIR 8
+got out	outfall/Outfall Corner	7	RIDE>RIDE 7
+got out	plaza/Gauge Pool	5	RIDE>RIDE 5
+got out	haulroad/Haul head pier	5	RIDE>RIDE 4, AIR>AIR 1
+got out	outfall/Outfall East Wall	3	AIR>AIR 2, RIDE>RIDE 1
+got out	basin/Basin North-west Corner	1	AIR>AIR 1
+off the map	bounds/Boundary wall	4072	AIR>AIR 3938, RIDE>RIDE 134
+off the map	plaza/Gatehouse Wall	613	AIR>AIR 607, RIDE>RIDE 6
+off the map	spillway/Sluice Gates	233	AIR>AIR 219, RIDE>RIDE 14
+off the map	plaza/Gatehouse	171	AIR>AIR 166, RIDE>RIDE 3, WALL>WALL 2
+off the map	outfall/Outfall North Wall	51	AIR>AIR 48, RIDE>RIDE 3
+off the map	basin/Basin Shoulder	45	AIR>AIR 29, RIDE>RIDE 16
+off the map	outfall/Outfall Hip	33	AIR>AIR 30, RIDE>RIDE 3
+off the map	outfall/Landing Stage	30	AIR>AIR 25, RIDE>RIDE 5
+off the map	basin/Basin North-east Corner	26	RIDE>RIDE 23, AIR>AIR 3
+off the map	basin/Basin Hip	21	RIDE>RIDE 11, AIR>AIR 10
+off the map	plaza/Gauge Pool	11	AIR>AIR 6, RIDE>RIDE 5
+off the map	channel/Tailrace channel	10	AIR>AIR 10
+off the map	basin/Basin East Wall	10	RIDE>RIDE 6, AIR>AIR 4
+off the map	outfall/Outfall Corner	8	RIDE>RIDE 7, AIR>AIR 1
+off the map	fishladder/Pipe Stack	7	AIR>AIR 7
+off the map	haulroad/Haul head pier	7	RIDE>RIDE 4, AIR>AIR 3
+off the map	plaza/Tree	6	AIR>AIR 6
+off the map	fishladder/Screens Quarter	5	AIR>AIR 4, RIDE>RIDE 1
+off the map	haulroad/Upper Haul Gap	1	RIDE>RIDE 1
+off the map	fishladder/Fish ladder	1	AIR>AIR 1
+off the map	fishladder/Eel Rail	1	AIR>AIR 1
+off the map	outfall/Outfall East Wall	1	RIDE>RIDE 1
+stuck	fishladder/Fish steps landing	2	RIDE>RIDE 2
+stuck	plaza/Gauge Pool	2	RIDE>RIDE 2
+stuck	hall/Balcony Handrail	1	RIDE>RIDE 1
+stuck	fishladder/Eel Rail	1	RIDE>RIDE 1
+stuck	plaza/Headworks plaza	1	RIDE>RIDE 1
+stuck	plaza/Tree	1	RIDE>RIDE 1
+hang	plaza/Tree	11	AIR>AIR 11
+held up	plaza/Tree	61	AIR>AIR 61
+held up	hall/Pit Two	10	AIR>AIR 10
+held up	hall/Turbine hall	1	AIR>AIR 1
+held up	hall/Window	1	AIR>AIR 1
+lost the ground	plaza/Tree	146	RIDE>AIR 146
+lost the ground	basin/Gate Pier	80	RIDE>AIR 80
+lost the ground	basin/West Mouth	40	RIDE>AIR 40
+lost the ground	basin/East Mouth	37	RIDE>AIR 37
+lost the ground	outfall/Outfall North Wall	37	RIDE>AIR 37
+lost the ground	outfall/Outfall Hip	30	RIDE>AIR 30
+lost the ground	outfall/Outfall East Wall	28	RIDE>AIR 28
+lost the ground	channel/Viaduct Pier Two	26	RIDE>AIR 26
+lost the ground	channel/Viaduct Pier Three	25	RIDE>AIR 25
+lost the ground	channel/Viaduct Pier Four	25	RIDE>AIR 25
+lost the ground	hall/Pit Two	24	RIDE>AIR 24
+lost the ground	channel/Viaduct Pier One	24	RIDE>AIR 24
+lost the ground	basin/Basin Hip	18	RIDE>AIR 18
+lost the ground	haulroad/Lower Haul Gap	16	RIDE>AIR 16
+lost the ground	hall/The Headrace	12	RIDE>AIR 12
+lost the ground	basin/The Slip	11	RIDE>AIR 11
+lost the ground	outfall/Landing Stage	11	RIDE>AIR 11
+lost the ground	plaza/Gatehouse Wall	9	RIDE>AIR 9
+lost the ground	plaza/Rack Wall	7	RIDE>AIR 7
+lost the ground	outfall/River coping	7	RIDE>AIR 7
+lost the ground	forecourt/Forecourt	7	RIDE>AIR 7
+lost the ground	basin/Basin Shoulder	7	RIDE>AIR 7
+lost the ground	fishladder/Screens Quarter	7	RIDE>AIR 7
+lost the ground	basin/Forebay basin	6	RIDE>AIR 6
+lost the ground	basin/Basin East Wall	5	RIDE>AIR 5
+lost the ground	outfall/Outfall and levee	5	RIDE>AIR 5
+lost the ground	haulroad/Upper Haul Gap	5	RIDE>AIR 5
+lost the ground	hall/Bus Gallery	4	RIDE>AIR 4
+lost the ground	hall/Pit One	4	RIDE>AIR 4
+lost the ground	spillway/Training Wall	4	RIDE>AIR 4
+lost the ground	basin/Intake Nose	4	RIDE>AIR 4
+lost the ground	penstocks/West Penstock	3	RIDE>AIR 3
+lost the ground	hall/Draft Trench West	3	RIDE>AIR 3
+lost the ground	plaza/Corner coping	2	RIDE>AIR 2
+lost the ground	haulroad/Haul Parapet Bottom	2	RIDE>AIR 2
+lost the ground	penstocks/East Penstock	2	RIDE>AIR 2
+lost the ground	hall/Draft Trench East	1	RIDE>AIR 1
+lost the ground	hall/Pit One Spout	1	RIDE>AIR 1
+lost the ground	fishladder/Pipe Stack	1	RIDE>AIR 1
+lost the ground	hall/Crane Rail	1	RIDE>AIR 1
+lost the ground	outfall/Levee Bank Three	1	RIDE>AIR 1
+lost the ground	basin/Basin North-east Corner	1	RIDE>AIR 1
+lost the ground	plaza/Valve Cap	1	RIDE>AIR 1
+lost the ground	channel/Tailrace channel	1	RIDE>AIR 1
+lost the ground	plaza/Gauge Pool	1	RIDE>AIR 1
+lost the ground	spillway/Crest Sill	1	RIDE>AIR 1
+lost the ground	hall/Turbine hall	1	RIDE>AIR 1
+went up a kerb	plaza/Tree	6	RIDE>RIDE 5, RIDE>AIR 1
+went up a kerb	plaza/Pool Ramp West	2	RIDE>RIDE 2
+went up a kerb	hall/Balcony Handrail	1	RIDE>RIDE 1
+went up a kerb	fishladder/Fish Steps Five	1	RIDE>AIR 1
+went up a kerb	hall/Turbine hall	1	RIDE>RIDE 1
+turned at once	plaza/Tree	15	RIDE>RIDE 15
+turned at once	channel/Pipe Bridge	14	RIDE>RIDE 14
+turned at once	hall/Generator Plinth	12	RIDE>RIDE 12
+turned at once	basin/Basin Stairs	9	RIDE>RIDE 9
+turned at once	plaza/Headworks plaza	8	RIDE>RIDE 8
+turned at once	hall/Turbine hall	7	RIDE>RIDE 7
+turned at once	hall/Number Three	6	RIDE>RIDE 6
+turned at once	channel/Tailrace channel	6	RIDE>RIDE 6
+turned at once	plaza/Pool Ramp East	5	RIDE>RIDE 5
+turned at once	terrace/Terrace and undercroft	4	RIDE>RIDE 4
+turned at once	hall/Balcony Handrail	4	RIDE>RIDE 4
+turned at once	terrace/Undercroft front	4	RIDE>RIDE 4
+turned at once	terrace/Undercroft wall	3	RIDE>RIDE 3
+turned at once	basin/Forebay basin	3	RIDE>RIDE 3
+turned at once	terrace/Undercroft Passage	3	RIDE>RIDE 3
+turned at once	hall/Pit Two	3	RIDE>RIDE 3
+turned at once	fishladder/Fish ladder	2	RIDE>RIDE 2
+turned at once	spillway/Spillway	2	RIDE>RIDE 2
+turned at once	fishladder/Eel Rail	2	RIDE>RIDE 2
+turned at once	basin/Basin Hubba North	1	RIDE>RIDE 1
+turned at once	hall/Marble Two	1	RIDE>RIDE 1
+turned at once	forecourt/Transformer Pads	1	RIDE>RIDE 1
+turned at once	terrace/Arch Bank West	1	RIDE>RIDE 1
+turned at once	doubleset/Upper Eight	1	RIDE>RIDE 1
+turned at once	doubleset/East Brick Bank	1	RIDE>RIDE 1
+turned at once	forecourt/Forecourt	1	RIDE>RIDE 1
+turned at once	hall/Hall Drums	1	RIDE>RIDE 1
+turned at once	forecourt/Yard Drums	1	RIDE>RIDE 1
+turned at once	doubleset/Upper Handrail	1	RIDE>RIDE 1
+turned at once	terrace/Arch Bank Middle	1	RIDE>RIDE 1
+turned at once	forecourt/Retaining Bank	1	RIDE>RIDE 1
+turned at once	doubleset/Lower Handrail	1	RIDE>RIDE 1
+turned at once	hall/Bus Gallery	1	RIDE>RIDE 1
+turned at once	plaza/Gatehouse	1	RIDE>RIDE 1
+turned at once	basin/Basin Hip	1	RIDE>RIDE 1
+turned at once	basin/Basin Hubba South	1	RIDE>RIDE 1
+turned at once	channel/Viaduct Pier Three	1	RIDE>RIDE 1
+turned in passing	plaza/Tree	65	RIDE>RIDE 65
+turned in passing	channel/Pipe Bridge	50	RIDE>RIDE 50
+turned in passing	plaza/Headworks plaza	23	RIDE>RIDE 23
+turned in passing	terrace/Terrace and undercroft	6	RIDE>RIDE 6
+turned in passing	forecourt/Forecourt	5	RIDE>RIDE 5
+turned in passing	forecourt/Gable Quarter	5	RIDE>RIDE 5
+turned in passing	plaza/Pool Ramp West	4	RIDE>RIDE 4
+turned in passing	terrace/The Turnaround	4	RIDE>RIDE 4
+turned in passing	plaza/Guide Wall	4	RIDE>RIDE 4
+turned in passing	spillway/Sluice Gates	4	RIDE>RIDE 4
+turned in passing	forecourt/Retaining Bank	2	RIDE>RIDE 2
+turned in passing	spillway/Spillway	2	RIDE>RIDE 2
+turned in passing	hall/Hall West Gable	2	RIDE>RIDE 2
+turned in passing	hall/Bus Gallery	2	RIDE>RIDE 2
+turned in passing	spillway/Spillway Chute	2	RIDE>RIDE 2
+turned in passing	hall/Switch Cabinet	2	RIDE>RIDE 2
+turned in passing	hall/Hall Drums	2	RIDE>RIDE 2
+turned in passing	terrace/East Draft Hubba West	2	RIDE>RIDE 2
+turned in passing	terrace/Undercroft Bank East	2	RIDE>RIDE 2
+turned in passing	terrace/Undercroft column	2	RIDE>RIDE 2
+turned in passing	fishladder/Retaining Wall Ledge	2	RIDE>RIDE 2
+turned in passing	fishladder/Fish ladder	2	RIDE>RIDE 2
+turned in passing	terrace/Undercroft Bank West	2	RIDE>RIDE 2
+turned in passing	terrace/Middle Draft Hubba West	1	RIDE>RIDE 1
+turned in passing	fishladder/Screens Quarter	1	RIDE>RIDE 1
+turned in passing	terrace/Undercroft Dip Two	1	RIDE>RIDE 1
+turned in passing	fishladder/Fish Pool Weirs	1	RIDE>RIDE 1
+turned in passing	terrace/West Draft Hubba East	1	RIDE>RIDE 1
+turned in passing	fishladder/Fish steps landing	1	RIDE>RIDE 1
+turned in passing	plaza/West Tree Planter	1	RIDE>RIDE 1
+turned in passing	basin/Basin Hubba North	1	RIDE>RIDE 1
+turned in passing	terrace/Undercroft wall	1	RIDE>RIDE 1
+turned in passing	spillway/Landing Ledge	1	RIDE>RIDE 1
+turned in passing	terrace/Middle Draft Hubba East	1	RIDE>RIDE 1
+turned in passing	elbow/The Elbow	1	RIDE>RIDE 1
+turned in passing	forecourt/Yard Drums	1	RIDE>RIDE 1
+turned in passing	terrace/Undercroft Dip Three	1	RIDE>RIDE 1
+turned in passing	forecourt/Pallets	1	RIDE>RIDE 1
+turned in passing	haulroad/Haul head pier	1	RIDE>RIDE 1
+turned in passing	terrace/East Draft Hubba East	1	RIDE>RIDE 1
+turned in passing	terrace/Undercroft Dip Four	1	RIDE>RIDE 1
+turned in passing	channel/Viaduct Pier Two	1	RIDE>RIDE 1
+turned in passing	spillway/Flip Landing	1	RIDE>RIDE 1
+turned in passing	hall/Hall South Wall	1	RIDE>RIDE 1
+turned in passing	doubleset/East Hubba	1	RIDE>RIDE 1
+turned in passing	hall/Control Balcony	1	RIDE>RIDE 1
+turned in passing	basin/Forebay basin	1	RIDE>RIDE 1
+turned in passing	fishladder/Pool Wall East	1	RIDE>RIDE 1
+turned in passing	channel/Viaduct Pier One	1	RIDE>RIDE 1
+turned in passing	outfall/West Drain	1	RIDE>RIDE 1
+turned in passing	doubleset/West Hubba	1	RIDE>RIDE 1
+turned in passing	basin/Basin Hubba South	1	RIDE>RIDE 1
+turned in passing	terrace/Undercroft Ledge East	1	RIDE>RIDE 1
+stopped	plaza/Tree	241	RIDE>RIDE 214, RIDE>BAIL 15, AIR>BAIL 10, AIR>AIR 2
+stopped	forecourt/Retaining Bank	81	RIDE>RIDE 81
+stopped	fishladder/Eel Rail	60	RIDE>BAIL 46, AIR>AIR 10, RIDE>RIDE 4
+stopped	penstocks/East Penstock	40	RIDE>AIR 37, RIDE>BAIL 2, AIR>AIR 1
+stopped	penstocks/West Penstock	36	RIDE>AIR 30, AIR>AIR 4, RIDE>BAIL 2
+stopped	channel/Viaduct Pier One	14	RIDE>AIR 8, AIR>AIR 4, AIR>BAIL 2
+stopped	fishladder/Retaining Wall Ledge	13	RIDE>RIDE 13
+stopped	haulroad/Lower Haul Gap	12	RIDE>RIDE 11, AIR>BAIL 1
+stopped	outfall/River wall	11	AIR>BAIL 11
+stopped	fishladder/Fish steps landing	11	RIDE>BAIL 4, RIDE>RIDE 4, AIR>AIR 2, AIR>BAIL 1
+stopped	outfall/Outfall Corner	9	AIR>AIR 9
+stopped	plaza/Headworks plaza	7	RIDE>RIDE 3, RIDE>BAIL 2, AIR>AIR 1, AIR>BAIL 1
+stopped	haulroad/Upper Haul Gap	6	RIDE>RIDE 6
+stopped	forecourt/The Mosaic	5	AIR>BAIL 5
+stopped	fishladder/Pipe Stack	5	RIDE>RIDE 5
+stopped	hall/Hall East Gable	5	AIR>BAIL 5
+stopped	channel/Viaduct Pier Three	5	RIDE>AIR 2, AIR>BAIL 2, AIR>AIR 1
+stopped	hall/Hall West Gable	4	AIR>BAIL 4
+stopped	elbow/The Elbow	4	AIR>AIR 4
+stopped	plaza/Rack Wall	3	RIDE>RIDE 3
+stopped	basin/Gate Pier	3	RIDE>AIR 3
+stopped	terrace/Stoplog Slab East	3	RIDE>RIDE 3
+stopped	plaza/Gauge Pool	3	RIDE>RIDE 3
+stopped	basin/Forebay basin	3	RIDE>RIDE 3
+stopped	channel/Viaduct Pier Four	3	RIDE>AIR 2, AIR>BAIL 1
+stopped	plaza/Gauge Rail	3	AIR>AIR 2, AIR>BAIL 1
+stopped	forecourt/Bus Rail	3	RIDE>RIDE 2, AIR>AIR 1
+stopped	terrace/Terrace and undercroft	3	RIDE>BAIL 2, AIR>BAIL 1
+stopped	forecourt/Pallets	2	AIR>BAIL 2
+stopped	forecourt/Transformer Pads	2	AIR>BAIL 2
+stopped	fishladder/Fish Steps One	2	RIDE>RIDE 2
+stopped	channel/Viaduct Pier Two	2	RIDE>AIR 2
+stopped	forecourt/Forecourt	2	RIDE>RIDE 2
+stopped	basin/West Mouth	2	RIDE>AIR 2
+stopped	bounds/Boundary wall	2	AIR>BAIL 2
+stopped	spillway/Lane Ledge	2	RIDE>RIDE 2
+stopped	hall/Pit Two	2	AIR>AIR 2
+stopped	outfall/River coping	2	AIR>BAIL 2
+stopped	outfall/Outfall East Wall	2	AIR>AIR 2
+stopped	terrace/East Wing Wall	2	RIDE>RIDE 2
+stopped	spillway/Training Wall	2	RIDE>RIDE 2
+stopped	spillway/Spillway	2	RIDE>BAIL 1, RIDE>RIDE 1
+stopped	forecourt/Gable Quarter	2	AIR>AIR 1, RIDE>RIDE 1
+stopped	doubleset/Upper Handrail	2	RIDE>RIDE 1, RIDE>BAIL 1
+stopped	terrace/Terrace splay	2	RIDE>RIDE 1, RIDE>BAIL 1
+stopped	haulroad/Haul Parapet Bottom	2	RIDE>RIDE 1, AIR>BAIL 1
+stopped	doubleset/Lower Handrail	2	AIR>BAIL 1, AIR>AIR 1
+stopped	spillway/Flip Bucket	1	RIDE>RIDE 1
+stopped	fishladder/Fish Pool Weirs	1	AIR>BAIL 1
+stopped	haulroad/Haul Parapet Middle	1	RIDE>RIDE 1
+stopped	terrace/Stoplog Slab West	1	RIDE>RIDE 1
+stopped	fishladder/Fish Steps Four	1	AIR>BAIL 1
+stopped	plaza/East Tree Planter	1	AIR>BAIL 1
+stopped	terrace/Undercroft wall	1	AIR>WALL 1
+stopped	hall/Hall North Wall	1	RIDE>AIR 1
+stopped	channel/Pipe Bridge	1	AIR>AIR 1
+stopped	fishladder/Plaza gate pillar	1	AIR>BAIL 1
+stopped	outfall/Outfall South Wall	1	AIR>AIR 1
+stopped	channel/Baffle 6	1	AIR>BAIL 1
+stopped	hall/Hall South Wall	1	AIR>BAIL 1
+stopped	fishladder/Pool Wall East	1	RIDE>BAIL 1
+stopped	terrace/East Draft Hubba West	1	AIR>BAIL 1
+stopped	basin/Basin Hip	1	RIDE>AIR 1
+stopped	plaza/The Weighbridge	1	RIDE>BAIL 1
+stopped	plaza/The Wave	1	RIDE>RIDE 1
+stopped	fishladder/Works Van	1	AIR>BAIL 1
+stopped	hall/Turbine hall	1	RIDE>RIDE 1
+stopped	hall/Draft Trench East	1	AIR>AIR 1
+stopped	plaza/Planter One	1	AIR>BAIL 1
+stopped	basin/Basin Shoulder	1	RIDE>AIR 1
+stopped	hall/Bus Gallery	1	RIDE>RIDE 1
+stopped	fishladder/Fish ladder	1	RIDE>RIDE 1
+stopped	spillway/Sluice Gates	1	AIR>BAIL 1
+stopped	basin/Basin Hubba South	1	AIR>BAIL 1
+stopped	fishladder/Counting House	1	AIR>BAIL 1
+stopped	doubleset/East Brick Bank	1	AIR>BAIL 1
+stopped	plaza/Pool Ramp West	1	RIDE>RIDE 1
+stopped	spillway/The Fan	1	RIDE>AIR 1
+stopped	plaza/Pool Ramp East	1	RIDE>RIDE 1
+stopped	outfall/Outfall North Wall	1	RIDE>AIR 1
+stopped	hall/Window	1	AIR>BAIL 1
+stopped	plaza/Gatehouse	1	AIR>BAIL 1
+stopped	basin/Basin Hubba North	1	RIDE>RIDE 1
+swallowed lip	penstocks/East Pipe Back	1	RIDE>RIDE 1
+swallowed lip	terrace/Stoplog Slab West	1	RIDE>RIDE 1
+swallowed lip	outfall/Landing Stage	1	RIDE>RIDE 1
+drawn apart	bounds/Boundary wall	268	AIR>WALL 264, AIR>AIR 4
+drawn apart	hall/Hall North Wall	150	AIR>WALL 147, AIR>AIR 3
+drawn apart	hall/Hall South Wall	135	AIR>WALL 130, AIR>AIR 5
+drawn apart	hall/Hall East Gable	128	AIR>WALL 126, AIR>AIR 2
+drawn apart	hall/Hall West Gable	108	AIR>WALL 105, AIR>AIR 3
+drawn apart	plaza/Tree	80	AIR>RIDE 44, AIR>AIR 18, RIDE>RIDE 15, RIDE>AIR 2, AIR>WALL 1
+drawn apart	hall/Window	65	AIR>WALL 63, AIR>AIR 2
+drawn apart	outfall/River wall	51	AIR>WALL 51
+drawn apart	terrace/Walk Ledge North	48	AIR>WALL 46, AIR>AIR 2
+drawn apart	plaza/Gatehouse Wall	43	AIR>WALL 42, AIR>AIR 1
+drawn apart	spillway/Sluice Gates	25	AIR>WALL 25
+drawn apart	plaza/Gatehouse	20	AIR>WALL 20
+drawn apart	fishladder/Retaining Wall Ledge	13	AIR>WALL 13
+drawn apart	haulroad/Haul Parapet Middle	10	AIR>WALL 10
+drawn apart	fishladder/Elbow deck side	8	AIR>WALL 8
+drawn apart	terrace/Undercroft wall	8	AIR>WALL 8
+drawn apart	terrace/Terrace and undercroft	8	AIR>WALL 7, GRIND>AIR 1
+drawn apart	hall/Turbine hall	8	AIR>WALL 6, GRIND>AIR 2
+drawn apart	basin/Forebay basin	8	AIR>WALL 5, AIR>AIR 3
+drawn apart	plaza/Rack Wall	7	AIR>WALL 7
+drawn apart	fishladder/Plaza gate pillar	7	AIR>WALL 6, AIR>AIR 1
+drawn apart	fishladder/Pool Wall East	6	AIR>WALL 3, AIR>AIR 2, GRIND>AIR 1
+drawn apart	fishladder/Fish pool	5	AIR>WALL 5
+drawn apart	terrace/Undercroft front	5	AIR>WALL 5
+drawn apart	hall/Generator	5	AIR>WALL 5
+drawn apart	outfall/River Parapet 4	5	AIR>WALL 5
+drawn apart	channel/Viaduct Pier One	5	AIR>WALL 3, AIR>AIR 1, RIDE>GRIND 1
+drawn apart	plaza/Works Hut	4	AIR>WALL 4
+drawn apart	penstocks/East Pipe Back	4	AIR>WALL 4
+drawn apart	fishladder/Fish Pool Weirs	4	AIR>WALL 4
+drawn apart	haulroad/Lower Haul Gap	4	AIR>WALL 4
+drawn apart	outfall/River Parapet 2	4	AIR>WALL 3, GRIND>AIR 1
+drawn apart	channel/Viaduct Pier Four	3	AIR>WALL 3
+drawn apart	hall/Roll-in	3	AIR>WALL 3
+drawn apart	spillway/Landing Ledge	3	AIR>WALL 3
+drawn apart	basin/Gate Pier	3	AIR>AIR 3
+drawn apart	fishladder/Fish steps landing	3	AIR>WALL 3
+drawn apart	penstocks/West Pipe Back	3	AIR>WALL 3
+drawn apart	terrace/Undercroft column	3	AIR>WALL 3
+drawn apart	fishladder/Towpath	3	AIR>WALL 2, GRIND>AIR 1
+drawn apart	basin/The Slip	3	AIR>WALL 2, GRIND>AIR 1
+drawn apart	haulroad/Haul Kerb	3	AIR>WALL 2, AIR>AIR 1
+drawn apart	plaza/Headworks plaza	3	AIR>WALL 2, GRIND>AIR 1
+drawn apart	fishladder/Eel Rail	3	GRIND>AIR 1, RIDE>RIDE 1, AIR>AIR 1
+drawn apart	hall/Bus Gallery	2	AIR>WALL 2
+drawn apart	spillway/The Fan	2	AIR>WALL 2
+drawn apart	basin/Basin Hip	2	AIR>WALL 2
+drawn apart	terrace/Terrace Ledge Four	2	AIR>WALL 2
+drawn apart	outfall/Outfall North Wall	2	AIR>WALL 2
+drawn apart	spillway/Flip Bucket	2	AIR>WALL 2
+drawn apart	spillway/Spillway Chute	2	AIR>WALL 2
+drawn apart	doubleset/East Hubba	2	AIR>WALL 2
+drawn apart	haulroad/Haul Parapet Bottom	2	AIR>WALL 2
+drawn apart	terrace/West Draft Hubba East	2	AIR>WALL 2
+drawn apart	doubleset/West Brick Bank	2	AIR>WALL 2
+drawn apart	outfall/Outfall Corner	2	AIR>WALL 2
+drawn apart	fishladder/Plaza Parapet	2	AIR>WALL 2
+drawn apart	fishladder/Pipe Stack	2	AIR>WALL 2
+drawn apart	fishladder/Fish ladder	2	AIR>WALL 2
+drawn apart	outfall/River Parapet 5	2	AIR>WALL 2
+drawn apart	hall/Pit Two	2	AIR>RIDE 1, AIR>WALL 1
+drawn apart	doubleset/Lower Handrail	2	AIR>AIR 1, GRIND>AIR 1
+drawn apart	forecourt/Forecourt	2	GRIND>AIR 1, AIR>WALL 1
+drawn apart	terrace/Middle Draft Hubba East	1	AIR>WALL 1
+drawn apart	channel/Viaduct Pier Two	1	AIR>WALL 1
+drawn apart	terrace/West Draft Hubba West	1	AIR>WALL 1
+drawn apart	terrace/Walk Ramp	1	AIR>WALL 1
+drawn apart	fishladder/Works Van	1	AIR>WALL 1
+drawn apart	hall/Balcony Handrail	1	AIR>AIR 1
+drawn apart	terrace/Stoplogs	1	AIR>WALL 1
+drawn apart	basin/Basin Hubba North	1	AIR>RIDE 1
+drawn apart	outfall/River coping	1	AIR>WALL 1
+drawn apart	doubleset/Upper Handrail	1	GRIND>AIR 1
+drawn apart	terrace/Arch Bank West	1	AIR>WALL 1
+drawn apart	terrace/Walk Ledge South	1	AIR>WALL 1
+drawn apart	outfall/River Parapet 1	1	AIR>WALL 1
+drawn apart	terrace/East Wing Wall	1	AIR>WALL 1
+drawn apart	plaza/Lamp post	1	AIR>WALL 1
+drawn apart	terrace/Undercroft Passage	1	AIR>WALL 1
+drawn apart	spillway/Flip Landing	1	AIR>WALL 1
+drawn apart	outfall/Outfall East Wall	1	AIR>WALL 1
+drawn apart	terrace/Terrace splay	1	AIR>WALL 1
+drawn apart	hall/Hall Drums	1	AIR>WALL 1
+drawn apart	channel/Viaduct Pier Three	1	GRIND>AIR 1
+drawn apart	basin/Basin South-west Corner	1	AIR>WALL 1
+drawn apart	plaza/Gauge Pool	1	AIR>WALL 1
+drawn apart	forecourt/Gable Quarter	1	AIR>WALL 1
+drawn apart	fishladder/Towpath Kerb	1	AIR>WALL 1
+drawn apart	hall/Crates	1	AIR>WALL 1
+drawn apart	outfall/Outfall and levee	1	GRIND>AIR 1
+drawn apart	fishladder/Pool Wall West	1	AIR>WALL 1
+drawn apart	terrace/East Draft Hubba East	1	AIR>WALL 1
+drawn apart	terrace/Middle Draft Hubba West	1	AIR>WALL 1
+drawn apart	hall/Control Balcony	1	AIR>WALL 1
+drawn apart	channel/Tailrace channel	1	AIR>WALL 1
+drawn apart	hall/Pit One	1	AIR>WALL 1
+drawn apart	plaza/The Wave	1	AIR>WALL 1
+drawn apart	terrace/Terrace Ledge One	1	AIR>WALL 1
+drawn apart	spillway/Spillway	1	RIDE>RIDE 1
+drawn apart	channel/Pipe Bridge	1	GRIND>AIR 1
+drawn apart	basin/East Mouth	1	AIR>WALL 1
+drawn apart	doubleset/West Hubba	1	AIR>WALL 1
+stall stop	basin/Gate Pier	4	RIDE>GRIND 3, AIR>GRIND 1
+stall stop	plaza/Gauge Pool	3	RIDE>GRIND 3
+stall stop	elbow/The Elbow	3	RIDE>GRIND 3
+stall stop	hall/Pit Two	2	RIDE>GRIND 2
+stall stop	hall/Pit One	2	RIDE>GRIND 1, AIR>GRIND 1
+stall stop	basin/Basin South-east Corner	2	RIDE>GRIND 1, AIR>GRIND 1
+stall stop	basin/West Mouth	1	RIDE>GRIND 1
+stall stop	basin/Forebay basin	1	RIDE>GRIND 1
+stall stop	channel/Viaduct Pier One	1	RIDE>GRIND 1
+stall stop	basin/Basin South-west Corner	1	RIDE>GRIND 1
+stall stop	fishladder/Screens Quarter	1	RIDE>GRIND 1
+stall stop	outfall/Outfall North Wall	1	RIDE>GRIND 1
+stall stop	outfall/Outfall Corner	1	RIDE>GRIND 1
+stall stop	hall/Draft Trench	1	RIDE>GRIND 1
+stall stop	basin/Basin Hip	1	AIR>GRIND 1
+stall stop	basin/Basin North-east Corner	1	RIDE>GRIND 1
+hard landing	bounds/Boundary wall	97	AIR>RIDE 97
+hard landing	plaza/Tree	72	AIR>RIDE 72
+hard landing	hall/Hall South Wall	56	AIR>RIDE 56
+hard landing	outfall/Outfall and levee	50	AIR>RIDE 50
+hard landing	basin/Forebay basin	49	AIR>RIDE 49
+hard landing	hall/Hall North Wall	46	AIR>RIDE 46
+hard landing	terrace/Terrace and undercroft	41	AIR>RIDE 41
+hard landing	channel/Tailrace channel	39	AIR>RIDE 39
+hard landing	basin/Gate Pier	38	AIR>RIDE 38
+hard landing	penstocks/West Penstock	35	AIR>RIDE 35
+hard landing	channel/Viaduct Pier Three	32	AIR>RIDE 32
+hard landing	penstocks/East Penstock	32	AIR>RIDE 32
+hard landing	channel/Viaduct Pier Two	31	AIR>RIDE 31
+hard landing	hall/Hall West Gable	26	AIR>RIDE 26
+hard landing	forecourt/Forecourt	26	AIR>RIDE 26
+hard landing	plaza/Gauge Pool	25	AIR>RIDE 25
+hard landing	hall/Turbine hall	25	AIR>RIDE 25
+hard landing	hall/Pit Two	24	AIR>RIDE 24
+hard landing	plaza/Headworks plaza	24	AIR>RIDE 24
+hard landing	plaza/Valve Cap	24	AIR>RIDE 24
+hard landing	hall/Pit One	24	AIR>RIDE 24
+hard landing	forecourt/Retaining Bank	23	AIR>RIDE 23
+hard landing	channel/Viaduct Pier One	22	AIR>RIDE 22
+hard landing	elbow/Forecourt Bank West	21	AIR>RIDE 21
+hard landing	elbow/The Elbow	21	AIR>RIDE 21
+hard landing	hall/Window	21	AIR>RIDE 21
+hard landing	hall/Hall East Gable	21	AIR>RIDE 21
+hard landing	terrace/Walk Ledge North	21	AIR>RIDE 21
+hard landing	channel/Viaduct Pier Four	21	AIR>RIDE 21
+hard landing	plaza/Gatehouse Wall	20	AIR>RIDE 20
+hard landing	outfall/Levee Bank Five	20	AIR>RIDE 20
+hard landing	outfall/Landing Stage	20	AIR>RIDE 20
+hard landing	hall/The Headrace	20	AIR>RIDE 20
+hard landing	basin/East Mouth	19	AIR>RIDE 19
+hard landing	basin/The Slip	17	AIR>RIDE 17
+hard landing	basin/Basin Hip	17	AIR>RIDE 17
+hard landing	hall/Draft Trench East	16	AIR>RIDE 16
+hard landing	outfall/East Drain	15	AIR>RIDE 15
+hard landing	spillway/Flip Landing	15	AIR>RIDE 15
+hard landing	basin/Basin North-east Corner	13	AIR>RIDE 13
+hard landing	hall/Draft Trench West	13	AIR>RIDE 13
+hard landing	outfall/Outfall South Wall	12	AIR>RIDE 12
+hard landing	outfall/Outfall Corner	11	AIR>RIDE 11
+hard landing	basin/Basin Shoulder	11	AIR>RIDE 11
+hard landing	outfall/Levee Bank One	11	AIR>RIDE 11
+hard landing	basin/West Mouth	11	AIR>RIDE 11
+hard landing	basin/Intake Nose	11	AIR>RIDE 11
+hard landing	spillway/Spillway	11	AIR>RIDE 11
+hard landing	terrace/Undercroft Bank West	11	AIR>RIDE 11
+hard landing	haulroad/Haul Parapet Middle	11	AIR>RIDE 11
+hard landing	outfall/Levee Bank Three	10	AIR>RIDE 10
+hard landing	basin/Overflow Sill	10	AIR>RIDE 10
+hard landing	haulroad/Haul road	10	AIR>RIDE 10
+hard landing	basin/Basin South-east Corner	10	AIR>RIDE 10
+hard landing	outfall/Outfall North Wall	10	AIR>RIDE 10
+hard landing	outfall/West Drain	10	AIR>RIDE 10
+hard landing	fishladder/Fish Pool Weirs	10	AIR>RIDE 10
+hard landing	spillway/The Fan	10	AIR>RIDE 10
+hard landing	basin/Basin North-west Corner	9	AIR>RIDE 9
+hard landing	forecourt/Gable Quarter	9	AIR>RIDE 9
+hard landing	terrace/Undercroft wall	9	AIR>RIDE 9
+hard landing	fishladder/Eel Rail	8	AIR>RIDE 8
+hard landing	doubleset/West Brick Bank	8	AIR>RIDE 8
+hard landing	doubleset/East Brick Bank	8	AIR>RIDE 8
+hard landing	hall/Pit One Spout	8	AIR>RIDE 8
+hard landing	fishladder/Pipe Stack	8	AIR>RIDE 8
+hard landing	outfall/Levee Bank Four	8	AIR>RIDE 8
+hard landing	elbow/Forecourt Bank East	8	AIR>RIDE 8
+hard landing	fishladder/Screens Quarter	8	AIR>RIDE 8
+hard landing	outfall/Levee Bank Two	7	AIR>RIDE 7
+hard landing	outfall/Outfall Hip	7	AIR>RIDE 7
+hard landing	spillway/Sluice Gates	7	AIR>RIDE 7
+hard landing	penstocks/West Pipe Back	7	AIR>RIDE 7
+hard landing	terrace/Middle Draft Bank	7	AIR>RIDE 7
+hard landing	basin/Basin North Wall	6	AIR>RIDE 6
+hard landing	basin/Basin South-west Corner	6	AIR>RIDE 6
+hard landing	plaza/Rack Wall	6	AIR>RIDE 6
+hard landing	terrace/East Wing Wall	6	AIR>RIDE 6
+hard landing	outfall/Outfall East Wall	6	AIR>RIDE 6
+hard landing	hall/Bus Gallery	6	AIR>RIDE 6
+hard landing	terrace/East Draft Bank	6	AIR>RIDE 6
+hard landing	spillway/Flip Bucket	5	AIR>RIDE 5
+hard landing	terrace/Undercroft front	5	AIR>RIDE 5
+hard landing	fishladder/Retaining Wall Ledge	5	AIR>RIDE 5
+hard landing	fishladder/Towpath	5	AIR>RIDE 5
+hard landing	plaza/Gatehouse	5	AIR>RIDE 5
+hard landing	fishladder/Plaza Parapet	5	AIR>RIDE 5
+hard landing	terrace/West Draft Bank	5	AIR>RIDE 5
+hard landing	plaza/The Wave	5	AIR>RIDE 5
+hard landing	haulroad/Haul Parapet Bottom	4	AIR>RIDE 4
+hard landing	hall/Roll-in	4	AIR>RIDE 4
+hard landing	penstocks/East Headwall	4	AIR>RIDE 4
+hard landing	plaza/Planter Two	4	AIR>RIDE 4
+hard landing	fishladder/Pool Wall West	4	AIR>RIDE 4
+hard landing	penstocks/East Pipe Back	4	AIR>RIDE 4
+hard landing	fishladder/Fish pool	4	AIR>RIDE 4
+hard landing	doubleset/Upper Eight	4	AIR>RIDE 4
+hard landing	basin/Basin East Wall	4	AIR>RIDE 4
+hard landing	plaza/West Tree Planter	3	AIR>RIDE 3
+hard landing	plaza/Pool Ramp East	3	AIR>RIDE 3
+hard landing	forecourt/Cable Drum	3	AIR>RIDE 3
+hard landing	spillway/Spillway Chute	3	AIR>RIDE 3
+hard landing	penstocks/West Headwall	3	AIR>RIDE 3
+hard landing	hall/Draft Trench	3	AIR>RIDE 3
+hard landing	fishladder/Pool Wall East	3	AIR>RIDE 3
+hard landing	basin/Basin Hubba North	3	AIR>RIDE 3
+hard landing	outfall/River Parapet 6	3	AIR>RIDE 3
+hard landing	terrace/Walk Ledge South	3	AIR>RIDE 3
+hard landing	hall/Generator	3	AIR>RIDE 3
+hard landing	fishladder/Fish ladder	3	AIR>RIDE 3
+hard landing	spillway/Landing Ledge	2	AIR>RIDE 2
+hard landing	haulroad/Upper Haul Gap	2	AIR>RIDE 2
+hard landing	plaza/Guide Wall	2	AIR>RIDE 2
+hard landing	fishladder/Fish Steps Three	2	AIR>RIDE 2
+hard landing	terrace/Undercroft Ledge East	2	AIR>RIDE 2
+hard landing	plaza/Pool Ramp West	2	AIR>RIDE 2
+hard landing	elbow/Elbow Deck	2	AIR>RIDE 2
+hard landing	outfall/River coping	2	AIR>RIDE 2
+hard landing	doubleset/Double set landing	2	AIR>RIDE 2
+hard landing	spillway/Training Wall	2	AIR>RIDE 2
+hard landing	hall/Control Balcony	2	AIR>RIDE 2
+hard landing	terrace/Middle Draft Hubba East	2	AIR>RIDE 2
+hard landing	terrace/Stoplog Slab East	2	AIR>RIDE 2
+hard landing	plaza/Planter One	2	AIR>RIDE 2
+hard landing	forecourt/Wing Wall	2	AIR>RIDE 2
+hard landing	haulroad/Lower Haul Gap	2	AIR>RIDE 2
+hard landing	terrace/Walk Ramp	2	AIR>RIDE 2
+hard landing	haulroad/Haul head pier	2	AIR>RIDE 2
+hard landing	fishladder/Elbow deck side	2	AIR>RIDE 2
+hard landing	outfall/River Parapet 2	2	AIR>RIDE 2
+hard landing	terrace/Undercroft Dip One	2	AIR>RIDE 2
+hard landing	terrace/Terrace Ledge Three	1	AIR>RIDE 1
+hard landing	terrace/Stoplogs	1	AIR>RIDE 1
+hard landing	fishladder/Fish steps landing	1	AIR>RIDE 1
+hard landing	plaza/Works Hut	1	AIR>RIDE 1
+hard landing	terrace/East Draft Hubba West	1	AIR>RIDE 1
+hard landing	channel/The Weir	1	AIR>RIDE 1
+hard landing	outfall/River Parapet 3	1	AIR>RIDE 1
+hard landing	hall/Balcony Handrail	1	AIR>RIDE 1
+hard landing	haulroad/Haul Kerb	1	AIR>RIDE 1
+hard landing	haulroad/Road Barriers	1	AIR>RIDE 1
+hard landing	terrace/Middle Draft Hubba West	1	AIR>RIDE 1
+hard landing	terrace/Undercroft Dip Four	1	AIR>RIDE 1
+hard landing	basin/Basin Stairs	1	AIR>RIDE 1
+hard landing	fishladder/Fish Steps Five	1	AIR>RIDE 1
+hard landing	plaza/The Weighbridge	1	AIR>RIDE 1
+hard landing	plaza/Gauge Rail	1	AIR>RIDE 1
+hard landing	bounds/Far bank	1	AIR>RIDE 1
+hard landing	outfall/River Parapet 4	1	AIR>RIDE 1
+hard landing	terrace/West Draft Hubba East	1	AIR>RIDE 1
+hard landing	hall/Number Three	1	AIR>RIDE 1
+hard landing	terrace/Undercroft column	1	AIR>RIDE 1
+hard landing	basin/Timber Stack	1	AIR>RIDE 1
+hard landing	spillway/Lane Ledge	1	AIR>RIDE 1
+hard landing	terrace/The Turnaround	1	AIR>RIDE 1
+hard landing	terrace/East Draft Hubba East	1	AIR>RIDE 1
+hard landing	terrace/Terrace Ledge Four	1	AIR>RIDE 1
+hard landing	doubleset/Lower Handrail	1	AIR>RIDE 1
+hard landing	spillway/Crest Sill	1	AIR>RIDE 1
+hard landing	outfall/River Parapet 5	1	AIR>RIDE 1
+hard landing	channel/Baffle 3	1	AIR>RIDE 1
+hard landing	channel/Baffle 5	1	AIR>RIDE 1
+hard landing	basin/Basin Hubba South	1	AIR>RIDE 1
+hard landing	terrace/Terrace Ledge One	1	AIR>RIDE 1
+hard landing	hall/Draft trench soffit	1	AIR>RIDE 1
+hard landing	doubleset/West Hubba	1	AIR>RIDE 1
+hard landing	forecourt/Transformer Pads	1	AIR>RIDE 1
+hard landing	plaza/Lamp post	1	AIR>RIDE 1
+hard landing	hall/Balcony Sixteen	1	AIR>RIDE 1
+hard landing	forecourt/Yard Drums	1	AIR>RIDE 1
+hard landing	terrace/Undercroft Bank East	1	AIR>RIDE 1
+jump (note)	plaza/Tree	3270	AIR>AIR 1864, RIDE>RIDE 1406
+jump (note)	bounds/Boundary wall	1070	AIR>AIR 1038, RIDE>RIDE 32
+jump (note)	hall/Hall South Wall	765	AIR>AIR 759, RIDE>RIDE 6
+jump (note)	hall/Window	753	AIR>AIR 737, RIDE>RIDE 16
+jump (note)	hall/Hall North Wall	742	AIR>AIR 691, RIDE>RIDE 51
+jump (note)	hall/Hall East Gable	522	AIR>AIR 512, RIDE>RIDE 10
+jump (note)	hall/Hall West Gable	452	AIR>AIR 442, RIDE>RIDE 10
+jump (note)	fishladder/Eel Rail	292	AIR>AIR 210, RIDE>RIDE 82
+jump (note)	plaza/Gatehouse Wall	261	AIR>AIR 242, RIDE>RIDE 19
+jump (note)	hall/Turbine hall	260	AIR>AIR 176, RIDE>RIDE 84
+jump (note)	terrace/Terrace and undercroft	251	AIR>AIR 218, RIDE>RIDE 33
+jump (note)	plaza/Headworks plaza	210	AIR>AIR 165, RIDE>RIDE 45
+jump (note)	plaza/Planter One	193	RIDE>RIDE 187, AIR>AIR 6
+jump (note)	terrace/Walk Ledge North	190	AIR>AIR 183, RIDE>RIDE 7
+jump (note)	outfall/River wall	175	AIR>AIR 175
+jump (note)	plaza/Planter Two	172	RIDE>RIDE 170, AIR>AIR 2
+jump (note)	outfall/Outfall and levee	152	AIR>AIR 124, RIDE>RIDE 28
+jump (note)	channel/Tailrace channel	142	AIR>AIR 111, RIDE>RIDE 31
+jump (note)	plaza/Gauge Pool	126	RIDE>RIDE 112, AIR>AIR 14
+jump (note)	basin/Forebay basin	117	AIR>AIR 85, RIDE>RIDE 32
+jump (note)	spillway/Spillway	115	AIR>AIR 85, RIDE>RIDE 30
+jump (note)	terrace/Undercroft front	114	AIR>AIR 99, RIDE>RIDE 15
+jump (note)	plaza/Gatehouse	111	AIR>AIR 111
+jump (note)	spillway/Sluice Gates	108	AIR>AIR 104, RIDE>RIDE 4
+jump (note)	fishladder/Pipe Stack	103	AIR>AIR 85, RIDE>RIDE 18
+jump (note)	terrace/Undercroft wall	101	AIR>AIR 75, RIDE>RIDE 26
+jump (note)	fishladder/Retaining Wall Ledge	99	AIR>AIR 87, RIDE>RIDE 12
+jump (note)	fishladder/Fish pool	95	AIR>AIR 83, RIDE>RIDE 12
+jump (note)	forecourt/Forecourt	91	AIR>AIR 64, RIDE>RIDE 27
+jump (note)	fishladder/Fish steps landing	88	AIR>AIR 75, RIDE>RIDE 13
+jump (note)	doubleset/Lower Handrail	86	AIR>AIR 59, RIDE>RIDE 27
+jump (note)	hall/Balcony Handrail	83	AIR>AIR 58, RIDE>RIDE 25
+jump (note)	plaza/East Tree Planter	81	RIDE>RIDE 73, AIR>AIR 8
+jump (note)	fishladder/Towpath	79	AIR>AIR 65, RIDE>RIDE 14
+jump (note)	haulroad/Haul road	78	AIR>AIR 52, RIDE>RIDE 26
+jump (note)	haulroad/Haul Parapet Middle	76	AIR>AIR 60, RIDE>RIDE 16
+jump (note)	fishladder/Pool Wall East	74	AIR>AIR 64, RIDE>RIDE 10
+jump (note)	doubleset/Upper Handrail	72	AIR>AIR 41, RIDE>RIDE 31
+jump (note)	plaza/West Tree Planter	70	RIDE>RIDE 66, AIR>AIR 4
+jump (note)	haulroad/Haul Kerb	68	AIR>AIR 59, RIDE>RIDE 9
+jump (note)	doubleset/Double set landing	64	AIR>AIR 51, RIDE>RIDE 13
+jump (note)	hall/Balcony Sixteen	59	AIR>AIR 44, RIDE>RIDE 15
+jump (note)	haulroad/Lower Haul Gap	59	RIDE>RIDE 30, AIR>AIR 29
+jump (note)	plaza/Rack Wall	58	AIR>AIR 55, RIDE>RIDE 3
+jump (note)	hall/Pit Two	58	AIR>AIR 53, RIDE>RIDE 5
+jump (note)	doubleset/Upper Eight	58	RIDE>RIDE 34, AIR>AIR 24
+jump (note)	outfall/River coping	55	RIDE>RIDE 51, AIR>AIR 4
+jump (note)	terrace/Undercroft column	51	AIR>AIR 51
+jump (note)	penstocks/West Penstock	50	RIDE>RIDE 30, AIR>AIR 20
+jump (note)	fishladder/Fish ladder	49	AIR>AIR 44, RIDE>RIDE 5
+jump (note)	plaza/Lamp post	48	AIR>AIR 48
+jump (note)	channel/Viaduct Pier One	47	AIR>AIR 41, RIDE>RIDE 6
+jump (note)	fishladder/Plaza Parapet	46	AIR>AIR 39, RIDE>RIDE 7
+jump (note)	fishladder/Fish Pool Weirs	45	AIR>AIR 37, RIDE>RIDE 8
+jump (note)	channel/Viaduct Pier Four	45	AIR>AIR 37, RIDE>RIDE 8
+jump (note)	penstocks/East Penstock	45	RIDE>RIDE 28, AIR>AIR 17
+jump (note)	basin/Basin Hubba North	40	RIDE>RIDE 30, AIR>AIR 10
+jump (note)	basin/Basin Stairs	39	AIR>AIR 20, RIDE>RIDE 19
+jump (note)	haulroad/Haul Parapet Bottom	37	AIR>AIR 22, RIDE>RIDE 15
+jump (note)	outfall/Landing Stage	36	RIDE>RIDE 30, AIR>AIR 6
+jump (note)	spillway/Spillway Chute	35	AIR>AIR 30, RIDE>RIDE 5
+jump (note)	basin/Basin Hubba South	35	RIDE>RIDE 26, AIR>AIR 9
+jump (note)	doubleset/Lower Eight	35	RIDE>RIDE 24, AIR>AIR 11
+jump (note)	doubleset/East Hubba	35	AIR>AIR 24, RIDE>RIDE 11
+jump (note)	hall/Draft Trench West	35	AIR>AIR 22, RIDE>RIDE 13
+jump (note)	outfall/Gauge House	34	RIDE>RIDE 34
+jump (note)	fishladder/Pool Wall West	34	AIR>AIR 29, RIDE>RIDE 5
+jump (note)	haulroad/Upper Haul Gap	34	RIDE>RIDE 28, AIR>AIR 6
+jump (note)	forecourt/Bus Rail	34	RIDE>RIDE 27, AIR>AIR 7
+jump (note)	fishladder/Fish Steps Two	34	AIR>AIR 23, RIDE>RIDE 11
+jump (note)	terrace/East Wing Wall	34	RIDE>RIDE 22, AIR>AIR 12
+jump (note)	plaza/The Weighbridge	33	RIDE>RIDE 33
+jump (note)	fishladder/Plaza gate pillar	32	AIR>AIR 32
+jump (note)	hall/Draft Trench East	31	AIR>AIR 18, RIDE>RIDE 13
+jump (note)	fishladder/Towpath Kerb	30	AIR>AIR 30
+jump (note)	fishladder/Elbow deck side	30	AIR>AIR 29, RIDE>RIDE 1
+jump (note)	channel/Viaduct Pier Two	30	AIR>AIR 24, RIDE>RIDE 6
+jump (note)	channel/Viaduct Pier Three	30	AIR>AIR 23, RIDE>RIDE 7
+jump (note)	spillway/Training Wall	28	RIDE>RIDE 27, AIR>AIR 1
+jump (note)	penstocks/West Pipe Back	28	AIR>AIR 24, RIDE>RIDE 4
+jump (note)	forecourt/Gable Quarter	28	AIR>AIR 15, RIDE>RIDE 13
+jump (note)	penstocks/East Pipe Back	27	AIR>AIR 25, RIDE>RIDE 2
+jump (note)	hall/The Headrace	27	AIR>AIR 23, RIDE>RIDE 4
+jump (note)	fishladder/Fish Steps Three	27	AIR>AIR 17, RIDE>RIDE 10
+jump (note)	fishladder/Fish Steps Four	26	AIR>AIR 14, RIDE>RIDE 12
+jump (note)	doubleset/West Brick Bank	26	RIDE>RIDE 13, AIR>AIR 13
+jump (note)	plaza/Rake Kerb	25	RIDE>RIDE 22, AIR>AIR 3
+jump (note)	fishladder/Fish Steps One	25	AIR>AIR 20, RIDE>RIDE 5
+jump (note)	forecourt/Retaining Bank	25	RIDE>RIDE 20, AIR>AIR 5
+jump (note)	terrace/Undercroft Bank West	25	AIR>AIR 17, RIDE>RIDE 8
+jump (note)	hall/Control Balcony	24	AIR>AIR 22, RIDE>RIDE 2
+jump (note)	basin/East Mouth	24	AIR>AIR 20, RIDE>RIDE 4
+jump (note)	fishladder/Screens Quarter	24	RIDE>RIDE 16, AIR>AIR 8
+jump (note)	forecourt/Cable Drum	24	AIR>AIR 15, RIDE>RIDE 9
+jump (note)	fishladder/Fish Steps Five	24	AIR>AIR 15, RIDE>RIDE 9
+jump (note)	spillway/Landing Ledge	23	AIR>AIR 17, RIDE>RIDE 6
+jump (note)	hall/Bus Gallery	23	AIR>AIR 15, RIDE>RIDE 8
+jump (note)	outfall/River Parapet 4	22	AIR>AIR 22
+jump (note)	hall/Roll-in	22	AIR>AIR 19, RIDE>RIDE 3
+jump (note)	terrace/Terrace Ledge Four	22	AIR>AIR 17, RIDE>RIDE 5
+jump (note)	terrace/West Draft Hubba West	22	AIR>AIR 17, RIDE>RIDE 5
+jump (note)	plaza/The Wave	22	AIR>AIR 15, RIDE>RIDE 7
+jump (note)	hall/Balcony Hubba	21	AIR>AIR 20, RIDE>RIDE 1
+jump (note)	forecourt/Transformer Pads	21	AIR>AIR 18, RIDE>RIDE 3
+jump (note)	doubleset/West Hubba	21	AIR>AIR 11, RIDE>RIDE 10
+jump (note)	fishladder/Counting House	20	AIR>AIR 19, RIDE>RIDE 1
+jump (note)	spillway/The Fan	20	AIR>AIR 17, RIDE>RIDE 3
+jump (note)	plaza/Gauge Rail	20	RIDE>RIDE 17, AIR>AIR 3
+jump (note)	terrace/Middle Draft Hubba East	20	AIR>AIR 16, RIDE>RIDE 4
+jump (note)	terrace/West Draft Hubba East	20	RIDE>RIDE 10, AIR>AIR 10
+jump (note)	terrace/The Turnaround	19	RIDE>RIDE 15, AIR>AIR 4
+jump (note)	doubleset/East Brick Bank	19	AIR>AIR 14, RIDE>RIDE 5
+jump (note)	spillway/Flip Bucket	19	AIR>AIR 14, RIDE>RIDE 5
+jump (note)	plaza/Corner coping	19	RIDE>RIDE 14, AIR>AIR 5
+jump (note)	plaza/Works Hut	18	AIR>AIR 17, RIDE>RIDE 1
+jump (note)	basin/West Mouth	18	AIR>AIR 14, RIDE>RIDE 4
+jump (note)	basin/The Slip	18	AIR>AIR 13, RIDE>RIDE 5
+jump (note)	terrace/Middle Draft Hubba West	18	AIR>AIR 12, RIDE>RIDE 6
+jump (note)	hall/Generator	17	AIR>AIR 17
+jump (note)	terrace/Undercroft Bank East	17	AIR>AIR 10, RIDE>RIDE 7
+jump (note)	plaza/Pool Ramp East	16	RIDE>RIDE 16
+jump (note)	terrace/Walk Ledge South	16	AIR>AIR 14, RIDE>RIDE 2
+jump (note)	haulroad/Haul head pier	15	RIDE>RIDE 15
+jump (note)	fishladder/Fish Steps Six	15	RIDE>RIDE 9, AIR>AIR 6
+jump (note)	terrace/Terrace Ledge One	14	AIR>AIR 13, RIDE>RIDE 1
+jump (note)	terrace/Middle Draft Bank	13	AIR>AIR 13
+jump (note)	basin/Basin North-west Corner	13	AIR>AIR 11, RIDE>RIDE 2
+jump (note)	spillway/Crest Sill	13	RIDE>RIDE 9, AIR>AIR 4
+jump (note)	plaza/Pool Ramp West	12	RIDE>RIDE 12
+jump (note)	spillway/Flip Landing	12	AIR>AIR 11, RIDE>RIDE 1
+jump (note)	terrace/East Draft Hubba East	12	AIR>AIR 8, RIDE>RIDE 4
+jump (note)	outfall/River Parapet 2	11	AIR>AIR 11
+jump (note)	channel/Pipe Bridge	11	AIR>AIR 9, RIDE>RIDE 2
+jump (note)	penstocks/East Headwall	11	AIR>AIR 9, RIDE>RIDE 2
+jump (note)	elbow/The Elbow	11	AIR>AIR 6, RIDE>RIDE 5
+jump (note)	forecourt/Wing Wall	10	RIDE>RIDE 10
+jump (note)	terrace/Undercroft Dip One	10	AIR>AIR 10
+jump (note)	spillway/Hoist Plinth	10	RIDE>RIDE 9, AIR>AIR 1
+jump (note)	basin/Basin Shoulder	10	AIR>AIR 9, RIDE>RIDE 1
+jump (note)	haulroad/Landing Parapet	10	AIR>AIR 8, RIDE>RIDE 2
+jump (note)	terrace/Undercroft Passage	10	AIR>AIR 6, RIDE>RIDE 4
+jump (note)	terrace/Terrace Ledge Three	10	AIR>AIR 6, RIDE>RIDE 4
+jump (note)	fishladder/Works Van	9	AIR>AIR 9
+jump (note)	haulroad/Road Barriers	9	AIR>AIR 9
+jump (note)	hall/Pit One	9	AIR>AIR 9
+jump (note)	hall/Crane Rail	9	AIR>AIR 9
+jump (note)	outfall/Outfall East Wall	9	AIR>AIR 8, RIDE>RIDE 1
+jump (note)	hall/Balcony Wall Hubba	9	AIR>AIR 8, RIDE>RIDE 1
+jump (note)	terrace/Undercroft Dip Four	9	AIR>AIR 7, RIDE>RIDE 2
+jump (note)	terrace/East Draft Hubba West	9	AIR>AIR 7, RIDE>RIDE 2
+jump (note)	plaza/Valve Cap	9	RIDE>RIDE 7, AIR>AIR 2
+jump (note)	plaza/Guide Wall	8	RIDE>RIDE 8
+jump (note)	terrace/Arch Bank East	8	AIR>AIR 8
+jump (note)	penstocks/West Headwall	8	AIR>AIR 7, RIDE>RIDE 1
+jump (note)	basin/Gate Pier	8	AIR>AIR 7, RIDE>RIDE 1
+jump (note)	outfall/River Parapet 6	8	AIR>AIR 7, RIDE>RIDE 1
+jump (note)	spillway/Lane Ledge	8	RIDE>RIDE 6, AIR>AIR 2
+jump (note)	hall/Hall Drums	7	AIR>AIR 7
+jump (note)	terrace/Stoplog Slab East	7	RIDE>RIDE 7
+jump (note)	terrace/Undercroft Dip Two	7	AIR>AIR 6, RIDE>RIDE 1
+jump (note)	hall/Generator Plinth	7	AIR>AIR 5, RIDE>RIDE 2
+jump (note)	terrace/Stoplogs	7	AIR>AIR 5, RIDE>RIDE 2
+jump (note)	basin/Basin South-east Corner	7	AIR>AIR 5, RIDE>RIDE 2
+jump (note)	terrace/East Draft Bank	6	AIR>AIR 6
+jump (note)	hall/Pit One Spout	6	RIDE>RIDE 6
+jump (note)	terrace/Stoplog Slab West	6	AIR>AIR 4, RIDE>RIDE 2
+jump (note)	outfall/Outfall Corner	6	AIR>AIR 4, RIDE>RIDE 2
+jump (note)	terrace/Undercroft Ledge East	6	AIR>AIR 4, RIDE>RIDE 2
+jump (note)	terrace/Walk Ramp	5	AIR>AIR 5
+jump (note)	outfall/River Parapet 1	5	AIR>AIR 5
+jump (note)	outfall/Outfall North Wall	5	AIR>AIR 4, RIDE>RIDE 1
+jump (note)	hall/Marble One	5	AIR>AIR 4, RIDE>RIDE 1
+jump (note)	terrace/Terrace Ledge Two	5	RIDE>RIDE 4, AIR>AIR 1
+jump (note)	basin/Basin Hip	5	RIDE>RIDE 3, AIR>AIR 2
+jump (note)	hall/Number Three	5	AIR>AIR 3, RIDE>RIDE 2
+jump (note)	terrace/West Draft Bank	4	AIR>AIR 4
+jump (note)	outfall/Outfall Hip	4	AIR>AIR 4
+jump (note)	hall/Marble Two	4	AIR>AIR 3, RIDE>RIDE 1
+jump (note)	outfall/River Parapet 5	4	AIR>AIR 3, RIDE>RIDE 1
+jump (note)	terrace/Arch Bank West	3	AIR>AIR 3
+jump (note)	hall/Crates	3	AIR>AIR 3
+jump (note)	hall/Draft trench soffit	3	AIR>AIR 3
+jump (note)	terrace/Undercroft Dip Three	3	AIR>AIR 3
+jump (note)	hall/Draft Trench	3	AIR>AIR 2, RIDE>RIDE 1
+jump (note)	outfall/Outfall South Wall	3	RIDE>RIDE 2, AIR>AIR 1
+jump (note)	channel/The Weir	3	AIR>AIR 2, RIDE>RIDE 1
+jump (note)	basin/Basin South-west Corner	2	AIR>AIR 2
+jump (note)	plaza/Bin West	2	RIDE>RIDE 2
+jump (note)	basin/Timber Stack	2	AIR>AIR 2
+jump (note)	forecourt/Yard Drums	2	AIR>AIR 2
+jump (note)	terrace/Arch Bank Middle	2	AIR>AIR 1, RIDE>RIDE 1
+jump (note)	terrace/Terrace splay	2	RIDE>RIDE 1, AIR>AIR 1
+jump (note)	basin/Basin North-east Corner	2	AIR>AIR 1, RIDE>RIDE 1
+jump (note)	basin/Overflow Sill	2	AIR>AIR 1, RIDE>RIDE 1
+jump (note)	terrace/Undercroft Ledge West	1	AIR>AIR 1
+jump (note)	basin/Intake Nose	1	AIR>AIR 1
+jump (note)	channel/Baffle 2	1	RIDE>RIDE 1
+jump (note)	outfall/Levee Bank Four	1	AIR>AIR 1
+jump (note)	basin/Basin East Wall	1	RIDE>RIDE 1
+jump (note)	plaza/Bin East	1	AIR>AIR 1
+jump (note)	elbow/Forecourt Bank East	1	AIR>AIR 1
+jump (note)	forecourt/The Mosaic	1	AIR>AIR 1
+jump (note)	channel/Baffle 5	1	RIDE>RIDE 1
+jump (note)	bounds/Far bank	1	AIR>AIR 1
+snap (note)	plaza/Tree	647	AIR>RIDE 647
+snap (note)	basin/Gate Pier	242	AIR>RIDE 242
+snap (note)	hall/Pit Two	237	AIR>RIDE 237
+snap (note)	elbow/The Elbow	199	AIR>RIDE 199
+snap (note)	channel/Viaduct Pier Three	198	AIR>RIDE 198
+snap (note)	basin/West Mouth	196	AIR>RIDE 196
+snap (note)	channel/Viaduct Pier Four	182	AIR>RIDE 182
+snap (note)	channel/Viaduct Pier One	182	AIR>RIDE 182
+snap (note)	channel/Viaduct Pier Two	178	AIR>RIDE 178
+snap (note)	basin/East Mouth	169	AIR>RIDE 169
+snap (note)	basin/Basin Hip	154	AIR>RIDE 154
+snap (note)	outfall/Outfall Corner	148	AIR>RIDE 148
+snap (note)	hall/Pit One	144	AIR>RIDE 144
+snap (note)	hall/The Headrace	110	AIR>RIDE 110
+snap (note)	basin/Basin North-east Corner	108	AIR>RIDE 108
+snap (note)	penstocks/East Penstock	107	AIR>RIDE 107
+snap (note)	basin/Basin South-east Corner	107	AIR>RIDE 107
+snap (note)	penstocks/West Penstock	106	AIR>RIDE 106
+snap (note)	outfall/Outfall Hip	103	AIR>RIDE 103
+snap (note)	fishladder/Pipe Stack	100	AIR>RIDE 100
+snap (note)	outfall/Outfall East Wall	97	AIR>RIDE 97
+snap (note)	hall/Draft Trench East	95	AIR>RIDE 95
+snap (note)	outfall/Outfall South Wall	92	AIR>RIDE 92
+snap (note)	plaza/Gatehouse Wall	90	AIR>RIDE 90
+snap (note)	bounds/Boundary wall	88	AIR>RIDE 88
+snap (note)	outfall/Landing Stage	87	AIR>RIDE 87
+snap (note)	hall/Draft Trench West	87	AIR>RIDE 87
+snap (note)	basin/Basin North Wall	75	AIR>RIDE 75
+snap (note)	outfall/Outfall North Wall	73	AIR>RIDE 73
+snap (note)	terrace/Undercroft wall	67	AIR>RIDE 67
+snap (note)	basin/Basin Shoulder	65	AIR>RIDE 65
+snap (note)	outfall/East Drain	63	AIR>RIDE 63
+snap (note)	fishladder/Eel Rail	63	AIR>RIDE 63
+snap (note)	outfall/West Drain	62	AIR>RIDE 62
+snap (note)	outfall/Outfall and levee	61	AIR>RIDE 61
+snap (note)	basin/Intake Nose	58	AIR>RIDE 58
+snap (note)	plaza/Gauge Pool	57	AIR>RIDE 57
+snap (note)	plaza/Gatehouse	57	AIR>RIDE 57
+snap (note)	basin/Basin East Wall	55	AIR>RIDE 55
+snap (note)	outfall/River coping	55	AIR>RIDE 55
+snap (note)	basin/Basin South-west Corner	53	AIR>RIDE 53
+snap (note)	doubleset/Lower Eight	52	AIR>RIDE 52
+snap (note)	terrace/Terrace and undercroft	49	AIR>RIDE 49
+snap (note)	plaza/Headworks plaza	47	AIR>RIDE 47
+snap (note)	basin/The Slip	46	AIR>RIDE 46
+snap (note)	terrace/Undercroft Bank West	46	AIR>RIDE 46
+snap (note)	plaza/The Wave	45	AIR>RIDE 45
+snap (note)	forecourt/Gable Quarter	44	AIR>RIDE 44
+snap (note)	basin/Forebay basin	41	AIR>RIDE 41
+snap (note)	basin/Basin Stairs	41	AIR>RIDE 41
+snap (note)	hall/Balcony Handrail	40	AIR>RIDE 40
+snap (note)	forecourt/Forecourt	39	AIR>RIDE 39
+snap (note)	fishladder/Screens Quarter	39	AIR>RIDE 39
+snap (note)	doubleset/Upper Eight	36	AIR>RIDE 36
+snap (note)	hall/Roll-in	36	AIR>RIDE 36
+snap (note)	fishladder/Pool Wall East	35	AIR>RIDE 35
+snap (note)	hall/Hall North Wall	34	AIR>RIDE 34
+snap (note)	hall/Turbine hall	30	AIR>RIDE 30
+snap (note)	plaza/Rack Wall	28	AIR>RIDE 28
+snap (note)	channel/Tailrace channel	27	AIR>RIDE 27
+snap (note)	haulroad/Haul road	26	AIR>RIDE 26
+snap (note)	doubleset/Upper Handrail	25	AIR>RIDE 25
+snap (note)	fishladder/Towpath	25	AIR>RIDE 25
+snap (note)	haulroad/Haul head pier	25	AIR>RIDE 25
+snap (note)	doubleset/Lower Handrail	24	AIR>RIDE 24
+snap (note)	fishladder/Fish Pool Weirs	23	AIR>RIDE 23
+snap (note)	hall/Pit One Spout	22	AIR>RIDE 22
+snap (note)	forecourt/Cable Drum	22	AIR>RIDE 22
+snap (note)	hall/Hall West Gable	21	AIR>RIDE 21
+snap (note)	fishladder/Fish pool	19	AIR>RIDE 19
+snap (note)	doubleset/West Hubba	18	AIR>RIDE 18
+snap (note)	plaza/Gauge Rail	18	AIR>RIDE 18
+snap (note)	terrace/Walk Ledge North	18	AIR>RIDE 18
+snap (note)	fishladder/Fish Steps Two	18	AIR>RIDE 18
+snap (note)	spillway/Spillway	17	AIR>RIDE 17
+snap (note)	hall/Hall South Wall	17	AIR>RIDE 17
+snap (note)	forecourt/Retaining Bank	17	AIR>RIDE 17
+snap (note)	basin/Basin Hubba North	17	AIR>RIDE 17
+snap (note)	fishladder/Retaining Wall Ledge	16	AIR>RIDE 16
+snap (note)	fishladder/Pool Wall West	15	AIR>RIDE 15
+snap (note)	hall/Balcony Sixteen	15	AIR>RIDE 15
+snap (note)	fishladder/Plaza Parapet	15	AIR>RIDE 15
+snap (note)	fishladder/Fish Steps Three	14	AIR>RIDE 14
+snap (note)	spillway/Landing Ledge	14	AIR>RIDE 14
+snap (note)	spillway/Flip Landing	14	AIR>RIDE 14
+snap (note)	spillway/The Fan	14	AIR>RIDE 14
+snap (note)	terrace/The Turnaround	14	AIR>RIDE 14
+snap (note)	doubleset/East Hubba	13	AIR>RIDE 13
+snap (note)	fishladder/Fish Steps One	13	AIR>RIDE 13
+snap (note)	haulroad/Upper Haul Gap	13	AIR>RIDE 13
+snap (note)	hall/Hall East Gable	12	AIR>RIDE 12
+snap (note)	hall/Generator	12	AIR>RIDE 12
+snap (note)	plaza/Valve Cap	12	AIR>RIDE 12
+snap (note)	spillway/Spillway Chute	12	AIR>RIDE 12
+snap (note)	terrace/Undercroft Bank East	12	AIR>RIDE 12
+snap (note)	doubleset/West Brick Bank	11	AIR>RIDE 11
+snap (note)	basin/Basin Hubba South	11	AIR>RIDE 11
+snap (note)	elbow/Forecourt Bank West	10	AIR>RIDE 10
+snap (note)	penstocks/East Pipe Back	10	AIR>RIDE 10
+snap (note)	haulroad/Lower Haul Gap	10	AIR>RIDE 10
+snap (note)	basin/Basin North-west Corner	9	AIR>RIDE 9
+snap (note)	plaza/The Weighbridge	9	AIR>RIDE 9
+snap (note)	spillway/Crest Sill	9	AIR>RIDE 9
+snap (note)	terrace/East Draft Hubba West	8	AIR>RIDE 8
+snap (note)	fishladder/Fish steps landing	8	AIR>RIDE 8
+snap (note)	terrace/Walk Ledge South	8	AIR>RIDE 8
+snap (note)	fishladder/Fish Steps Five	8	AIR>RIDE 8
+snap (note)	elbow/Forecourt Bank East	8	AIR>RIDE 8
+snap (note)	hall/Bus Gallery	8	AIR>RIDE 8
+snap (note)	fishladder/Fish Steps Six	8	AIR>RIDE 8
+snap (note)	doubleset/Double set landing	8	AIR>RIDE 8
+snap (note)	haulroad/Haul Parapet Bottom	8	AIR>RIDE 8
+snap (note)	plaza/Corner coping	7	AIR>RIDE 7
+snap (note)	terrace/West Draft Bank	7	AIR>RIDE 7
+snap (note)	fishladder/Fish Steps Four	7	AIR>RIDE 7
+snap (note)	terrace/Undercroft front	7	AIR>RIDE 7
+snap (note)	terrace/Middle Draft Hubba West	7	AIR>RIDE 7
+snap (note)	terrace/Middle Draft Bank	7	AIR>RIDE 7
+snap (note)	forecourt/Transformer Pads	6	AIR>RIDE 6
+snap (note)	penstocks/West Pipe Back	6	AIR>RIDE 6
+snap (note)	terrace/Walk Ramp	6	AIR>RIDE 6
+snap (note)	haulroad/Haul Kerb	6	AIR>RIDE 6
+snap (note)	fishladder/Counting House	6	AIR>RIDE 6
+snap (note)	forecourt/Wing Wall	6	AIR>RIDE 6
+snap (note)	terrace/Middle Draft Hubba East	6	AIR>RIDE 6
+snap (note)	terrace/East Draft Bank	6	AIR>RIDE 6
+snap (note)	haulroad/Landing Parapet	5	AIR>RIDE 5
+snap (note)	hall/Window	5	AIR>RIDE 5
+snap (note)	fishladder/Elbow deck side	5	AIR>RIDE 5
+snap (note)	penstocks/West Headwall	5	AIR>RIDE 5
+snap (note)	fishladder/Fish ladder	5	AIR>RIDE 5
+snap (note)	forecourt/Bus Rail	5	AIR>RIDE 5
+snap (note)	penstocks/East Headwall	5	AIR>RIDE 5
+snap (note)	terrace/Terrace Ledge One	5	AIR>RIDE 5
+snap (note)	spillway/Training Wall	5	AIR>RIDE 5
+snap (note)	elbow/Elbow Deck	4	AIR>RIDE 4
+snap (note)	hall/Crane Rail	4	AIR>RIDE 4
+snap (note)	plaza/Pool Ramp West	4	AIR>RIDE 4
+snap (note)	doubleset/East Brick Bank	4	AIR>RIDE 4
+snap (note)	fishladder/Towpath Kerb	4	AIR>RIDE 4
+snap (note)	terrace/Undercroft Dip Three	4	AIR>RIDE 4
+snap (note)	hall/Balcony Hubba	4	AIR>RIDE 4
+snap (note)	hall/Control Balcony	4	AIR>RIDE 4
+snap (note)	terrace/Undercroft Dip Two	4	AIR>RIDE 4
+snap (note)	terrace/Terrace Ledge Four	3	AIR>RIDE 3
+snap (note)	hall/Number Three	3	AIR>RIDE 3
+snap (note)	terrace/Terrace splay	3	AIR>RIDE 3
+snap (note)	terrace/East Draft Hubba East	3	AIR>RIDE 3
+snap (note)	terrace/West Draft Hubba East	3	AIR>RIDE 3
+snap (note)	haulroad/Road Barriers	3	AIR>RIDE 3
+snap (note)	plaza/Planter Two	3	AIR>RIDE 3
+snap (note)	hall/Draft Trench	3	AIR>RIDE 3
+snap (note)	hall/Balcony Wall Hubba	3	AIR>RIDE 3
+snap (note)	bounds/Far bank	3	AIR>RIDE 3
+snap (note)	channel/The Weir	2	AIR>RIDE 2
+snap (note)	plaza/West Tree Planter	2	AIR>RIDE 2
+snap (note)	channel/Pipe Bridge	2	AIR>RIDE 2
+snap (note)	spillway/Sluice Gates	2	AIR>RIDE 2
+snap (note)	fishladder/Works Van	2	AIR>RIDE 2
+snap (note)	spillway/Hoist Plinth	2	AIR>RIDE 2
+snap (note)	terrace/Stoplog Slab East	2	AIR>RIDE 2
+snap (note)	haulroad/Haul Parapet Middle	2	AIR>RIDE 2
+snap (note)	plaza/Guide Wall	2	AIR>RIDE 2
+snap (note)	plaza/Pool Ramp East	2	AIR>RIDE 2
+snap (note)	terrace/West Draft Hubba West	2	AIR>RIDE 2
+snap (note)	terrace/Undercroft Ledge East	2	AIR>RIDE 2
+snap (note)	terrace/Undercroft Dip Four	2	AIR>RIDE 2
+snap (note)	basin/Overflow Sill	2	AIR>RIDE 2
+snap (note)	spillway/Flip Bucket	1	AIR>RIDE 1
+snap (note)	plaza/Corner Parapet	1	AIR>RIDE 1
+snap (note)	outfall/River Parapet 5	1	AIR>RIDE 1
+snap (note)	outfall/River Parapet 3	1	AIR>RIDE 1
+snap (note)	plaza/Rake Kerb	1	AIR>RIDE 1
+snap (note)	outfall/Levee Bank Two	1	AIR>RIDE 1
+snap (note)	hall/Marble One	1	AIR>RIDE 1
+snap (note)	outfall/River Parapet 6	1	AIR>RIDE 1
+snap (note)	channel/Baffle 1	1	AIR>RIDE 1
+snap (note)	hall/Marble Two	1	AIR>RIDE 1
+snap (note)	plaza/Lamp post	1	AIR>RIDE 1
+snap (note)	hall/Hall Drums	1	AIR>RIDE 1
+snap (note)	terrace/Stoplogs	1	AIR>RIDE 1
+snap (note)	outfall/Gauge House	1	AIR>RIDE 1
+snap (note)	outfall/Levee Bank Four	1	AIR>RIDE 1
+snap (note)	outfall/River Parapet 1	1	AIR>RIDE 1
+snap (note)	terrace/East Wing Wall	1	AIR>RIDE 1
+snap (note)	outfall/Levee Bank One	1	AIR>RIDE 1
+snap (note)	terrace/Stoplog Slab West	1	AIR>RIDE 1
+snap (note)	fishladder/Plaza gate pillar	1	AIR>RIDE 1
+snap (note)	terrace/Undercroft Dip One	1	AIR>RIDE 1
+snap (note)	plaza/East Tree Planter	1	AIR>RIDE 1
+snap (note)	terrace/Undercroft Ledge West	1	AIR>RIDE 1
+snap (note)	plaza/East Bench	1	AIR>RIDE 1
+graze board (note)	plaza/Gauge Pool	354	RIDE>RIDE 353, RIDE>AIR 1
+graze board (note)	hall/Turbine hall	92	RIDE>RIDE 92
+graze board (note)	outfall/Landing Stage	52	RIDE>RIDE 52
+graze board (note)	hall/Pit One Spout	50	RIDE>RIDE 48, AIR>RIDE 2
+graze board (note)	hall/The Headrace	41	RIDE>RIDE 41
+graze board (note)	basin/Forebay basin	10	RIDE>RIDE 10
+graze board (note)	basin/The Slip	10	RIDE>RIDE 10
+graze board (note)	elbow/The Elbow	10	RIDE>RIDE 10
+graze board (note)	outfall/Outfall South Wall	10	RIDE>RIDE 10
+graze board (note)	outfall/Outfall and levee	10	RIDE>RIDE 10
+graze board (note)	plaza/Tree	10	RIDE>RIDE 5, AIR>AIR 3, AIR>RIDE 1, AIR>BAIL 1
+graze board (note)	basin/Basin Shoulder	8	RIDE>RIDE 8
+graze board (note)	forecourt/Forecourt	7	RIDE>RIDE 7
+graze board (note)	hall/Pit One	6	RIDE>RIDE 6
+graze board (note)	fishladder/Screens Quarter	4	RIDE>RIDE 4
+graze board (note)	hall/Crane Rail	2	AIR>AIR 1, AIR>BAIL 1
+graze drawn board (note)	basin/Forebay basin	273	GRIND>GRIND 172, RIDE>RIDE 55, AIR>AIR 25, GRIND>AIR 21
+graze drawn board (note)	hall/Turbine hall	248	GRIND>GRIND 109, RIDE>RIDE 64, AIR>AIR 48, GRIND>AIR 26, AIR>RIDE 1
+graze drawn board (note)	outfall/Outfall and levee	228	GRIND>GRIND 142, AIR>AIR 35, GRIND>AIR 27, RIDE>RIDE 24
+graze drawn board (note)	basin/Gate Pier	194	GRIND>GRIND 170, AIR>AIR 14, GRIND>AIR 8, RIDE>GRIND 2
+graze drawn board (note)	hall/Pit Two	131	GRIND>GRIND 106, AIR>AIR 9, GRIND>AIR 7, RIDE>RIDE 7, AIR>RIDE 2
+graze drawn board (note)	plaza/Gauge Pool	125	RIDE>RIDE 108, AIR>AIR 8, GRIND>AIR 4, AIR>RIDE 3, AIR>GRIND 1
+graze drawn board (note)	outfall/Outfall Corner	70	GRIND>GRIND 67, AIR>RIDE 1, RIDE>RIDE 1, GRIND>AIR 1
+graze drawn board (note)	outfall/Outfall East Wall	66	GRIND>GRIND 60, AIR>AIR 3, GRIND>AIR 2, RIDE>RIDE 1
+graze drawn board (note)	elbow/The Elbow	60	GRIND>GRIND 47, RIDE>RIDE 11, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	basin/Overflow Sill	60	AIR>AIR 18, GRIND>GRIND 15, RIDE>RIDE 14, GRIND>AIR 13
+graze drawn board (note)	channel/Viaduct Pier Four	50	GRIND>GRIND 38, AIR>AIR 7, GRIND>AIR 5
+graze drawn board (note)	basin/Basin South-east Corner	49	GRIND>GRIND 38, RIDE>RIDE 5, GRIND>AIR 4, AIR>AIR 2
+graze drawn board (note)	channel/Viaduct Pier Two	43	GRIND>GRIND 21, AIR>AIR 10, GRIND>AIR 9, RIDE>RIDE 2, AIR>RIDE 1
+graze drawn board (note)	forecourt/Forecourt	42	GRIND>GRIND 21, RIDE>RIDE 11, AIR>AIR 5, GRIND>AIR 5
+graze drawn board (note)	basin/West Mouth	41	GRIND>GRIND 27, RIDE>RIDE 6, AIR>AIR 5, GRIND>AIR 2, AIR>RIDE 1
+graze drawn board (note)	channel/Viaduct Pier One	40	GRIND>GRIND 28, AIR>AIR 5, GRIND>AIR 5, AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	basin/Basin North Wall	39	GRIND>GRIND 37, RIDE>RIDE 2
+graze drawn board (note)	hall/Pit One	35	GRIND>GRIND 19, RIDE>RIDE 8, GRIND>AIR 4, AIR>AIR 3, AIR>RIDE 1
+graze drawn board (note)	basin/Basin Hip	33	GRIND>GRIND 25, RIDE>RIDE 5, GRIND>AIR 2, AIR>RIDE 1
+graze drawn board (note)	outfall/Landing Stage	33	RIDE>RIDE 20, GRIND>GRIND 6, GRIND>AIR 4, AIR>AIR 3
+graze drawn board (note)	basin/Basin North-east Corner	33	GRIND>GRIND 18, AIR>AIR 6, GRIND>AIR 6, RIDE>RIDE 3
+graze drawn board (note)	basin/Basin South-west Corner	31	GRIND>GRIND 27, AIR>AIR 2, RIDE>RIDE 1, GRIND>AIR 1
+graze drawn board (note)	channel/Viaduct Pier Three	30	GRIND>GRIND 17, AIR>AIR 6, GRIND>AIR 5, RIDE>RIDE 1, RIDE>GRIND 1
+graze drawn board (note)	forecourt/Gable Quarter	30	GRIND>GRIND 15, GRIND>AIR 8, AIR>AIR 7
+graze drawn board (note)	fishladder/Eel Rail	29	GRIND>AIR 14, AIR>AIR 13, GRIND>GRIND 2
+graze drawn board (note)	hall/The Headrace	29	RIDE>RIDE 14, GRIND>GRIND 11, GRIND>AIR 3, AIR>RIDE 1
+graze drawn board (note)	basin/Intake Nose	27	GRIND>GRIND 23, AIR>AIR 2, GRIND>AIR 2
+graze drawn board (note)	doubleset/Upper Eight	27	RIDE>RIDE 17, AIR>AIR 6, AIR>RIDE 4
+graze drawn board (note)	outfall/Outfall North Wall	26	GRIND>GRIND 23, AIR>AIR 1, RIDE>RIDE 1, AIR>RIDE 1
+graze drawn board (note)	basin/East Mouth	24	GRIND>GRIND 15, RIDE>RIDE 4, AIR>AIR 4, GRIND>AIR 1
+graze drawn board (note)	doubleset/Lower Eight	21	RIDE>RIDE 13, AIR>AIR 4, AIR>RIDE 4
+graze drawn board (note)	plaza/Gatehouse Wall	20	AIR>AIR 20
+graze drawn board (note)	outfall/Outfall South Wall	20	GRIND>GRIND 9, RIDE>RIDE 8, AIR>AIR 2, GRIND>AIR 1
+graze drawn board (note)	fishladder/Fish Steps Three	16	RIDE>RIDE 11, AIR>RIDE 3, AIR>AIR 2
+graze drawn board (note)	basin/Basin Shoulder	16	GRIND>GRIND 11, RIDE>RIDE 3, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	hall/Balcony Sixteen	16	AIR>AIR 9, RIDE>RIDE 6, AIR>RIDE 1
+graze drawn board (note)	elbow/Elbow Deck	15	GRIND>GRIND 11, AIR>AIR 2, RIDE>RIDE 1, GRIND>AIR 1
+graze drawn board (note)	spillway/Training Wall	15	RIDE>RIDE 8, AIR>AIR 4, GRIND>AIR 3
+graze drawn board (note)	plaza/Gauge Rail	14	AIR>AIR 9, GRIND>AIR 5
+graze drawn board (note)	plaza/Tree	14	AIR>AIR 8, RIDE>RIDE 3, AIR>RIDE 2, RIDE>AIR 1
+graze drawn board (note)	fishladder/Pool Wall East	13	AIR>AIR 4, GRIND>AIR 4, RIDE>RIDE 4, AIR>RIDE 1
+graze drawn board (note)	fishladder/Fish Steps Two	12	RIDE>RIDE 8, AIR>RIDE 4
+graze drawn board (note)	fishladder/Pool Wall West	12	RIDE>RIDE 6, AIR>RIDE 3, AIR>AIR 2, GRIND>AIR 1
+graze drawn board (note)	bounds/Boundary wall	12	AIR>AIR 5, RIDE>RIDE 5, AIR>RIDE 2
+graze drawn board (note)	plaza/Guide Wall	12	RIDE>RIDE 5, AIR>AIR 3, GRIND>AIR 2, AIR>RIDE 2
+graze drawn board (note)	haulroad/Haul Kerb	12	RIDE>RIDE 5, AIR>RIDE 3, AIR>AIR 2, GRIND>AIR 2
+graze drawn board (note)	fishladder/Fish Steps Five	11	RIDE>RIDE 7, AIR>AIR 3, AIR>RIDE 1
+graze drawn board (note)	channel/Pipe Bridge	11	AIR>AIR 7, GRIND>AIR 4
+graze drawn board (note)	hall/Crane Rail	11	AIR>AIR 6, GRIND>AIR 4, GRIND>GRIND 1
+graze drawn board (note)	fishladder/Screens Quarter	11	GRIND>GRIND 6, RIDE>RIDE 2, AIR>AIR 2, AIR>RIDE 1
+graze drawn board (note)	basin/Basin Stairs	11	AIR>AIR 5, AIR>RIDE 5, RIDE>RIDE 1
+graze drawn board (note)	hall/Pit One Spout	10	RIDE>RIDE 7, AIR>RIDE 1, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	outfall/Outfall Hip	9	GRIND>GRIND 8, GRIND>AIR 1
+graze drawn board (note)	fishladder/Retaining Wall Ledge	9	RIDE>RIDE 6, AIR>AIR 1, GRIND>AIR 1, AIR>RIDE 1
+graze drawn board (note)	terrace/Terrace Ledge One	9	RIDE>RIDE 5, AIR>AIR 2, AIR>RIDE 1, GRIND>AIR 1
+graze drawn board (note)	doubleset/East Hubba	9	RIDE>RIDE 5, AIR>RIDE 2, GRIND>GRIND 1, AIR>AIR 1
+graze drawn board (note)	plaza/Planter Two	9	AIR>AIR 4, GRIND>AIR 3, AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	forecourt/Transformer Pads	9	RIDE>RIDE 4, AIR>RIDE 2, AIR>AIR 2, GRIND>AIR 1
+graze drawn board (note)	doubleset/Upper Handrail	8	AIR>AIR 4, GRIND>AIR 4
+graze drawn board (note)	terrace/Walk Ledge North	8	RIDE>RIDE 4, AIR>RIDE 2, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	plaza/The Weighbridge	8	AIR>AIR 3, GRIND>AIR 3, RIDE>RIDE 2
+graze drawn board (note)	hall/Number Three	8	RIDE>RIDE 3, AIR>RIDE 2, AIR>AIR 2, GRIND>AIR 1
+graze drawn board (note)	outfall/River Parapet 4	7	RIDE>RIDE 3, AIR>AIR 2, GRIND>AIR 2
+graze drawn board (note)	doubleset/Lower Handrail	6	AIR>AIR 4, GRIND>AIR 2
+graze drawn board (note)	basin/Basin Hubba South	6	RIDE>RIDE 3, AIR>RIDE 2, GRIND>AIR 1
+graze drawn board (note)	haulroad/Haul Parapet Bottom	6	AIR>AIR 3, GRIND>AIR 3
+graze drawn board (note)	hall/Hall South Wall	6	RIDE>RIDE 3, AIR>AIR 2, AIR>RIDE 1
+graze drawn board (note)	fishladder/Fish Pool Weirs	6	RIDE>RIDE 3, AIR>AIR 2, AIR>RIDE 1
+graze drawn board (note)	plaza/Valve Cap	6	AIR>RIDE 3, RIDE>RIDE 3
+graze drawn board (note)	doubleset/West Hubba	6	RIDE>RIDE 3, AIR>AIR 1, GRIND>AIR 1, AIR>RIDE 1
+graze drawn board (note)	plaza/Pool Ramp West	6	AIR>AIR 2, GRIND>AIR 2, RIDE>RIDE 2
+graze drawn board (note)	hall/Hall West Gable	5	RIDE>RIDE 5
+graze drawn board (note)	terrace/West Draft Hubba East	5	RIDE>RIDE 5
+graze drawn board (note)	plaza/East Tree Planter	5	AIR>AIR 4, RIDE>RIDE 1
+graze drawn board (note)	channel/The Weir	5	RIDE>RIDE 4, AIR>RIDE 1
+graze drawn board (note)	fishladder/Counting House	5	AIR>AIR 4, RIDE>RIDE 1
+graze drawn board (note)	forecourt/Bus Rail	5	AIR>AIR 3, GRIND>AIR 2
+graze drawn board (note)	fishladder/Fish Steps One	5	AIR>AIR 3, RIDE>RIDE 2
+graze drawn board (note)	plaza/Pool Ramp East	5	RIDE>RIDE 3, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	terrace/East Draft Hubba West	5	RIDE>RIDE 3, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	hall/Marble Two	5	AIR>AIR 2, GRIND>AIR 2, RIDE>RIDE 1
+graze drawn board (note)	fishladder/Towpath Kerb	5	RIDE>RIDE 2, AIR>RIDE 1, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	terrace/West Draft Hubba West	5	AIR>AIR 2, GRIND>AIR 2, RIDE>RIDE 1
+graze drawn board (note)	outfall/Gauge House	5	RIDE>RIDE 2, GRIND>AIR 2, AIR>AIR 1
+graze drawn board (note)	basin/Basin Hubba North	5	RIDE>RIDE 2, AIR>AIR 1, GRIND>AIR 1, AIR>RIDE 1
+graze drawn board (note)	basin/The Slip	4	RIDE>RIDE 4
+graze drawn board (note)	terrace/Terrace Ledge Four	4	RIDE>RIDE 3, AIR>RIDE 1
+graze drawn board (note)	haulroad/Landing Parapet	4	RIDE>RIDE 3, AIR>RIDE 1
+graze drawn board (note)	terrace/East Wing Wall	4	RIDE>RIDE 2, AIR>RIDE 1, GRIND>RIDE 1
+graze drawn board (note)	terrace/The Turnaround	4	AIR>RIDE 2, RIDE>RIDE 2
+graze drawn board (note)	terrace/Terrace and undercroft	4	AIR>RIDE 2, RIDE>RIDE 2
+graze drawn board (note)	terrace/Terrace Ledge Three	4	AIR>RIDE 2, RIDE>RIDE 2
+graze drawn board (note)	fishladder/Fish Steps Six	4	RIDE>RIDE 2, AIR>AIR 1, AIR>RIDE 1
+graze drawn board (note)	haulroad/Haul Parapet Middle	4	RIDE>RIDE 2, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	plaza/Rack Wall	3	RIDE>RIDE 3
+graze drawn board (note)	fishladder/Fish Steps Four	3	RIDE>RIDE 3
+graze drawn board (note)	forecourt/Wing Wall	3	RIDE>RIDE 3
+graze drawn board (note)	terrace/East Draft Hubba East	3	RIDE>RIDE 3
+graze drawn board (note)	plaza/Planter One	3	RIDE>RIDE 2, AIR>AIR 1
+graze drawn board (note)	penstocks/West Headwall	3	AIR>AIR 2, GRIND>AIR 1
+graze drawn board (note)	hall/Generator Plinth	3	RIDE>RIDE 2, AIR>AIR 1
+graze drawn board (note)	hall/Hall North Wall	3	RIDE>RIDE 2, AIR>AIR 1
+graze drawn board (note)	penstocks/East Headwall	3	RIDE>RIDE 2, AIR>AIR 1
+graze drawn board (note)	basin/Basin East Wall	3	AIR>AIR 1, GRIND>AIR 1, AIR>RIDE 1
+graze drawn board (note)	haulroad/Road Barriers	3	AIR>AIR 1, AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	hall/Generator	3	AIR>RIDE 1, RIDE>RIDE 1, AIR>AIR 1
+graze drawn board (note)	fishladder/Plaza Parapet	3	RIDE>RIDE 1, AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	forecourt/Retaining Bank	3	AIR>AIR 1, GRIND>AIR 1, RIDE>RIDE 1
+graze drawn board (note)	spillway/Hoist Plinth	2	RIDE>RIDE 2
+graze drawn board (note)	spillway/Landing Ledge	2	RIDE>RIDE 2
+graze drawn board (note)	outfall/River Parapet 5	2	RIDE>RIDE 2
+graze drawn board (note)	plaza/East Bench	2	RIDE>RIDE 2
+graze drawn board (note)	hall/Balcony Wall Hubba	2	AIR>AIR 1, RIDE>RIDE 1
+graze drawn board (note)	hall/Hall East Gable	2	AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	hall/Balcony Handrail	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	terrace/Walk Ledge South	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	plaza/Rake Kerb	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	channel/Tailrace channel	2	AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	spillway/Flip Bucket	2	AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	terrace/Middle Draft Hubba East	2	GRIND>AIR 1, RIDE>RIDE 1
+graze drawn board (note)	outfall/River Parapet 2	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	fishladder/Plaza gate pillar	2	AIR>AIR 1, RIDE>RIDE 1
+graze drawn board (note)	plaza/The Wave	2	AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	terrace/Undercroft Bank East	2	AIR>RIDE 1, RIDE>RIDE 1
+graze drawn board (note)	terrace/Terrace Ledge Two	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	terrace/Undercroft Ledge East	2	AIR>AIR 1, GRIND>AIR 1
+graze drawn board (note)	outfall/River Parapet 1	1	RIDE>RIDE 1
+graze drawn board (note)	hall/Draft Trench West	1	GRIND>GRIND 1
+graze drawn board (note)	plaza/Corner Parapet	1	AIR>RIDE 1
+graze drawn board (note)	terrace/Middle Draft Hubba West	1	RIDE>RIDE 1
+graze drawn board (note)	outfall/River Parapet 3	1	RIDE>RIDE 1
+graze drawn board (note)	hall/Draft trench soffit	1	AIR>AIR 1
+graze drawn board (note)	terrace/Stoplogs	1	AIR>RIDE 1
+graze drawn board (note)	hall/Balcony Hubba	1	RIDE>RIDE 1
+graze drawn board (note)	fishladder/Elbow deck side	1	AIR>RIDE 1
+graze drawn board (note)	forecourt/Yard Drums	1	RIDE>RIDE 1
+graze drawn board (note)	hall/Switch Cabinet	1	RIDE>RIDE 1
+tree's top: through drawn body (note)	plaza/Tree	145	AIR>AIR 68, AIR>RIDE 42, RIDE>RIDE 33, RIDE>AIR 2
+tree's top: graze drawn board (note)	plaza/Tree	40	AIR>AIR 22, RIDE>RIDE 12, AIR>RIDE 6
+tree's top: through legs (note)	plaza/Tree	14	RIDE>RIDE 10, RIDE>AIR 4
+tree's top: through drawn board (note)	plaza/Tree	11	RIDE>RIDE 4, AIR>AIR 4, AIR>RIDE 3
+tree's top: hang (note)	plaza/Tree	9	AIR>AIR 9
+tree's top: held up (note)	plaza/Tree	8	AIR>AIR 8
+graze legs (note)	fishladder/Retaining Wall Ledge	1	AIR>AIR 1
+graze legs (note)	spillway/Training Wall	1	AIR>AIR 1
+graze legs (note)	channel/Pipe Bridge	1	AIR>AIR 1

@@ -1,0 +1,49 @@
+{
+ "game": "work/snap/screens",
+ "stage": "level",
+ "when": "2026-11-26 19:20",
+ "load": [
+  58.701171875,
+  54.23681640625,
+  54.650390625
+ ],
+ "bad": 2,
+ "rows": [
+  {
+   "state": "loading",
+   "twice": false,
+   "code": 0,
+   "start_s": 73.6,
+   "said": [],
+   "engine": 1,
+   "ms": 50674,
+   "pictures": 2,
+   "drawn": 3,
+   "made": 405,
+   "gone_ms": 51171,
+   "asked": true,
+   "lost": [
+    "it went on drawing the place after it was told to leave: 405 pipelines were made"
+   ],
+   "ok": false
+  },
+  {
+   "state": "loading",
+   "twice": true,
+   "code": 0,
+   "start_s": 56.4,
+   "said": [],
+   "engine": 1,
+   "ms": 34562,
+   "pictures": 2,
+   "drawn": 3,
+   "made": 405,
+   "gone_ms": 35036,
+   "asked": true,
+   "lost": [
+    "it went on drawing the place after it was told to leave: 405 pipelines were made"
+   ],
+   "ok": false
+  }
+ ]
+}

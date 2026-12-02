@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Ryan Wright
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+What this licence covers, and what it does not
+
+- It covers the code, tests and tools in this repository, and the level, figure
+  work, textures and other material that was made for this project.
+- It does not cover borrowed files. Every borrowed model, texture, motion,
+  recording, song and font keeps its own licence (CC0, CC BY, CC BY-SA, MIT,
+  Apache-2.0, OFL and others). SOURCES.md lists each one with its author,
+  licence and link. If you pass the game on, keep SOURCES.md with it. The
+  share-alike files (CC BY-SA) stay under their own licence.
+- It does not cover the name "Every" and the logo of Every (design/every/ and
+  where the game shows it). They are the marks of Every and are used here with
+  permission. If you publish a changed version, give it your own name and take
+  the logo out.

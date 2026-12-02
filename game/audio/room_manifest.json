@@ -1,0 +1,4559 @@
+{
+ "about": "Rooms out of recorded impulse responses of real places (tools/audio/rooms.py): what they give back of the game's own recordings of skateboarding. A tail is played as loud as its hit; a loop stands for wheels or a grind at `lufs`.",
+ "places": [
+  {
+   "kind": "hall",
+   "source_id": "oa_r1_nuclear_reactor_hall",
+   "file": "r1_ortf-48k.wav",
+   "metres": 14.88,
+   "why": "a hall as high and as hard as the turbine hall",
+   "level_db": -9.4,
+   "gives_back_db": -2.5,
+   "turned_down_db": 3.7,
+   "rings_s": 4.53,
+   "title": "R1 Nuclear Reactor Hall (impulse responses)",
+   "author": "www.openairlib.net, Audiolab, University of York, Dr. Damian T. Murphy",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=626",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "tunnel",
+   "source_id": "oa_hoffmann_lime_kiln_langcliffeuk",
+   "file": "ir_p2.wav",
+   "metres": 6.0,
+   "why": "a low brick vault, open at its ends: the undercroft",
+   "level_db": -11.4,
+   "gives_back_db": -4.0,
+   "turned_down_db": 14.6,
+   "rings_s": 0.63,
+   "title": "Hoffmann Lime Kiln (Langcliffe, UK) (impulse responses)",
+   "author": "www.openairlib.net, Audiolab, University of York, Jack Smith, Juan García, Hashim Riaz, Pau Rosell",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=518",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "pipe",
+   "source_id": "oa_gill_heads_mine",
+   "file": "mine_site2_2way_bformat.wav",
+   "metres": 5.0,
+   "why": "a narrow round gallery: the penstocks",
+   "level_db": -10.0,
+   "gives_back_db": -4.5,
+   "turned_down_db": 3.1,
+   "rings_s": 0.73,
+   "title": "Gill Heads Mine (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=494",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "yard",
+   "source_id": "oa_koli_national_park_summer",
+   "file": "koli_summer_site2_4way_bformat.wav",
+   "metres": 9.0,
+   "why": "open ground with hard faces some way off: the forecourt and the plaza",
+   "level_db": -14.8,
+   "gives_back_db": -10.0,
+   "turned_down_db": 0.2,
+   "rings_s": 1.06,
+   "title": "Koli National Park – Summer (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=577",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "bowl",
+   "source_id": "oa_trollers_gill",
+   "file": "dales_site2_4way_bformat.wav",
+   "metres": 5.5,
+   "why": "between faces of rock: the basin's walls",
+   "level_db": -12.1,
+   "gives_back_db": -7.0,
+   "turned_down_db": 5.3,
+   "rings_s": 0.4,
+   "title": "Troller’s Gill (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=745",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "channel",
+   "source_id": "oa_trollers_gill",
+   "file": "dales_site3_4way_bformat.wav",
+   "metres": 5.5,
+   "why": "a narrow gorge: the tailrace",
+   "level_db": -15.1,
+   "gives_back_db": -11.3,
+   "turned_down_db": -0.0,
+   "rings_s": 0.83,
+   "title": "Troller’s Gill (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=745",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "open",
+   "source_id": "oa_wheldrake_wood",
+   "file": "S1R1_SF.wav",
+   "metres": 10.0,
+   "why": "trees",
+   "level_db": -18.6,
+   "gives_back_db": -14.8,
+   "turned_down_db": -0.0,
+   "rings_s": 1.38,
+   "title": "Abies Grandis Forest, Wheldrake Wood (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=1293",
+   "taken": "2026-11-27"
+  },
+  {
+   "kind": "river",
+   "source_id": "oa_koli_national_park_summer",
+   "file": "koli_summer_site3_4way_bformat.wav",
+   "metres": 9.0,
+   "why": "open, with something across the water",
+   "level_db": -19.6,
+   "gives_back_db": -15.0,
+   "turned_down_db": 1.1,
+   "rings_s": 0.99,
+   "title": "Koli National Park – Summer (impulse responses)",
+   "author": "www.openairlib.net",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "page": "https://www.openair.hosted.york.ac.uk/?page_id=577",
+   "taken": "2026-11-27"
+  }
+ ],
+ "files": [
+  {
+   "file": "res://audio/room/hall_pop_concrete_01.ogg",
+   "room": "hall",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 3.0997,
+   "peak_dbfs": -10.06,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_pop_concrete_02.ogg",
+   "room": "hall",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 3.0602,
+   "peak_dbfs": -17.2,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_pop_concrete_03.ogg",
+   "room": "hall",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 3.1049,
+   "peak_dbfs": -14.37,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_pop_wood_01.ogg",
+   "room": "hall",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 3.269,
+   "peak_dbfs": -13.98,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_pop_wood_02.ogg",
+   "room": "hall",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 3.1911,
+   "peak_dbfs": -11.4,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_light_01.ogg",
+   "room": "hall",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 3.1833,
+   "peak_dbfs": -10.4,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_light_02.ogg",
+   "room": "hall",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 3.2293,
+   "peak_dbfs": -8.84,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_light_03.ogg",
+   "room": "hall",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 3.2629,
+   "peak_dbfs": -11.67,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_heavy_01.ogg",
+   "room": "hall",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 3.288,
+   "peak_dbfs": -12.22,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_heavy_02.ogg",
+   "room": "hall",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 3.2111,
+   "peak_dbfs": -12.19,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_heavy_03.ogg",
+   "room": "hall",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 3.2336,
+   "peak_dbfs": -9.91,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_wood_01.ogg",
+   "room": "hall",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 3.4221,
+   "peak_dbfs": -10.69,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_wood_02.ogg",
+   "room": "hall",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 3.3956,
+   "peak_dbfs": -11.38,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_sketchy_01.ogg",
+   "room": "hall",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 3.5445,
+   "peak_dbfs": -9.01,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_land_sketchy_02.ogg",
+   "room": "hall",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 3.4553,
+   "peak_dbfs": -13.83,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_lock_metal_01.ogg",
+   "room": "hall",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 3.1892,
+   "peak_dbfs": -11.33,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_lock_metal_02.ogg",
+   "room": "hall",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 3.102,
+   "peak_dbfs": -11.88,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_lock_metal_03.ogg",
+   "room": "hall",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 3.1546,
+   "peak_dbfs": -10.89,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_lock_concrete_01.ogg",
+   "room": "hall",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 3.1768,
+   "peak_dbfs": -14.81,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_lock_concrete_02.ogg",
+   "room": "hall",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 3.1359,
+   "peak_dbfs": -11.9,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_coping_clack_01.ogg",
+   "room": "hall",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 3.2516,
+   "peak_dbfs": -9.36,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_coping_clack_02.ogg",
+   "room": "hall",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 3.4034,
+   "peak_dbfs": -11.32,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_tumble_01.ogg",
+   "room": "hall",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 3.249,
+   "peak_dbfs": -10.22,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_tumble_02.ogg",
+   "room": "hall",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 3.6365,
+   "peak_dbfs": -9.91,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_tumble_03.ogg",
+   "room": "hall",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 3.8199,
+   "peak_dbfs": -10.33,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_hit_wall_01.ogg",
+   "room": "hall",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 3.3886,
+   "peak_dbfs": -6.64,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_hit_wall_02.ogg",
+   "room": "hall",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 3.4563,
+   "peak_dbfs": -8.75,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_bail_01.ogg",
+   "room": "hall",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 4.161,
+   "peak_dbfs": -10.95,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_bail_02.ogg",
+   "room": "hall",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 3.6706,
+   "peak_dbfs": -9.67,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_bail_03.ogg",
+   "room": "hall",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 3.6098,
+   "peak_dbfs": -8.99,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_catch_01.ogg",
+   "room": "hall",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 3.1626,
+   "peak_dbfs": -14.74,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_catch_02.ogg",
+   "room": "hall",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 3.1914,
+   "peak_dbfs": -13.69,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_set_down_01.ogg",
+   "room": "hall",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 3.2647,
+   "peak_dbfs": -10.78,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_set_down_02.ogg",
+   "room": "hall",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 3.1861,
+   "peak_dbfs": -10.44,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_kerb_bump_01.ogg",
+   "room": "hall",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 3.503,
+   "peak_dbfs": -9.35,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_kerb_bump_02.ogg",
+   "room": "hall",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 3.3838,
+   "peak_dbfs": -9.19,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_crack_one_01.ogg",
+   "room": "hall",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 3.1823,
+   "peak_dbfs": -13.02,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_crack_one_02.ogg",
+   "room": "hall",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 3.1855,
+   "peak_dbfs": -9.45,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_push_01.ogg",
+   "room": "hall",
+   "category": "push",
+   "kind": "tail",
+   "duration": 3.4297,
+   "peak_dbfs": -9.0,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_push_02.ogg",
+   "room": "hall",
+   "category": "push",
+   "kind": "tail",
+   "duration": 3.411,
+   "peak_dbfs": -9.72,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_board_tap_01.ogg",
+   "room": "hall",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 3.0834,
+   "peak_dbfs": -7.62,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_flick_01.ogg",
+   "room": "hall",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 3.1479,
+   "peak_dbfs": -11.58,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_smooth_01.ogg",
+   "room": "hall",
+   "category": "roll_smooth",
+   "kind": "loop",
+   "duration": 11.2177,
+   "peak_dbfs": -7.54,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_smooth_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_rough_01.ogg",
+   "room": "hall",
+   "category": "roll_rough",
+   "kind": "loop",
+   "duration": 8.0394,
+   "peak_dbfs": -9.95,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_rough_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_brick_01.ogg",
+   "room": "hall",
+   "category": "roll_brick",
+   "kind": "loop",
+   "duration": 6.35,
+   "peak_dbfs": -7.23,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_brick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_slabs_01.ogg",
+   "room": "hall",
+   "category": "roll_slabs",
+   "kind": "loop",
+   "duration": 11.05,
+   "peak_dbfs": -2.14,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_slabs_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_wood_01.ogg",
+   "room": "hall",
+   "category": "roll_wood",
+   "kind": "loop",
+   "duration": 8.7414,
+   "peak_dbfs": -8.67,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_roll_metal_01.ogg",
+   "room": "hall",
+   "category": "roll_metal",
+   "kind": "loop",
+   "duration": 1.5,
+   "peak_dbfs": -8.91,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_metal_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_grind_metal_01.ogg",
+   "room": "hall",
+   "category": "grind_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -6.72,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_metal_01.wav",
+    "res://audio/sfx/grind_metal_02.wav",
+    "res://audio/sfx/grind_metal_03.wav",
+    "res://audio/sfx/grind_metal_04.wav",
+    "res://audio/sfx/grind_metal_05.wav",
+    "res://audio/sfx/grind_metal_06.wav",
+    "res://audio/sfx/grind_metal_07.wav",
+    "res://audio/sfx/grind_metal_08.wav",
+    "res://audio/sfx/grind_metal_09.wav",
+    "res://audio/sfx/grind_metal_10.wav",
+    "res://audio/sfx/grind_metal_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_grind_concrete_01.ogg",
+   "room": "hall",
+   "category": "grind_concrete",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.1,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_concrete_01.wav",
+    "res://audio/sfx/grind_concrete_02.wav",
+    "res://audio/sfx/grind_concrete_03.wav",
+    "res://audio/sfx/grind_concrete_04.wav",
+    "res://audio/sfx/grind_concrete_05.wav",
+    "res://audio/sfx/grind_concrete_06.wav",
+    "res://audio/sfx/grind_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_slide_metal_01.ogg",
+   "room": "hall",
+   "category": "slide_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -10.58,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_metal_01.wav",
+    "res://audio/sfx/slide_metal_02.wav",
+    "res://audio/sfx/slide_metal_03.wav",
+    "res://audio/sfx/slide_metal_04.wav",
+    "res://audio/sfx/slide_metal_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_slide_ledge_01.ogg",
+   "room": "hall",
+   "category": "slide_ledge",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -9.99,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_ledge_01.wav",
+    "res://audio/sfx/slide_ledge_02.wav",
+    "res://audio/sfx/slide_ledge_03.wav",
+    "res://audio/sfx/slide_ledge_04.wav",
+    "res://audio/sfx/slide_ledge_05.wav",
+    "res://audio/sfx/slide_ledge_06.wav",
+    "res://audio/sfx/slide_ledge_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_powerslide_01.ogg",
+   "room": "hall",
+   "category": "powerslide",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.97,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/powerslide_01.wav",
+    "res://audio/sfx/powerslide_02.wav",
+    "res://audio/sfx/powerslide_03.wav",
+    "res://audio/sfx/powerslide_04.wav",
+    "res://audio/sfx/powerslide_05.wav",
+    "res://audio/sfx/powerslide_06.wav",
+    "res://audio/sfx/powerslide_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/hall_scrape_01.ogg",
+   "room": "hall",
+   "category": "scrape",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -8.36,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/scrape_01.wav",
+    "res://audio/sfx/scrape_02.wav",
+    "res://audio/sfx/scrape_03.wav",
+    "res://audio/sfx/scrape_04.wav",
+    "res://audio/sfx/scrape_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_pop_concrete_01.ogg",
+   "room": "tunnel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8372,
+   "peak_dbfs": -12.28,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_pop_concrete_02.ogg",
+   "room": "tunnel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8343,
+   "peak_dbfs": -19.31,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_pop_concrete_03.ogg",
+   "room": "tunnel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8701,
+   "peak_dbfs": -16.93,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_pop_wood_01.ogg",
+   "room": "tunnel",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.988,
+   "peak_dbfs": -13.92,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_pop_wood_02.ogg",
+   "room": "tunnel",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.8393,
+   "peak_dbfs": -9.58,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_light_01.ogg",
+   "room": "tunnel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.967,
+   "peak_dbfs": -8.85,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_light_02.ogg",
+   "room": "tunnel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.8725,
+   "peak_dbfs": -4.49,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_light_03.ogg",
+   "room": "tunnel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.8927,
+   "peak_dbfs": -10.29,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_heavy_01.ogg",
+   "room": "tunnel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.8702,
+   "peak_dbfs": -6.87,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_heavy_02.ogg",
+   "room": "tunnel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.9738,
+   "peak_dbfs": -8.86,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_heavy_03.ogg",
+   "room": "tunnel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.926,
+   "peak_dbfs": -8.0,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_wood_01.ogg",
+   "room": "tunnel",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.1909,
+   "peak_dbfs": -4.42,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_wood_02.ogg",
+   "room": "tunnel",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.1611,
+   "peak_dbfs": -6.81,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_sketchy_01.ogg",
+   "room": "tunnel",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.2528,
+   "peak_dbfs": -2.02,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_land_sketchy_02.ogg",
+   "room": "tunnel",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.2867,
+   "peak_dbfs": -15.36,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_lock_metal_01.ogg",
+   "room": "tunnel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8314,
+   "peak_dbfs": -7.13,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_lock_metal_02.ogg",
+   "room": "tunnel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8728,
+   "peak_dbfs": -13.74,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_lock_metal_03.ogg",
+   "room": "tunnel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8331,
+   "peak_dbfs": -10.32,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_lock_concrete_01.ogg",
+   "room": "tunnel",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8724,
+   "peak_dbfs": -14.38,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_lock_concrete_02.ogg",
+   "room": "tunnel",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8449,
+   "peak_dbfs": -15.12,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_coping_clack_01.ogg",
+   "room": "tunnel",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.932,
+   "peak_dbfs": -9.46,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_coping_clack_02.ogg",
+   "room": "tunnel",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.0685,
+   "peak_dbfs": -13.87,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_tumble_01.ogg",
+   "room": "tunnel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.0439,
+   "peak_dbfs": -10.21,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_tumble_02.ogg",
+   "room": "tunnel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.4029,
+   "peak_dbfs": -8.6,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_tumble_03.ogg",
+   "room": "tunnel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.4772,
+   "peak_dbfs": -9.78,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_hit_wall_01.ogg",
+   "room": "tunnel",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0308,
+   "peak_dbfs": -7.67,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_hit_wall_02.ogg",
+   "room": "tunnel",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0627,
+   "peak_dbfs": -5.87,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_bail_01.ogg",
+   "room": "tunnel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 2.1101,
+   "peak_dbfs": -10.11,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_bail_02.ogg",
+   "room": "tunnel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.5691,
+   "peak_dbfs": -4.22,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_bail_03.ogg",
+   "room": "tunnel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.5012,
+   "peak_dbfs": -6.24,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_catch_01.ogg",
+   "room": "tunnel",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8307,
+   "peak_dbfs": -13.73,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_catch_02.ogg",
+   "room": "tunnel",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.7845,
+   "peak_dbfs": -7.41,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_set_down_01.ogg",
+   "room": "tunnel",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.9486,
+   "peak_dbfs": -6.53,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_set_down_02.ogg",
+   "room": "tunnel",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.8748,
+   "peak_dbfs": -4.71,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_kerb_bump_01.ogg",
+   "room": "tunnel",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.169,
+   "peak_dbfs": -9.24,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_kerb_bump_02.ogg",
+   "room": "tunnel",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.1386,
+   "peak_dbfs": -9.33,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_crack_one_01.ogg",
+   "room": "tunnel",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.7924,
+   "peak_dbfs": -10.0,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_crack_one_02.ogg",
+   "room": "tunnel",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.7819,
+   "peak_dbfs": -8.85,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_push_01.ogg",
+   "room": "tunnel",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.9706,
+   "peak_dbfs": -7.34,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_push_02.ogg",
+   "room": "tunnel",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.9922,
+   "peak_dbfs": -11.98,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_board_tap_01.ogg",
+   "room": "tunnel",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.7766,
+   "peak_dbfs": -12.64,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_flick_01.ogg",
+   "room": "tunnel",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.8126,
+   "peak_dbfs": -13.69,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_smooth_01.ogg",
+   "room": "tunnel",
+   "category": "roll_smooth",
+   "kind": "loop",
+   "duration": 11.2177,
+   "peak_dbfs": -6.19,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_smooth_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_rough_01.ogg",
+   "room": "tunnel",
+   "category": "roll_rough",
+   "kind": "loop",
+   "duration": 8.0394,
+   "peak_dbfs": -10.71,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_rough_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_brick_01.ogg",
+   "room": "tunnel",
+   "category": "roll_brick",
+   "kind": "loop",
+   "duration": 6.35,
+   "peak_dbfs": -4.81,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_brick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_slabs_01.ogg",
+   "room": "tunnel",
+   "category": "roll_slabs",
+   "kind": "loop",
+   "duration": 11.05,
+   "peak_dbfs": -3.22,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_slabs_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_wood_01.ogg",
+   "room": "tunnel",
+   "category": "roll_wood",
+   "kind": "loop",
+   "duration": 8.7414,
+   "peak_dbfs": -5.59,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_roll_metal_01.ogg",
+   "room": "tunnel",
+   "category": "roll_metal",
+   "kind": "loop",
+   "duration": 1.5,
+   "peak_dbfs": -8.86,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_metal_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_grind_metal_01.ogg",
+   "room": "tunnel",
+   "category": "grind_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -4.55,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_metal_01.wav",
+    "res://audio/sfx/grind_metal_02.wav",
+    "res://audio/sfx/grind_metal_03.wav",
+    "res://audio/sfx/grind_metal_04.wav",
+    "res://audio/sfx/grind_metal_05.wav",
+    "res://audio/sfx/grind_metal_06.wav",
+    "res://audio/sfx/grind_metal_07.wav",
+    "res://audio/sfx/grind_metal_08.wav",
+    "res://audio/sfx/grind_metal_09.wav",
+    "res://audio/sfx/grind_metal_10.wav",
+    "res://audio/sfx/grind_metal_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_grind_concrete_01.ogg",
+   "room": "tunnel",
+   "category": "grind_concrete",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.11,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_concrete_01.wav",
+    "res://audio/sfx/grind_concrete_02.wav",
+    "res://audio/sfx/grind_concrete_03.wav",
+    "res://audio/sfx/grind_concrete_04.wav",
+    "res://audio/sfx/grind_concrete_05.wav",
+    "res://audio/sfx/grind_concrete_06.wav",
+    "res://audio/sfx/grind_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_slide_metal_01.ogg",
+   "room": "tunnel",
+   "category": "slide_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -10.98,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_metal_01.wav",
+    "res://audio/sfx/slide_metal_02.wav",
+    "res://audio/sfx/slide_metal_03.wav",
+    "res://audio/sfx/slide_metal_04.wav",
+    "res://audio/sfx/slide_metal_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_slide_ledge_01.ogg",
+   "room": "tunnel",
+   "category": "slide_ledge",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.85,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_ledge_01.wav",
+    "res://audio/sfx/slide_ledge_02.wav",
+    "res://audio/sfx/slide_ledge_03.wav",
+    "res://audio/sfx/slide_ledge_04.wav",
+    "res://audio/sfx/slide_ledge_05.wav",
+    "res://audio/sfx/slide_ledge_06.wav",
+    "res://audio/sfx/slide_ledge_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_powerslide_01.ogg",
+   "room": "tunnel",
+   "category": "powerslide",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.87,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/powerslide_01.wav",
+    "res://audio/sfx/powerslide_02.wav",
+    "res://audio/sfx/powerslide_03.wav",
+    "res://audio/sfx/powerslide_04.wav",
+    "res://audio/sfx/powerslide_05.wav",
+    "res://audio/sfx/powerslide_06.wav",
+    "res://audio/sfx/powerslide_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/tunnel_scrape_01.ogg",
+   "room": "tunnel",
+   "category": "scrape",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -9.37,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/scrape_01.wav",
+    "res://audio/sfx/scrape_02.wav",
+    "res://audio/sfx/scrape_03.wav",
+    "res://audio/sfx/scrape_04.wav",
+    "res://audio/sfx/scrape_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_pop_concrete_01.ogg",
+   "room": "pipe",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8588,
+   "peak_dbfs": -14.17,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_pop_concrete_02.ogg",
+   "room": "pipe",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.891,
+   "peak_dbfs": -18.64,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_pop_concrete_03.ogg",
+   "room": "pipe",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8909,
+   "peak_dbfs": -17.09,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_pop_wood_01.ogg",
+   "room": "pipe",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 1.0376,
+   "peak_dbfs": -16.1,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_pop_wood_02.ogg",
+   "room": "pipe",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.8912,
+   "peak_dbfs": -12.39,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_light_01.ogg",
+   "room": "pipe",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 1.0093,
+   "peak_dbfs": -11.56,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_light_02.ogg",
+   "room": "pipe",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.9466,
+   "peak_dbfs": -9.34,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_light_03.ogg",
+   "room": "pipe",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 1.0083,
+   "peak_dbfs": -13.54,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_heavy_01.ogg",
+   "room": "pipe",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.92,
+   "peak_dbfs": -7.64,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_heavy_02.ogg",
+   "room": "pipe",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 1.1337,
+   "peak_dbfs": -12.21,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_heavy_03.ogg",
+   "room": "pipe",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 1.0417,
+   "peak_dbfs": -10.59,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_wood_01.ogg",
+   "room": "pipe",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.2688,
+   "peak_dbfs": -6.69,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_wood_02.ogg",
+   "room": "pipe",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.2187,
+   "peak_dbfs": -11.97,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_sketchy_01.ogg",
+   "room": "pipe",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.3593,
+   "peak_dbfs": -9.72,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_land_sketchy_02.ogg",
+   "room": "pipe",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.3156,
+   "peak_dbfs": -16.23,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_lock_metal_01.ogg",
+   "room": "pipe",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.9224,
+   "peak_dbfs": -9.92,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_lock_metal_02.ogg",
+   "room": "pipe",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.9996,
+   "peak_dbfs": -16.35,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_lock_metal_03.ogg",
+   "room": "pipe",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8798,
+   "peak_dbfs": -12.15,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_lock_concrete_01.ogg",
+   "room": "pipe",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.9038,
+   "peak_dbfs": -15.71,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_lock_concrete_02.ogg",
+   "room": "pipe",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.9327,
+   "peak_dbfs": -16.7,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_coping_clack_01.ogg",
+   "room": "pipe",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.0101,
+   "peak_dbfs": -11.91,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_coping_clack_02.ogg",
+   "room": "pipe",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.1202,
+   "peak_dbfs": -14.25,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_tumble_01.ogg",
+   "room": "pipe",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.2018,
+   "peak_dbfs": -12.65,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_tumble_02.ogg",
+   "room": "pipe",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.443,
+   "peak_dbfs": -13.15,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_tumble_03.ogg",
+   "room": "pipe",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.5621,
+   "peak_dbfs": -12.48,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_hit_wall_01.ogg",
+   "room": "pipe",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0937,
+   "peak_dbfs": -9.02,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_hit_wall_02.ogg",
+   "room": "pipe",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.1161,
+   "peak_dbfs": -9.17,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_bail_01.ogg",
+   "room": "pipe",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 2.2194,
+   "peak_dbfs": -12.44,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_bail_02.ogg",
+   "room": "pipe",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.7297,
+   "peak_dbfs": -8.05,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_bail_03.ogg",
+   "room": "pipe",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.6511,
+   "peak_dbfs": -9.47,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_catch_01.ogg",
+   "room": "pipe",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8779,
+   "peak_dbfs": -17.5,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_catch_02.ogg",
+   "room": "pipe",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8698,
+   "peak_dbfs": -12.71,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_set_down_01.ogg",
+   "room": "pipe",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 1.0325,
+   "peak_dbfs": -10.22,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_set_down_02.ogg",
+   "room": "pipe",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 1.0151,
+   "peak_dbfs": -9.89,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_kerb_bump_01.ogg",
+   "room": "pipe",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.2596,
+   "peak_dbfs": -14.25,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_kerb_bump_02.ogg",
+   "room": "pipe",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.2103,
+   "peak_dbfs": -12.51,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_crack_one_01.ogg",
+   "room": "pipe",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8357,
+   "peak_dbfs": -12.89,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_crack_one_02.ogg",
+   "room": "pipe",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8774,
+   "peak_dbfs": -14.54,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_push_01.ogg",
+   "room": "pipe",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.9869,
+   "peak_dbfs": -9.71,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_push_02.ogg",
+   "room": "pipe",
+   "category": "push",
+   "kind": "tail",
+   "duration": 1.0175,
+   "peak_dbfs": -11.35,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_board_tap_01.ogg",
+   "room": "pipe",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.8478,
+   "peak_dbfs": -13.06,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_flick_01.ogg",
+   "room": "pipe",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.8539,
+   "peak_dbfs": -14.5,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_smooth_01.ogg",
+   "room": "pipe",
+   "category": "roll_smooth",
+   "kind": "loop",
+   "duration": 11.2177,
+   "peak_dbfs": -9.52,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_smooth_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_rough_01.ogg",
+   "room": "pipe",
+   "category": "roll_rough",
+   "kind": "loop",
+   "duration": 8.0394,
+   "peak_dbfs": -12.19,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_rough_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_brick_01.ogg",
+   "room": "pipe",
+   "category": "roll_brick",
+   "kind": "loop",
+   "duration": 6.35,
+   "peak_dbfs": -8.5,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_brick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_slabs_01.ogg",
+   "room": "pipe",
+   "category": "roll_slabs",
+   "kind": "loop",
+   "duration": 11.05,
+   "peak_dbfs": -8.2,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_slabs_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_wood_01.ogg",
+   "room": "pipe",
+   "category": "roll_wood",
+   "kind": "loop",
+   "duration": 8.7414,
+   "peak_dbfs": -9.78,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_roll_metal_01.ogg",
+   "room": "pipe",
+   "category": "roll_metal",
+   "kind": "loop",
+   "duration": 1.5,
+   "peak_dbfs": -10.96,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_metal_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_grind_metal_01.ogg",
+   "room": "pipe",
+   "category": "grind_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -5.3,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_metal_01.wav",
+    "res://audio/sfx/grind_metal_02.wav",
+    "res://audio/sfx/grind_metal_03.wav",
+    "res://audio/sfx/grind_metal_04.wav",
+    "res://audio/sfx/grind_metal_05.wav",
+    "res://audio/sfx/grind_metal_06.wav",
+    "res://audio/sfx/grind_metal_07.wav",
+    "res://audio/sfx/grind_metal_08.wav",
+    "res://audio/sfx/grind_metal_09.wav",
+    "res://audio/sfx/grind_metal_10.wav",
+    "res://audio/sfx/grind_metal_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_grind_concrete_01.ogg",
+   "room": "pipe",
+   "category": "grind_concrete",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -12.03,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_concrete_01.wav",
+    "res://audio/sfx/grind_concrete_02.wav",
+    "res://audio/sfx/grind_concrete_03.wav",
+    "res://audio/sfx/grind_concrete_04.wav",
+    "res://audio/sfx/grind_concrete_05.wav",
+    "res://audio/sfx/grind_concrete_06.wav",
+    "res://audio/sfx/grind_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_slide_metal_01.ogg",
+   "room": "pipe",
+   "category": "slide_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.34,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_metal_01.wav",
+    "res://audio/sfx/slide_metal_02.wav",
+    "res://audio/sfx/slide_metal_03.wav",
+    "res://audio/sfx/slide_metal_04.wav",
+    "res://audio/sfx/slide_metal_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_slide_ledge_01.ogg",
+   "room": "pipe",
+   "category": "slide_ledge",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.04,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_ledge_01.wav",
+    "res://audio/sfx/slide_ledge_02.wav",
+    "res://audio/sfx/slide_ledge_03.wav",
+    "res://audio/sfx/slide_ledge_04.wav",
+    "res://audio/sfx/slide_ledge_05.wav",
+    "res://audio/sfx/slide_ledge_06.wav",
+    "res://audio/sfx/slide_ledge_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_powerslide_01.ogg",
+   "room": "pipe",
+   "category": "powerslide",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.28,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/powerslide_01.wav",
+    "res://audio/sfx/powerslide_02.wav",
+    "res://audio/sfx/powerslide_03.wav",
+    "res://audio/sfx/powerslide_04.wav",
+    "res://audio/sfx/powerslide_05.wav",
+    "res://audio/sfx/powerslide_06.wav",
+    "res://audio/sfx/powerslide_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/pipe_scrape_01.ogg",
+   "room": "pipe",
+   "category": "scrape",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.78,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/scrape_01.wav",
+    "res://audio/sfx/scrape_02.wav",
+    "res://audio/sfx/scrape_03.wav",
+    "res://audio/sfx/scrape_04.wav",
+    "res://audio/sfx/scrape_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_pop_concrete_01.ogg",
+   "room": "yard",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8217,
+   "peak_dbfs": -17.51,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_pop_concrete_02.ogg",
+   "room": "yard",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8065,
+   "peak_dbfs": -20.21,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_pop_concrete_03.ogg",
+   "room": "yard",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8183,
+   "peak_dbfs": -18.66,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_pop_wood_01.ogg",
+   "room": "yard",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.9963,
+   "peak_dbfs": -18.65,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_pop_wood_02.ogg",
+   "room": "yard",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.8393,
+   "peak_dbfs": -18.48,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_light_01.ogg",
+   "room": "yard",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.8935,
+   "peak_dbfs": -16.96,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_light_02.ogg",
+   "room": "yard",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.8655,
+   "peak_dbfs": -18.04,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_light_03.ogg",
+   "room": "yard",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.8581,
+   "peak_dbfs": -17.83,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_heavy_01.ogg",
+   "room": "yard",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.8906,
+   "peak_dbfs": -17.61,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_heavy_02.ogg",
+   "room": "yard",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.864,
+   "peak_dbfs": -19.92,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_heavy_03.ogg",
+   "room": "yard",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.9209,
+   "peak_dbfs": -15.43,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_wood_01.ogg",
+   "room": "yard",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.1665,
+   "peak_dbfs": -16.35,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_wood_02.ogg",
+   "room": "yard",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.137,
+   "peak_dbfs": -15.51,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_sketchy_01.ogg",
+   "room": "yard",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.3765,
+   "peak_dbfs": -15.75,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_land_sketchy_02.ogg",
+   "room": "yard",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.2326,
+   "peak_dbfs": -17.04,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_lock_metal_01.ogg",
+   "room": "yard",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8134,
+   "peak_dbfs": -15.8,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_lock_metal_02.ogg",
+   "room": "yard",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8273,
+   "peak_dbfs": -16.99,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_lock_metal_03.ogg",
+   "room": "yard",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8345,
+   "peak_dbfs": -17.02,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_lock_concrete_01.ogg",
+   "room": "yard",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8384,
+   "peak_dbfs": -21.04,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_lock_concrete_02.ogg",
+   "room": "yard",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8519,
+   "peak_dbfs": -20.71,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_coping_clack_01.ogg",
+   "room": "yard",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.0048,
+   "peak_dbfs": -17.72,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_coping_clack_02.ogg",
+   "room": "yard",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.1266,
+   "peak_dbfs": -18.19,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_tumble_01.ogg",
+   "room": "yard",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.1112,
+   "peak_dbfs": -19.66,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_tumble_02.ogg",
+   "room": "yard",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.4326,
+   "peak_dbfs": -18.22,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_tumble_03.ogg",
+   "room": "yard",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.5815,
+   "peak_dbfs": -18.46,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_hit_wall_01.ogg",
+   "room": "yard",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0552,
+   "peak_dbfs": -18.54,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_hit_wall_02.ogg",
+   "room": "yard",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0949,
+   "peak_dbfs": -18.27,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_bail_01.ogg",
+   "room": "yard",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 2.0549,
+   "peak_dbfs": -16.51,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_bail_02.ogg",
+   "room": "yard",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.6991,
+   "peak_dbfs": -16.66,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_bail_03.ogg",
+   "room": "yard",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.5824,
+   "peak_dbfs": -16.7,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_catch_01.ogg",
+   "room": "yard",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8522,
+   "peak_dbfs": -19.89,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_catch_02.ogg",
+   "room": "yard",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8304,
+   "peak_dbfs": -20.94,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_set_down_01.ogg",
+   "room": "yard",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 1.0046,
+   "peak_dbfs": -18.85,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_set_down_02.ogg",
+   "room": "yard",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.8916,
+   "peak_dbfs": -17.66,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_kerb_bump_01.ogg",
+   "room": "yard",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.2301,
+   "peak_dbfs": -20.28,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_kerb_bump_02.ogg",
+   "room": "yard",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.1791,
+   "peak_dbfs": -20.07,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_crack_one_01.ogg",
+   "room": "yard",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8452,
+   "peak_dbfs": -20.61,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_crack_one_02.ogg",
+   "room": "yard",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8216,
+   "peak_dbfs": -20.64,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_push_01.ogg",
+   "room": "yard",
+   "category": "push",
+   "kind": "tail",
+   "duration": 1.0594,
+   "peak_dbfs": -17.57,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_push_02.ogg",
+   "room": "yard",
+   "category": "push",
+   "kind": "tail",
+   "duration": 1.0943,
+   "peak_dbfs": -15.75,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_board_tap_01.ogg",
+   "room": "yard",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.8351,
+   "peak_dbfs": -16.78,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/yard_flick_01.ogg",
+   "room": "yard",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.8479,
+   "peak_dbfs": -18.86,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_pop_concrete_01.ogg",
+   "room": "bowl",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.479,
+   "peak_dbfs": -15.89,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_pop_concrete_02.ogg",
+   "room": "bowl",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.498,
+   "peak_dbfs": -19.94,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_pop_concrete_03.ogg",
+   "room": "bowl",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.4961,
+   "peak_dbfs": -17.7,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_pop_wood_01.ogg",
+   "room": "bowl",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.6639,
+   "peak_dbfs": -17.79,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_pop_wood_02.ogg",
+   "room": "bowl",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.485,
+   "peak_dbfs": -12.92,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_light_01.ogg",
+   "room": "bowl",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.5685,
+   "peak_dbfs": -10.89,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_light_02.ogg",
+   "room": "bowl",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.5132,
+   "peak_dbfs": -7.66,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_light_03.ogg",
+   "room": "bowl",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.5852,
+   "peak_dbfs": -13.52,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_heavy_01.ogg",
+   "room": "bowl",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.5419,
+   "peak_dbfs": -10.57,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_heavy_02.ogg",
+   "room": "bowl",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.7462,
+   "peak_dbfs": -10.59,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_heavy_03.ogg",
+   "room": "bowl",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.703,
+   "peak_dbfs": -12.2,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_wood_01.ogg",
+   "room": "bowl",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 0.8504,
+   "peak_dbfs": -7.45,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_wood_02.ogg",
+   "room": "bowl",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 0.8345,
+   "peak_dbfs": -11.47,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_sketchy_01.ogg",
+   "room": "bowl",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 0.9743,
+   "peak_dbfs": -8.97,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_land_sketchy_02.ogg",
+   "room": "bowl",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 0.9517,
+   "peak_dbfs": -16.69,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_lock_metal_01.ogg",
+   "room": "bowl",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.5188,
+   "peak_dbfs": -9.68,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_lock_metal_02.ogg",
+   "room": "bowl",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.5719,
+   "peak_dbfs": -14.81,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_lock_metal_03.ogg",
+   "room": "bowl",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.5098,
+   "peak_dbfs": -10.67,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_lock_concrete_01.ogg",
+   "room": "bowl",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.5038,
+   "peak_dbfs": -16.05,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_lock_concrete_02.ogg",
+   "room": "bowl",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.518,
+   "peak_dbfs": -16.03,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_coping_clack_01.ogg",
+   "room": "bowl",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.6065,
+   "peak_dbfs": -11.17,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_coping_clack_02.ogg",
+   "room": "bowl",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.762,
+   "peak_dbfs": -15.75,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_tumble_01.ogg",
+   "room": "bowl",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 0.8637,
+   "peak_dbfs": -11.41,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_tumble_02.ogg",
+   "room": "bowl",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.0529,
+   "peak_dbfs": -12.18,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_tumble_03.ogg",
+   "room": "bowl",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.1909,
+   "peak_dbfs": -12.61,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_hit_wall_01.ogg",
+   "room": "bowl",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.7365,
+   "peak_dbfs": -7.84,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_hit_wall_02.ogg",
+   "room": "bowl",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.7688,
+   "peak_dbfs": -6.68,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_bail_01.ogg",
+   "room": "bowl",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.7907,
+   "peak_dbfs": -12.79,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_bail_02.ogg",
+   "room": "bowl",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.3794,
+   "peak_dbfs": -6.64,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_bail_03.ogg",
+   "room": "bowl",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.23,
+   "peak_dbfs": -6.8,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_catch_01.ogg",
+   "room": "bowl",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.4977,
+   "peak_dbfs": -16.76,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_catch_02.ogg",
+   "room": "bowl",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.4514,
+   "peak_dbfs": -12.81,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_set_down_01.ogg",
+   "room": "bowl",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.6203,
+   "peak_dbfs": -9.95,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_set_down_02.ogg",
+   "room": "bowl",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.5662,
+   "peak_dbfs": -6.65,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_kerb_bump_01.ogg",
+   "room": "bowl",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 0.8611,
+   "peak_dbfs": -13.5,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_kerb_bump_02.ogg",
+   "room": "bowl",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 0.8052,
+   "peak_dbfs": -10.91,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_crack_one_01.ogg",
+   "room": "bowl",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.4582,
+   "peak_dbfs": -13.4,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_crack_one_02.ogg",
+   "room": "bowl",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.4744,
+   "peak_dbfs": -14.28,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_push_01.ogg",
+   "room": "bowl",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.6913,
+   "peak_dbfs": -9.94,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_push_02.ogg",
+   "room": "bowl",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.7385,
+   "peak_dbfs": -14.31,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_board_tap_01.ogg",
+   "room": "bowl",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.4644,
+   "peak_dbfs": -13.03,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_flick_01.ogg",
+   "room": "bowl",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.5177,
+   "peak_dbfs": -14.74,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_smooth_01.ogg",
+   "room": "bowl",
+   "category": "roll_smooth",
+   "kind": "loop",
+   "duration": 11.2177,
+   "peak_dbfs": -7.99,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_smooth_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_rough_01.ogg",
+   "room": "bowl",
+   "category": "roll_rough",
+   "kind": "loop",
+   "duration": 8.0394,
+   "peak_dbfs": -12.82,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_rough_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_brick_01.ogg",
+   "room": "bowl",
+   "category": "roll_brick",
+   "kind": "loop",
+   "duration": 6.35,
+   "peak_dbfs": -6.14,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_brick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_slabs_01.ogg",
+   "room": "bowl",
+   "category": "roll_slabs",
+   "kind": "loop",
+   "duration": 11.05,
+   "peak_dbfs": -5.89,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_slabs_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_wood_01.ogg",
+   "room": "bowl",
+   "category": "roll_wood",
+   "kind": "loop",
+   "duration": 8.7414,
+   "peak_dbfs": -9.31,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_roll_metal_01.ogg",
+   "room": "bowl",
+   "category": "roll_metal",
+   "kind": "loop",
+   "duration": 1.5,
+   "peak_dbfs": -9.91,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/roll_metal_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_grind_metal_01.ogg",
+   "room": "bowl",
+   "category": "grind_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -6.24,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_metal_01.wav",
+    "res://audio/sfx/grind_metal_02.wav",
+    "res://audio/sfx/grind_metal_03.wav",
+    "res://audio/sfx/grind_metal_04.wav",
+    "res://audio/sfx/grind_metal_05.wav",
+    "res://audio/sfx/grind_metal_06.wav",
+    "res://audio/sfx/grind_metal_07.wav",
+    "res://audio/sfx/grind_metal_08.wav",
+    "res://audio/sfx/grind_metal_09.wav",
+    "res://audio/sfx/grind_metal_10.wav",
+    "res://audio/sfx/grind_metal_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_grind_concrete_01.ogg",
+   "room": "bowl",
+   "category": "grind_concrete",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -14.41,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/grind_concrete_01.wav",
+    "res://audio/sfx/grind_concrete_02.wav",
+    "res://audio/sfx/grind_concrete_03.wav",
+    "res://audio/sfx/grind_concrete_04.wav",
+    "res://audio/sfx/grind_concrete_05.wav",
+    "res://audio/sfx/grind_concrete_06.wav",
+    "res://audio/sfx/grind_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_slide_metal_01.ogg",
+   "room": "bowl",
+   "category": "slide_metal",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -12.01,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_metal_01.wav",
+    "res://audio/sfx/slide_metal_02.wav",
+    "res://audio/sfx/slide_metal_03.wav",
+    "res://audio/sfx/slide_metal_04.wav",
+    "res://audio/sfx/slide_metal_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_slide_ledge_01.ogg",
+   "room": "bowl",
+   "category": "slide_ledge",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.08,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/slide_ledge_01.wav",
+    "res://audio/sfx/slide_ledge_02.wav",
+    "res://audio/sfx/slide_ledge_03.wav",
+    "res://audio/sfx/slide_ledge_04.wav",
+    "res://audio/sfx/slide_ledge_05.wav",
+    "res://audio/sfx/slide_ledge_06.wav",
+    "res://audio/sfx/slide_ledge_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_powerslide_01.ogg",
+   "room": "bowl",
+   "category": "powerslide",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -13.54,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/powerslide_01.wav",
+    "res://audio/sfx/powerslide_02.wav",
+    "res://audio/sfx/powerslide_03.wav",
+    "res://audio/sfx/powerslide_04.wav",
+    "res://audio/sfx/powerslide_05.wav",
+    "res://audio/sfx/powerslide_06.wav",
+    "res://audio/sfx/powerslide_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/bowl_scrape_01.ogg",
+   "room": "bowl",
+   "category": "scrape",
+   "kind": "loop",
+   "duration": 5.0,
+   "peak_dbfs": -11.6,
+   "lufs": -23.0,
+   "of": [
+    "res://audio/sfx/scrape_01.wav",
+    "res://audio/sfx/scrape_02.wav",
+    "res://audio/sfx/scrape_03.wav",
+    "res://audio/sfx/scrape_04.wav",
+    "res://audio/sfx/scrape_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_pop_concrete_01.ogg",
+   "room": "channel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6138,
+   "peak_dbfs": -15.55,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_pop_concrete_02.ogg",
+   "room": "channel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6117,
+   "peak_dbfs": -15.99,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_pop_concrete_03.ogg",
+   "room": "channel",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6115,
+   "peak_dbfs": -16.16,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_pop_wood_01.ogg",
+   "room": "channel",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.7914,
+   "peak_dbfs": -16.83,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_pop_wood_02.ogg",
+   "room": "channel",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.615,
+   "peak_dbfs": -13.32,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_light_01.ogg",
+   "room": "channel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.6963,
+   "peak_dbfs": -13.66,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_light_02.ogg",
+   "room": "channel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.6546,
+   "peak_dbfs": -12.09,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_light_03.ogg",
+   "room": "channel",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.681,
+   "peak_dbfs": -12.11,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_heavy_01.ogg",
+   "room": "channel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.6583,
+   "peak_dbfs": -12.31,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_heavy_02.ogg",
+   "room": "channel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.8118,
+   "peak_dbfs": -14.13,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_heavy_03.ogg",
+   "room": "channel",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.7788,
+   "peak_dbfs": -13.69,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_wood_01.ogg",
+   "room": "channel",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 0.9323,
+   "peak_dbfs": -11.44,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_wood_02.ogg",
+   "room": "channel",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 0.9655,
+   "peak_dbfs": -13.23,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_sketchy_01.ogg",
+   "room": "channel",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.1187,
+   "peak_dbfs": -10.38,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_land_sketchy_02.ogg",
+   "room": "channel",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.0832,
+   "peak_dbfs": -17.24,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_lock_metal_01.ogg",
+   "room": "channel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.6147,
+   "peak_dbfs": -9.72,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_lock_metal_02.ogg",
+   "room": "channel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.6521,
+   "peak_dbfs": -13.86,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_lock_metal_03.ogg",
+   "room": "channel",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.6075,
+   "peak_dbfs": -11.26,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_lock_concrete_01.ogg",
+   "room": "channel",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.6303,
+   "peak_dbfs": -15.53,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_lock_concrete_02.ogg",
+   "room": "channel",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.6453,
+   "peak_dbfs": -16.66,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_coping_clack_01.ogg",
+   "room": "channel",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.743,
+   "peak_dbfs": -11.39,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_coping_clack_02.ogg",
+   "room": "channel",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.8988,
+   "peak_dbfs": -15.04,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_tumble_01.ogg",
+   "room": "channel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 0.9014,
+   "peak_dbfs": -12.42,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_tumble_02.ogg",
+   "room": "channel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.1956,
+   "peak_dbfs": -13.19,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_tumble_03.ogg",
+   "room": "channel",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.3195,
+   "peak_dbfs": -13.36,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_hit_wall_01.ogg",
+   "room": "channel",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.8459,
+   "peak_dbfs": -9.08,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_hit_wall_02.ogg",
+   "room": "channel",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.9057,
+   "peak_dbfs": -12.65,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_bail_01.ogg",
+   "room": "channel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.8508,
+   "peak_dbfs": -13.23,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_bail_02.ogg",
+   "room": "channel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.4539,
+   "peak_dbfs": -7.85,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_bail_03.ogg",
+   "room": "channel",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.3407,
+   "peak_dbfs": -8.88,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_catch_01.ogg",
+   "room": "channel",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.659,
+   "peak_dbfs": -17.25,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_catch_02.ogg",
+   "room": "channel",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.5955,
+   "peak_dbfs": -14.26,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_set_down_01.ogg",
+   "room": "channel",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.7489,
+   "peak_dbfs": -9.18,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_set_down_02.ogg",
+   "room": "channel",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.6706,
+   "peak_dbfs": -9.39,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_kerb_bump_01.ogg",
+   "room": "channel",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 0.9789,
+   "peak_dbfs": -12.0,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_kerb_bump_02.ogg",
+   "room": "channel",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 0.9377,
+   "peak_dbfs": -14.7,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_crack_one_01.ogg",
+   "room": "channel",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.6232,
+   "peak_dbfs": -14.26,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_crack_one_02.ogg",
+   "room": "channel",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.6043,
+   "peak_dbfs": -13.02,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_push_01.ogg",
+   "room": "channel",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.8682,
+   "peak_dbfs": -14.82,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_push_02.ogg",
+   "room": "channel",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.8979,
+   "peak_dbfs": -14.59,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_board_tap_01.ogg",
+   "room": "channel",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.6065,
+   "peak_dbfs": -12.85,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/channel_flick_01.ogg",
+   "room": "channel",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.6665,
+   "peak_dbfs": -15.46,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_pop_concrete_01.ogg",
+   "room": "open",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8667,
+   "peak_dbfs": -23.18,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_pop_concrete_02.ogg",
+   "room": "open",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8554,
+   "peak_dbfs": -24.79,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_pop_concrete_03.ogg",
+   "room": "open",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.8717,
+   "peak_dbfs": -22.88,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_pop_wood_01.ogg",
+   "room": "open",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 1.0486,
+   "peak_dbfs": -24.65,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_pop_wood_02.ogg",
+   "room": "open",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.886,
+   "peak_dbfs": -21.7,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_light_01.ogg",
+   "room": "open",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.9232,
+   "peak_dbfs": -20.14,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_light_02.ogg",
+   "room": "open",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.9032,
+   "peak_dbfs": -16.53,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_light_03.ogg",
+   "room": "open",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.9202,
+   "peak_dbfs": -22.61,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_heavy_01.ogg",
+   "room": "open",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.9369,
+   "peak_dbfs": -19.93,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_heavy_02.ogg",
+   "room": "open",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 1.0155,
+   "peak_dbfs": -22.37,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_heavy_03.ogg",
+   "room": "open",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 1.0086,
+   "peak_dbfs": -22.43,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_wood_01.ogg",
+   "room": "open",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.1926,
+   "peak_dbfs": -17.65,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_wood_02.ogg",
+   "room": "open",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.1735,
+   "peak_dbfs": -19.22,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_sketchy_01.ogg",
+   "room": "open",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.3948,
+   "peak_dbfs": -17.5,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_land_sketchy_02.ogg",
+   "room": "open",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.3188,
+   "peak_dbfs": -21.97,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_lock_metal_01.ogg",
+   "room": "open",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8273,
+   "peak_dbfs": -17.06,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_lock_metal_02.ogg",
+   "room": "open",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8752,
+   "peak_dbfs": -22.09,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_lock_metal_03.ogg",
+   "room": "open",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.8786,
+   "peak_dbfs": -19.41,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_lock_concrete_01.ogg",
+   "room": "open",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8749,
+   "peak_dbfs": -25.84,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_lock_concrete_02.ogg",
+   "room": "open",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.8954,
+   "peak_dbfs": -23.34,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_coping_clack_01.ogg",
+   "room": "open",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.0318,
+   "peak_dbfs": -19.19,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_coping_clack_02.ogg",
+   "room": "open",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 1.1662,
+   "peak_dbfs": -21.74,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_tumble_01.ogg",
+   "room": "open",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.1571,
+   "peak_dbfs": -22.43,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_tumble_02.ogg",
+   "room": "open",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.465,
+   "peak_dbfs": -22.45,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_tumble_03.ogg",
+   "room": "open",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.6047,
+   "peak_dbfs": -20.6,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_hit_wall_01.ogg",
+   "room": "open",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0484,
+   "peak_dbfs": -17.5,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_hit_wall_02.ogg",
+   "room": "open",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 1.0913,
+   "peak_dbfs": -18.73,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_bail_01.ogg",
+   "room": "open",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 2.1216,
+   "peak_dbfs": -19.83,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_bail_02.ogg",
+   "room": "open",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.7053,
+   "peak_dbfs": -17.22,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_bail_03.ogg",
+   "room": "open",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.6322,
+   "peak_dbfs": -18.07,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_catch_01.ogg",
+   "room": "open",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8832,
+   "peak_dbfs": -25.63,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_catch_02.ogg",
+   "room": "open",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.8478,
+   "peak_dbfs": -22.45,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_set_down_01.ogg",
+   "room": "open",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 1.0314,
+   "peak_dbfs": -20.75,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_set_down_02.ogg",
+   "room": "open",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.9081,
+   "peak_dbfs": -19.11,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_kerb_bump_01.ogg",
+   "room": "open",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.2273,
+   "peak_dbfs": -20.33,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_kerb_bump_02.ogg",
+   "room": "open",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.162,
+   "peak_dbfs": -21.37,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_crack_one_01.ogg",
+   "room": "open",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8704,
+   "peak_dbfs": -20.02,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_crack_one_02.ogg",
+   "room": "open",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.8444,
+   "peak_dbfs": -19.11,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_push_01.ogg",
+   "room": "open",
+   "category": "push",
+   "kind": "tail",
+   "duration": 1.0928,
+   "peak_dbfs": -18.83,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_push_02.ogg",
+   "room": "open",
+   "category": "push",
+   "kind": "tail",
+   "duration": 1.1225,
+   "peak_dbfs": -20.73,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_board_tap_01.ogg",
+   "room": "open",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.8552,
+   "peak_dbfs": -20.07,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/open_flick_01.ogg",
+   "room": "open",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.8924,
+   "peak_dbfs": -22.82,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_pop_concrete_01.ogg",
+   "room": "river",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6717,
+   "peak_dbfs": -20.07,
+   "of": [
+    "res://audio/sfx/pop_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_pop_concrete_02.ogg",
+   "room": "river",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6687,
+   "peak_dbfs": -24.65,
+   "of": [
+    "res://audio/sfx/pop_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_pop_concrete_03.ogg",
+   "room": "river",
+   "category": "pop_concrete",
+   "kind": "tail",
+   "duration": 0.6693,
+   "peak_dbfs": -23.21,
+   "of": [
+    "res://audio/sfx/pop_concrete_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_pop_wood_01.ogg",
+   "room": "river",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.8641,
+   "peak_dbfs": -22.82,
+   "of": [
+    "res://audio/sfx/pop_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_pop_wood_02.ogg",
+   "room": "river",
+   "category": "pop_wood",
+   "kind": "tail",
+   "duration": 0.666,
+   "peak_dbfs": -20.07,
+   "of": [
+    "res://audio/sfx/pop_wood_02.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_light_01.ogg",
+   "room": "river",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.7444,
+   "peak_dbfs": -22.13,
+   "of": [
+    "res://audio/sfx/land_light_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_light_02.ogg",
+   "room": "river",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.7244,
+   "peak_dbfs": -22.0,
+   "of": [
+    "res://audio/sfx/land_light_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_light_03.ogg",
+   "room": "river",
+   "category": "land_light",
+   "kind": "tail",
+   "duration": 0.7449,
+   "peak_dbfs": -19.12,
+   "of": [
+    "res://audio/sfx/land_light_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_heavy_01.ogg",
+   "room": "river",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.744,
+   "peak_dbfs": -19.68,
+   "of": [
+    "res://audio/sfx/land_heavy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_heavy_02.ogg",
+   "room": "river",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.7284,
+   "peak_dbfs": -22.17,
+   "of": [
+    "res://audio/sfx/land_heavy_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_heavy_03.ogg",
+   "room": "river",
+   "category": "land_heavy",
+   "kind": "tail",
+   "duration": 0.8208,
+   "peak_dbfs": -18.55,
+   "of": [
+    "res://audio/sfx/land_heavy_07.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_wood_01.ogg",
+   "room": "river",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.0398,
+   "peak_dbfs": -19.67,
+   "of": [
+    "res://audio/sfx/land_wood_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_wood_02.ogg",
+   "room": "river",
+   "category": "land_wood",
+   "kind": "tail",
+   "duration": 1.0002,
+   "peak_dbfs": -17.14,
+   "of": [
+    "res://audio/sfx/land_wood_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_sketchy_01.ogg",
+   "room": "river",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.2295,
+   "peak_dbfs": -18.14,
+   "of": [
+    "res://audio/sfx/land_sketchy_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_land_sketchy_02.ogg",
+   "room": "river",
+   "category": "land_sketchy",
+   "kind": "tail",
+   "duration": 1.14,
+   "peak_dbfs": -20.84,
+   "of": [
+    "res://audio/sfx/land_sketchy_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_lock_metal_01.ogg",
+   "room": "river",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.6848,
+   "peak_dbfs": -18.39,
+   "of": [
+    "res://audio/sfx/lock_metal_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_lock_metal_02.ogg",
+   "room": "river",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.6941,
+   "peak_dbfs": -21.75,
+   "of": [
+    "res://audio/sfx/lock_metal_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_lock_metal_03.ogg",
+   "room": "river",
+   "category": "lock_metal",
+   "kind": "tail",
+   "duration": 0.7274,
+   "peak_dbfs": -20.13,
+   "of": [
+    "res://audio/sfx/lock_metal_08.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_lock_concrete_01.ogg",
+   "room": "river",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.7017,
+   "peak_dbfs": -22.15,
+   "of": [
+    "res://audio/sfx/lock_concrete_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_lock_concrete_02.ogg",
+   "room": "river",
+   "category": "lock_concrete",
+   "kind": "tail",
+   "duration": 0.7075,
+   "peak_dbfs": -23.88,
+   "of": [
+    "res://audio/sfx/lock_concrete_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_coping_clack_01.ogg",
+   "room": "river",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.8463,
+   "peak_dbfs": -20.5,
+   "of": [
+    "res://audio/sfx/coping_clack_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_coping_clack_02.ogg",
+   "room": "river",
+   "category": "coping_clack",
+   "kind": "tail",
+   "duration": 0.9639,
+   "peak_dbfs": -20.9,
+   "of": [
+    "res://audio/sfx/coping_clack_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_tumble_01.ogg",
+   "room": "river",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 0.976,
+   "peak_dbfs": -20.53,
+   "of": [
+    "res://audio/sfx/board_tumble_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_tumble_02.ogg",
+   "room": "river",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.2868,
+   "peak_dbfs": -20.09,
+   "of": [
+    "res://audio/sfx/board_tumble_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_tumble_03.ogg",
+   "room": "river",
+   "category": "board_tumble",
+   "kind": "tail",
+   "duration": 1.4699,
+   "peak_dbfs": -21.68,
+   "of": [
+    "res://audio/sfx/board_tumble_09.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_hit_wall_01.ogg",
+   "room": "river",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.897,
+   "peak_dbfs": -22.16,
+   "of": [
+    "res://audio/sfx/board_hit_wall_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_hit_wall_02.ogg",
+   "room": "river",
+   "category": "board_hit_wall",
+   "kind": "tail",
+   "duration": 0.9493,
+   "peak_dbfs": -21.56,
+   "of": [
+    "res://audio/sfx/board_hit_wall_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_bail_01.ogg",
+   "room": "river",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.9321,
+   "peak_dbfs": -19.36,
+   "of": [
+    "res://audio/sfx/bail_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_bail_02.ogg",
+   "room": "river",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.571,
+   "peak_dbfs": -18.07,
+   "of": [
+    "res://audio/sfx/bail_03.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_bail_03.ogg",
+   "room": "river",
+   "category": "bail",
+   "kind": "tail",
+   "duration": 1.459,
+   "peak_dbfs": -18.89,
+   "of": [
+    "res://audio/sfx/bail_05.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_catch_01.ogg",
+   "room": "river",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.699,
+   "peak_dbfs": -24.36,
+   "of": [
+    "res://audio/sfx/catch_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_catch_02.ogg",
+   "room": "river",
+   "category": "catch",
+   "kind": "tail",
+   "duration": 0.6589,
+   "peak_dbfs": -24.38,
+   "of": [
+    "res://audio/sfx/catch_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_set_down_01.ogg",
+   "room": "river",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.8556,
+   "peak_dbfs": -20.76,
+   "of": [
+    "res://audio/sfx/set_down_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_set_down_02.ogg",
+   "room": "river",
+   "category": "set_down",
+   "kind": "tail",
+   "duration": 0.7744,
+   "peak_dbfs": -20.84,
+   "of": [
+    "res://audio/sfx/set_down_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_kerb_bump_01.ogg",
+   "room": "river",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 1.0521,
+   "peak_dbfs": -22.25,
+   "of": [
+    "res://audio/sfx/kerb_bump_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_kerb_bump_02.ogg",
+   "room": "river",
+   "category": "kerb_bump",
+   "kind": "tail",
+   "duration": 0.9988,
+   "peak_dbfs": -23.24,
+   "of": [
+    "res://audio/sfx/kerb_bump_04.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_crack_one_01.ogg",
+   "room": "river",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.6801,
+   "peak_dbfs": -24.67,
+   "of": [
+    "res://audio/sfx/crack_one_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_crack_one_02.ogg",
+   "room": "river",
+   "category": "crack_one",
+   "kind": "tail",
+   "duration": 0.6584,
+   "peak_dbfs": -22.64,
+   "of": [
+    "res://audio/sfx/crack_one_11.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_push_01.ogg",
+   "room": "river",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.8877,
+   "peak_dbfs": -20.69,
+   "of": [
+    "res://audio/sfx/push_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_push_02.ogg",
+   "room": "river",
+   "category": "push",
+   "kind": "tail",
+   "duration": 0.9236,
+   "peak_dbfs": -19.06,
+   "of": [
+    "res://audio/sfx/push_06.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_board_tap_01.ogg",
+   "room": "river",
+   "category": "board_tap",
+   "kind": "tail",
+   "duration": 0.6784,
+   "peak_dbfs": -19.37,
+   "of": [
+    "res://audio/sfx/board_tap_01.wav"
+   ]
+  },
+  {
+   "file": "res://audio/room/river_flick_01.ogg",
+   "room": "river",
+   "category": "flick",
+   "kind": "tail",
+   "duration": 0.6951,
+   "peak_dbfs": -20.73,
+   "of": [
+    "res://audio/sfx/flick_01.wav"
+   ]
+  }
+ ]
+}

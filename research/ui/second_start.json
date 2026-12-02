@@ -1,0 +1,145 @@
+{
+ "faults": [],
+ "run": 6583,
+ "files": [
+  "Library/Application Support/Godot/app_userdata/Tailrace/scores.json",
+  "Library/Application Support/Godot/app_userdata/Tailrace/scores_unread.json",
+  "Library/Application Support/Godot/app_userdata/Tailrace/settings.json",
+  "Library/Application Support/Godot/app_userdata/Tailrace/settings_unread.json"
+ ],
+ "pages": [
+  "controls",
+  "controls pad",
+  "keys",
+  "keys pad",
+  "lesson",
+  "pause at [-31.0, 5.0, -38.0]",
+  "pause at [0.0, 0.5, 15.0]",
+  "pause at [20.0, 5.2, -45.0]",
+  "place 0",
+  "place 1",
+  "place 10",
+  "place 11",
+  "place 12",
+  "place 13",
+  "place 14",
+  "place 2",
+  "place 3",
+  "place 4",
+  "place 5",
+  "place 6",
+  "place 7",
+  "place 8",
+  "place 9",
+  "settings",
+  "settings pad",
+  "title"
+ ],
+ "kept": {
+  "best": 6583.0,
+  "best_line": 2613.0,
+  "card": 1.0,
+  "falls": 1,
+  "gaps": 1,
+  "goals": 5,
+  "known": 10,
+  "late": 4,
+  "runs": 1.0,
+  "spots": 41,
+  "start": "Basin floor",
+  "starts": 2,
+  "zones": 6
+ },
+ "settings": {
+  "camera": "High",
+  "far": "Near",
+  "keys": {
+   "keys": {
+    "back": [
+     83.0,
+     4194322.0
+    ],
+    "camera": [
+     86.0
+    ],
+    "flip": [
+     74.0,
+     90.0
+    ],
+    "fwd": [
+     87.0,
+     4194320.0
+    ],
+    "grab": [
+     75.0,
+     88.0
+    ],
+    "hints": [
+     72.0
+    ],
+    "left": [
+     65.0,
+     4194319.0
+    ],
+    "lock": [
+     76.0,
+     67.0
+    ],
+    "mark": [
+     70.0
+    ],
+    "pause": [
+     4194305.0
+    ],
+    "pop": [
+     80.0
+    ],
+    "push": [
+     4194325.0
+    ],
+    "restart": [
+     82.0
+    ],
+    "right": [
+     68.0,
+     4194321.0
+    ],
+    "turn_l": [
+     81.0
+    ],
+    "turn_r": [
+     4194324.0
+    ]
+   },
+   "pads": {
+    "camera": "b8",
+    "flip": "b2",
+    "grab": "b1",
+    "hints": "b12",
+    "lock": "b3",
+    "mark": "b11",
+    "pause": "b6",
+    "pop": "b0",
+    "push": "a5",
+    "restart": "b4",
+    "turn_l": "b9",
+    "turn_r": "b10"
+   }
+  },
+  "lens": 54,
+  "lessons": "Off",
+  "list": "On",
+  "music": 5,
+  "place": 7,
+  "rise": "Low",
+  "shake": "Off",
+  "sound": 7,
+  "sway": "Steady",
+  "window": "Window",
+  "words": "Off"
+ },
+ "goals": [
+  5,
+  60
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pack": "work/ui/bake/game_plain.pck",
+ "home": "A",
+ "name": "A",
+ "env": "",
+ "engine_had_files": 178,
+ "bytes": 750282932,
+ "code": 0,
+ "loading_ms": 24515,
+ "longest_ms": 2317,
+ "pictures": 115,
+ "pipelines": 821,
+ "engine_made_files": 178,
+ "engine_made_bytes": 56291804,
+ "metal_made_bytes": 319211824,
+ "load": [
+  47.4,
+  82.7
+ ],
+ "whole_s": 62.0
+}

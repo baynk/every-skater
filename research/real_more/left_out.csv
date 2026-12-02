@@ -1,0 +1,34 @@
+row,film,from,to,why
+bail.loss_to_upright_on_board,real/raw-mayhem-2021.mp4,70,140,"lies on the ground when the film cuts (4.7 s): longer than 1.6 s, not read"
+bail.loss_to_upright_on_board,real/raw-mayhem-2021.mp4,190,240,still slides when the film cuts
+bail.loss_to_upright_on_board,real/raw-mayhem-2021.mp4,262,352,"sits when the film cuts (2.8 s after the ground): longer than that, not read"
+bail.loss_to_upright_on_board,real/raw-hi8-late90s-a.mp4,3985,4070,"lies for 2.9 s, then the film cuts: longer than that, not read"
+bail.loss_to_upright_on_board,real/nyjah-worlds-2023-final.mp4,4660,4755,"lies for 3.3 s, then the film cuts: longer than that, not read"
+bail.loss_to_upright_on_board,real/prod-me-myself-and-i-360p.mp4,495,515,cut 0.2 s after the ground
+bail.loss_to_upright_on_board,real/raw-hi8-late90s-b.mp4,3268,3312,lands on his feet without the board and runs it out: no fall (1.5 s to upright)
+bail.loss_to_upright_on_board,open/game-of-skate/game-of-skate.mpg,4526,4647,half speed and cut while he sits
+bail.loss_to_upright_on_board,open/tokyo-burst-nishiya-3,3828,3833,photographs end while he slides; the same for nishiya-5
+bail.loss_to_control_clean,all films of refs/clips/real,,,"no fall is filmed until he rolls on his board again: in every one he walks off with it in his hand, or the film cuts"
+pace.seconds_between_obstacles,real/prod-me-myself-and-i-360p.mp4,4170,4478,one ledge and a gap: one obstacle
+pace.seconds_between_obstacles,real/prod-me-myself-and-i-360p.mp4,1112,1409,one grind and a gap: one obstacle
+pace.seconds_between_obstacles,real/raw-hi8-late90s-a.mp4,3087,3815,one obstacle
+pace.seconds_between_obstacles,real/commons-paris-montage.webm,1025,1390,one obstacle in the line
+pace.seconds_between_obstacles,real/nyjah-worlds-2023-final.mp4,1920,2200,"one rail, then a gap: one obstacle"
+pace.seconds_between_obstacles,"open/tokyo-burst-oda-run, open/tokyo-burst-russell-run",,,the times in the photographs show gaps of 10 s and more between the bursts: not uncut
+picture_height.vert_air_middle,all,,,no filmer goes along with a rider in the air out of a ramp: all stand on the deck or in the bowl
+picture_height.manual_settled,real/commons-kenya.webm,60,180,the filmer stands and turns (track: pan); no other manual is filmed by one who goes along with the whole man in the picture
+picture_height.rolling,real/commons-paris-montage.webm,850,912,the filmer stands and turns while he passes
+camera.yaw_time_constant_cruise,all,,,"no uncut stretch in which a filmer behind a rider follows a turn of 30 degrees and more with the rider's way to be read (Paris 1278-1375 turns with him, but stands aside: his way on the ground is not read); so camera.max_lag_angle"
+camera.pitch_cruise,all,,,follows from the horizon's row only where the lens was measured (Paris): not read
+camera.lateral_offset,all,,,"not read: filmers who go along stand beside him and turn the camera, he is wherever"
+camera.distance_behind_cruise,all but Paris,,,the lens was not measured
+speed.cruise,real/nyjah-worlds-2023-final.mp4,,,the run-ups come towards the camera: not from the side
+speed.cruise,follow filmers,,,a camera that goes along: the ground by the board is too quick to be followed (real_speed.py)
+speed.cruise,pieces of real_speed.py without a reading,,,speeds_left_out.csv: no stretch of 0.25 s seen from the side with the board's ends seen
+speed.cruise,open/tokyo-burst-*: pieces seen three quarter from ahead or behind,,,across the picture only: too small by what is not seen
+speed.in_manual,real/raw-element-spain-2008.mp4,5488,5520,0.56 m/s: the board's ends are seen in less than half of the pictures (ele_ledge_man); ilo_nm 2.5 m/s the same
+vert.apex_over_coping,real/thps12-menu-real-skate-films.mp4,,,"airs of that film not in airs.csv: the lip going up or the coming back is not in the picture, or it is cut in the air"
+vert.apex_over_coping,real/commons-fredrik-andersson.webm,,,inline skates
+vert.apex_over_coping,"open/day-of-town-0022, open/weekend-in-oregon",,,"small ramps, the camera moves: their times are read (real_all.py), not their heights"
+grind.contact_to_settled_pose,research/track,,,grinds shorter than 0.8 s cannot be read by the rule (all but three)
+manual.touchdown_to_settled_balance,research/track,,,ele_white_man (0.78 s) and shorter ones; ilo_nm begins inside the manual

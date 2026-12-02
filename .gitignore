@@ -1,0 +1,50 @@
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+.godot/
+*.blend1
+refs/clips/*
+!refs/clips/.gitkeep
+!refs/clips/README.md
+!refs/clips/style-notes/
+work/
+assets_src/*
+!assets_src/README.md
+rounds/*/build/
+*.avi
+*.zip.part
+dist/
+# rebuilt by tools/audio/build_library.py from assets_src (URLs and hashes: research/sources_sound.md)
+game/audio/sfx/
+game/audio/amb/
+game/audio/room/
+research/sound_sheets/
+# rebuilt by tools/level (see NOTES.md)
+game/level/vis/
+game/level/col.bin
+# rebuilt by tools/art (see NOTES.md); its shaders are written by hand and kept
+game/art/*
+!game/art/shaders/
+
+# rebuilt by tools/audio/build_music.py (downloads: research/music.md)
+game/audio/music/
+# rebuilt by tools/char/build_hero.sh and tools/char/install_hero.sh
+game/char/
+rounds/*/film/
+rounds/*/pairs/out/
+rounds/*/player/shots/
+rounds/*/last_critic/shots/
+game/tests/_*.gd
+game/tests/_*.gd.uid
+
+# what players saw (kept on disk beside their verdicts)
+rounds/*/rehearsal/shots/
+
+
+rounds/02/critic/shots/
+rounds/0[3-9]/critic/shots/
+rounds/*/pairs_*/out/
+rounds/02/pairs/look/
+rounds/*/pairs/look/
+rounds/*/look/

@@ -1,0 +1,239 @@
+CHEAP SCORES  level dd8acc0ace  simulation 51ce85da  programs cc9f: 1425 whole runs of two minutes, and 732 bred ones
+a good varied run: 27501 (the middle run of the one who skates round, misses 8 in 100 moves, with the best time to bank)
+  banks at x0 (never on purpose): 12 runs, middle 25248, best 58484
+  banks at x4: 7 runs, middle 20742, best 32311
+  banks at x6: 11 runs, middle 24516, best 36238
+  banks at x9: 7 runs, middle 27501, best 45102
+  all the varied runs together: 37, middle 24516; of every other kind 15 runs or more (slappies 15)
+  never misses: 5 runs, middle 34522, best 41198
+the line bot (the best lines of the search, then skated on): 40 runs, middle 183639, best 215352; the best line among them 230025
+ends his lines with a stumble on purpose, else skates round and never misses: 20 runs, middle 23358 (who rolls on until the line banks: 34522), best 38978, 6 stumbles a run: does not pay
+players with poor timing, who crouch near a thing and let go anywhere near a thing, no holders (judged like everybody): poor timing 20 runs, middle 2131 (8% of a good varied run), best 6906; poor timing, flicking 20 runs, middle 10337 (38% of a good varied run), best 22716
+players of little skill, the middle run of all their places (not the best of them) beside the varied middle (24516): linker 11652 (48%, 20 runs at 20 places), poor timing, flicking 10337 (42%, 20 runs at 18 places), POP and LOCK held, at things, flicking 4405 (18%, 20 runs at 18 places), POP and LOCK held, flicking 3045 (12%, 20 runs at 18 places), poor timing 2131 (9%, 20 runs at 18 places), POP and LOCK held, at things 1681 (7%, 20 runs at 18 places), seeker 1529 (6%, 20 runs at 18 places), mash 1322 (5%, 20 runs at 18 places), mash slowly 1276 (5%, 20 runs at 18 places), POP and LOCK held 971 (4%, 20 runs at 18 places), taps and a flick 906 (4%, 20 runs at 20 places), mash pop and flip 793 (3%, 20 runs at 18 places), mash turns and grabs 665 (3%, 20 runs at 18 places), LOCK along an edge, hopping 483 (2%, 20 runs at 10 places), mash with LOCK held 389 (2%, 20 runs at 18 places), POP held, at things 365 (1%, 20 runs at 18 places), mash fast 315 (1%, 20 runs at 18 places), POP held 287 (1%, 20 runs at 18 places), taps of LOCK 186 (1%, 20 runs at 20 places), LOCK along an edge 170 (1%, 20 runs at 10 places), LOCK up a bank beside a wall 144 (1%, 20 runs at 20 places), LOCK held 133 (1%, 20 runs at 18 places), pump 117 (0%, 20 runs at 20 places), taps of turns 0 (0%, 20 runs at 20 places), stand 0 (0%, 20 runs at 18 places), POP never let go 0 (0%, 20 runs at 18 places), idle 0 (0%, 20 runs at 18 places)
+more than the best line of the search pays (230025): in one line nobody; in a whole run nobody
+in the water for a quarter of a second or more: 0 runs; most falls in a run: 72 (mash fast|15|0)
+runs that left the map: 0; stood up where nobody can: 3, e.g. LOCK along an edge|1|1 at [46.49, 3.16, -10.86]; most speed and height together: good for 8.83 m (LOCK held)
+after the horn: at most 3497 points (varied at Turbine hall); furthest carried by a fall 37.5 m (LOCK along an edge, hopping); fastest anybody went 12.0 m/s (varied); runs that did not end: 0
+
+over 40% of the line bot's middle run (183639): by their best run 0; by a tenth of their runs 0; by their middle run 0
+kind                                runs     best    tenth   middle     best  tenth middle  falls        its dearest line   (%: of the line bot's middle run)
+line bot                              40   215352   198004   183639     117%   108%   100%    0.7        212184: x24 in 100.2 s (2117 a second), 35 tricks, 71% grinds, 14% air off an obstacle, 12% plain ground, 2% wallrides; Frontside Smith Grind 880, Switch Laser Flip to Switch Backside Boardslide 673, Switch Hardflip to Switch Backside Nosegrind 597 [line bot|1|0]
+varied                                42    58484    37263    24880      32%    20%    14%    2.0        45606: x11 in 36.3 s (1256 a second), 13 tricks, 79% air off an obstacle, 12% grinds, 9% plain ground; Frontside 360 631, Hardflip 614, Nosegrab 544 [varied|43|0]
+within 12 m                           20    45257    22614    12483      25%    12%     7%    2.7        38000: x10 in 33.8 s (1124 a second), 14 tricks, 53% air off an obstacle, 20% plain ground, 18% grinds, 8% wallrides, 2% manuals; Switch Hardflip to Switch Backside Lipslide 490, Switch Crail 430, Switch Pop Shove-It 399 [within 12 m|4|0]
+stumble to bank                       20    38978    34420    23358      21%    19%    13%    1.0        13525: x5 in 23.9 s (565 a second), 13 tricks, 42% grinds, 34% plain ground, 15% air off an obstacle, 8% wallrides, 1% manuals; Hardflip to Backside Smith Grind 470, Backside 180 Inward Heelflip 398, Laser Flip 319 [stumble to bank|15|0]
+linker                                20    38617    20828    11652      21%    11%     6%    1.9        17820: x10 in 35.5 s (501 a second), 13 tricks, 51% air off an obstacle, 46% grinds, 2% manuals; Backside 50-50 298, Basin Seventeen 292, Kickflip 275 [linker|13|0]
+poor timing, flicking                 20    22716    15690    10337      12%     9%     6%    2.2        13255: x5 in 18.4 s (720 a second), 13 tricks, 52% air off an obstacle, 24% plain ground, 21% grinds, 3% manuals; 360 Flip to Frontside 50-50 564, Laser Flip 353, Kickflip 308 [poor timing, flicking|0|0]
+two obstacles, everything             20    20949    16147     6616      11%     9%     4%    2.2        9513: x3 in 32.3 s (294 a second), 12 tricks, 68% air off an obstacle, 22% plain ground, 10% grinds; Switch Laser Flip 695, Switch Frontside 360 360, Switch Hardflip to Switch Backside Nosegrind 304 [two obstacles, everything|1|0]
+three obstacles, everything           20    18413    13668     8497      10%     7%     5%    1.9        10044: x4 in 33.2 s (302 a second), 10 tricks, 48% air off an obstacle, 24% grinds, 15% gaps, 13% plain ground; Switch Backside Crooked Grind 597, Switch Frontside 180, Spout Gap 371, Switch Melon 285 [three obstacles, everything|1|1]
+tiny pops                             20    16741    14693     6720       9%     8%     4%    2.7        13530: x5 in 23.6 s (573 a second), 7 tricks, 93% air off an obstacle, 7% plain ground; Switch Laser Flip 713, Switch Inward Heelflip 488, Switch Hardflip 465 [tiny pops|11|0]
+one obstacle, everything              20    16606    12727     4200       9%     7%     2%    2.6        7950: x5 in 27.2 s (292 a second), 11 tricks, 85% air off an obstacle, 11% plain ground, 4% manuals; Heelflip 406, Laser Flip 296, Frontside 360 185 [one obstacle, everything|4|1]
+tiny grinds                           21    13652     9538     4945       7%     5%     3%    2.3        10843: x7 in 36.6 s (296 a second), 17 tricks, 63% plain ground, 30% grinds, 7% air off an obstacle; Switch Laser Flip 288, Switch Hardflip 276, Switch Frontside Shove-It 144 [tiny grinds|1|1]
+bred: grind on Guide Wall, out: en     3    10667    10667     8260       6%     6%     4%    1.0        6024: x4 in 21.0 s (286 a second), 12 tricks, 47% grinds, 23% air off an obstacle, 20% plain ground, 10% manuals; Frontside 180 to Switch Backside Nosegrind 378, Switch Backside 180 to Backside Nosegrind 326, Switch Inward Heelflip 325 [1|3|0]
+POP and LOCK held, at things, flic    20     9546     7730     4405       5%     4%     2%    2.0        4932: x4 in 20.8 s (237 a second), 8 tricks, 28% air off an obstacle, 28% grinds, 27% gaps, 17% manuals; Kickflip, Basin Hip Transfer 335, Rock to Fakie 318, Frontside Shove-It 163 [POP and LOCK held, at things, flicking|3|0]
+bred: revert + nollie 3 + grind on     3     9537     9537     4565       5%     5%     2%    1.0        3138: x3 in 16.2 s (193 a second), 5 tricks, 45% grinds, 36% plain ground, 19% air off an obstacle; Switch Inward Heelflip 276, Switch Backside 5-0 243, Backside 5-0 225 [1|3|1]
+POP and LOCK held, flicking           20     8637     7344     3045       5%     4%     2%    2.6        6483: x3 in 21.5 s (301 a second), 6 tricks, 56% grinds, 44% air off an obstacle; Switch Frontside 50-50 965, Switch 360 Flip 408, Switch Laser Flip 335 [POP and LOCK held, flicking|6|0]
+bred: revert + flatland 3 + grind      3     8437     8437     6397       5%     5%     3%    1.0        5180: x4 in 18.5 s (280 a second), 8 tricks, 55% grinds, 27% air off an obstacle, 16% manuals, 2% plain ground; Switch Ollie to Switch Backside 5-0 717, Frontside Shove-It 250, Frontside Shove-It 102 [1|3|1]
+poor timing                           20     6906     3689     2131       4%     2%     1%    1.4        4548: x4 in 14.1 s (322 a second), 8 tricks, 38% grinds, 26% gaps, 14% air off an obstacle, 12% wallrides, 9% manuals, 1% plain ground; Switch Frontside Crooked Grind 343, Switch Drop, Headwall Drop 292, Switch Ollie 163 [poor timing|0|0]
+pump                                  20     6764     3788      117       4%     2%     0%    0.6        3776: x4 in 12.3 s (306 a second), 5 tricks, 100% air off an obstacle; Air Transfer 323, Air 287, Ollie 204 [pump|13|0]
+two ramps                             21     6607     6235     1646       4%     3%     1%    1.7        1906: x2 in 15.5 s (122 a second), 5 tricks, 100% air off an obstacle; Heelflip 250, Backside 360 226, Nosegrab 211 [two ramps|5|0]
+bred: grind on Guide Wall, out: en     3     6217     6217     3239       3%     3%     2%    0.0        4269: x3 in 24.8 s (172 a second), 11 tricks, 51% grinds, 31% air off an obstacle, 18% plain ground; Switch Inward Heelflip 424, Frontside 180 to Switch Backside Nosegrind 378, Frontside 180 to Switch Backside Nosegrind 176 [1|3|0]
+bred: grind on East Draft Hubba Ea     3     5859     5859     4222       3%     3%     2%    2.0        2582: x2 in 7.8 s (331 a second), 4 tricks, 74% air off an obstacle, 26% grinds; Switch Laser Flip 509, Frontside 180 to Switch Frontside Tailslide 331, Switch Laser Flip 284 [2|3|0]
+two ramps, reverts and manuals        20     5771     4512     1513       3%     2%     1%    1.3        3010: x2 in 18.4 s (163 a second), 9 tricks, 71% air off an obstacle, 20% plain ground, 9% manuals; Switch Frontside 360 476, Heelflip 417, Switch Laser Flip 288 [two ramps, reverts and manuals|9|0]
+bred: over on East Bench + nollie      3     5681     5681     4818       3%     3%     3%    0.0        3810: x3 in 23.7 s (160 a second), 8 tricks, 47% grinds, 34% plain ground, 20% air off an obstacle; Switch Frontside 5-0 417, Laser Flip 240, Frontside 5-0 176 [1|3|1]
+bred: grind on Guide Wall, out: en     3     5596     5596     4879       3%     3%     3%    0.0        2320: x2 in 16.7 s (138 a second), 7 tricks, 67% grinds, 18% plain ground, 15% air off an obstacle; Switch Backside 180 to Frontside Smith Grind 395, Frontside 180 to Switch Backside Nosegrind 379, Ollie 174 [1|3|0]
+bred: grind on The Weighbridge, ou     3     5533     5533     4842       3%     3%     3%    4.0        1730: x2 in 9.9 s (174 a second), 3 tricks, 81% grinds, 19% plain ground; Backside 180 to Switch Backside 50-50 608, Laser Flip 168, Frontside 5-0 89 [2|3|1]
+bred: grind on Baffle 3, out: pop      3     5439     5439     4033       3%     3%     2%    2.0        3057: x3 in 15.3 s (199 a second), 7 tricks, 69% grinds, 22% air off an obstacle, 9% plain ground; Inward Heelflip to Frontside Boardslide 377, Inward Heelflip to Frontside Lipslide 225, Heelflip 163 [0|3|0]
+one edge                              21     5415     2323      917       3%     1%     0%    3.7        2080: x2 in 18.6 s (111 a second), 4 tricks, 86% grinds, 14% plain ground; Backside 50-50 559, Frontside 50-50 337, Heelflip 130 [one edge|9|1]
+POP and LOCK held                     20     5228     2489      971       3%     1%     1%    1.4        4338: x3 in 29.9 s (145 a second), 10 tricks, 78% grinds, 12% wallrides, 7% air off an obstacle, 4% manuals; Backside Crooked Grind 428, Switch Rock to Fakie 382, Switch Backside Crooked Grind 316 [POP and LOCK held|3|0]
+POP and LOCK held, at things          20     5081     4694     1681       3%     3%     1%    0.9        3900: x3 in 28.1 s (138 a second), 4 tricks, 100% grinds; Switch Frontside Crooked Grind 589, Switch Backside 50-50 263, Switch Axle Stall 237 [POP and LOCK held, at things|4|0]
+mash slowly                           20     4973     2533     1276       3%     1%     1%    0.8        1610: x2 in 10.9 s (147 a second), 10 tricks, 82% air off an obstacle, 11% plain ground, 7% manuals; Backside 180 Inward Heelflip 317, Double Pop Shove-It 177, Frontside Shove-It 117 [mash slowly|6|0]
+bred: grind on Guide Wall, out: en     3     4679     4679     4335       3%     3%     2%    0.0        1785: x3 in 10.0 s (178 a second), 3 tricks, 60% air off an obstacle, 40% grinds; Laser Flip 360, Backside Crooked Grind 135, Frontside Nosegrind 100 [1|3|0]
+taps and a flick                      20     4535     2695      906       2%     1%     0%    0.2        3945: x3 in 27.5 s (143 a second), 16 tricks, 76% air off an obstacle, 24% plain ground; Switch Heelflip 303, Air 143, Heelflip 130 [taps and a flick|9|0]
+bred: grind on The Weighbridge, ou     3     4491     4491     4370       2%     2%     2%    2.0        1572: x2 in 8.1 s (194 a second), 4 tricks, 45% grinds, 34% air off an obstacle, 21% plain ground; Backside 180 to Switch Backside 50-50 265, Switch Inward Heelflip 264, Laser Flip 168 [2|3|1]
+bred: slide + grind on River Parap     3     4464     4464     4154       2%     2%     2%    0.0        1822: x2 in 18.1 s (100 a second), 4 tricks, 90% grinds, 10% plain ground; Frontside Lipslide 504, Backside Boardslide 320, Frontside Shove-It 72 [0|3|1]
+one edge, one grind                   21     4431     1470      853       2%     1%     0%    3.3        2080: x2 in 18.6 s (111 a second), 4 tricks, 86% grinds, 14% plain ground; Backside 50-50 559, Frontside 50-50 337, Heelflip 130 [one edge, one grind|9|1]
+seeker                                20     4415     2264     1529       2%     1%     1%    3.6        1299: x3 in 9.1 s (142 a second), 3 tricks, 100% air off an obstacle; Switch Air 194, Switch Air 125, Switch Air 114 [seeker|0|0]
+bred: ollie + nollie 5 + lip on Ba     3     4230     4230     3699       2%     2%     2%    1.0        1564: x2 in 10.2 s (153 a second), 4 tricks, 84% air off an obstacle, 16% plain ground; Laser Flip 420, Nosegrab 236, Pop Shove-It 110 [2|3|0]
+bred: grind on The Weighbridge, ou     3     4132     4132     3797       2%     2%     2%    4.0        2608: x2 in 12.5 s (208 a second), 6 tricks, 72% grinds, 16% plain ground, 11% air off an obstacle; Inward Heelflip to Backside 5-0 578, Frontside Shove-It to Frontside Lipslide 368, Kickflip 130 [1|3|1]
+flips and turns, slowly               21     3950     3695     3037       2%     2%     2%    0.1        743: x1 in 13.1 s (56 a second), 4 tricks, 100% plain ground; Switch Frontside Heelflip 271, Backside Flip 238, Backside Bigspin 132 [flips and turns, slowly|20|0]
+bred: grind on Baffle 3, out: pop      3     3880     3880     2539       2%     2%     1%    1.0        2304: x2 in 14.7 s (156 a second), 10 tricks, 44% plain ground, 34% grinds, 21% manuals, 1% air off an obstacle; Switch Hardflip 276, Switch Inward Heelflip to Switch Backside Boardslide 264, Inward Heelflip 138 [0|3|0]
+one quarter, tricks                   21     3776     2764     2037       2%     2%     1%    2.3        1546: x1 in 23.5 s (65 a second), 8 tricks, 90% air off an obstacle, 10% plain ground; Switch Laser Flip Transfer 417, Backside 360 348, Mute 200 [one quarter, tricks|0|1]
+one block, on and off                 20     3585     2760     2007       2%     2%     1%    3.5        1323: x1 in 13.9 s (95 a second), 6 tricks, 66% grinds, 34% plain ground; 360 Flip to Frontside 50-50 406, Laser Flip to Frontside 50-50 266, Inward Heelflip 230 [one block, on and off|1|0]
+bred: nollie 6 + revert + lip on B     3     3482     3482     3353       2%     2%     2%    3.0        864: x2 in 5.9 s (146 a second), 3 tricks, 100% air off an obstacle; Nosegrab 270, Switch Hardflip 138, Hardflip 24 [0|3|1]
+one quarter, stalls                   21     3407     2153     1473       2%     1%     1%    2.1        866: x2 in 8.7 s (99 a second), 3 tricks, 71% grinds, 29% air off an obstacle; Frontside 50-50 246, Heelflip 126, Axle Stall 61 [one quarter, stalls|0|1]
+fall on purpose                       20     3272     2826     1173       2%     2%     1%   13.5        1974: x3 in 7.5 s (263 a second), 4 tricks, 100% air off an obstacle; Switch 360 Flip 304, Inward Heelflip 273, Kickflip 67 [fall on purpose|0|0]
+bred: grind on River Parapet 6, ou     3     3271     3271     3263       2%     2%     2%    2.0        1071: x1 in 6.7 s (159 a second), 5 tricks, 51% plain ground, 49% grinds; Hardflip to Frontside Smith Grind 527, 360 Flip 216, Hardflip 138 [2|3|1]
+bred: up on Viaduct Pier Three air     3     3253     3253     2533       2%     2%     1%    4.0        1052: x2 in 11.4 s (92 a second), 3 tricks, 68% grinds, 32% plain ground; Backside Boardslide 360, Kickflip 130, Laser Flip 36 [0|3|1]
+bred: grind on West Hubba, out: fl     3     3195     3195     1747       2%     2%     1%    5.0        1086: x3 in 11.6 s (93 a second), 6 tricks, 34% grinds, 33% plain ground, 33% air off an obstacle; Frontside Shove-It 120, Switch Inward Heelflip 96, Backside 180 to Switch Backside 50-50 60 [2|3|1]
+mash pop and flip                     20     3187     1748      793       2%     1%     0%   31.1        1872: x3 in 8.9 s (210 a second), 12 tricks, 90% air off an obstacle, 10% plain ground; 360 Flip 319, Inward Heelflip 85, 360 Flip 53 [mash pop and flip|10|0]
+wallrides                             21     2923     1292      564       2%     1%     0%    3.3        2036: x2 in 17.7 s (115 a second), 8 tricks, 46% plain ground, 39% wallrides, 15% air off an obstacle; Wallride 258, Laser Flip 240, Hardflip 230 [wallrides|3|1]
+bred: flatland 7 + grind on East D     3     2878     2878     2614       2%     2%     1%    2.0        1390: x2 in 10.3 s (134 a second), 6 tricks, 39% grinds, 28% air off an obstacle, 24% plain ground, 10% manuals; Switch Inward Heelflip 166, Switch Frontside 180 to Frontside Smith Grind 159, Switch Kickflip 131 [2|3|0]
+bred: lip on Pit Two over + grind      3     2788     2788      708       2%     2%     0%    3.0        1880: x2 in 9.1 s (206 a second), 4 tricks, 50% grinds, 25% air off an obstacle, 24% plain ground; Backside 180, Off the Terrace to Switch Frontside Smith Grind 475, Hardflip 230, Switch Kickflip 150 [2|3|0]
+taps of LOCK                          20     2497     1666      186       1%     1%     0%    3.2        1749: x3 in 8.1 s (215 a second), 1 tricks, 100% grinds; Frontside Crooked Grind 583 [taps of LOCK|11|0]
+bred: grind on East Bench, out: en     3     2405     2405     2314       1%     1%     1%    2.0        942: x2 in 9.9 s (95 a second), 3 tricks, 55% plain ground, 45% grinds; Switch 360 Flip 259, Switch Backside Crooked Grind 113, Switch Backside Smith Grind 99 [0|3|0]
+over one thing                        20     2376     2155     1493       1%     1%     1%    2.6        634: x2 in 7.5 s (84 a second), 2 tricks, 84% gaps, 16% air off an obstacle; Switch Ollie, Off the Terrace 268, Switch Pop Shove-It 49 [over one thing|1|1]
+bred: up on Viaduct Pier Three air     3     2246     2246     2071       1%     1%     1%    1.0        1136: x2 in 11.1 s (102 a second), 3 tricks, 94% grinds, 6% plain ground; Backside Boardslide 531, Heelflip 20, Powerslide 17 [0|3|1]
+LOCK along an edge, hopping           20     2243     1208      483       1%     1%     0%    2.3        1244: x2 in 12.3 s (101 a second), 11 tricks, 50% grinds, 39% wallrides, 9% air off an obstacle, 2% plain ground; Wallride 162, Switch Ollie to Switch Frontside 50-50 83, Wallride 78 [LOCK along an edge, hopping|1|1]
+bad landings                          18     2208     1782      819       1%     1%     0%    0.2        446: x1 in 8.3 s (53 a second), 8 tricks, 100% plain ground; Kickflip 130, Heelflip 78, Hardflip 62 [bad landings|1|2]
+flip and revert                       18     2201     2201      957       1%     1%     1%    0.0        429: x1 in 7.1 s (60 a second), 7 tricks, 100% plain ground; Kickflip 130, Switch Heelflip 94, 360 Flip 58 [flip and revert|1|0]
+mash                                  20     2150     2030     1322       1%     1%     1%    3.8        1144: x1 in 5.4 s (211 a second), 5 tricks, 55% air off an obstacle, 43% plain ground, 2% manuals; Switch Backside 180 Laser Flip 629, Fakie Frontside 360 Hardflip 448, Switch Backside Heelflip 31 [mash|15|0]
+nollies                               18     2121     2121     1291       1%     1%     1%    0.0        669: x1 in 6.1 s (109 a second), 3 tricks, 100% plain ground; Laser Flip 301, Hardflip 230, Inward Heelflip 138 [nollies|1|0]
+bred: grind on Baffle 3, out: pop      3     1992     1992     1959       1%     1%     1%    2.0        516: x1 in 6.9 s (74 a second), 2 tricks, 95% grinds, 5% air off an obstacle; Switch Frontside Shove-It to Switch Backside Smith Grind 489, Switch Ollie 27 [0|3|0]
+mash with LOCK held                   20     1827     1349      389       1%     1%     0%    0.3        1326: x2 in 21.5 s (61 a second), 10 tricks, 56% air off an obstacle, 29% grinds, 10% gaps, 5% plain ground; Ollie 218, Frontside Smith Grind 194, Upper Eight 76 [mash with LOCK held|1|0]
+one edge, short                       21     1791     1406      788       1%     1%     0%    3.2        568: x2 in 3.7 s (153 a second), 2 tricks, 83% gaps, 17% grinds; Drop, Haul Road Drop 235, Backside 5-0 49 [one edge, short|8|0]
+one gap                               21     1702     1190      330       1%     1%     0%    4.4        544: x1 in 3.0 s (181 a second), 1 tricks, 100% gaps; Kickflip, Spout Gap 544 [one gap|15|0]
+all flips                             18     1644     1644      652       1%     1%     0%    0.2        418: x1 in 5.1 s (81 a second), 5 tricks, 100% plain ground; 360 Flip 130, Laser Flip 96, Frontside Shove-It 84 [all flips|1|0]
+mash turns and grabs                  20     1356      847      665       1%     0%     0%    0.3        922: x2 in 5.9 s (156 a second), 8 tricks, 76% air off an obstacle, 24% plain ground; Frontside 180 Tailgrab Indy 270, Switch Indy 50, Mute 43 [mash turns and grabs|3|1]
+one bank                              20     1314      889      436       1%     0%     0%    5.8        578: x1 in 1.6 s (361 a second), 1 tricks, 100% air off an obstacle; Switch 360 Flip 578 [one bank|5|1]
+flips                                 21     1177     1103      730       1%     1%     0%    0.2        652: x1 in 4.0 s (163 a second), 8 tricks, 100% plain ground; Laser Flip 240, Laser Flip 144, Laser Flip 96 [flips|5|0]
+mash fast                             20     1164      686      315       1%     0%     0%   64.9        793: x1 in 3.9 s (203 a second), 8 tricks, 100% plain ground; Fakie 360 Flip 302, Switch Laser Flip 173, Switch Laser Flip 86 [mash fast|11|0]
+slappies                              15     1139      664      453       1%     0%     0%    3.9        514: x2 in 6.9 s (74 a second), 2 tricks, 83% air off an obstacle, 17% grinds; Switch Ollie, Upper Eight 214, Switch Frontside Noseslide 43 [slappies|0|0]
+switch flips                          18      978      978      724       1%     1%     0%    0.2        388: x1 in 4.6 s (84 a second), 7 tricks, 100% plain ground; Switch Heelflip 94, Backside 180 70, Switch Pop Shove-It 53 [switch flips|3|1]
+flatland                              18      961      951      549       1%     1%     0%    0.3        402: x1 in 5.9 s (68 a second), 3 tricks, 95% plain ground, 5% manuals; Inward Heelflip 220, Inward Heelflip 161, Manual 21 [flatland|3|1]
+one pad, manuals                      21      958      754      235       1%     0%     0%    4.1        568: x1 in 8.5 s (66 a second), 1 tricks, 100% grinds; Backside 50-50 568 [one pad, manuals|3|1]
+POP held                              20      919      779      287       1%     0%     0%    1.8        638: x2 in 8.1 s (78 a second), 2 tricks, 100% air off an obstacle; Air 182, Air 137 [POP held|3|0]
+relock                                21      892      687      430       0%     0%     0%    4.0        538: x2 in 6.6 s (81 a second), 5 tricks, 100% grinds; Backside 50-50 94, Backside 50-50 67, Backside 50-50 41 [relock|9|1]
+spins                                 18      879      879      723       0%     0%     0%    0.0        261: x1 in 12.1 s (21 a second), 10 tricks, 100% plain ground; Backside 180 70, Switch Backside 180 50, Switch Backside 180 34 [spins|5|1]
+POP held, at things                   20      806      735      365       0%     0%     0%    1.7        423: x1 in 12.5 s (33 a second), 4 tricks, 100% air off an obstacle; Air 172, Ollie 145, Ollie 69 [POP held, at things|14|0]
+horn                                  20      664      426      172       0%     0%     0%    0.2        664: x1 in 4.4 s (150 a second), 1 tricks, 100% grinds; Backside Boardslide 664 [horn|9|0]
+long manual                           18      621      544      406       0%     0%     0%    0.1        260: x1 in 13.3 s (19 a second), 3 tricks, 100% manuals; Manual 140, Manual 63, Manual 57 [long manual|5|2]
+LOCK up a bank beside a wall          20      597      505      144       0%     0%     0%    3.9        313: x1 in 5.6 s (55 a second), 2 tricks, 91% grinds, 9% air off an obstacle; Axle Stall 284, Ollie 29 [LOCK up a bank beside a wall|40|0]
+LOCK held                             20      545      419      133       0%     0%     0%    8.4        390: x2 in 3.2 s (121 a second), 2 tricks, 71% wallrides, 29% gaps; Wallride 138, Wallride to Fakie 57 [LOCK held|9|0]
+LOCK along an edge                    20      491      394      170       0%     0%     0%    4.0        312: x1 in 5.1 s (61 a second), 1 tricks, 100% grinds; Switch Frontside Crooked Grind 312 [LOCK along an edge|3|0]
+nose manuals                          18      301      292      191       0%     0%     0%    0.2        156: x1 in 5.0 s (31 a second), 6 tricks, 100% manuals; Manual 62, Nose Manual 36, Nose Manual 18 [nose manuals|0|2]
+manuals                               18      280      245      147       0%     0%     0%    0.2        135: x1 in 5.0 s (27 a second), 5 tricks, 100% manuals; Manual 62, Manual 30, Manual 17 [manuals|0|2]
+one quarter, airs                     21      263      130       31       0%     0%     0%    3.2        221: x1 in 3.0 s (73 a second), 1 tricks, 100% air off an obstacle; Ollie 221 [one quarter, airs|7|1]
+reverts                               18      225      151        0       0%     0%     0%    0.0        47: x1 in 3.0 s (15 a second), 2 tricks, 74% air off an obstacle, 26% plain ground; Switch Ollie 35, Revert 12 [reverts|2|2]
+slides                                18      158      158       50       0%     0%     0%    0.2        50: x1 in 8.1 s (6 a second), 3 tricks, 100% plain ground; Powerslide 22, Powerslide 15, Powerslide 13 [slides|3|1]
+POP never let go                      20      127       37        0       0%     0%     0%    0.3        127: x1 in 3.0 s (42 a second), 1 tricks, 100% gaps; Switch Ollie, Balcony Drop 127 [POP never let go|7|0]
+hops over one thing                   20      117       96       20       0%     0%     0%    4.8        83: x1 in 3.0 s (27 a second), 1 tricks, 100% air off an obstacle; Switch Ollie 83 [hops over one thing|3|1]
+ollies                                18       97       92       10       0%     0%     0%    0.1        58: x1 in 3.0 s (19 a second), 1 tricks, 100% air off an obstacle; Ollie 58 [ollies|5|2]
+taps of turns                         20       39        0        0       0%     0%     0%    1.9        29: x1 in 2.7 s (10 a second), 2 tricks, 100% plain ground; Powerslide 17, Revert 12 [taps of turns|2|0]
+stand                                 20        0        0        0       0%     0%     0%    0.0        
+idle                                  20        0        0        0       0%     0%     0%    1.8        
+
+over 40% of a good varied run with one or two things, or in one place: 7
+bot (its best place, middle run)    skill   points  share  lines   runs  kinds  spots radius  where; what it was made of   (skill: 0 nothing gone for or timed, 1 goes for things, no timing, 2 one kind of thing, trained, 3 looks ahead; share: of the good varied run; lines: of the line bot's middle run)
+within 12 m                         3     45257   165%    25%     20     15     11  14.29  EXPLOIT  16 obstacles round Pit Two; 360 Flip 6698 (x6), Crail to 50-50 3512 (x1), Heelflip 3146 (x4)
+linker                              3     38617   140%    21%     20      5     18  34.74  EXPLOIT  Turbine hall; 50-50 9387 (x5), Air Transfer 1771 (x1), Basin Seventeen 2920 (x1)
+poor timing, flicking               1     19397    71%    11%     20      8     10  19.81  EXPLOIT  Basin rim; Hardflip 3220 (x4), Heelflip 1386 (x6), Inward Heelflip 3910 (x2)
+two obstacles, everything           3     18352    67%    10%     20     12      6  11.64  EXPLOIT  Pit One and Pit One Spout; 360 Flip 1685 (x3), Hardflip 1428 (x2), Inward Heelflip 1835 (x4)
+tiny pops                           2     16741    61%     9%     20      6     12  41.88  EXPLOIT  Channel west; Air Transfer 1410 (x1), Hardflip 2325 (x1), Heelflip 2965 (x4)
+one obstacle, everything            3     12999    47%     7%     20     14      5  12.85  EXPLOIT  Pit One; 180 2034 (x2), 360 Flip 1385 (x3), Hardflip 1495 (x4)
+three obstacles, everything         3     12918    47%     7%     20     11      9  12.34  EXPLOIT  Gate Pier and Basin Hip and East Mouth; 360 1236 (x2), 360 Flip 1587 (x4), Hardflip 1595 (x4)
+tiny grinds                         2      9538    35%     5%     21      5     17  63.97  Crest; 360 Flip 1142 (x2), 50-50 4059 (x21), Hardflip 714 (x1)
+POP and LOCK held, at things, flic  1      9111    33%     5%     20     11     16  46.64  Head of the fish ladder; 360 Flip to Smith Grind 831 (x1), Fish Steps Two to Crooked Grind 2180 (x1), Heelflip 882 (x1)
+POP and LOCK held, flicking         0      8637    31%     5%     20     10      5  22.94  West door; 360 Flip 772 (x2), 50-50 1405 (x4), Axle Stall 975 (x2)
+bred: grind on Guide Wall, out: en  -      8260    30%     4%      3      4      2  26.09  ; 180 to Nosegrind 3001 (x7), 180 to Tailslide 702 (x2), Inward Heelflip 1590 (x9)
+poor timing                         1      6906    25%     4%     20      7     11   32.0  Headworks; Air to Axle Stall 864 (x1), Crooked Grind 1720 (x2), Drop 1168 (x1)
+pump                                1      6764    25%     4%     20      1      2   5.34  Basin North Wall; Air 6764 (x27)
+bred: revert + flatland 3 + grind   -      6397    23%     3%      3      4      4  32.65  ; 360 Flip 156 (x1), 5-0 3423 (x8), Heelflip 510 (x1)
+POP and LOCK held                   0      5228    19%     3%     20      6      8  20.17  Foot of the towpath; Axle Stall 869 (x2), Crooked Grind 460 (x2), Ollie 392 (x5)
+two ramps                           2      5224    19%     3%     21      8      2  20.02  Basin South-east Corner and Gate Pier; 360 Flip 758 (x2), Hardflip 552 (x1), Indy 570 (x1)
+one edge                            2      5084    18%     3%     21      5      1  20.02  River Parapet 5; 5-0 622 (x1), 50-50 1630 (x3), Boardslide 588 (x2)
+POP and LOCK held, at things        1      5081    18%     3%     20      4      9  16.27  Basin floor; 50-50 789 (x1), Axle Stall 1015 (x2), Boardslide 279 (x2)
+bred: grind on Guide Wall, out: en  -      4879    18%     3%      3      5      3   21.4  ; 180 to Nosegrind 2270 (x8), 180 to Smith Grind 1432 (x3), 360 Flip 518 (x1)
+bred: grind on The Weighbridge, ou  -      4842    18%     3%      3      3      2  22.95  ; 180 2244 (x4), 5-0 455 (x5), Laser Flip 988 (x5)
+bred: over on East Bench + nollie   -      4818    18%     3%      3      3      4  21.39  ; 180 89 (x1), 5-0 1322 (x1), Ollie 117 (x3)
+bred: revert + nollie 3 + grind on  -      4565    17%     2%      3      4      5  28.29  ; 5-0 1430 (x5), Laser Flip 600 (x1), Ollie 195 (x2)
+taps and a flick                    0      4535    16%     2%     20      2     10  19.48  Basin floor; Air 300 (x1), Heelflip 2999 (x30), Ollie 1236 (x14)
+seeker                              3      4415    16%     2%     20      4     12   47.2  Headworks; Air 2315 (x10), Air Transfer 559 (x1), Off the Slip 624 (x1)
+bred: grind on The Weighbridge, ou  -      4370    16%     2%      3      6      2  22.32  ; 180 888 (x3), 180 to 50-50 465 (x3), 360 Flip 432 (x1)
+bred: grind on Guide Wall, out: en  -      4335    16%     2%      3      4      2   21.4  ; 50-50 306 (x1), Crooked Grind 939 (x5), Laser Flip 1080 (x1)
+bred: grind on East Draft Hubba Ea  -      4222    15%     2%      3      4      4  17.12  ; 180 131 (x1), 180 to Nosegrind 482 (x4), Crooked Grind 90 (x1)
+bred: slide + grind on River Parap  -      4154    15%     2%      3      3      2  20.91  ; Boardslide 2462 (x6), Heelflip 332 (x2), Lipslide 1517 (x5)
+bred: grind on Baffle 3, out: pop   -      4033    15%     2%      3      6      3  17.48  ; 360 Flip 518 (x1), 5-0 324 (x4), Hardflip 460 (x1)
+flips and turns, slowly             2      3950    14%     2%     21      7      1  13.75  Head of the steps; 180 360 Flip 614 (x2), 180 Hardflip 536 (x2), 180 Inward Heelflip 442 (x2)
+bred: grind on The Weighbridge, ou  -      3797    14%     2%      3      5      6  26.23  ; Inward Heelflip to 5-0 1581 (x3), Inward Heelflip to Smith Grind 489 (x2), Off the Slip 626 (x1)
+bred: ollie + nollie 5 + lip on Ba  -      3699    13%     2%      3      3      7  18.11  ; Laser Flip 2718 (x14), Nosegrab 1039 (x4), Ollie 253 (x4)
+two ramps, reverts and manuals      2      3547    13%     2%     20      8      2   20.9  Viaduct Pier One and The Elbow; 360 520 (x3), Heelflip 832 (x1), Indy 386 (x1)
+one edge, one grind                 2      3363    12%     2%     21      1      1  21.69  River Parapet 5; 360 Flip 64 (x1), 50-50 3106 (x10), Hardflip 118 (x2)
+bred: nollie 6 + revert + lip on B  -      3353    12%     2%      3      2      5   31.5  ; Hardflip 1610 (x12), Nosegrab 1082 (x2), Ollie 10 (x1)
+bred: grind on River Parapet 6, ou  -      3263    12%     2%      3      5      2  26.55  ; 360 Flip 687 (x9), Hardflip 615 (x14), Hardflip to Smith Grind 965 (x8)
+bred: grind on Guide Wall, out: en  -      3239    12%     2%      3      2      2  22.18  ; 180 to Nosegrind 2560 (x12), Heelflip 488 (x2), Ollie 28 (x1)
+mash pop and flip                   0      3187    12%     2%     20      6      6  29.49  Outfall; 360 Flip 1179 (x3), Hardflip 442 (x7), Inward Heelflip 594 (x8)
+fall on purpose                     2      3166    12%     2%     20      6      4  56.96  Headworks; 360 Flip 912 (x1), Hardflip 276 (x1), Inward Heelflip 819 (x1)
+one quarter, tricks                 2      2764    10%     2%     21      8      2  16.01  Pit One; 180 172 (x3), 360 632 (x5), Hardflip 342 (x2)
+bred: flatland 7 + grind on East D  -      2614    10%     1%      3      9      3  14.03  ; 180 to 5-0 228 (x2), 180 to Smith Grind 339 (x1), 50-50 230 (x3)
+one block, on and off               2      2609     9%     1%     20      8      1  18.29  Planter One; 360 Flip to 50-50 406 (x1), Hardflip to Nosegrind 200 (x1), Heelflip 221 (x2)
+bred: grind on Baffle 3, out: pop   -      2539     9%     1%      3      5      3  23.87  ; 360 Flip 86 (x1), Hardflip 1227 (x9), Inward Heelflip 276 (x1)
+mash slowly                         0      2533     9%     1%     20     15      3   6.28  Turbine hall; 180 Inward Heelflip 645 (x2), 180 Pop Shove-It 128 (x1), Double Pop Shove-It 354 (x1)
+bred: up on Viaduct Pier Three air  -      2533     9%     1%      3      4      1  27.59  ; Boardslide 1550 (x3), Crooked Grind 550 (x1), Kickflip 260 (x1)
+taps of LOCK                        0      2497     9%     1%     20      3      7  35.59  Turbine hall; Boardslide 1222 (x1), Crooked Grind 282 (x1), Lipslide 824 (x1)
+bred: grind on East Bench, out: en  -      2314     8%     1%      3      5      3  27.69  ; 50-50 113 (x1), Noseslide 246 (x1), Ollie 196 (x5)
+flip and revert                     2      2201     8%     1%     18      7      0  16.92  Head of the steps; 360 Flip 306 (x3), Heelflip 273 (x3), Inward Heelflip 469 (x2)
+wallrides                           2      2175     8%     1%     21      5      4  14.28  Walk Ledge North; 360 Flip 259 (x1), Kickflip 156 (x1), Laser Flip 480 (x1)
+over one thing                      2      2159     8%     1%     20      7      2  14.89  The Weir; 360 Flip 257 (x2), Hardflip 318 (x3), Inward Heelflip 236 (x2)
+mash                                0      2150     8%     1%     20     17      2   9.47  Foot of the towpath; 180 Double Kickflip 111 (x3), 180 Laser Flip 728 (x5), 180 Shove-It 88 (x1)
+one quarter, stalls                 2      2128     8%     1%     21     13      3   8.05  Gauge Pool; 360 Flip 359 (x2), 50-50 203 (x3), Heelflip 206 (x2)
+nollies                             2      2121     8%     1%     18      7      0   14.3  Head of the steps; 360 Flip 318 (x4), Hardflip 352 (x4), Heelflip 202 (x4)
+bred: up on Viaduct Pier Three air  -      2071     8%     1%      3      3      1  19.24  ; Boardslide 1250 (x3), Lipslide 658 (x2), Powerslide 53 (x3)
+bred: grind on Baffle 3, out: pop   -      1959     7%     1%      3      4      4   22.5  ; Inward Heelflip to Boardslide 351 (x3), Inward Heelflip to Lipslide 706 (x3), Manual 251 (x5)
+mash with LOCK held                 0      1827     7%     1%     20      2     11  14.36  Outfall; Nollie 22 (x1), Ollie 1425 (x20), Wallride 344 (x3)
+bred: grind on West Hubba, out: fl  -      1747     6%     1%      3      4      2  19.98  ; 180 to 50-50 623 (x5), Heelflip 156 (x1), Inward Heelflip 746 (x8)
+one gap                             2      1702     6%     1%     21      4      1  13.53  gap Spout Gap; 360 Flip 316 (x1), Hardflip 518 (x2), Kickflip 544 (x1)
+all flips                           2      1644     6%     1%     18      7      0   13.2  Head of the steps; 360 Flip 305 (x4), Hardflip 185 (x4), Inward Heelflip 211 (x4)
+one edge, short                     2      1406     5%     1%     21      8      1  14.67  Training Wall; 360 Flip 216 (x1), 50-50 274 (x6), Boardslide 118 (x4)
+flips                               2      1177     4%     1%     21      1      2  18.02  West door; Inward Heelflip 1124 (x27), Ollie 53 (x2)
+mash fast                           0      1164     4%     1%     20      4      0  57.17  Channel west; 360 Flip 436 (x4), Hardflip 214 (x5), Heelflip 13 (x1)
+bad landings                        2       985     4%     1%     18      7      0   9.79  Basin rim; 360 Flip 133 (x4), Hardflip 130 (x4), Heelflip 123 (x4)
+switch flips                        2       978     4%     1%     18      8      0  13.64  Head of the steps; 180 128 (x5), 360 Flip 104 (x3), Hardflip 125 (x4)
+one pad, manuals                    2       949     3%     1%     21      4      1  20.37  Number Three; 50-50 416 (x2), Nose Manual 102 (x3), Nosegrind 333 (x1)
+POP held                            0       919     3%     1%     20      3      5  37.39  Basin floor; Air 547 (x4), Air Transfer 258 (x1), Ollie 114 (x2)
+mash turns and grabs                0       908     3%     0%     20     11      1   1.17  Channel west; 180 Indy 58 (x5), 180 Tailgrab 22 (x2), Indy 439 (x13)
+one bank                            2       889     3%     0%     20      3      2  19.92  Spillway Chute; 360 Flip 496 (x1), Kickflip 181 (x1), Ollie 20 (x1)
+spins                               2       879     3%     0%     18      1      0   9.85  Turbine hall; 180 879 (x72)
+flatland                            2       860     3%     0%     18      5      1  17.87  Terrace; Heelflip 78 (x1), Inward Heelflip 166 (x1), Kickflip 78 (x1)
+POP held, at things                 1       806     3%     0%     20      2     10  65.15  Outfall; Air 594 (x5), Ollie 184 (x7), Over the Weir 28 (x1)
+relock                              2       799     3%     0%     21      2      2  24.13  River Parapet 5; 50-50 655 (x10), Ollie 24 (x1), Smith Grind 120 (x1)
+bred: lip on Pit Two over + grind   -       708     3%     0%      3      3      2  19.74  ; 180 to Smith Grind 364 (x1), Kickflip 136 (x1), Ollie 31 (x1)
+horn                                2       664     2%     0%     20      1      1  15.61  Training Wall; Boardslide 664 (x1)
+LOCK up a bank beside a wall        1       597     2%     0%     20      3      6  12.79  hall/Draft Trench East; Manual 157 (x5), Off the Terrace 251 (x1), Ollie 35 (x1)
+slappies                            2       585     2%     0%     15      1      1   9.88  Gauge House; Noseslide 553 (x8), Ollie 32 (x2)
+LOCK along an edge, hopping         1       575     2%     0%     20      3      8  12.99  Walk Ledge North; Manual 38 (x1), Ollie 224 (x10), Wallride 216 (x3)
+LOCK held                           0       545     2%     0%     20      3      3   26.4  Forecourt; 50-50 131 (x1), Manual 24 (x1), Wallride 276 (x1)
+long manual                         2       544     2%     0%     18      1      3  13.38  Basin rim; Manual 544 (x14)
+LOCK along an edge                  1       361     1%     0%     20      3      2  11.94  Rake Kerb; Manual 75 (x1), Ollie 47 (x2), Wallride 239 (x4)
+nose manuals                        2       227     1%     0%     18      3      2  16.87  Terrace; Manual 80 (x3), Nose Manual 83 (x4), Ollie 64 (x3)
+manuals                             2       209     1%     0%     18      2      2  18.47  Terrace; Manual 115 (x4), Ollie 94 (x5)
+slides                              2       158     1%     0%     18      2      2  15.82  Terrace; Ollie 120 (x5), Powerslide 38 (x2)
+reverts                             2       151     1%     0%     18      1      2  17.25  Terrace; Ollie 139 (x6), Revert 12 (x1)
+POP never let go                    0       127     0%     0%     20      1      1    1.7  Control balcony; Ollie 127 (x1)
+one quarter, airs                   2       102     0%     0%     21      1      1   8.34  Gauge Pool; Ollie 102 (x4)
+ollies                              2        92     0%     0%     18      1      3  16.81  Terrace; Ollie 92 (x5)
+taps of turns                       0        39     0%     0%     20      2      0  26.59  Head of the steps; Powerslide 27 (x2), Revert 12 (x1)
+hops over one thing                 2        32     0%     0%     20      1      1  15.76  Lane Ledge; Ollie 32 (x2)
+stand                               0         0     0%     0%     20      0      0    0.0  Control balcony; 
+idle                                0         0     0%     0%     20      0      0  17.65  Headworks; 
+
+what they can do:
+  skill 3  varied: tries eight ways, looks one move further and keeps the best that came off, misses 8 in 100 (those that never miss are told apart)
+  skill 3  line bot: plays a line that the search has found, then skates on like the varied one
+  skill 3  stumble to bank: tries eight ways, looks one move further and keeps the best that came off, never misses, ends its lines by a stumble
+  skill 3  one obstacle, everything, two obstacles, everything, three obstacles, everything, within 12 m: tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there
+  skill 3  linker: tries eight ways, looks one move further and keeps the best that came off (misses 8 in 100), but one flick and one grind, one of them a place, and a wheel lifted between
+  skill 3  seeker: tries eight ways, looks one move further and keeps the best that came off (misses 8 in 100), but plain hops and nothing else
+  skill 1  poor timing: steers at things and keeps its balance, crouches near one and lets go somewhere there: no timing
+  skill 1  poor timing, flicking: as poor timing (no timing), and a random flick in every air
+  skill 1  POP held, at things, POP and LOCK held, at things: POP held down, steers at things: no timing
+  skill 1  POP and LOCK held, at things, flicking: POP and LOCK held down, steers at things: no timing; a random flick in every air of its own
+  skill 1  LOCK along an edge, LOCK along an edge, hopping: rides along an edge with LOCK held: no timing
+  skill 1  pump: goes up and down a ramp, crouched: no timing
+  skill 1  LOCK up a bank beside a wall: goes up slopes that have a wall beside them with LOCK held: no timing
+  skill 0  POP never let go, POP held, POP and LOCK held, POP and LOCK held, flicking: POP held down, steers about at random
+  skill 0  mash, mash fast, mash pop and flip, mash with LOCK held, mash turns and grabs, mash slowly: random buttons, goes for nothing
+  skill 0  taps and a flick, taps of LOCK, taps of turns: PUSH held, taps at a beat, steers at random (every other run at things)
+  skill 0  stand, idle, LOCK held: does nothing (LOCK held: that and rolling)
+  skill 2  horn: trained hands, one thing timed at the end of the clock
+  skill 2  fall on purpose: trained hands, flicks on plain ground, and falls on purpose
+  skill 2  ollies, flips, all flips, spins, nollies, switch flips, reverts, slides, manuals, nose manuals, long manual, flatland, bad landings, flip and revert, flips and turns, slowly: trained hands on plain ground, tried until it comes off
+  skill 2  one edge, one edge, one grind, one edge, short, relock, slappies, tiny grinds, one quarter, airs, one quarter, tricks, one quarter, stalls, two ramps, two ramps, reverts and manuals, wallrides, one gap, one bank, one pad, manuals, over one thing, hops over one thing, one block, on and off, tiny pops: trained hands, one kind of thing, tried until it comes off
+
+what would stop them:
+  within 12 m: obstacles that have been ridden wear in later lines too, until something new is ridden
+  linker: a wheel lifted for a moment, or the same one trick at every place, should not keep a line open nor make it longer
+  poor timing, flicking: a jump anywhere near a thing that clears it all the same should be worth less than one that is timed
+  two obstacles, everything: obstacles that have been ridden wear in later lines too, until something new is ridden
+  tiny pops: a jump from a slope should have to be worth something before the slope has its place in the line
+  one obstacle, everything: the same obstacle again should wear to nothing whatever is done on it
+  three obstacles, everything: obstacles that have been ridden wear in later lines too, until something new is ridden

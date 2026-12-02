@@ -1,0 +1,627 @@
+{
+ "level": "45fea00589",
+ "sim": "a62be889",
+ "programs": "fc11",
+ "runs": 200,
+ "asked": 200,
+ "complete": true,
+ "hours": 6.661201388888889,
+ "ticks": 2877639,
+ "cells": 9366,
+ "floor": 9558,
+ "errors": 0,
+ "seen": {
+  "AIR": 1398088,
+  "BAIL": 184652,
+  "GRIND": 50886,
+  "RIDE": 1232761,
+  "WALL": 11252,
+  "aim": 1987,
+  "air": 22067,
+  "bail": 2523,
+  "brush": 1658,
+  "bump": 2396,
+  "catch": 3846,
+  "clip": 656,
+  "fakie": 1290,
+  "fell again": 179,
+  "flick_ready": 1792,
+  "flip": 4953,
+  "flip_more": 187,
+  "fps120": 993811,
+  "fps30": 926760,
+  "fps60": 957068,
+  "grab": 3873,
+  "grab_end": 3354,
+  "grind_end": 1281,
+  "hop": 62,
+  "land": 17805,
+  "load": 10466,
+  "lock": 1312,
+  "manual": 4492,
+  "manual_end": 4199,
+  "meant": 175,
+  "missed": 1624,
+  "pop": 20543,
+  "pop_start": 15527,
+  "push": 4436,
+  "respawn": 2440,
+  "respawn far": 157,
+  "roll_off": 959,
+  "slide": 383,
+  "slide_end": 716,
+  "stand": 5656,
+  "stand_end": 5582,
+  "stumble": 636,
+  "wall": 370,
+  "wall_end": 365,
+  "no_pop": 203,
+  "revert": 84,
+  "revert_end": 44,
+  "step": 120,
+  "drop_in": 28,
+  "knock": 156,
+  "pump": 22,
+  "grind_on": 23,
+  "flip_off": 1
+ },
+ "events": {
+  "put back: not free to stand": 1
+ },
+ "told": {
+  "went through: 1.6 m": 6
+ },
+ "places": [
+  {
+   "check": "put back: not free to stand",
+   "object": "",
+   "at": [
+    7.21,
+    3.35,
+    -16.039
+   ],
+   "n": 1,
+   "example": {
+    "all": [
+     "not free to stand"
+    ],
+    "at": [
+     7.21,
+     3.35,
+     -16.039
+    ],
+    "check": "put back: not free to stand",
+    "episode": {
+     "fps": 30,
+     "fwd": [
+      0.971,
+      0.0,
+      -0.237
+     ],
+     "kind": "marker",
+     "pos": [
+      7.21,
+      3.5,
+      -16.039
+     ],
+     "seed": 11955,
+     "speed": 3.0,
+     "ticks": 1,
+     "up": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "vel": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "events": "",
+    "far": false,
+    "is": "RIDE",
+    "recent": [],
+    "start": "GwAAAAkAAAAEAAAABAAAAGtpbmQEAAAABgAAAG1hcmtlcgAABAAAAAMAAABwb3MACQAAAJa05kD//19AfU+AwQQAAAADAAAAZndkAAkAAABosng/AAAAAFHYcr4EAAAAAgAAAHVwAAAJAAAAAAAAAAAAgD8AAAAABAAAAAMAAAB2ZWwACQAAAAAAAAAAAAAAAAAAAAQAAAAFAAAAc3BlZWQAAAADAAAAAABAQBUAAAAEAAAAc2VlZAIAAACzLgAAFQAAAAMAAABmcHMAAgAAAB4AAAAVAAAABQAAAHRpY2tzAAAAAgAAAAEAAAA=",
+    "tape": "H4sIAAAAAAAAE3vSwAgAswkuHQMAAAA=",
+    "tick": 0,
+    "up": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "v": [
+     2.914,
+     0.0,
+     -0.711
+    ],
+    "was": "RIDE",
+    "run": 106,
+    "seed": 100109
+   },
+   "runs": 1
+  },
+  {
+   "check": "went through: 1.6 m",
+   "object": "terrace/Undercroft wall",
+   "at": [
+    46.965,
+    0.4,
+    8.297
+   ],
+   "n": 6,
+   "example": {
+    "at": [
+     46.965,
+     0.4,
+     8.297
+    ],
+    "at_hit": [
+     47.0,
+     2.0,
+     8.307
+    ],
+    "check": "went through: 1.6 m",
+    "episode": {
+     "fps": 60,
+     "fwd": [
+      0.975,
+      -0.005,
+      0.22
+     ],
+     "kind": "ride",
+     "pos": [
+      44.503,
+      0.417,
+      28.536
+     ],
+     "seed": 19999,
+     "ticks": 993,
+     "up": [
+      0.031,
+      0.993,
+      -0.118
+     ],
+     "vel": [
+      6.828,
+      -0.032,
+      1.541
+     ]
+    },
+    "events": "",
+    "hit": "terrace/Undercroft wall",
+    "is": "RIDE",
+    "moved": 0.048,
+    "n": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "recent": [
+     "886 land,manual"
+    ],
+    "start": "GwAAAAgAAAAEAAAABAAAAGtpbmQEAAAABAAAAHJpZGUEAAAAAwAAAHBvcwAJAAAAawMyQqhP1T6SSuRBBAAAAAIAAAB1cAAACQAAAHUbAD2BFH4/yATyvQQAAAADAAAAZndkAAkAAAAquHk/GoeUu2tiYT4EAAAAAwAAAHZlbAAJAAAAJYHaQDf2Ab0eNsU/FQAAAAQAAABzZWVkAgAAAB9OAAAVAAAAAwAAAGZwcwACAAAAPAAAABUAAAAFAAAAdGlja3MAAAACAAAA4QMAAA==",
+    "tape": "H4sIAAAAAAAAE+3PPQoCMRAFYAV/VtjVC+QC3kIbtVgjlrb29pbB2tLG1gsIXsAzeIc5iNm3C0bChCQu/oDwFcvk5WVHqKaI14Dkp7yybwx60giU/NVqZjHnPhlzwuV9GqweGms3uFJTO9NIO1GiHeEAe9jBFjawhhUsIQd6P1G4AIme0/BBgTkpM6ogVMZIw1D7a7S8pZ4oWA7mt8knw+V95qGvWKdqAAuYMzIoMxJSp76By5SdA0O3Jh3oB5KM0J44dW1h7mLvFdMmAnRrMvU2AQlBv/o5FEc6cXnurnvubrBPmVvVytLCze1TnySnit0B75qGkKMLAAA=",
+    "tick": 993,
+    "up": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "v": [
+     -5.478,
+     0.0,
+     -1.631
+    ],
+    "was": "RIDE",
+    "run": 47,
+    "seed": 100050
+   },
+   "runs": 3
+  }
+ ],
+ "falls": null,
+ "walls": {
+  "programs": "dffa",
+  "complete": true,
+  "patches": 22777,
+  "tried": 7330,
+  "slots": 203,
+  "runs": 19728,
+  "by": {
+   "along": 7593,
+   "at": 7625,
+   "from the ground": 4510,
+   "in a slot": 1924
+  },
+  "got_on": {
+   "plant": 3395,
+   "ride": 2898
+  },
+  "ends": {
+   "end": 1013,
+   "plant": 2547,
+   "pop": 1941,
+   "blocked": 180,
+   "ground": 594
+  },
+  "skips": {
+   "higher than anybody gets": 2394,
+   "no room to come from": 2160,
+   "nobody gets there": 10814,
+   "over nothing": 1679,
+   "no floor to come from": 146,
+   "too narrow for a board": 69,
+   "over the border from high up": 4
+  },
+  "ticks": 2355629,
+  "errors": 0,
+  "events": {
+   "went through: head": 2
+  },
+  "faults": [
+   {
+    "check": "went through: head",
+    "object": "plaza/Tree",
+    "n": 2,
+    "kinds": {
+     "at": 1,
+     "at, in a slot": 1
+    },
+    "examples": [
+     {
+      "at": [
+       -10.853,
+       7.996,
+       -27.435
+      ],
+      "at_hit": [
+       -10.896,
+       8.942,
+       -26.85
+      ],
+      "check": "went through: head",
+      "events": "roll_off,air",
+      "exact": "GwAAAAsAAAAEAAAABAAAAGtpbmQEAAAAAgAAAGF0AAAEAAAABAAAAHNsb3QBAAAAAAAAAAQAAAADAAAAcG9zAAkAAABw7ijBeNb8QB7Z18EEAAAAAwAAAHZlbAAJAAAAflqDvxC4lD+2dfm/BAAAAAIAAAB1cAAACQAAAAAAAAAAAIA/AAAAAAQAAAADAAAAZndkAAkAAAC9i+6+AAAAAFyEYr8EAAAABAAAAHNlZWQCAAAALR8AAAQAAAADAAAAd2F5AAQAAAAGAAAAbGV0IGdvAAAEAAAABQAAAGFmdGVyAAAAAgAAABQAAAAEAAAAAgAAAHN4AAADAAAAAAAAAAQAAAACAAAAc3kAAAMAAAAAAAAA",
+      "hit": "plaza/Tree",
+      "is": "AIR",
+      "moved": 0.232,
+      "n": [
+       0.02,
+       -0.052,
+       0.998
+      ],
+      "patch": 46934,
+      "recent": [
+       "30 land",
+       "31 roll_off,air"
+      ],
+      "start": {
+       "after": 20,
+       "fwd": [
+        -0.466,
+        0.0,
+        -0.885
+       ],
+       "kind": "at",
+       "pos": [
+        -10.558,
+        7.901,
+        -26.981
+       ],
+       "seed": 7981,
+       "slot": false,
+       "sx": 0.0,
+       "sy": 0.0,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        -1.026,
+        1.162,
+        -1.949
+       ],
+       "way": "let go"
+      },
+      "tick": 31,
+      "up": [
+       -0.038,
+       0.856,
+       0.515
+      ],
+      "v": [
+       -1.324,
+       0.448,
+       -0.978
+      ],
+      "was": "RIDE"
+     },
+     {
+      "at": [
+       -9.345,
+       8.177,
+       -30.681
+      ],
+      "at_hit": [
+       -8.601,
+       9.018,
+       -30.779
+      ],
+      "check": "went through: head",
+      "events": "roll_off,air",
+      "exact": "GwAAAAsAAAAEAAAABAAAAGtpbmQEAAAAAgAAAGF0AAAEAAAABAAAAHNsb3QBAAAAAQAAAAQAAAADAAAAcG9zAAkAAABe2xXBiG4AQYXD9MEEAAAAAwAAAHZlbAAJAAAAQebAPhqnQr8rnJK/BAAAAAIAAAB1cAAACQAAAAAAAAAAAIA/AAAAAAQAAAADAAAAZndkAAkAAAAs+58+AAAAAJsuc78EAAAABAAAAHNlZWQCAAAAVHUAAAQAAAADAAAAd2F5AAQAAAAEAAAAZmxpcAQAAAAFAAAAYWZ0ZXIAAAACAAAABAAAAAQAAAACAAAAc3gAAAMAAAAAAAAABAAAAAIAAABzeQAAAwAAAAAAAAA=",
+      "hit": "plaza/Tree",
+      "is": "AIR",
+      "moved": 0.232,
+      "n": [
+       0.966,
+       -0.184,
+       0.18
+      ],
+      "patch": 46979,
+      "recent": [
+       "2 clip,land",
+       "3 roll_off,air"
+      ],
+      "start": {
+       "after": 4,
+       "fwd": [
+        0.312,
+        0.0,
+        -0.95
+       ],
+       "kind": "at",
+       "pos": [
+        -9.366,
+        8.027,
+        -30.595
+       ],
+       "seed": 30036,
+       "slot": true,
+       "sx": 0.0,
+       "sy": 0.0,
+       "up": [
+        0.0,
+        1.0,
+        0.0
+       ],
+       "vel": [
+        0.377,
+        -0.76,
+        -1.145
+       ],
+       "way": "flip"
+      },
+      "tick": 3,
+      "up": [
+       0.652,
+       0.752,
+       -0.094
+      ],
+      "v": [
+       0.139,
+       -0.359,
+       -1.256
+      ],
+      "was": "RIDE"
+     }
+    ]
+   }
+  ]
+ },
+ "session": null,
+ "stand": {
+  "programs": "3395",
+  "complete": true,
+  "asked": 300,
+  "places": 300,
+  "skipped": 0,
+  "stood": 298,
+  "got_away": 298,
+  "by": {
+   "corner": 90,
+   "kerb foot": 30,
+   "kerb top": 30,
+   "open": 30,
+   "wall": 120
+  },
+  "fps": {
+   "30": 100,
+   "60": 100,
+   "120": 100
+  },
+  "told": {
+   "cannot turn right round": 8
+  },
+  "moved_most": 0.418640464544296,
+  "yaw_least": 3.2,
+  "events": {
+   "cannot turn on the spot": 23,
+   "did not come to stand": 2
+  },
+  "faults": [
+   {
+    "check": "cannot turn on the spot",
+    "kind": "kerb foot",
+    "n": 9,
+    "fps": {
+     "30": 5,
+     "60": 2,
+     "120": 2
+    },
+    "example": {
+     "tick": 1104,
+     "phase": "turn 1",
+     "pos": [
+      -22.427,
+      4.1,
+      -22.058
+     ],
+     "yaw": -68.5,
+     "i": 66,
+     "fps": 30,
+     "hands": "W",
+     "start": {
+      "first": 1,
+      "fps": 30,
+      "fwd": [
+       0.444709599018097,
+       0.0,
+       -0.895674824714661
+      ],
+      "pos": [
+       -22.4891796112061,
+       4.09999990463257,
+       -22.0294418334961
+      ],
+      "seed": 2198,
+      "speed": 1.17873418331146
+     }
+    }
+   },
+   {
+    "check": "cannot turn on the spot",
+    "kind": "corner",
+    "n": 7,
+    "fps": {
+     "60": 3,
+     "30": 3,
+     "120": 1
+    },
+    "example": {
+     "tick": 1094,
+     "phase": "turn 1",
+     "pos": [
+      -51.172,
+      4.021,
+      -17.627
+     ],
+     "yaw": 3.2,
+     "i": 4,
+     "fps": 60,
+     "hands": "PUSH",
+     "start": {
+      "first": 1,
+      "fps": 60,
+      "fwd": [
+       -0.901453971862793,
+       0.0,
+       0.432874947786331
+      ],
+      "pos": [
+       -51.0127410888672,
+       4.03216981887817,
+       -17.7567481994629
+      ],
+      "seed": 41534,
+      "speed": 0.6149742603302
+     }
+    }
+   },
+   {
+    "check": "cannot turn on the spot",
+    "kind": "wall",
+    "n": 7,
+    "fps": {
+     "30": 2,
+     "60": 4,
+     "120": 1
+    },
+    "example": {
+     "tick": 1108,
+     "phase": "turn 1",
+     "pos": [
+      -39.244,
+      2.013,
+      -5.273
+     ],
+     "yaw": 7.7,
+     "i": 78,
+     "fps": 30,
+     "hands": "W",
+     "start": {
+      "first": -1,
+      "fps": 30,
+      "fwd": [
+       -0.934164822101593,
+       0.0,
+       0.356841892004013
+      ],
+      "pos": [
+       -39.1803092956543,
+       2.01333332061768,
+       -5.31569051742554
+      ],
+      "seed": 46445,
+      "speed": 0.680907249450684
+     }
+    }
+   },
+   {
+    "check": "did not come to stand",
+    "kind": "kerb foot",
+    "n": 1,
+    "fps": {
+     "120": 1
+    },
+    "example": {
+     "tick": 482,
+     "phase": "brake",
+     "i": 86,
+     "fps": 120,
+     "hands": "PUSH",
+     "start": {
+      "first": -1,
+      "fps": 120,
+      "fwd": [
+       -0.20970393717289,
+       0.0,
+       0.977764904499054
+      ],
+      "pos": [
+       -46.8002548217773,
+       0.406983196735382,
+       27.5994129180908
+      ],
+      "seed": 11944,
+      "speed": 0.711469173431396
+     }
+    }
+   },
+   {
+    "check": "did not come to stand",
+    "kind": "kerb top",
+    "n": 1,
+    "fps": {
+     "60": 1
+    },
+    "example": {
+     "tick": 482,
+     "phase": "brake",
+     "i": 67,
+     "fps": 60,
+     "hands": "W",
+     "start": {
+      "first": -1,
+      "fps": 60,
+      "fwd": [
+       0.257064640522003,
+       0.0,
+       -0.966394186019897
+      ],
+      "pos": [
+       11.8096752166748,
+       3.19766902923584,
+       33.1275787353516
+      ],
+      "seed": 40628,
+      "speed": 0.983650684356689
+     }
+    }
+   }
+  ],
+  "errors": 0
+ }
+}

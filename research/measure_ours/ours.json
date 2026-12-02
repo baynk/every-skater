@@ -1,0 +1,158 @@
+{
+ "carve: lean a balanced rider needs, deg": {
+  "mean": 54.5779333413864,
+  "n": 1
+ },
+ "carve: lean of the body, deg": {
+  "mean": 44.3924100834666,
+  "n": 1
+ },
+ "cruise speed, m/s": {
+  "mean": 5.50646257400513,
+  "n": 1
+ },
+ "flip: board starts to turn after wheels off, s": {
+  "max": 0.0249999999999999,
+  "mean": 0.0249999999999999,
+  "min": 0.0249999999999999,
+  "n": 16
+ },
+ "flip: board turning, s": {
+  "max": 0.483333333333332,
+  "mean": 0.402083333333332,
+  "min": 0.341666666666666,
+  "n": 16
+ },
+ "flip: feet back on board, share of air time": {
+  "max": 0.701149425287356,
+  "mean": 0.545765720081136,
+  "min": 0.431372549019608,
+  "n": 16
+ },
+ "flip: wheels off to touchdown, s": {
+  "max": 0.849999999999997,
+  "mean": 0.787499999999998,
+  "min": 0.724999999999998,
+  "n": 16
+ },
+ "grind: contact to settled pose, s": {
+  "max": 0.8,
+  "mean": 0.400925925925926,
+  "min": 0.266666666666667,
+  "n": 36
+ },
+ "grind: pull onto the edge in three frames, board lengths": {
+  "max": 0.151624185964465,
+  "mean": 0.043996057748801,
+  "min": 0.00455396708275657,
+  "n": 54
+ },
+ "landing from 1.6 m: lowest hip height, share of rolling": {
+  "mean": 0.51789134122346,
+  "n": 1
+ },
+ "landing from 1.6 m: touchdown to lowest, s": {
+  "mean": 0.1,
+  "n": 1
+ },
+ "landing from 3 m: lowest hip height, share of rolling": {
+  "mean": 0.395812787457527,
+  "n": 1
+ },
+ "landing from 3 m: touchdown to lowest, s": {
+  "mean": 0.1,
+  "n": 1
+ },
+ "landing: hip height just before, share of rolling": {
+  "max": 1.03383162019807,
+  "mean": 0.969345881527203,
+  "min": 0.945160878785186,
+  "n": 21
+ },
+ "landing: lowest hip height, share of rolling": {
+  "max": 0.79523210414045,
+  "mean": 0.643419797326102,
+  "min": 0.590902789633987,
+  "n": 21
+ },
+ "landing: lowest to rolling stance, s": {
+  "max": 0.916666666666667,
+  "mean": 0.7,
+  "min": 0.55,
+  "n": 21
+ },
+ "landing: touchdown to lowest crouch, s": {
+  "max": 0.183333333333333,
+  "mean": 0.16984126984127,
+  "min": 0.166666666666667,
+  "n": 21
+ },
+ "landings in which the pose is replaced in one frame, share": {
+  "mean": 0.0,
+  "n": 56
+ },
+ "landings: largest one-frame change of pose, share of body height": {
+  "max": 0.045180329018169,
+  "mean": 0.0307319330911721,
+  "min": 0.0144899040201886,
+  "n": 56
+ },
+ "manual: touchdown to settled balance, s": {
+  "max": 0.416666666666667,
+  "mean": 0.416666666666667,
+  "min": 0.416666666666667,
+  "n": 2
+ },
+ "ollie: board height at apex, m": {
+  "max": 0.882791519165039,
+  "mean": 0.700956779718399,
+  "min": 0.454961329698563,
+  "n": 5
+ },
+ "ollie: button let go to wheels off, drawn frames": {
+  "max": 2,
+  "mean": 2.0,
+  "min": 2,
+  "n": 5
+ },
+ "ollie: first upward motion to wheels off, s": {
+  "max": 0.0333333333333333,
+  "mean": 0.02,
+  "min": 0.0166666666666667,
+  "n": 5
+ },
+ "ollie: hip drop before the pop, m": {
+  "max": 0.217124033719301,
+  "mean": 0.144128132611513,
+  "min": 0.0675370879471302,
+  "n": 5
+ },
+ "ollie: wheels off to touchdown, s": {
+  "max": 0.849999999999997,
+  "mean": 0.751666666666664,
+  "min": 0.608333333333331,
+  "n": 5
+ },
+ "push: share of the board's way the planted foot slides (the ankle turns over it)": {
+  "max": 0.0420408815239626,
+  "mean": 0.0274318213636542,
+  "min": 0.0201456234830887,
+  "n": 8
+ },
+ "rolling hip height over the feet, m": {
+  "mean": 0.714621920138597,
+  "n": 128
+ },
+ "vert: coping to wheels on ramp, s": {
+  "max": 2.16666666666666,
+  "mean": 1.36875,
+  "min": 0.391666666666665,
+  "n": 4
+ },
+ "vert: height over coping, m": {
+  "max": 4.90023288726807,
+  "mean": 2.2321683883667,
+  "min": 0.0,
+  "n": 4
+ }
+}

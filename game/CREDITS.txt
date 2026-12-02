@@ -1,0 +1,218 @@
+# Every Skater
+The code, the shapes of the place and its baked light, the board, the T-shirt and jeans, the signs and
+the key poses were made for this game. Everything borrowed is named here, with thanks to everybody who
+shares their work. Where it says changed, we did the changing; nobody named here endorses the game.
+LICENSES.txt, which comes with the game, has this list again, with the link of every single thing, and
+the licences in full.
+
+# Music
+All changed: coded again and played at one loudness. Nothing was cut or mixed.
+CC BY 4.0
+    “erik” by Fog Lake, from virgo indigo (2014), foglake.bandcamp.com/track/erik-2
+    “The Days Go Slow” by Unheard Music Concepts, from Harbour (2016),
+        freemusicarchive.org/music/Unheard_Music_Concepts
+    “Write it Down” by Square People, from Mysteries and Secrets Unzipped: Soundtrack (2012),
+        squarepeople.bandcamp.com/track/write-it-down
+    “Kaos o MoMa” by Salmo, from Kaos O Labo (Piece of Wood) (2015), freemusicarchive.org/music/Salmo
+CC BY 3.0
+    “My Always Mood” by Broke For Free, from Directionless EP (2011),
+        archive.org/details/DirectionlessEP
+CC BY-SA 4.0, share-alike
+    “Run Run” by Yellow Cop, from Cyan Memories (2016), yellowcopmx.bandcamp.com/album/cyan-memories
+    “Orbiting A Distant Planet” by Quantum Jazz, from End of Line (2011),
+        freemusicarchive.org/music/Quantum_Jazz
+    “One For Brownie” by The Good Lawdz, from A Lil Sumthin' Sumthin' (2012),
+        thegoodlawdz.bandcamp.com/track/one-for-brownie
+    “2/3 Straight Edge” by Angstbreaker, from MMXVI (2016), freemusicarchive.org/music/Angstbreaker
+CC BY-SA 3.0, share-alike
+    “We All Fall Down” by Lorenzo's Music, from Just Had To Let You Know (2011),
+        freemusicarchive.org/music/Lorenzos_Music
+
+# Sound
+Real recordings, all changed: cut, high-passed, faded or looped, levelled. A number is a sound of
+freesound.org: freesound.org/s/ and the number.
+CC BY 4.0
+    ars4063: “Andrew_Santiago_05_Longboard_..wav” (620076)
+    CineBites: “Trains Pass By Viaduct” (545872), “Water Drips (Viaduct Ambience)” (545844)
+    cornodrig: “Skating_on_metalic_bridge.wav” (76135)
+    jiserte: “Skate halfpipe” (189762), “Skatepark-halfpipe” (189760)
+    klankbeeld: “Calm autumn forest SHORT 01 NL 201106_0204.wav” (544126),
+        “RoomTone Hall 32x8x3 AC SHORT 130626_01.wav” (212137), “city hum night 160505_00.wav” (346658)
+    Noise Cuisine: “skater at southbank.wav” (46880)
+    Pfannkuchn: “S-Bahn Berlin - Trains pass overhead over a metal bridge, rumbling” (560909)
+    Sirderf: “Group of people - Screaming Yeaaaah - Outside - 02.wav” (332316),
+        “Group of people - Screaming Yeaaaah - Outside - 04.wav” (332314),
+        “Group of people - Screaming Yeaaaah - Outside - 05.wav” (332319),
+        “Group of people - Screaming Yeaaaah - Outside - 06.wav” (332318)
+    sonidistapo: “Grupo Ehhh Vitoreos” (395383)
+    sons_pt: “City Background Tone / Mono” (255520)
+    Suso_Ramallo: “Skate pass on road jump 1.wav” (119951), “Skate pass on road jump 2.wav” (119952)
+    temawas: “Betten.wav” (256811)
+    thorvandahl: “WALLAEXT.aiff” (383313)
+CC BY 3.0
+    Vincent Duseigne: “28130 Maintenon, France - Crows war” (archive.org/details/aporee_34538_39703),
+        “Arcole Brindeau, 76600 Le Havre, France - The gulls” (archive.org/details/aporee_32837_37737)
+CC0 1.0, freesound.org: 21100354, 21100495, Astounded, Awesoman, bertlewis, BlackNeon1234, Bruno_Garcez,
+    bspiller5, deleted_user_2104797, DesignDean, dreamstobecome, ggc9, giddster, IENBA, jarrondesnudo,
+    joelcarrsound, kretopi, mbezzola, MicheleFalleri, nolimitkid, pblzr, PHetish, Pixanaut, rokenjocu,
+    SanChago, Sheyvan, Soojay, SpliceSound, tjandrasounds, unfa, visionear, watkinsonic
+Public Domain Mark 1.0, radio aporee, archive.org: alas23/sala, Carlo Patrao, chase_lynn,
+    dudleyconnor24, Frank Schulte, Jean-François CAVRO, Justin Bennett, MaartenVanOverveldt,
+    maciej janasik, Marius Paulikas, Peter Cusack, Richard Bentley, RorySmith, Thijs Geritz, yankrticka
+Some came as lossless copies by way of “FSD50K: an Open Dataset of Human-Labeled Sound Events” by
+    Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Serra, CC BY 4.0,
+    huggingface.co/datasets/Fhrozen/FSD50k
+What the place gives back: the recordings above run through impulse responses that were recorded in real
+places, changed (without their direct sound, some turned down).
+CC BY 4.0
+    “R1 Nuclear Reactor Hall (impulse responses)” by www.openairlib.net, Audiolab, University of York,
+        Dr. Damian T. Murphy, openair.hosted.york.ac.uk/?page_id=626
+    “Hoffmann Lime Kiln (Langcliffe, UK) (impulse responses)” by www.openairlib.net, Audiolab,
+        University of York, Jack Smith, Juan García, Hashim Riaz, Pau Rosell,
+        openair.hosted.york.ac.uk/?page_id=518
+    “Gill Heads Mine (impulse responses)” by www.openairlib.net, openair.hosted.york.ac.uk/?page_id=494
+    “Koli National Park – Summer (impulse responses)” by www.openairlib.net,
+        openair.hosted.york.ac.uk/?page_id=577
+    “Troller’s Gill (impulse responses)” by www.openairlib.net, openair.hosted.york.ac.uk/?page_id=745
+    “Abies Grandis Forest, Wheldrake Wood (impulse responses)” by www.openairlib.net,
+        openair.hosted.york.ac.uk/?page_id=1293
+
+# Skater
+Head: “Microsoft Rocketbox avatar library: Male_Adult_04” by Microsoft, MIT, copyright (c) 2020
+    Microsoft. Changed: head only: neck reshaped, hair drawn in, shading added, 13 shapes of the face
+    made from its FACS shapes. github.com/microsoft/Microsoft-Rocketbox
+Beanie: “High Poly Grey Beanie” by arkify, CC BY 4.0. Changed: scan of 1.2 million triangles baked on to
+    2,599, fitted, recoloured, its label removed.
+    sketchfab.com/3d-models/71b55cf7cb4c48f29e170b95b7e7bce0
+Shoes: “Ecco Long Lace” by inciprocal.com, CC BY 4.0. Changed: scan reduced to 2,600 triangles a shoe,
+    fitted, recoloured black, its maker's marks painted out.
+    sketchfab.com/3d-models/3f35498630084bcf83add23a2fec3063
+Other people: “Microsoft Rocketbox avatar library: 7 avatars” by Microsoft, MIT, copyright (c) 2020
+    Microsoft. Changed: colours toned down, prints taken off the clothes, pictures reduced.
+    github.com/microsoft/Microsoft-Rocketbox
+What they do: “Microsoft Rocketbox avatar library: 12 animations” by Microsoft, MIT, copyright (c) 2020
+    Microsoft. Changed: cut, fitted to the figures, made to loop.
+    github.com/microsoft/Microsoft-Rocketbox
+Body and skin, CC0 1.0: Data Collection AB, Joel Palmius, Jonas Hauquier, MakeHuman team, Mindfront
+T-shirt, jeans, rig and moving cloth were made for this game; two poses of the CMU motion data (see
+Moves) shape the shirt.
+
+# Moves
+Motion tracked from the film, then changed: cleaned, put on our skater, blended, some of it mirrored.
+What was tracked from a share-alike film is offered under the licence of that film.
+CC BY 4.0
+    RuinDig/Yuki Uchida, Wikimedia Commons:
+        “Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 02925.jpg to 03022”,
+        “Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04183-04229 video.webm”,
+        “Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 04475.jpg to 04507”,
+        “Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 05547.jpg to 05731”,
+        “Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 09889-09972 video.webm”
+CC BY 3.0
+    Antti Makkonen, Wikimedia Commons: “Ilosaarirock Skateboarding Competition- Best Trick.webm”
+    Dragos Hanciu, Wikimedia Commons: “Skate montage from Paris - Vimeo.webm”
+    GravitySkateboards, Wikimedia Commons: “Freeride Skateboarding & Downhill Slides.webm”
+    Mikael Maffei, Wikimedia Commons: “Iso-Villunen Skatepark, Tampere, Finland.webm”
+    TheContreOfficial, Wikimedia Commons: “Shove it.webm”
+    Vans Europe, Wikimedia Commons: “Vans Shop Riot 2014 - Czech Rep. & Slovakia - Teaser.webm”
+CC BY-SA 4.0, share-alike
+    Drewperez1, Wikimedia Commons:
+        “Kenyan skateboarding.webm” (clips push, manual, flip_manual, drop_land, crouch)
+    Zelio007, Wikimedia Commons:
+        “Day of the Town (2017-09-09) - Skateboarding - 0099.webm” (clip g_dt50)
+CC BY-SA 3.0, share-alike
+    Medvedev, Wikimedia Commons: “Kickflip.ogv” (clips kickflip, roll), “Ollie 1.ogv” (clip ollie_b),
+        “Ollie 2.ogv” (clip ollie_a)
+CC BY-SA 2.5, share-alike
+    Dan Callahan: “A Game of SKATE” (archive.org/details/DanCallahanAGameofSKATE; clip tre)
+Public domain (CC dedication): “da phat promo” by daphat
+CC0 1.0: “Skateboarding” by maner76, “Frontside crook.gif” by Computer0001
+One stride and how he stands after a fall: “CMU Graphics Lab Motion Capture Database”, Carnegie Mellon
+    University; BVH conversion by Bruce Hahne (CMU mocap terms). Changed: cut to one stride and to how
+    he stands, put on our skater and on the floor.
+    The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with
+    funding from NSF EIA-0196217.
+Steps, measured: “100STYLE” by Ian Mason, Sebastian Starke, Taku Komura, zenodo.org/records/8127870;
+    “Langsames Gehen” by TH Koeln, mocap.web.th-koeln.de (CC BY 4.0). Changed: only numbers.
+
+# Trees, plants and fittings
+All changed: reduced, recoloured, repacked, drawn again for the distance.
+CC BY 4.0
+    “Amazon Lumberyard Bistro”, Open Research Content Archive (ORCA), July 2017, by Amazon Lumberyard,
+        developer.nvidia.com/orca/amazon-lumberyard-bistro
+    “Oak Tree” by BazukaliKartal, sketchfab.com/3d-models/caf081828df84d7cbb07b4107991facc
+    “Crane hook” by windowsmobile, sketchfab.com/3d-models/43c6b3bccd3d4bc6b5c68b3ec79626d3
+    “oak trees” by bumstrum, sketchfab.com/3d-models/d841c3bcc5324daebee50f45619e05fc
+    “POPLAR TREE - HIGHT TEXTURE LOW-POLY MODEL” by evseevdaniil0011,
+        sketchfab.com/3d-models/ec7c1d301bbc43dca5fe5f0650148d13
+    “Grass patches” by bumstrum, sketchfab.com/3d-models/6952780b80594a31aab2dedf7249a47a
+    “Real Bush” by marblesstudio, sketchfab.com/3d-models/62618c3260b142cfb7ef499d75a8d21a
+    “Street Lamp” by bez_glaza, sketchfab.com/3d-models/6881aa1e84b047d79860fa9297e05e22
+CC0 1.0, polyhaven.com: Kuutti Siitonen, Rico Cilliers, Rob Tuytel
+What is from sketchfab.com, the beanie and the shoes too, came by way of “Objaverse 1.0” (Matt Deitke et
+    al.; huggingface.co/datasets/allenai/objaverse). Contains information from Objaverse 1.0, which is
+    made available under the ODC Attribution License (ODC-By 1.0).
+
+# Surfaces and skies
+All changed: recoloured, flattened, repacked; the skies turned and warped to our sun.
+CC0 1.0, polyhaven.com: Amal Kumar, Charlotte Baglioni, Dario Barresi, Dimitrios Savva, Greg Zaal,
+    Grzegorz Wronkowski, Jarod Guest, Jenelle van Heerden, Rico Cilliers, Rob Tuytel
+CC0 1.0, ambientcg.com: Lennart Demes
+
+# Type
+“DINish”, copyright 2021-2024 The DINish Project Authors, github.com/playbeing/dinish, SIL OFL 1.1. Not
+    changed.
+
+# Logo
+The logo of Every belongs to Every, every.to. Not free: the mark of Every; it may not be taken from
+here. Not changed in its shape.
+
+# Engine
+This game uses Godot Engine 4.7.2, under the MIT licence: godotengine.org/license. Not changed.
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+Portions of this software are copyright © 1996-2025 The FreeType Project (www.freetype.org). All rights
+reserved.
+This software is based in part on the work of the Independent JPEG Group.
+Also in its program: MoltenVK (The Brenwill Workshop Ltd.; Apache 2.0);
+    cereal (Randolph Voorhies, Shane Grant; BSD 3-Clause); SPIRV-Tools (The Khronos Group; Apache 2.0);
+    objc2, objc2-foundation, objc2-app-kit, objc2-encode (Steven Sheldon, Mads Marquart; MIT);
+    hashbrown (Amanieu d'Antras; MIT); uuid (The Rust Project Developers, Ashley Mannix, Christopher
+    Armstrong, Dylan DPC, Hunar Roop Kahlon; MIT);
+    Rust standard library (The Rust Project Contributors; MIT)
+MIT
+    “Hash without Sine” by David Hoskins, MIT, shadertoy.com/view/4djSRW. Changed: written out again in
+        our shaders, in some under other names and with other numbers of results.
+    “FidelityFX CAS” by Advanced Micro Devices, Inc., MIT, github.com/GPUOpen-Effects/FidelityFX-CAS.
+        Changed: written out again in our shader, plain, with one weight, and our own light after it.
+The notices of these, and of the 101 parts by others that the engine lists, are in LICENSES.txt.
+
+# Licences
+CC0 1.0: creativecommons.org/publicdomain/zero/1.0/
+Public Domain Mark 1.0: creativecommons.org/publicdomain/mark/1.0/
+Public domain (CC dedication): creativecommons.org/licenses/publicdomain/
+CC BY 3.0: creativecommons.org/licenses/by/3.0/
+CC BY 4.0: creativecommons.org/licenses/by/4.0/
+CC BY-SA 2.5: creativecommons.org/licenses/by-sa/2.5/
+CC BY-SA 3.0: creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0: creativecommons.org/licenses/by-sa/4.0/
+MIT: opensource.org/license/mit
+SIL OFL 1.1: openfontlicense.org
+Apache 2.0: apache.org/licenses/LICENSE-2.0
+BSD 3-Clause: opensource.org/license/bsd-3-clause
+ODC-By 1.0: opendatacommons.org/licenses/by/1-0/
+CMU mocap terms: mocap.cs.cmu.edu
+
+# MIT licence
+For the engine, and for the skater's head and other people (copyright (c) 2020 Microsoft):
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

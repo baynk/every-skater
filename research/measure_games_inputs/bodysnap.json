@@ -1,0 +1,140 @@
+[
+ {
+  "id": "S1",
+  "clip": "thps34-pc-c",
+  "frames": [
+   6108,
+   6109
+  ],
+  "what": "off the pool-edge rail onto the pool wall",
+  "from_is_repeat": false,
+  "axis_before": -8.6,
+  "axis_after": 70.2,
+  "turn_deg": 78.7,
+  "usual_step_deg": 1.2,
+  "score": 0.59,
+  "all_axes": [
+   -2.1,
+   -3.1,
+   -8.6,
+   70.2,
+   69.7,
+   68.3
+  ]
+ },
+ {
+  "id": "S2",
+  "clip": "thps34-pc-c",
+  "frames": [
+   6449,
+   6450
+  ],
+  "what": "start of a bail at the pool edge, pillar beside him",
+  "from_is_repeat": false,
+  "axis_before": 5.2,
+  "axis_after": -67.3,
+  "turn_deg": -72.4,
+  "usual_step_deg": 2.2,
+  "score": 0.69,
+  "all_axes": [
+   5.6,
+   6.4,
+   5.2,
+   -67.3,
+   -64.1,
+   -61.0
+  ]
+ },
+ {
+  "id": "S3",
+  "clip": "thps34-pc-c",
+  "frames": [
+   1013,
+   1014
+  ],
+  "what": "kickflip landing on the slide",
+  "from_is_repeat": false,
+  "axis_before": 10.8,
+  "axis_after": 47.7,
+  "turn_deg": 36.9,
+  "usual_step_deg": 0.6,
+  "score": 0.72,
+  "all_axes": [
+   11.5,
+   11.3,
+   10.8,
+   47.7,
+   48.8,
+   49.6
+  ]
+ },
+ {
+  "id": "S4",
+  "clip": "thps34-pc-c",
+  "frames": [
+   5525,
+   5526
+  ],
+  "what": "landing on a sloped deck beside the pool",
+  "from_is_repeat": false,
+  "axis_before": -6.6,
+  "axis_after": 41.3,
+  "turn_deg": 48.0,
+  "usual_step_deg": 2.1,
+  "score": 0.71,
+  "all_axes": [
+   -7.7,
+   -7.3,
+   -6.6,
+   41.3,
+   37.7,
+   34.0
+  ]
+ },
+ {
+  "id": "S5",
+  "clip": "thps34-pc-a",
+  "frames": [
+   6320,
+   6321
+  ],
+  "what": "onto the bowl coping (50-50); 6320 repeats 6319, so two frames of game time",
+  "from_is_repeat": true,
+  "axis_before": -17.6,
+  "axis_after": 12.8,
+  "turn_deg": 30.3,
+  "usual_step_deg": 0.0,
+  "score": 0.62,
+  "all_axes": [
+   -17.0,
+   -17.5,
+   -17.6,
+   12.8,
+   12.8,
+   12.8
+  ]
+ },
+ {
+  "id": "S6",
+  "clip": "thps34-pc-a",
+  "frames": [
+   2416,
+   2417
+  ],
+  "what": "on the fence rail above the bowl, one picture after the camera jump 2415->2416 that puts him there",
+  "from_is_repeat": false,
+  "axis_before": 33.4,
+  "axis_after": -27.1,
+  "turn_deg": -60.4,
+  "usual_step_deg": 0.6,
+  "score": 0.72,
+  "all_axes": [
+   49.7,
+   49.8,
+   33.4,
+   -27.1,
+   -26.7,
+   -27.4
+  ]
+ }
+]

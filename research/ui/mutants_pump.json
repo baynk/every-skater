@@ -1,0 +1,195 @@
+{
+ "tried": 20,
+ "noticed": 14,
+ "rows": [
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if false:",
+   "test": "t37_practice.gd:test_at_a_wall",
+   "fails": [
+    "test_at_a_wall_he_is_told_about_walls"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if _walls >= 1 and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if _walls >= WALLS and known.has(\"pop\") and not known.has(\"pump\") and asking != \"pump\":",
+   "instead": "if _walls >= WALLS and not known.has(\"pump\") and asking != \"pump\":",
+   "test": "t37_practice.gd:test_at_a_wall",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif sim.curve_acc > CURVE and sim.up.y < STEEP and not _in_curve:",
+   "instead": "elif sim.curve_acc > CURVE and not _in_curve:",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "elif sim.curve_acc > CURVE and sim.up.y < STEEP and not _in_curve:",
+   "instead": "elif sim.curve_acc > CURVE and sim.up.y < STEEP:",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "if not known.has(l[0]) and int(_asked.get(l[0], 0)) < TWICE:",
+   "instead": "if not known.has(l[0]):",
+   "test": "t37_practice.gd:test_what_is_not_done",
+   "fails": [
+    "test_what_is_not_done_lets_the_others_have_their_turn"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "_t = REST - FIRST",
+   "instead": "_t = REST - 1.4",
+   "test": "t37_practice.gd:test_the_first_ten",
+   "fails": [
+    "test_the_first_ten_seconds"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/coach.gd",
+   "what": "\t_walls = 0\n\t_in_curve = false\n\t_count()",
+   "instead": "\t_count()",
+   "test": "t37_practice.gd:test_what_is_no_wall",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "elif e.e == \"land\" and e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > air:",
+   "instead": "elif e.e == \"land\" and float(e.get(\"height\", 0.0)) > air:",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "elif e.e == \"land\" and e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > air:",
+   "instead": "elif e.e == \"land\" and e.get(\"vert\", false):",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/run_log.gd",
+   "what": "\t_spots = {}\n\tair = 0.0\n\tair_on = 0\n",
+   "instead": "\t_spots = {}\n",
+   "test": "t30_replay.gd:test_the_highest_air",
+   "fails": [
+    "test_the_highest_air"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "if _wq.hit_n.y < 0.5 or _wet(_wq.hit_pos, 0.0):",
+   "instead": "if _wq.hit_n.y < 0.5:",
+   "test": "t30_replay.gd:test_nobody_stands",
+   "fails": [
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "\t\tif _wet(p):\n\t\t\treturn {\"why\": \"in the water\"}\n",
+   "instead": "",
+   "test": "t30_replay.gd:test_no",
+   "fails": [
+    "test_no_lens_in_the_water",
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "p.y = maxf(p.y, _level(p) + OVER_WATER)",
+   "instead": "pass",
+   "test": "t30_replay.gd:test_nobody_stands",
+   "fails": [
+    "test_nobody_stands_in_the_water"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "var p := at_ + _way(_tip) * maxf(_rd, 0.05)",
+   "instead": "var p := at_ + _way(_tip) * maxf(_rd, 1.2)",
+   "test": "t30_replay.gd:test_round_him",
+   "fails": [],
+   "said": "not noticed"
+  },
+  {
+   "file": "src/game/replay.gd",
+   "what": "for t: float in TIPS:",
+   "instead": "for t: float in [0.28]:",
+   "test": "t30_replay.gd:test_round_him",
+   "fails": [
+    "test_round_him_beside_a_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "return \"push\" if s.loading else \"climb\"",
+   "instead": "return \"crouch\" if s.loading else \"ride\"",
+   "test": "t37_practice.gd:test_the_keys_up",
+   "fails": [
+    "test_the_keys_up_a_wall"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/practice.gd",
+   "what": "if e.get(\"vert\", false) and float(e.get(\"height\", 0.0)) > SPEAK:",
+   "instead": "if float(e.get(\"height\", 0.0)) > SPEAK:",
+   "test": "t37_practice.gd:test_how_high",
+   "fails": [
+    "test_how_high_it_was"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/ui/screens.gd",
+   "what": "if float(r.get(\"air\", 0.0)) >= AIR_TOLD:",
+   "instead": "if float(r.get(\"air\", 0.0)) > 0.0:",
+   "test": "t36_pages.gd:test_result",
+   "fails": [
+    "test_result"
+   ],
+   "said": "noticed"
+  },
+  {
+   "file": "src/game/goals.gd",
+   "what": "\t\t\tvar ids := _of_kind(n, atlas)\n\t\t\treturn _any(\"air\",",
+   "instead": "\t\t\tvar ids := _ids(n)\n\t\t\treturn _any(\"air\",",
+   "test": "t33_goals.gd:test_out_of_any",
+   "fails": [
+    "test_out_of_any_wall_of_a_district"
+   ],
+   "said": "noticed"
+  }
+ ]
+}

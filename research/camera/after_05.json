@@ -1,0 +1,31 @@
+{
+  "failed": [],
+  "result": {
+    "air_frames": 4484,
+    "camera_in_solid": 0.0,
+    "distance": 2.53051567077637,
+    "feet_in": 1.0,
+    "frames": 13051,
+    "head_in": 1.0,
+    "height": 1.02127122879028,
+    "jerks_per_min": 0.0,
+    "jumps_per_min": 0.0,
+    "lag_p95": 36.7568969726562,
+    "landing_in_frame": 0.988626226583408,
+    "line_of_sight": 1.0,
+    "longest_unseen_at": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "longest_unseen_s": 0.0,
+    "picture_height_rolling": 0.436059862375259,
+    "pitch_p99": 47.1884727478027,
+    "roll_max": 0.0,
+    "seen": 1.0,
+    "yaw_max": 208.034118652344,
+    "yaw_p95": 109.235511779785,
+    "yaw_p99": 124.547706604004,
+    "yaw_time_constant": 0.310756818653767
+  }
+}

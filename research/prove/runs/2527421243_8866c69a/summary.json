@@ -1,0 +1,159 @@
+{
+ "level": "2527421243",
+ "sim": "8866c69a",
+ "what": "commit 62cc236 + edits at 2026-11-25 08:48",
+ "made": "2026-11-25 09:30",
+ "parts": {
+  "surfaces": {
+   "programs": "bbb8",
+   "complete": true,
+   "runs": 939536,
+   "failed_runs": {
+    "eye jump": 945,
+    "graze board": 187,
+    "hard landing": 53,
+    "jump": 4410,
+    "lost the ground": 272,
+    "off the map": 4619,
+    "snap": 6433,
+    "stopped": 249,
+    "inside": 17,
+    "through board": 38,
+    "through legs": 21,
+    "stuck": 8
+   }
+  },
+  "edges": {
+   "programs": "9c7e",
+   "complete": true,
+   "points_off_collision": 0,
+   "errors": 0,
+   "tries": {
+    "all": [
+     73654,
+     72701,
+     0
+    ],
+    "along": [
+     6657,
+     6642,
+     0
+    ],
+    "angle 0": [
+     6657,
+     6642,
+     0
+    ],
+    "angle 15": [
+     16447,
+     16240,
+     0
+    ],
+    "angle 30": [
+     17217,
+     16956,
+     0
+    ],
+    "angle 45": [
+     17616,
+     17283,
+     0
+    ],
+    "angle 5": [
+     15717,
+     15580,
+     0
+    ],
+    "behind": [
+     27255,
+     26505,
+     0
+    ],
+    "fall 1.6": [
+     19088,
+     18638,
+     0
+    ],
+    "fall 2.3": [
+     26260,
+     25978,
+     0
+    ],
+    "fall 3.2": [
+     28306,
+     28085,
+     0
+    ],
+    "fps 120": [
+     36989,
+     36493,
+     0
+    ],
+    "fps 30": [
+     36665,
+     36208,
+     0
+    ],
+    "left": [
+     1548,
+     1541,
+     0
+    ],
+    "open": [
+     36690,
+     36513,
+     0
+    ],
+    "right": [
+     1504,
+     1500,
+     0
+    ],
+    "sideways": [
+     6530,
+     6478,
+     0
+    ],
+    "speed 4.0": [
+     25114,
+     24890,
+     0
+    ],
+    "speed 6.5": [
+     24480,
+     24185,
+     0
+    ],
+    "speed 9.0": [
+     24060,
+     23626,
+     0
+    ]
+   },
+   "verdicts": {
+    "good": 422,
+    "sometimes": 17
+   },
+   "whole_length": {
+    "n": 633,
+    "to_the_end_or_out_of_speed": 633,
+    "ends": {
+     "end": 534,
+     "slow": 79,
+     "held": 20
+    }
+   },
+   "from_the_ground": {
+    "n": 849,
+    "locked": 784
+   },
+   "up_the_ramp": {
+    "n": 1545,
+    "locked": 1383
+   }
+  },
+  "lines": "not run",
+  "jitter": "not run",
+  "bots": "not run"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "drawn": {
+  "faults": [],
+  "samples": 204209,
+  "soft": 72547
+ },
+ "drawn_triangles": 4976707,
+ "errors": 0,
+ "level": "45fea00589",
+ "lines": {
+  "faults": [],
+  "lines": 258,
+  "most": 0.00999999977648258,
+  "off": [
+   0.00249999994412065,
+   0.00499999988824129
+  ],
+  "points": 8320
+ },
+ "made": "2026-11-29T05:02:44",
+ "picture": "be20ac51",
+ "secs": 77.7,
+ "solid": {
+  "faults": [],
+  "samples": 879405
+ },
+ "solid_triangles": 394728,
+ "step": 0.18
+}

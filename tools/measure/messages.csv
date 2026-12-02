@@ -1,0 +1,12 @@
+# How long messages stay on screen, read on strips of the message's own place (rows.py style). from/to = half way between the last picture without it and the first with it.
+# game|clip|kind|from|to|err frames each end|what
+thps34|thps34-pc-a|goal banner|1001|1141|5|COMPLETE! High Score
+thps34|thps34-pc-a|goal banner|1151|1291|5|COMPLETE! Pro Score
+thps34|thps34-pc-a|goal banner|1301|1441|5|COMPLETE! Sick Score (the next one, High Combo, is up from 1451 to beyond 1586)
+thps34|thps34-pc-a|notice|755|1045|5|New items available in the Secret Shop
+thps34|thps34-pc-a|notice|1065|1355|5|New items available in the Secret Shop, second one
+thps34|thps34-pc-a|pickup text|1245.5|1423|1|1/3 Stat Points, in the middle of the picture over the skater
+thps34|thps34-pc-a|pickup text|1961|2139|3|2/3 Stat Points
+thps34|thps34-pc-a|pickup text|7207|7381|3|3/3 Stat Points
+thps12|thps12-pc-b|pickup text|573|745|3|1/2 Stat Points
+thps12|thps12-pc-a|level-up card|8071|8191|1|LEVEL UP card at the right, gold flash over the whole picture 8093-8105

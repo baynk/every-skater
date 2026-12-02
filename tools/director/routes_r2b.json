@@ -1,0 +1,238 @@
+[
+ {
+  "name": "w_rack",
+  "start": {
+   "pos": [
+    -36.5,
+    5.0,
+    -33.0
+   ],
+   "dir": [
+    0.94,
+    0,
+    -0.34
+   ],
+   "speed": 6.2
+  },
+  "secs": 20,
+  "likes": {
+   "wall": 3.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Rack Wall",
+    "by": 4,
+    "worth": 4.0,
+    "kind": "wall",
+    "secs": 0.35,
+    "give_up": 14
+   },
+   {
+    "spot": "Rake Kerb",
+    "by": 8,
+    "worth": 2.0,
+    "kind": "grind"
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 12,
+    "worth": 1.5,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "w_gate",
+  "start": "The Wave",
+  "secs": 20,
+  "likes": {
+   "wall": 3.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Gatehouse Wall",
+    "by": 6,
+    "worth": 4.0,
+    "kind": "wall",
+    "secs": 0.35,
+    "give_up": 12
+   },
+   {
+    "spot": "Rake Kerb",
+    "by": 10,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "w_walk",
+  "start": {
+   "pos": [
+    47.6,
+    5.0,
+    -49.5
+   ],
+   "dir": [
+    -0.05,
+    0,
+    1.0
+   ],
+   "speed": 5.5
+  },
+  "secs": 20,
+  "likes": {
+   "wall": 3.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Walk Ledge North",
+    "by": 6,
+    "worth": 4.0,
+    "kind": "wall",
+    "secs": 0.35,
+    "give_up": 12
+   },
+   {
+    "spot": "Walk Ledge North",
+    "by": 10,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "w_haul",
+  "start": "Crest",
+  "secs": 24,
+  "likes": {
+   "wall": 3.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Haul Parapet Middle",
+    "by": 9,
+    "worth": 4.0,
+    "kind": "wall",
+    "secs": 0.35,
+    "give_up": 12
+   },
+   {
+    "spot": "Haul Parapet Middle",
+    "by": 14,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "w_gates",
+  "start": "Crest",
+  "secs": 22,
+  "likes": {
+   "wall": 3.0,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Sluice Gates",
+    "by": 6,
+    "worth": 4.0,
+    "kind": "wall",
+    "secs": 0.45,
+    "give_up": 10
+   },
+   {
+    "spot": "Training Wall",
+    "by": 11,
+    "worth": 2.0,
+    "kind": "grind"
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 17,
+    "worth": 1.5
+   }
+  ]
+ },
+ {
+  "name": "f_flat",
+  "start": "Headworks",
+  "secs": 22,
+  "likes": {
+   "flat": 4.0,
+   "grind": 0.4,
+   "manual": 0.6,
+   "wall": 0.3
+  },
+  "goals": []
+ },
+ {
+  "name": "f_flat2",
+  "start": "West door",
+  "secs": 22,
+  "likes": {
+   "flat": 4.0,
+   "grind": 0.4,
+   "manual": 0.6,
+   "wall": 0.3
+  },
+  "goals": []
+ },
+ {
+  "name": "man_line",
+  "start": "The Wave",
+  "secs": 24,
+  "likes": {
+   "manual": 4.0,
+   "flat": 1.5,
+   "grind": 0.8
+  },
+  "goals": [
+   {
+    "spot": "The Weighbridge",
+    "by": 10,
+    "worth": 3.0,
+    "kind": "manual",
+    "give_up": 10
+   },
+   {
+    "spot": "Planter Two",
+    "by": 14,
+    "worth": 2.0,
+    "kind": "manual",
+    "give_up": 8
+   }
+  ]
+ },
+ {
+  "name": "man_line2",
+  "start": "Forecourt",
+  "secs": 24,
+  "likes": {
+   "manual": 4.0,
+   "flat": 1.5,
+   "grind": 0.8
+  },
+  "goals": [
+   {
+    "spot": "Transformer Pads",
+    "by": 6,
+    "worth": 3.0,
+    "kind": "manual",
+    "give_up": 10
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 12,
+    "worth": 3.0,
+    "kind": "manual",
+    "give_up": 10
+   }
+  ]
+ }
+]

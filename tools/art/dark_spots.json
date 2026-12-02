@@ -1,0 +1,202 @@
+[
+ {
+  "name": "dk01_penstock_down",
+  "pos": [
+   17.0,
+   2.42,
+   -26.0
+  ],
+  "deg": 180,
+  "speed": 5
+ },
+ {
+  "name": "dk02_penstock_up",
+  "pos": [
+   29.0,
+   2.62,
+   -19.0
+  ],
+  "deg": 0,
+  "speed": 5
+ },
+ {
+  "name": "dk03_headrace",
+  "pos": [
+   17.0,
+   2.35,
+   -16.5
+  ],
+  "deg": 180,
+  "speed": 4
+ },
+ {
+  "name": "dk04_pit_one",
+  "pos": [
+   17.0,
+   1.07,
+   -9.0
+  ],
+  "deg": 0,
+  "speed": 4
+ },
+ {
+  "name": "dk05_draft_trench",
+  "pos": [
+   29.0,
+   -0.11,
+   -2.5
+  ],
+  "deg": 180,
+  "speed": 4
+ },
+ {
+  "name": "dk06_undercroft_west",
+  "pos": [
+   -5.0,
+   -0.58,
+   5.0
+  ],
+  "deg": 90,
+  "speed": 5
+ },
+ {
+  "name": "dk07_undercroft_back",
+  "pos": [
+   14.0,
+   -0.58,
+   2.5
+  ],
+  "deg": 90,
+  "speed": 5
+ },
+ {
+  "name": "dk08_undercroft_east",
+  "pos": [
+   44.0,
+   -0.49,
+   6.0
+  ],
+  "deg": 270,
+  "speed": 5
+ },
+ {
+  "name": "dk09_hall_south_aisle",
+  "pos": [
+   34.0,
+   2.62,
+   1.5
+  ],
+  "deg": 270,
+  "speed": 5
+ },
+ {
+  "name": "dk10_hall_generator",
+  "pos": [
+   36.0,
+   2.62,
+   -15.0
+  ],
+  "deg": 270,
+  "speed": 4
+ },
+ {
+  "name": "dk11_basin_shade",
+  "pos": [
+   30.0,
+   2.42,
+   -32.0
+  ],
+  "deg": 270,
+  "speed": 5
+ },
+ {
+  "name": "dk12_elbow_shade",
+  "pos": [
+   -44.0,
+   0.42,
+   18.0
+  ],
+  "deg": 90,
+  "speed": 3
+ },
+ {
+  "name": "dk13_fishladder",
+  "pos": [
+   -44.0,
+   3.98,
+   -22.0
+  ],
+  "deg": 180,
+  "speed": 5
+ },
+ {
+  "name": "dk14_towpath",
+  "pos": [
+   -49.0,
+   1.75,
+   5.0
+  ],
+  "deg": 0,
+  "speed": 5
+ },
+ {
+  "name": "dk15_spillway_shade",
+  "pos": [
+   58.0,
+   0.42,
+   -10.0
+  ],
+  "deg": 180,
+  "speed": 5
+ },
+ {
+  "name": "dk16_hall_north_aisle",
+  "pos": [
+   9.5,
+   2.62,
+   -17.6
+  ],
+  "deg": 90,
+  "speed": 5
+ },
+ {
+  "name": "dk17_channel_levee_shade",
+  "pos": [
+   10.0,
+   0.42,
+   27.5
+  ],
+  "deg": 90,
+  "speed": 5
+ },
+ {
+  "name": "dk18_basin_under_wall",
+  "pos": [
+   17.0,
+   2.42,
+   -28.5
+  ],
+  "deg": 90,
+  "speed": 5
+ },
+ {
+  "name": "dk19_balcony",
+  "pos": [
+   -1.0,
+   5.02,
+   -18.6
+  ],
+  "deg": 90,
+  "speed": 3
+ },
+ {
+  "name": "dk20_elbow_east_shade",
+  "pos": [
+   52.0,
+   0.42,
+   24.0
+  ],
+  "deg": 270,
+  "speed": 5
+ }
+]

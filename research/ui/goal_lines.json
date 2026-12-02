@@ -1,0 +1,350 @@
+{
+ "level": "59c14bd9f9",
+ "lines": 2263,
+ "met": {
+  "out_stage": {
+   "lines": 215,
+   "first": {
+    "seq": [
+     147,
+     151,
+     175
+    ],
+    "value": 3716,
+    "secs": 15.1,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "line_5k": {
+   "lines": 1201,
+   "first": {
+    "seq": [
+     152,
+     148,
+     162
+    ],
+    "value": 5271,
+    "secs": 6.2700000000000005,
+    "file": "lines_59c14bd9f9_f8343c10_v2b1a_0of3_r0.json.gz"
+   }
+  },
+  "places_5": {
+   "lines": 1100,
+   "first": {
+    "seq": [
+     165,
+     149,
+     151,
+     175,
+     106
+    ],
+    "value": 6658,
+    "secs": 14.280000000000001,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "zones_4": {
+   "lines": 555,
+   "first": {
+    "seq": [
+     11,
+     109,
+     175,
+     161
+    ],
+    "value": 4749,
+    "secs": 16.16,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "differ_10": {
+   "lines": 160,
+   "first": {
+    "seq": [
+     165,
+     149,
+     151,
+     135
+    ],
+    "value": 5567,
+    "secs": 17.04,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "places_8": {
+   "lines": 394,
+   "first": {
+    "seq": [
+     165,
+     149,
+     151,
+     175,
+     135,
+     95,
+     10013,
+     96
+    ],
+    "value": 13016,
+    "secs": 22.61,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "line_15k": {
+   "lines": 438,
+   "first": {
+    "seq": [
+     146,
+     147,
+     148,
+     150,
+     175,
+     161
+    ],
+    "value": 15340,
+    "secs": 17.85,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "fish_walls": {
+   "lines": 18,
+   "first": {
+    "seq": [
+     162,
+     175,
+     161
+    ],
+    "value": 1967,
+    "secs": 15.620000000000001,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "channel_baffles": {
+   "lines": 121,
+   "first": {
+    "seq": [
+     104,
+     97,
+     100
+    ],
+    "value": 3760,
+    "secs": 13.58,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "set_both": {
+   "lines": 55,
+   "first": {
+    "seq": [
+     16,
+     17,
+     62
+    ],
+    "value": 2962,
+    "secs": 6.41,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "hall_marble": {
+   "lines": 16,
+   "first": {
+    "seq": [
+     62,
+     64,
+     63
+    ],
+    "value": 2756,
+    "secs": 7.05,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_2of3_r0.json.gz"
+   }
+  },
+  "basin_walls": {
+   "lines": 11,
+   "first": {
+    "seq": [
+     35,
+     43,
+     31
+    ],
+    "value": 809,
+    "secs": 5.48,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "channel_piers": {
+   "lines": 316,
+   "first": {
+    "seq": [
+     97,
+     96,
+     10013,
+     95
+    ],
+    "value": 3431,
+    "secs": 16.36,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "spill_ledges": {
+   "lines": 33,
+   "first": {
+    "seq": [
+     115,
+     114,
+     113
+    ],
+    "value": 2924,
+    "secs": 17.2,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_1of3_r0.json.gz"
+   }
+  },
+  "places_11": {
+   "lines": 67,
+   "first": {
+    "seq": [
+     165,
+     149,
+     151,
+     175,
+     135,
+     95,
+     10013,
+     97,
+     115,
+     114,
+     113
+    ],
+    "value": 35267,
+    "secs": 45.67,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "run_30k": {
+   "lines": 103,
+   "first": {
+    "seq": [
+     6,
+     16,
+     62,
+     10023,
+     96,
+     97,
+     124,
+     10027
+    ],
+    "value": 30013,
+    "secs": 45.38,
+    "file": "lines_59c14bd9f9_f8343c10_v2b1a_0of3_r3.json.gz"
+   }
+  },
+  "link_basin": {
+   "lines": 109,
+   "first": {
+    "seq": [
+     10,
+     8,
+     34
+    ],
+    "value": 972,
+    "secs": 13.18,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_0of3_r0.json.gz"
+   }
+  },
+  "out_spans": {
+   "lines": 10,
+   "first": {
+    "seq": [
+     140,
+     141,
+     143
+    ],
+    "value": 3689,
+    "secs": 18.44,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_1of3_r0.json.gz"
+   }
+  },
+  "court_line": {
+   "lines": 12,
+   "first": {
+    "seq": [
+     16,
+     17,
+     24
+    ],
+    "value": 4013,
+    "secs": 4.58,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_1of3_r0.json.gz"
+   }
+  },
+  "fish_steps": {
+   "lines": 43,
+   "first": {
+    "seq": [
+     146,
+     147,
+     148,
+     149,
+     150,
+     151
+    ],
+    "value": 7288,
+    "secs": 10.1,
+    "file": "lines_59c14bd9f9_ef9da19e_v837d_2of3_r0.json.gz"
+   }
+  },
+  "link_river": {
+   "lines": 20,
+   "first": {
+    "seq": [
+     38,
+     58,
+     78,
+     96
+    ],
+    "value": 4556,
+    "secs": 9.33,
+    "file": "lines_59c14bd9f9_f8343c10_v2b1a_0of3_r0.json.gz"
+   }
+  },
+  "terrace_under": {
+   "lines": 3,
+   "first": {
+    "seq": [
+     115,
+     173,
+     92,
+     91
+    ],
+    "value": 4015,
+    "secs": 13.84,
+    "file": "lines_59c14bd9f9_f8343c10_v2b1a_0of3_r1.json.gz"
+   }
+  },
+  "hall_balcony": {
+   "lines": 3,
+   "first": {
+    "seq": [
+     68,
+     54,
+     55
+    ],
+    "value": 1194,
+    "secs": 6.08,
+    "file": "lines_59c14bd9f9_f8343c10_v2b1a_0of3_r3.json.gz"
+   }
+  }
+ },
+ "not": [],
+ "jumped": {
+  "set_flip": 278,
+  "basin_stairs": 20,
+  "basin_hip": 20,
+  "pipe_drop": 29,
+  "hall_spout": 22,
+  "terrace_flip": 359,
+  "channel_weir": 589,
+  "elbow_steps": 25,
+  "spill_flip": 16,
+  "haul_drop": 32,
+  "out_hip": 17
+ }
+}

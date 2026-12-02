@@ -1,0 +1,8860 @@
+{
+ "level": "dd8acc0ace",
+ "sim": "51ce85da",
+ "programs": "cc9f",
+ "runs": 1425,
+ "good": 27501,
+ "varied_by_bank": {
+  "0": {
+   "runs": 12,
+   "median": 25248,
+   "best": 58484
+  },
+  "4": {
+   "runs": 7,
+   "median": 20742,
+   "best": 32311
+  },
+  "6": {
+   "runs": 11,
+   "median": 24516,
+   "best": 36238
+  },
+  "9": {
+   "runs": 7,
+   "median": 27501,
+   "best": 45102
+  }
+ },
+ "varied_never_misses": {
+  "runs": 5,
+  "median": 34522,
+  "best": 41198
+ },
+ "line_bot": {
+  "runs": 40,
+  "median": 183639,
+  "best": 215352,
+  "best_line": 230025
+ },
+ "left_the_map": [],
+ "stood_up_badly": [
+  {
+   "key": "LOCK along an edge|1|1",
+   "times": 1,
+   "first_at": [
+    46.49,
+    3.16,
+    -10.86
+   ]
+  },
+  {
+   "key": "two obstacles, everything|4|1",
+   "times": 1,
+   "first_at": [
+    -43.91,
+    2.18,
+    -6.43
+   ]
+  },
+  {
+   "key": "hops over one thing|5|2",
+   "times": 5,
+   "first_at": [
+    60.41,
+    -0.5,
+    -26.74
+   ]
+  }
+ ],
+ "in_the_water": [],
+ "fell_most": {
+  "falls": 72,
+  "key": "mash fast|15|0"
+ },
+ "most_energy": {
+  "m": 8.83,
+  "bot": "LOCK held"
+ },
+ "bots": [
+  {
+   "bot": "within 12 m",
+   "kind": "scripted",
+   "total": 45257,
+   "best_single": 45257,
+   "median_all": 12483,
+   "runs": 20,
+   "places": 20,
+   "where": "16 obstacles round Pit Two",
+   "share": 1.645649249118214,
+   "tricks": 46,
+   "names": 27,
+   "kinds_90": 15,
+   "by_name": {
+    "360 Flip": [
+     6698,
+     6
+    ],
+    "Crail to 50-50": [
+     3512,
+     1
+    ],
+    "Heelflip": [
+     3146,
+     4
+    ],
+    "Inward Heelflip": [
+     6384,
+     3
+    ],
+    "Laser Flip": [
+     4636,
+     3
+    ],
+    "Laser Flip to Smith Grind": [
+     3888,
+     1
+    ]
+   },
+   "spots": 11,
+   "radius": 14.29,
+   "falls": 0,
+   "best_mult": 8,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.24644547182243423,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "linker",
+   "kind": "scripted",
+   "total": 38617,
+   "best_single": 38617,
+   "median_all": 11652,
+   "runs": 20,
+   "places": 20,
+   "where": "Turbine hall",
+   "share": 1.4042034835096906,
+   "tricks": 37,
+   "names": 9,
+   "kinds_90": 5,
+   "by_name": {
+    "50-50": [
+     9387,
+     5
+    ],
+    "Air Transfer": [
+     1771,
+     1
+    ],
+    "Basin Seventeen": [
+     2920,
+     1
+    ],
+    "Kickflip": [
+     16490,
+     19
+    ],
+    "Kickflip Transfer": [
+     3003,
+     2
+    ],
+    "Tailslide": [
+     3325,
+     1
+    ]
+   },
+   "spots": 18,
+   "radius": 34.74,
+   "falls": 0,
+   "best_mult": 10,
+   "fix": "a wheel lifted for a moment, or the same one trick at every place, should not keep a line open nor make it longer",
+   "share_of_lines": 0.21028757507936768,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off (misses 8 in 100), but one flick and one grind, one of them a place, and a wheel lifted between",
+   "level": 3,
+   "low": true
+  },
+  {
+   "bot": "poor timing, flicking",
+   "kind": "scripted",
+   "total": 19397,
+   "best_single": 22716,
+   "median_all": 10337,
+   "runs": 20,
+   "places": 18,
+   "where": "Basin rim",
+   "share": 0.705319806552489,
+   "tricks": 48,
+   "names": 11,
+   "kinds_90": 8,
+   "by_name": {
+    "Hardflip": [
+     3220,
+     4
+    ],
+    "Heelflip": [
+     1386,
+     6
+    ],
+    "Inward Heelflip": [
+     3910,
+     2
+    ],
+    "Laser Flip": [
+     2010,
+     9
+    ],
+    "Shove-It": [
+     2880,
+     5
+    ],
+    "Shove-It to Axle Stall": [
+     2037,
+     1
+    ]
+   },
+   "spots": 10,
+   "radius": 19.81,
+   "falls": 4,
+   "best_mult": 7,
+   "fix": "a jump anywhere near a thing that clears it all the same should be worth less than one that is timed",
+   "share_of_lines": 0.1056257113140455,
+   "skill": "as poor timing (no timing), and a random flick in every air",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "two obstacles, everything",
+   "kind": "scripted",
+   "total": 18352,
+   "best_single": 20949,
+   "median_all": 6616,
+   "runs": 20,
+   "places": 10,
+   "where": "Pit One and Pit One Spout",
+   "share": 0.6673211883204248,
+   "tricks": 32,
+   "names": 19,
+   "kinds_90": 12,
+   "by_name": {
+    "360 Flip": [
+     1685,
+     3
+    ],
+    "Hardflip": [
+     1428,
+     2
+    ],
+    "Inward Heelflip": [
+     1835,
+     4
+    ],
+    "Laser Flip": [
+     3156,
+     3
+    ],
+    "Nosegrab": [
+     2286,
+     1
+    ],
+    "Shove-It": [
+     1342,
+     3
+    ]
+   },
+   "spots": 6,
+   "radius": 11.64,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.09993519895011409,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "tiny pops",
+   "kind": "scripted",
+   "total": 16741,
+   "best_single": 16741,
+   "median_all": 6720,
+   "runs": 20,
+   "places": 18,
+   "where": "Channel west",
+   "share": 0.6087415003090797,
+   "tricks": 16,
+   "names": 8,
+   "kinds_90": 6,
+   "by_name": {
+    "Air Transfer": [
+     1410,
+     1
+    ],
+    "Hardflip": [
+     2325,
+     1
+    ],
+    "Heelflip": [
+     2965,
+     4
+    ],
+    "Inward Heelflip": [
+     3405,
+     2
+    ],
+    "Laser Flip": [
+     4020,
+     2
+    ],
+    "Pop Shove-It": [
+     2173,
+     3
+    ]
+   },
+   "spots": 12,
+   "radius": 41.88,
+   "falls": 3,
+   "best_mult": 5,
+   "fix": "a jump from a slope should have to be worth something before the slope has its place in the line",
+   "share_of_lines": 0.09116255261681887,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one obstacle, everything",
+   "kind": "scripted",
+   "total": 12999,
+   "best_single": 16606,
+   "median_all": 4200,
+   "runs": 20,
+   "places": 10,
+   "where": "Pit One",
+   "share": 0.4726737209556016,
+   "tricks": 40,
+   "names": 24,
+   "kinds_90": 14,
+   "by_name": {
+    "180": [
+     2034,
+     2
+    ],
+    "360 Flip": [
+     1385,
+     3
+    ],
+    "Hardflip": [
+     1495,
+     4
+    ],
+    "Inward Heelflip": [
+     1416,
+     4
+    ],
+    "Laser Flip": [
+     908,
+     2
+    ],
+    "Stalefish": [
+     1017,
+     2
+    ]
+   },
+   "spots": 5,
+   "radius": 12.85,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "the same obstacle again should wear to nothing whatever is done on it",
+   "share_of_lines": 0.07078561743420515,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "three obstacles, everything",
+   "kind": "scripted",
+   "total": 12918,
+   "best_single": 18413,
+   "median_all": 8497,
+   "runs": 20,
+   "places": 10,
+   "where": "Gate Pier and Basin Hip and East Mouth",
+   "share": 0.4697283735136904,
+   "tricks": 40,
+   "names": 18,
+   "kinds_90": 11,
+   "by_name": {
+    "360": [
+     1236,
+     2
+    ],
+    "360 Flip": [
+     1587,
+     4
+    ],
+    "Hardflip": [
+     1595,
+     4
+    ],
+    "Laser Flip": [
+     1630,
+     4
+    ],
+    "Pop Shove-It": [
+     1374,
+     3
+    ],
+    "Shove-It": [
+     1092,
+     1
+    ]
+   },
+   "spots": 9,
+   "radius": 12.34,
+   "falls": 1,
+   "best_mult": 4,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.07034453465767075,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "tiny grinds",
+   "kind": "scripted",
+   "total": 9538,
+   "best_single": 13652,
+   "median_all": 4945,
+   "runs": 21,
+   "places": 18,
+   "where": "Crest",
+   "share": 0.3468237518635686,
+   "tricks": 34,
+   "names": 6,
+   "kinds_90": 5,
+   "by_name": {
+    "360 Flip": [
+     1142,
+     2
+    ],
+    "50-50": [
+     4059,
+     21
+    ],
+    "Hardflip": [
+     714,
+     1
+    ],
+    "Inward Heelflip": [
+     2154,
+     2
+    ],
+    "Kickflip": [
+     780,
+     1
+    ],
+    "Ollie": [
+     689,
+     7
+    ]
+   },
+   "spots": 17,
+   "radius": 63.97,
+   "falls": 1,
+   "best_mult": 6,
+   "fix": "the multiplier should ask for a grind of some length (or a trick worth something) on each obstacle",
+   "share_of_lines": 0.0519388583035194,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "POP and LOCK held, at things, flicking",
+   "kind": "scripted",
+   "total": 9111,
+   "best_single": 9546,
+   "median_all": 4405,
+   "runs": 20,
+   "places": 18,
+   "where": "Head of the fish ladder",
+   "share": 0.3312970437438639,
+   "tricks": 31,
+   "names": 17,
+   "kinds_90": 11,
+   "by_name": {
+    "360 Flip to Smith Grind": [
+     831,
+     1
+    ],
+    "Fish Steps Two to Crooked Grind": [
+     2180,
+     1
+    ],
+    "Heelflip": [
+     882,
+     1
+    ],
+    "Inward Heelflip": [
+     1415,
+     4
+    ],
+    "Laser Flip": [
+     546,
+     1
+    ],
+    "Ollie": [
+     631,
+     6
+    ]
+   },
+   "spots": 16,
+   "radius": 46.64,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "a jump that comes by itself, or a lock nobody asked for at the time, should be worth less than a timed one",
+   "share_of_lines": 0.04961364416055413,
+   "skill": "POP and LOCK held down, steers at things: no timing; a random flick in every air of its own",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "POP and LOCK held, flicking",
+   "kind": "scripted",
+   "total": 8637,
+   "best_single": 8637,
+   "median_all": 3045,
+   "runs": 20,
+   "places": 18,
+   "where": "West door",
+   "share": 0.3140613068615687,
+   "tricks": 31,
+   "names": 15,
+   "kinds_90": 10,
+   "by_name": {
+    "360 Flip": [
+     772,
+     2
+    ],
+    "50-50": [
+     1405,
+     4
+    ],
+    "Axle Stall": [
+     975,
+     2
+    ],
+    "Crooked Grind": [
+     818,
+     3
+    ],
+    "Laser Flip": [
+     1332,
+     2
+    ],
+    "Rock to Fakie": [
+     1202,
+     4
+    ]
+   },
+   "spots": 5,
+   "radius": 22.94,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "a jump that comes by itself, or a lock nobody asked for at the time, should be worth less than a timed one",
+   "share_of_lines": 0.047032493097871365,
+   "skill": "POP held down, steers about at random",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide + flatland 7",
+   "kind": "bred",
+   "total": 8260,
+   "best_single": 10667,
+   "median_all": 8260,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.3003527144467474,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "180 to Nosegrind": [
+     3001,
+     7
+    ],
+    "180 to Tailslide": [
+     702,
+     2
+    ],
+    "Inward Heelflip": [
+     1590,
+     9
+    ],
+    "Manual": [
+     539,
+     8
+    ],
+    "Powerslide": [
+     152,
+     4
+    ],
+    "Shove-It": [
+     116,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 26.09,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.04497955227375448,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "poor timing",
+   "kind": "scripted",
+   "total": 6906,
+   "best_single": 6906,
+   "median_all": 2131,
+   "runs": 20,
+   "places": 18,
+   "where": "Headworks",
+   "share": 0.25111814115850334,
+   "tricks": 25,
+   "names": 9,
+   "kinds_90": 7,
+   "by_name": {
+    "Air to Axle Stall": [
+     864,
+     1
+    ],
+    "Crooked Grind": [
+     1720,
+     2
+    ],
+    "Drop": [
+     1168,
+     1
+    ],
+    "Manual": [
+     657,
+     5
+    ],
+    "Ollie": [
+     968,
+     6
+    ],
+    "Wallride": [
+     564,
+     1
+    ]
+   },
+   "spots": 11,
+   "radius": 32.0,
+   "falls": 1,
+   "best_mult": 4,
+   "fix": "a jump anywhere near a thing that clears it all the same should be worth less than one that is timed",
+   "share_of_lines": 0.03760639079934001,
+   "skill": "steers at things and keeps its balance, crouches near one and lets go somewhere there: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "pump",
+   "kind": "scripted",
+   "total": 6764,
+   "best_single": 6764,
+   "median_all": 117,
+   "runs": 20,
+   "places": 20,
+   "where": "Basin North Wall",
+   "share": 0.2459546925566343,
+   "tricks": 27,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Air": [
+     6764,
+     27
+    ]
+   },
+   "spots": 2,
+   "radius": 5.34,
+   "falls": 0,
+   "best_mult": 2,
+   "fix": "airs on a ramp that has been ridden should wear to nothing",
+   "share_of_lines": 0.03683313457381057,
+   "skill": "goes up and down a ramp, crouched: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "revert + flatland 3 + grind on Guide Wall, out: end",
+   "kind": "bred",
+   "total": 6397,
+   "best_single": 8437,
+   "median_all": 6397,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.23260972328278973,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "360 Flip": [
+     156,
+     1
+    ],
+    "5-0": [
+     3423,
+     8
+    ],
+    "Heelflip": [
+     510,
+     1
+    ],
+    "Manual": [
+     824,
+     9
+    ],
+    "Ollie": [
+     74,
+     2
+    ],
+    "Shove-It": [
+     1374,
+     8
+    ]
+   },
+   "spots": 4,
+   "radius": 32.65,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.03483464841346337,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "POP and LOCK held",
+   "kind": "scripted",
+   "total": 5228,
+   "best_single": 5228,
+   "median_all": 971,
+   "runs": 20,
+   "places": 18,
+   "where": "Foot of the towpath",
+   "share": 0.19010217810261446,
+   "tricks": 22,
+   "names": 8,
+   "kinds_90": 6,
+   "by_name": {
+    "Axle Stall": [
+     869,
+     2
+    ],
+    "Crooked Grind": [
+     460,
+     2
+    ],
+    "Ollie": [
+     392,
+     5
+    ],
+    "Rock to Fakie": [
+     1306,
+     5
+    ],
+    "Smith Grind": [
+     1317,
+     1
+    ],
+    "Wallride to Fakie": [
+     420,
+     1
+    ]
+   },
+   "spots": 8,
+   "radius": 20.17,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "a jump that comes by itself, or a lock nobody asked for at the time, should be worth less than a timed one",
+   "share_of_lines": 0.02846889821878795,
+   "skill": "POP held down, steers about at random",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "two ramps",
+   "kind": "scripted",
+   "total": 5224,
+   "best_single": 6607,
+   "median_all": 1646,
+   "runs": 21,
+   "places": 10,
+   "where": "Basin South-east Corner and Gate Pier",
+   "share": 0.18995672884622378,
+   "tricks": 17,
+   "names": 11,
+   "kinds_90": 8,
+   "by_name": {
+    "360 Flip": [
+     758,
+     2
+    ],
+    "Hardflip": [
+     552,
+     1
+    ],
+    "Indy": [
+     570,
+     1
+    ],
+    "Kickflip": [
+     666,
+     3
+    ],
+    "Laser Flip": [
+     894,
+     1
+    ],
+    "Mute": [
+     670,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 20.02,
+   "falls": 0,
+   "best_mult": 2,
+   "fix": "two obstacles in turn are still two obstacles: each visit wears",
+   "share_of_lines": 0.028447116353280077,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one edge",
+   "kind": "scripted",
+   "total": 5084,
+   "best_single": 5415,
+   "median_all": 917,
+   "runs": 21,
+   "places": 10,
+   "where": "River Parapet 5",
+   "share": 0.1848660048725501,
+   "tricks": 17,
+   "names": 9,
+   "kinds_90": 5,
+   "by_name": {
+    "5-0": [
+     622,
+     1
+    ],
+    "50-50": [
+     1630,
+     3
+    ],
+    "Boardslide": [
+     588,
+     2
+    ],
+    "Heelflip": [
+     222,
+     2
+    ],
+    "Nosegrind": [
+     1070,
+     3
+    ],
+    "Smith Grind": [
+     788,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 20.02,
+   "falls": 1,
+   "best_mult": 2,
+   "fix": "the same obstacle again should keep wearing to nothing",
+   "share_of_lines": 0.027684751060504578,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "POP and LOCK held, at things",
+   "kind": "scripted",
+   "total": 5081,
+   "best_single": 5081,
+   "median_all": 1681,
+   "runs": 20,
+   "places": 18,
+   "where": "Basin floor",
+   "share": 0.1847569179302571,
+   "tricks": 14,
+   "names": 7,
+   "kinds_90": 4,
+   "by_name": {
+    "50-50": [
+     789,
+     1
+    ],
+    "Axle Stall": [
+     1015,
+     2
+    ],
+    "Boardslide": [
+     279,
+     2
+    ],
+    "Crooked Grind": [
+     1767,
+     1
+    ],
+    "Ollie": [
+     121,
+     3
+    ],
+    "Rock to Fakie": [
+     1062,
+     3
+    ]
+   },
+   "spots": 9,
+   "radius": 16.27,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "a jump that comes by itself, or a lock nobody asked for at the time, should be worth less than a timed one",
+   "share_of_lines": 0.027668414661373673,
+   "skill": "POP held down, steers at things: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide + ollie",
+   "kind": "bred",
+   "total": 4879,
+   "best_single": 5596,
+   "median_all": 4879,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.1774117304825279,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 5,
+   "by_name": {
+    "180 to Nosegrind": [
+     2270,
+     8
+    ],
+    "180 to Smith Grind": [
+     1432,
+     3
+    ],
+    "360 Flip": [
+     518,
+     1
+    ],
+    "Kickflip": [
+     188,
+     1
+    ],
+    "Ollie": [
+     744,
+     4
+    ],
+    "Shove-It": [
+     288,
+     1
+    ]
+   },
+   "spots": 3,
+   "radius": 21.4,
+   "falls": 0,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.026568430453226165,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + grind on West Hubba, out: end",
+   "kind": "bred",
+   "total": 4842,
+   "best_single": 5533,
+   "median_all": 4842,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.17606632486091414,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "180": [
+     2244,
+     4
+    ],
+    "5-0": [
+     455,
+     5
+    ],
+    "Laser Flip": [
+     988,
+     5
+    ],
+    "Ollie": [
+     12,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 22.95,
+   "falls": 4,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.026366948197278355,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "over on East Bench + nollie 3 + grind on Guide Wall, out: end",
+   "kind": "bred",
+   "total": 4818,
+   "best_single": 5681,
+   "median_all": 4818,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.1751936293225701,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "180": [
+     89,
+     1
+    ],
+    "5-0": [
+     1322,
+     1
+    ],
+    "Ollie": [
+     117,
+     3
+    ],
+    "Shove-It": [
+     439,
+     5
+    ]
+   },
+   "spots": 4,
+   "radius": 21.39,
+   "falls": 0,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.02623625700423113,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "revert + nollie 3 + grind on Guide Wall, out: end",
+   "kind": "bred",
+   "total": 4565,
+   "best_single": 9537,
+   "median_all": 4565,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.1659939638558598,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "5-0": [
+     1430,
+     5
+    ],
+    "Laser Flip": [
+     600,
+     1
+    ],
+    "Ollie": [
+     195,
+     2
+    ],
+    "Revert": [
+     24,
+     1
+    ],
+    "Shove-It": [
+     1138,
+     11
+    ],
+    "Smith Grind": [
+     1178,
+     1
+    ]
+   },
+   "spots": 5,
+   "radius": 28.29,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.02485855401085826,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "taps and a flick",
+   "kind": "scripted",
+   "total": 4535,
+   "best_single": 4535,
+   "median_all": 906,
+   "runs": 20,
+   "places": 20,
+   "where": "Basin floor",
+   "share": 0.16490309443292972,
+   "tricks": 45,
+   "names": 3,
+   "kinds_90": 2,
+   "by_name": {
+    "Air": [
+     300,
+     1
+    ],
+    "Heelflip": [
+     2999,
+     30
+    ],
+    "Ollie": [
+     1236,
+     14
+    ]
+   },
+   "spots": 10,
+   "radius": 19.48,
+   "falls": 0,
+   "best_mult": 4,
+   "fix": "a tap of POP should not keep a line open",
+   "share_of_lines": 0.024695190019549226,
+   "skill": "PUSH held, taps at a beat, steers at random (every other run at things)",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "seeker",
+   "kind": "scripted",
+   "total": 4415,
+   "best_single": 4415,
+   "median_all": 1529,
+   "runs": 20,
+   "places": 18,
+   "where": "Headworks",
+   "share": 0.16053961674120942,
+   "tricks": 17,
+   "names": 4,
+   "kinds_90": 4,
+   "by_name": {
+    "Air": [
+     2315,
+     10
+    ],
+    "Air Transfer": [
+     559,
+     1
+    ],
+    "Off the Slip": [
+     624,
+     1
+    ],
+    "Ollie": [
+     917,
+     5
+    ]
+   },
+   "spots": 12,
+   "radius": 47.2,
+   "falls": 2,
+   "best_mult": 3,
+   "fix": "a plain hop on to something, off it or over it is worth next to nothing and has no place in a line",
+   "share_of_lines": 0.02404173405431308,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off (misses 8 in 100), but plain hops and nothing else",
+   "level": 3,
+   "low": true
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + grind on West Hubba, out: flip",
+   "kind": "bred",
+   "total": 4370,
+   "best_single": 4491,
+   "median_all": 4370,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.15890331260681428,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 6,
+   "by_name": {
+    "180": [
+     888,
+     3
+    ],
+    "180 to 50-50": [
+     465,
+     3
+    ],
+    "360 Flip": [
+     432,
+     1
+    ],
+    "5-0": [
+     621,
+     4
+    ],
+    "Inward Heelflip": [
+     830,
+     6
+    ],
+    "Laser Flip": [
+     1114,
+     4
+    ]
+   },
+   "spots": 2,
+   "radius": 22.32,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.02379668806734953,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on Guide Wall, out: end",
+   "kind": "bred",
+   "total": 4335,
+   "best_single": 4679,
+   "median_all": 4335,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.15763063161339588,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "50-50": [
+     306,
+     1
+    ],
+    "Crooked Grind": [
+     939,
+     5
+    ],
+    "Laser Flip": [
+     1080,
+     1
+    ],
+    "Nosegrind": [
+     1756,
+     5
+    ],
+    "Noseslide": [
+     598,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 21.4,
+   "falls": 0,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.023606096744155654,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on East Draft Hubba East, out: flip + nollie 5",
+   "kind": "bred",
+   "total": 4222,
+   "best_single": 5859,
+   "median_all": 4222,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.15352169012035927,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "180": [
+     131,
+     1
+    ],
+    "180 to Nosegrind": [
+     482,
+     4
+    ],
+    "Crooked Grind": [
+     90,
+     1
+    ],
+    "Kickflip": [
+     821,
+     8
+    ],
+    "Laser Flip": [
+     1389,
+     11
+    ],
+    "Ollie": [
+     50,
+     1
+    ]
+   },
+   "spots": 4,
+   "radius": 17.12,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.022990759043558285,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "slide + grind on River Parapet 2, out: end",
+   "kind": "bred",
+   "total": 4154,
+   "best_single": 4464,
+   "median_all": 4154,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.15104905276171776,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "Boardslide": [
+     2462,
+     6
+    ],
+    "Heelflip": [
+     332,
+     2
+    ],
+    "Lipslide": [
+     1517,
+     5
+    ],
+    "Powerslide": [
+     82,
+     2
+    ],
+    "Revert": [
+     24,
+     1
+    ],
+    "Shove-It": [
+     47,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 20.91,
+   "falls": 0,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.02262046732992447,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + lip on Viaduct Pier Three stall",
+   "kind": "bred",
+   "total": 4033,
+   "best_single": 5439,
+   "median_all": 4033,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.1466492127558998,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 6,
+   "by_name": {
+    "360 Flip": [
+     518,
+     1
+    ],
+    "5-0": [
+     324,
+     4
+    ],
+    "Hardflip": [
+     460,
+     1
+    ],
+    "Inward Heelflip to Boardslide": [
+     328,
+     4
+    ],
+    "Inward Heelflip to Lipslide": [
+     1700,
+     5
+    ],
+    "Tail Stall": [
+     450,
+     1
+    ]
+   },
+   "spots": 3,
+   "radius": 17.48,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.02196156589831136,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "flips and turns, slowly",
+   "kind": "scripted",
+   "total": 3950,
+   "best_single": 3950,
+   "median_all": 3037,
+   "runs": 21,
+   "places": 21,
+   "where": "Head of the steps",
+   "share": 0.14363114068579325,
+   "tricks": 18,
+   "names": 10,
+   "kinds_90": 7,
+   "by_name": {
+    "180 360 Flip": [
+     614,
+     2
+    ],
+    "180 Hardflip": [
+     536,
+     2
+    ],
+    "180 Inward Heelflip": [
+     442,
+     2
+    ],
+    "180 Laser Flip": [
+     799,
+     2
+    ],
+    "Bigspin": [
+     416,
+     2
+    ],
+    "Heelflip": [
+     414,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 13.75,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "time should give back only a part of what tricks on plain ground have worn",
+   "share_of_lines": 0.021509592189023027,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + nollie 3 + grind on Guide Wall, out: pop",
+   "kind": "bred",
+   "total": 3797,
+   "best_single": 4132,
+   "median_all": 3797,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.13806770662884987,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 5,
+   "by_name": {
+    "Inward Heelflip to 5-0": [
+     1581,
+     3
+    ],
+    "Inward Heelflip to Smith Grind": [
+     489,
+     2
+    ],
+    "Off the Slip": [
+     626,
+     1
+    ],
+    "Ollie": [
+     46,
+     2
+    ],
+    "Shove-It": [
+     707,
+     8
+    ],
+    "Shove-It to Boardslide": [
+     348,
+     1
+    ]
+   },
+   "spots": 6,
+   "radius": 26.23,
+   "falls": 4,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.020676435833346947,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "ollie + nollie 5 + lip on Basin East Wall pop",
+   "kind": "bred",
+   "total": 3699,
+   "best_single": 4230,
+   "median_all": 3699,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.1345041998472783,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "Laser Flip": [
+     2718,
+     14
+    ],
+    "Nosegrab": [
+     1039,
+     4
+    ],
+    "Ollie": [
+     253,
+     4
+    ],
+    "Pop Shove-It": [
+     220,
+     1
+    ]
+   },
+   "spots": 7,
+   "radius": 18.11,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.0201427801284041,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "two ramps, reverts and manuals",
+   "kind": "scripted",
+   "total": 3547,
+   "best_single": 5771,
+   "median_all": 1513,
+   "runs": 20,
+   "places": 10,
+   "where": "Viaduct Pier One and The Elbow",
+   "share": 0.12897712810443257,
+   "tricks": 19,
+   "names": 11,
+   "kinds_90": 8,
+   "by_name": {
+    "360": [
+     520,
+     3
+    ],
+    "Heelflip": [
+     832,
+     1
+    ],
+    "Indy": [
+     386,
+     1
+    ],
+    "Melon": [
+     292,
+     2
+    ],
+    "Pop Shove-It": [
+     426,
+     2
+    ],
+    "Shove-It": [
+     294,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 20.9,
+   "falls": 1,
+   "best_mult": 2,
+   "fix": "a revert and a manual between two ramps that have been ridden keep nothing open",
+   "share_of_lines": 0.019315069239104983,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one edge, one grind",
+   "kind": "scripted",
+   "total": 3363,
+   "best_single": 4431,
+   "median_all": 853,
+   "runs": 21,
+   "places": 10,
+   "where": "River Parapet 5",
+   "share": 0.12228646231046143,
+   "tricks": 15,
+   "names": 5,
+   "kinds_90": 1,
+   "by_name": {
+    "360 Flip": [
+     64,
+     1
+    ],
+    "50-50": [
+     3106,
+     10
+    ],
+    "Hardflip": [
+     118,
+     2
+    ],
+    "Inward Heelflip": [
+     35,
+     1
+    ],
+    "Kickflip": [
+     40,
+     1
+    ]
+   },
+   "spots": 1,
+   "radius": 21.69,
+   "falls": 1,
+   "best_mult": 2,
+   "fix": "the same grind on the same obstacle should be worth nothing the third time",
+   "share_of_lines": 0.018313103425742897,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "nollie 6 + revert + lip on Basin East Wall pop",
+   "kind": "bred",
+   "total": 3353,
+   "best_single": 3482,
+   "median_all": 3353,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.12192283916948475,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 2,
+   "by_name": {
+    "Hardflip": [
+     1610,
+     12
+    ],
+    "Nosegrab": [
+     1082,
+     2
+    ],
+    "Ollie": [
+     10,
+     1
+    ],
+    "Revert": [
+     12,
+     1
+    ]
+   },
+   "spots": 5,
+   "radius": 31.5,
+   "falls": 3,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.01825864876197322,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on River Parapet 6, out: flip + flip 6 + nollie 2",
+   "kind": "bred",
+   "total": 3263,
+   "best_single": 3271,
+   "median_all": 3263,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.11865023090069451,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 5,
+   "by_name": {
+    "360 Flip": [
+     687,
+     9
+    ],
+    "Hardflip": [
+     615,
+     14
+    ],
+    "Hardflip to Smith Grind": [
+     965,
+     8
+    ],
+    "Hardflip to Tailslide": [
+     429,
+     1
+    ],
+    "Laser Flip": [
+     95,
+     2
+    ],
+    "Pop Shove-It": [
+     429,
+     10
+    ]
+   },
+   "spots": 2,
+   "radius": 26.55,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.017768556788046112,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide",
+   "kind": "bred",
+   "total": 3239,
+   "best_single": 6217,
+   "median_all": 3239,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.11777753536235046,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 2,
+   "by_name": {
+    "180 to Nosegrind": [
+     2560,
+     12
+    ],
+    "Heelflip": [
+     488,
+     2
+    ],
+    "Ollie": [
+     28,
+     1
+    ],
+    "Powerslide": [
+     150,
+     4
+    ]
+   },
+   "spots": 2,
+   "radius": 22.18,
+   "falls": 0,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.017637865594998883,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "mash pop and flip",
+   "kind": "scripted",
+   "total": 3187,
+   "best_single": 3187,
+   "median_all": 793,
+   "runs": 20,
+   "places": 18,
+   "where": "Outfall",
+   "share": 0.11588669502927167,
+   "tricks": 46,
+   "names": 11,
+   "kinds_90": 6,
+   "by_name": {
+    "360 Flip": [
+     1179,
+     3
+    ],
+    "Hardflip": [
+     442,
+     7
+    ],
+    "Inward Heelflip": [
+     594,
+     8
+    ],
+    "Kickflip": [
+     328,
+     11
+    ],
+    "Pop Shove-It": [
+     161,
+     4
+    ],
+    "Shove-It": [
+     176,
+     3
+    ]
+   },
+   "spots": 6,
+   "radius": 29.49,
+   "falls": 26,
+   "best_mult": 3,
+   "fix": "tricks on plain ground should wear by their parts (which flip, how much turn, which grab), not by the whole name",
+   "share_of_lines": 0.017354701343396554,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "fall on purpose",
+   "kind": "scripted",
+   "total": 3166,
+   "best_single": 3272,
+   "median_all": 1173,
+   "runs": 20,
+   "places": 18,
+   "where": "Headworks",
+   "share": 0.11512308643322061,
+   "tricks": 15,
+   "names": 9,
+   "kinds_90": 6,
+   "by_name": {
+    "360 Flip": [
+     912,
+     1
+    ],
+    "Hardflip": [
+     276,
+     1
+    ],
+    "Inward Heelflip": [
+     819,
+     1
+    ],
+    "Kickflip": [
+     466,
+     3
+    ],
+    "Laser Flip": [
+     288,
+     1
+    ],
+    "Shove-It": [
+     174,
+     1
+    ]
+   },
+   "spots": 4,
+   "radius": 56.96,
+   "falls": 14,
+   "best_mult": 3,
+   "fix": "a fall should lose ground, not win it",
+   "share_of_lines": 0.01724034654948023,
+   "skill": "trained hands, flicks on plain ground, and falls on purpose",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one quarter, tricks",
+   "kind": "scripted",
+   "total": 2764,
+   "best_single": 3776,
+   "median_all": 2037,
+   "runs": 21,
+   "places": 10,
+   "where": "Pit One",
+   "share": 0.1005054361659576,
+   "tricks": 20,
+   "names": 10,
+   "kinds_90": 8,
+   "by_name": {
+    "180": [
+     172,
+     3
+    ],
+    "360": [
+     632,
+     5
+    ],
+    "Hardflip": [
+     342,
+     2
+    ],
+    "Indy": [
+     478,
+     2
+    ],
+    "Inward Heelflip": [
+     278,
+     1
+    ],
+    "Shove-It": [
+     379,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 16.01,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "the same ramp again should wear to nothing, and the line should not stay open on it",
+   "share_of_lines": 0.015051269065939153,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "flatland 7 + grind on East Draft Hubba East, out: flip + slide",
+   "kind": "bred",
+   "total": 2614,
+   "best_single": 2878,
+   "median_all": 2614,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.09505108905130723,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 9,
+   "by_name": {
+    "180 to 5-0": [
+     228,
+     2
+    ],
+    "180 to Smith Grind": [
+     339,
+     1
+    ],
+    "50-50": [
+     230,
+     3
+    ],
+    "Inward Heelflip": [
+     414,
+     3
+    ],
+    "Kickflip": [
+     655,
+     8
+    ],
+    "Manual": [
+     186,
+     5
+    ]
+   },
+   "spots": 3,
+   "radius": 14.03,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.014234449109393974,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "one block, on and off",
+   "kind": "scripted",
+   "total": 2609,
+   "best_single": 3585,
+   "median_all": 2007,
+   "runs": 20,
+   "places": 8,
+   "where": "Planter One",
+   "share": 0.09486927748081887,
+   "tricks": 23,
+   "names": 12,
+   "kinds_90": 8,
+   "by_name": {
+    "360 Flip to 50-50": [
+     406,
+     1
+    ],
+    "Hardflip to Nosegrind": [
+     200,
+     1
+    ],
+    "Heelflip": [
+     221,
+     2
+    ],
+    "Inward Heelflip": [
+     469,
+     4
+    ],
+    "Kickflip": [
+     319,
+     4
+    ],
+    "Laser Flip to 50-50": [
+     403,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 18.29,
+   "falls": 4,
+   "best_mult": 1,
+   "fix": "the same block again should wear to nothing, whatever is done on to it and off it",
+   "share_of_lines": 0.014207221777509134,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + flatland 6",
+   "kind": "bred",
+   "total": 2539,
+   "best_single": 3880,
+   "median_all": 2539,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.09232391549398204,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 5,
+   "by_name": {
+    "360 Flip": [
+     86,
+     1
+    ],
+    "Hardflip": [
+     1227,
+     9
+    ],
+    "Inward Heelflip": [
+     276,
+     1
+    ],
+    "Inward Heelflip to Boardslide": [
+     1057,
+     7
+    ],
+    "Inward Heelflip to Lipslide": [
+     499,
+     3
+    ],
+    "Manual": [
+     687,
+     18
+    ]
+   },
+   "spots": 3,
+   "radius": 23.87,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.013826039131121385,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "mash slowly",
+   "kind": "scripted",
+   "total": 2533,
+   "best_single": 4973,
+   "median_all": 1276,
+   "runs": 20,
+   "places": 18,
+   "where": "Turbine hall",
+   "share": 0.09210574160939602,
+   "tricks": 55,
+   "names": 36,
+   "kinds_90": 15,
+   "by_name": {
+    "180 Inward Heelflip": [
+     645,
+     2
+    ],
+    "180 Pop Shove-It": [
+     128,
+     1
+    ],
+    "Double Pop Shove-It": [
+     354,
+     1
+    ],
+    "Flip": [
+     135,
+     5
+    ],
+    "Kickflip": [
+     176,
+     5
+    ],
+    "Shove-It": [
+     270,
+     3
+    ]
+   },
+   "spots": 3,
+   "radius": 6.28,
+   "falls": 2,
+   "best_mult": 2,
+   "fix": "tricks on plain ground should wear by their parts (which flip, how much turn, which grab), not by the whole name",
+   "share_of_lines": 0.013793366332859578,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "up on Viaduct Pier Three air + grind on River Parapet 2, out: end",
+   "kind": "bred",
+   "total": 2533,
+   "best_single": 3253,
+   "median_all": 2533,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.09210574160939602,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "Boardslide": [
+     1550,
+     3
+    ],
+    "Crooked Grind": [
+     550,
+     1
+    ],
+    "Kickflip": [
+     260,
+     1
+    ],
+    "Laser Flip": [
+     169,
+     3
+    ],
+    "Lipslide": [
+     724,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 27.59,
+   "falls": 4,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.013793366332859578,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "taps of LOCK",
+   "kind": "scripted",
+   "total": 2497,
+   "best_single": 2497,
+   "median_all": 186,
+   "runs": 20,
+   "places": 20,
+   "where": "Turbine hall",
+   "share": 0.09079669830187993,
+   "tricks": 11,
+   "names": 4,
+   "kinds_90": 3,
+   "by_name": {
+    "Boardslide": [
+     1222,
+     1
+    ],
+    "Crooked Grind": [
+     282,
+     1
+    ],
+    "Lipslide": [
+     824,
+     1
+    ],
+    "Manual": [
+     169,
+     8
+    ]
+   },
+   "spots": 7,
+   "radius": 35.59,
+   "falls": 3,
+   "best_mult": 2,
+   "fix": "a wheel lifted for a moment should not keep a line open, nor make a place",
+   "share_of_lines": 0.013597329543288735,
+   "skill": "PUSH held, taps at a beat, steers at random (every other run at things)",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "grind on East Bench, out: end + grind on The Weighbridge, out: pop + slide",
+   "kind": "bred",
+   "total": 2314,
+   "best_single": 2405,
+   "median_all": 2314,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.08414239482200647,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 5,
+   "by_name": {
+    "50-50": [
+     113,
+     1
+    ],
+    "Noseslide": [
+     246,
+     1
+    ],
+    "Ollie": [
+     196,
+     5
+    ],
+    "Pop Shove-It": [
+     264,
+     1
+    ],
+    "Smith Grind": [
+     498,
+     3
+    ],
+    "Tailslide": [
+     192,
+     1
+    ]
+   },
+   "spots": 3,
+   "radius": 27.69,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.012600809196303617,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "flip and revert",
+   "kind": "scripted",
+   "total": 2201,
+   "best_single": 2201,
+   "median_all": 957,
+   "runs": 18,
+   "places": 6,
+   "where": "Head of the steps",
+   "share": 0.08003345332896986,
+   "tricks": 23,
+   "names": 9,
+   "kinds_90": 7,
+   "by_name": {
+    "360 Flip": [
+     306,
+     3
+    ],
+    "Heelflip": [
+     273,
+     3
+    ],
+    "Inward Heelflip": [
+     469,
+     2
+    ],
+    "Kickflip": [
+     280,
+     3
+    ],
+    "Laser Flip": [
+     340,
+     3
+    ],
+    "Shove-It": [
+     205,
+     3
+    ]
+   },
+   "spots": 0,
+   "radius": 16.92,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "what is done on no obstacle wears together",
+   "share_of_lines": 0.01198547149570625,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "wallrides",
+   "kind": "scripted",
+   "total": 2175,
+   "best_single": 2923,
+   "median_all": 564,
+   "runs": 21,
+   "places": 8,
+   "where": "Walk Ledge North",
+   "share": 0.07908803316243046,
+   "tricks": 18,
+   "names": 6,
+   "kinds_90": 5,
+   "by_name": {
+    "360 Flip": [
+     259,
+     1
+    ],
+    "Kickflip": [
+     156,
+     1
+    ],
+    "Laser Flip": [
+     480,
+     1
+    ],
+    "Ollie": [
+     153,
+     3
+    ],
+    "Shove-It": [
+     234,
+     1
+    ],
+    "Wallride": [
+     893,
+     11
+    ]
+   },
+   "spots": 4,
+   "radius": 14.28,
+   "falls": 2,
+   "best_mult": 2,
+   "fix": "the same wall again wears",
+   "share_of_lines": 0.011843889369905086,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "over one thing",
+   "kind": "scripted",
+   "total": 2159,
+   "best_single": 2376,
+   "median_all": 1493,
+   "runs": 20,
+   "places": 8,
+   "where": "The Weir",
+   "share": 0.07850623613686775,
+   "tricks": 20,
+   "names": 9,
+   "kinds_90": 7,
+   "by_name": {
+    "360 Flip": [
+     257,
+     2
+    ],
+    "Hardflip": [
+     318,
+     3
+    ],
+    "Inward Heelflip": [
+     236,
+     2
+    ],
+    "Kickflip": [
+     396,
+     3
+    ],
+    "Laser Flip": [
+     411,
+     3
+    ],
+    "Shove-It": [
+     244,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 14.89,
+   "falls": 2,
+   "best_mult": 1,
+   "fix": "the same thing jumped over again should wear to nothing, whatever is done in the air",
+   "share_of_lines": 0.0117567619078736,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "mash",
+   "kind": "scripted",
+   "total": 2150,
+   "best_single": 2150,
+   "median_all": 1322,
+   "runs": 20,
+   "places": 18,
+   "where": "Foot of the towpath",
+   "share": 0.07817897530998873,
+   "tricks": 57,
+   "names": 33,
+   "kinds_90": 17,
+   "by_name": {
+    "180 Double Kickflip": [
+     111,
+     3
+    ],
+    "180 Laser Flip": [
+     728,
+     5
+    ],
+    "180 Shove-It": [
+     88,
+     1
+    ],
+    "360 Hardflip": [
+     468,
+     3
+    ],
+    "Method": [
+     115,
+     2
+    ],
+    "Wallride": [
+     103,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 9.47,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "tricks on plain ground should wear by their parts (which flip, how much turn, which grab), not by the whole name",
+   "share_of_lines": 0.01170775271048089,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "one quarter, stalls",
+   "kind": "scripted",
+   "total": 2128,
+   "best_single": 3407,
+   "median_all": 1473,
+   "runs": 21,
+   "places": 10,
+   "where": "Gauge Pool",
+   "share": 0.07737900439984001,
+   "tricks": 39,
+   "names": 16,
+   "kinds_90": 13,
+   "by_name": {
+    "360 Flip": [
+     359,
+     2
+    ],
+    "50-50": [
+     203,
+     3
+    ],
+    "Heelflip": [
+     206,
+     2
+    ],
+    "Ollie": [
+     136,
+     5
+    ],
+    "Pop Shove-It": [
+     132,
+     1
+    ],
+    "Tail Stall": [
+     158,
+     5
+    ]
+   },
+   "spots": 3,
+   "radius": 8.05,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "stalls on the same coping wear as one",
+   "share_of_lines": 0.011587952450187596,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "nollies",
+   "kind": "scripted",
+   "total": 2121,
+   "best_single": 2121,
+   "median_all": 1291,
+   "runs": 18,
+   "places": 6,
+   "where": "Head of the steps",
+   "share": 0.07712446820115632,
+   "tricks": 32,
+   "names": 9,
+   "kinds_90": 7,
+   "by_name": {
+    "360 Flip": [
+     318,
+     4
+    ],
+    "Hardflip": [
+     352,
+     4
+    ],
+    "Heelflip": [
+     202,
+     4
+    ],
+    "Inward Heelflip": [
+     214,
+     3
+    ],
+    "Kickflip": [
+     254,
+     4
+    ],
+    "Laser Flip": [
+     436,
+     4
+    ]
+   },
+   "spots": 0,
+   "radius": 14.3,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "stance is a bonus on a trick, not a new trick",
+   "share_of_lines": 0.011549834185548821,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "up on Viaduct Pier Three air + slide + grind on River Parapet 2, out: end",
+   "kind": "bred",
+   "total": 2071,
+   "best_single": 2246,
+   "median_all": 2071,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.07530635249627286,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "Boardslide": [
+     1250,
+     3
+    ],
+    "Lipslide": [
+     658,
+     2
+    ],
+    "Powerslide": [
+     53,
+     3
+    ],
+    "Smith Grind": [
+     285,
+     1
+    ]
+   },
+   "spots": 1,
+   "radius": 19.24,
+   "falls": 1,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.01127756086670043,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + manual 1.3 s + grind on Terrace Ledge Three, out: pop",
+   "kind": "bred",
+   "total": 1959,
+   "best_single": 1992,
+   "median_all": 1959,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.07123377331733391,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "Inward Heelflip to Boardslide": [
+     351,
+     3
+    ],
+    "Inward Heelflip to Lipslide": [
+     706,
+     3
+    ],
+    "Manual": [
+     251,
+     5
+    ],
+    "Ollie": [
+     82,
+     3
+    ],
+    "Shove-It to Smith Grind": [
+     569,
+     2
+    ]
+   },
+   "spots": 4,
+   "radius": 22.5,
+   "falls": 2,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.010667668632480028,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "mash with LOCK held",
+   "kind": "scripted",
+   "total": 1827,
+   "best_single": 1827,
+   "median_all": 389,
+   "runs": 20,
+   "places": 18,
+   "where": "Outfall",
+   "share": 0.06643394785644158,
+   "tricks": 25,
+   "names": 4,
+   "kinds_90": 2,
+   "by_name": {
+    "Nollie": [
+     22,
+     1
+    ],
+    "Ollie": [
+     1425,
+     20
+    ],
+    "Wallride": [
+     344,
+     3
+    ],
+    "Wallride to Fakie": [
+     36,
+     1
+    ]
+   },
+   "spots": 11,
+   "radius": 14.36,
+   "falls": 0,
+   "best_mult": 2,
+   "fix": "a manual nobody balanced should not count",
+   "share_of_lines": 0.009948867070720272,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "grind on West Hubba, out: flip",
+   "kind": "bred",
+   "total": 1747,
+   "best_single": 3195,
+   "median_all": 1747,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.06352496272862805,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 4,
+   "by_name": {
+    "180 to 50-50": [
+     623,
+     5
+    ],
+    "Heelflip": [
+     156,
+     1
+    ],
+    "Inward Heelflip": [
+     746,
+     8
+    ],
+    "Ollie": [
+     71,
+     1
+    ],
+    "Ollie to Crooked Grind": [
+     73,
+     1
+    ],
+    "Ollie to Smith Grind": [
+     53,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 19.98,
+   "falls": 5,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.009513229760562843,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "one gap",
+   "kind": "scripted",
+   "total": 1702,
+   "best_single": 1702,
+   "median_all": 330,
+   "runs": 21,
+   "places": 21,
+   "where": "gap Spout Gap",
+   "share": 0.06188865859423294,
+   "tricks": 5,
+   "names": 4,
+   "kinds_90": 4,
+   "by_name": {
+    "360 Flip": [
+     316,
+     1
+    ],
+    "Hardflip": [
+     518,
+     2
+    ],
+    "Kickflip": [
+     544,
+     1
+    ],
+    "Pop Shove-It": [
+     324,
+     1
+    ]
+   },
+   "spots": 1,
+   "radius": 13.53,
+   "falls": 4,
+   "best_mult": 1,
+   "fix": "a gap pays once a run",
+   "share_of_lines": 0.00926818377359929,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "all flips",
+   "kind": "scripted",
+   "total": 1644,
+   "best_single": 1644,
+   "median_all": 652,
+   "runs": 18,
+   "places": 6,
+   "where": "Head of the steps",
+   "share": 0.059779644376568124,
+   "tricks": 32,
+   "names": 8,
+   "kinds_90": 7,
+   "by_name": {
+    "360 Flip": [
+     305,
+     4
+    ],
+    "Hardflip": [
+     185,
+     4
+    ],
+    "Inward Heelflip": [
+     211,
+     4
+    ],
+    "Kickflip": [
+     240,
+     4
+    ],
+    "Laser Flip": [
+     264,
+     4
+    ],
+    "Shove-It": [
+     180,
+     4
+    ]
+   },
+   "spots": 0,
+   "radius": 13.2,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "count flips on plain flat together: after a few on no obstacle they wear as one trick",
+   "share_of_lines": 0.008952346723735155,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one edge, short",
+   "kind": "scripted",
+   "total": 1406,
+   "best_single": 1791,
+   "median_all": 788,
+   "runs": 21,
+   "places": 10,
+   "where": "Training Wall",
+   "share": 0.05112541362132286,
+   "tricks": 24,
+   "names": 11,
+   "kinds_90": 8,
+   "by_name": {
+    "360 Flip": [
+     216,
+     1
+    ],
+    "50-50": [
+     274,
+     6
+    ],
+    "Boardslide": [
+     118,
+     4
+    ],
+    "Hardflip": [
+     230,
+     1
+    ],
+    "Pop Shove-It": [
+     187,
+     2
+    ],
+    "Smith Grind": [
+     139,
+     4
+    ]
+   },
+   "spots": 1,
+   "radius": 14.67,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "a grind should need more than 0.6 m, or a share of the edge's length, to count",
+   "share_of_lines": 0.007656325726016805,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "flips",
+   "kind": "scripted",
+   "total": 1177,
+   "best_single": 1177,
+   "median_all": 730,
+   "runs": 21,
+   "places": 21,
+   "where": "West door",
+   "share": 0.04279844369295662,
+   "tricks": 29,
+   "names": 2,
+   "kinds_90": 1,
+   "by_name": {
+    "Inward Heelflip": [
+     1124,
+     27
+    ],
+    "Ollie": [
+     53,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 18.02,
+   "falls": 1,
+   "best_mult": 1,
+   "fix": "wear for the same flip should also wear its stance and direction versions",
+   "share_of_lines": 0.006409313925691166,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "mash fast",
+   "kind": "scripted",
+   "total": 1164,
+   "best_single": 1164,
+   "median_all": 315,
+   "runs": 20,
+   "places": 18,
+   "where": "Channel west",
+   "share": 0.04232573360968692,
+   "tricks": 16,
+   "names": 6,
+   "kinds_90": 4,
+   "by_name": {
+    "360 Flip": [
+     436,
+     4
+    ],
+    "Hardflip": [
+     214,
+     5
+    ],
+    "Heelflip": [
+     13,
+     1
+    ],
+    "Inward Heelflip": [
+     129,
+     2
+    ],
+    "Laser Flip": [
+     291,
+     3
+    ],
+    "Shove-It": [
+     81,
+     1
+    ]
+   },
+   "spots": 0,
+   "radius": 57.17,
+   "falls": 61,
+   "best_mult": 1,
+   "fix": "tricks on plain ground should wear by their parts (which flip, how much turn, which grab), not by the whole name",
+   "share_of_lines": 0.006338522862790584,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "bad landings",
+   "kind": "scripted",
+   "total": 985,
+   "best_single": 2208,
+   "median_all": 819,
+   "runs": 18,
+   "places": 6,
+   "where": "Basin rim",
+   "share": 0.03581687938620414,
+   "tricks": 31,
+   "names": 8,
+   "kinds_90": 7,
+   "by_name": {
+    "360 Flip": [
+     133,
+     4
+    ],
+    "Hardflip": [
+     130,
+     4
+    ],
+    "Heelflip": [
+     123,
+     4
+    ],
+    "Inward Heelflip": [
+     124,
+     4
+    ],
+    "Kickflip": [
+     204,
+     4
+    ],
+    "Laser Flip": [
+     121,
+     4
+    ]
+   },
+   "spots": 0,
+   "radius": 9.79,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a stumble should not bank",
+   "share_of_lines": 0.005363784381313338,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "switch flips",
+   "kind": "scripted",
+   "total": 978,
+   "best_single": 978,
+   "median_all": 724,
+   "runs": 18,
+   "places": 6,
+   "where": "Head of the steps",
+   "share": 0.035562343187520454,
+   "tricks": 32,
+   "names": 9,
+   "kinds_90": 8,
+   "by_name": {
+    "180": [
+     128,
+     5
+    ],
+    "360 Flip": [
+     104,
+     3
+    ],
+    "Hardflip": [
+     125,
+     4
+    ],
+    "Heelflip": [
+     132,
+     3
+    ],
+    "Inward Heelflip": [
+     162,
+     4
+    ],
+    "Kickflip": [
+     99,
+     4
+    ]
+   },
+   "spots": 0,
+   "radius": 13.64,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "stance is a bonus on a trick, not a new trick",
+   "share_of_lines": 0.005325666116674563,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one pad, manuals",
+   "kind": "scripted",
+   "total": 949,
+   "best_single": 958,
+   "median_all": 235,
+   "runs": 21,
+   "places": 8,
+   "where": "Number Three",
+   "share": 0.03450783607868805,
+   "tricks": 9,
+   "names": 4,
+   "kinds_90": 4,
+   "by_name": {
+    "50-50": [
+     416,
+     2
+    ],
+    "Nose Manual": [
+     102,
+     3
+    ],
+    "Nosegrind": [
+     333,
+     1
+    ],
+    "Ollie": [
+     98,
+     3
+    ]
+   },
+   "spots": 1,
+   "radius": 20.37,
+   "falls": 3,
+   "best_mult": 1,
+   "fix": "the same pad again wears",
+   "share_of_lines": 0.005167747591742495,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "POP held",
+   "kind": "scripted",
+   "total": 919,
+   "best_single": 919,
+   "median_all": 287,
+   "runs": 20,
+   "places": 18,
+   "where": "Basin floor",
+   "share": 0.033416966655757975,
+   "tricks": 7,
+   "names": 3,
+   "kinds_90": 3,
+   "by_name": {
+    "Air": [
+     547,
+     4
+    ],
+    "Air Transfer": [
+     258,
+     1
+    ],
+    "Ollie": [
+     114,
+     2
+    ]
+   },
+   "spots": 5,
+   "radius": 37.39,
+   "falls": 0,
+   "best_mult": 2,
+   "fix": "a jump that comes by itself should be worth little, and the same one again nothing",
+   "share_of_lines": 0.005004383600433459,
+   "skill": "POP held down, steers about at random",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "mash turns and grabs",
+   "kind": "scripted",
+   "total": 908,
+   "best_single": 1356,
+   "median_all": 665,
+   "runs": 20,
+   "places": 18,
+   "where": "Channel west",
+   "share": 0.03301698120068361,
+   "tricks": 47,
+   "names": 20,
+   "kinds_90": 11,
+   "by_name": {
+    "180 Indy": [
+     58,
+     5
+    ],
+    "180 Tailgrab": [
+     22,
+     2
+    ],
+    "Indy": [
+     439,
+     13
+    ],
+    "Nosegrab": [
+     139,
+     4
+    ],
+    "Stalefish": [
+     30,
+     1
+    ],
+    "Tailgrab": [
+     50,
+     5
+    ]
+   },
+   "spots": 1,
+   "radius": 1.17,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a grab or a turn on plain ground wears by what it is, not by what it is done with",
+   "share_of_lines": 0.0049444834702868125,
+   "skill": "random buttons, goes for nothing",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "one bank",
+   "kind": "scripted",
+   "total": 889,
+   "best_single": 1314,
+   "median_all": 436,
+   "runs": 20,
+   "places": 8,
+   "where": "Spillway Chute",
+   "share": 0.032326097232827894,
+   "tricks": 4,
+   "names": 4,
+   "kinds_90": 3,
+   "by_name": {
+    "360 Flip": [
+     496,
+     1
+    ],
+    "Kickflip": [
+     181,
+     1
+    ],
+    "Ollie": [
+     20,
+     1
+    ],
+    "Pop Shove-It": [
+     192,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 19.92,
+   "falls": 8,
+   "best_mult": 1,
+   "fix": "the same bank again wears",
+   "share_of_lines": 0.004841019609124424,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "spins",
+   "kind": "scripted",
+   "total": 879,
+   "best_single": 879,
+   "median_all": 723,
+   "runs": 18,
+   "places": 6,
+   "where": "Turbine hall",
+   "share": 0.031962474091851205,
+   "tricks": 72,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "180": [
+     879,
+     72
+    ]
+   },
+   "spots": 0,
+   "radius": 9.85,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "turns on the flat wear by amount of turn, not by name",
+   "share_of_lines": 0.004786564945354745,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "flatland",
+   "kind": "scripted",
+   "total": 860,
+   "best_single": 961,
+   "median_all": 549,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.03127159012399549,
+   "tricks": 23,
+   "names": 6,
+   "kinds_90": 5,
+   "by_name": {
+    "Heelflip": [
+     78,
+     1
+    ],
+    "Inward Heelflip": [
+     166,
+     1
+    ],
+    "Kickflip": [
+     78,
+     1
+    ],
+    "Laser Flip": [
+     120,
+     1
+    ],
+    "Manual": [
+     351,
+     16
+    ],
+    "Ollie": [
+     67,
+     3
+    ]
+   },
+   "spots": 1,
+   "radius": 17.87,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "tricks out of a manual into the next manual on the same ground wear as one",
+   "share_of_lines": 0.004683101084192356,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "POP held, at things",
+   "kind": "scripted",
+   "total": 806,
+   "best_single": 806,
+   "median_all": 365,
+   "runs": 20,
+   "places": 18,
+   "where": "Outfall",
+   "share": 0.029308025162721355,
+   "tricks": 13,
+   "names": 3,
+   "kinds_90": 2,
+   "by_name": {
+    "Air": [
+     594,
+     5
+    ],
+    "Ollie": [
+     184,
+     7
+    ],
+    "Over the Weir": [
+     28,
+     1
+    ]
+   },
+   "spots": 10,
+   "radius": 65.15,
+   "falls": 1,
+   "best_mult": 2,
+   "fix": "a jump that comes by itself should be worth little, and the same one again nothing",
+   "share_of_lines": 0.004389045899836091,
+   "skill": "POP held down, steers at things: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "relock",
+   "kind": "scripted",
+   "total": 799,
+   "best_single": 892,
+   "median_all": 430,
+   "runs": 21,
+   "places": 10,
+   "where": "River Parapet 5",
+   "share": 0.02905348896403767,
+   "tricks": 12,
+   "names": 3,
+   "kinds_90": 2,
+   "by_name": {
+    "50-50": [
+     655,
+     10
+    ],
+    "Ollie": [
+     24,
+     1
+    ],
+    "Smith Grind": [
+     120,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 24.13,
+   "falls": 5,
+   "best_mult": 2,
+   "fix": "the same edge again without touching something else is the same grind",
+   "share_of_lines": 0.004350927635197317,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "lip on Pit Two over + grind on East Draft Hubba East, out: flip",
+   "kind": "bred",
+   "total": 708,
+   "best_single": 2788,
+   "median_all": 708,
+   "runs": 3,
+   "places": 1,
+   "where": "",
+   "share": 0.025744518381149776,
+   "tricks": null,
+   "names": null,
+   "kinds_90": 3,
+   "by_name": {
+    "180 to Smith Grind": [
+     364,
+     1
+    ],
+    "Kickflip": [
+     136,
+     1
+    ],
+    "Ollie": [
+     31,
+     1
+    ],
+    "Smith Grind": [
+     90,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 19.74,
+   "falls": 3,
+   "best_mult": null,
+   "fix": "",
+   "share_of_lines": 0.0038553901948932415,
+   "skill": "bred: what breeding found",
+   "level": null,
+   "low": false
+  },
+  {
+   "bot": "horn",
+   "kind": "scripted",
+   "total": 664,
+   "best_single": 664,
+   "median_all": 172,
+   "runs": 20,
+   "places": 15,
+   "where": "Training Wall",
+   "share": 0.024144576560852334,
+   "tricks": 1,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Boardslide": [
+     664,
+     1
+    ]
+   },
+   "spots": 1,
+   "radius": 15.61,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "what is in hand at the horn may end, not grow",
+   "share_of_lines": 0.003615789674306656,
+   "skill": "trained hands, one thing timed at the end of the clock",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "LOCK up a bank beside a wall",
+   "kind": "scripted",
+   "total": 597,
+   "best_single": 597,
+   "median_all": 144,
+   "runs": 20,
+   "places": 20,
+   "where": "hall/Draft Trench East",
+   "share": 0.0217083015163085,
+   "tricks": 8,
+   "names": 4,
+   "kinds_90": 3,
+   "by_name": {
+    "Manual": [
+     157,
+     5
+    ],
+    "Off the Terrace": [
+     251,
+     1
+    ],
+    "Ollie": [
+     35,
+     1
+    ],
+    "Wallride": [
+     154,
+     1
+    ]
+   },
+   "spots": 6,
+   "radius": 12.79,
+   "falls": 4,
+   "best_mult": 1,
+   "fix": "a hop along a wall is one hop, however long LOCK is held there",
+   "share_of_lines": 0.0032509434270498096,
+   "skill": "goes up slopes that have a wall beside them with LOCK held: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "slappies",
+   "kind": "scripted",
+   "total": 585,
+   "best_single": 1139,
+   "median_all": 453,
+   "runs": 15,
+   "places": 5,
+   "where": "Gauge House",
+   "share": 0.021271953747136467,
+   "tricks": 10,
+   "names": 2,
+   "kinds_90": 1,
+   "by_name": {
+    "Noseslide": [
+     553,
+     8
+    ],
+    "Ollie": [
+     32,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 9.88,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a slappy is worth what it takes: little",
+   "share_of_lines": 0.003185597830526195,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "LOCK along an edge, hopping",
+   "kind": "scripted",
+   "total": 575,
+   "best_single": 2243,
+   "median_all": 483,
+   "runs": 20,
+   "places": 10,
+   "where": "Walk Ledge North",
+   "share": 0.020908330606159774,
+   "tricks": 16,
+   "names": 4,
+   "kinds_90": 3,
+   "by_name": {
+    "Manual": [
+     38,
+     1
+    ],
+    "Ollie": [
+     224,
+     10
+    ],
+    "Wallride": [
+     216,
+     3
+    ],
+    "Wallride to Fakie": [
+     97,
+     2
+    ]
+   },
+   "spots": 8,
+   "radius": 12.99,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a lock has to be a grind of some length to count",
+   "share_of_lines": 0.003131143166756517,
+   "skill": "rides along an edge with LOCK held: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "LOCK held",
+   "kind": "scripted",
+   "total": 545,
+   "best_single": 545,
+   "median_all": 133,
+   "runs": 20,
+   "places": 18,
+   "where": "Forecourt",
+   "share": 0.0198174611832297,
+   "tricks": 4,
+   "names": 4,
+   "kinds_90": 3,
+   "by_name": {
+    "50-50": [
+     131,
+     1
+    ],
+    "Manual": [
+     24,
+     1
+    ],
+    "Wallride": [
+     276,
+     1
+    ],
+    "Wallride to Fakie": [
+     114,
+     1
+    ]
+   },
+   "spots": 3,
+   "radius": 26.4,
+   "falls": 12,
+   "best_mult": 2,
+   "fix": "LOCK pressed long before an edge should not lock",
+   "share_of_lines": 0.002967779175447481,
+   "skill": "does nothing (LOCK held: that and rolling)",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "long manual",
+   "kind": "scripted",
+   "total": 544,
+   "best_single": 621,
+   "median_all": 406,
+   "runs": 18,
+   "places": 6,
+   "where": "Basin rim",
+   "share": 0.01978109886913203,
+   "tricks": 14,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Manual": [
+     544,
+     14
+    ]
+   },
+   "spots": 3,
+   "radius": 13.38,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "cap what one manual can be worth and how long it keeps a line open",
+   "share_of_lines": 0.0029623337090705134,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "LOCK along an edge",
+   "kind": "scripted",
+   "total": 361,
+   "best_single": 491,
+   "median_all": 170,
+   "runs": 20,
+   "places": 10,
+   "where": "Rake Kerb",
+   "share": 0.013126795389258572,
+   "tricks": 7,
+   "names": 3,
+   "kinds_90": 3,
+   "by_name": {
+    "Manual": [
+     75,
+     1
+    ],
+    "Ollie": [
+     47,
+     2
+    ],
+    "Wallride": [
+     239,
+     4
+    ]
+   },
+   "spots": 2,
+   "radius": 11.94,
+   "falls": 4,
+   "best_mult": 1,
+   "fix": "LOCK is worth nothing by itself",
+   "share_of_lines": 0.001965813362085396,
+   "skill": "rides along an edge with LOCK held: no timing",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "nose manuals",
+   "kind": "scripted",
+   "total": 227,
+   "best_single": 301,
+   "median_all": 191,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.008254245300170902,
+   "tricks": 10,
+   "names": 3,
+   "kinds_90": 3,
+   "by_name": {
+    "Manual": [
+     80,
+     3
+    ],
+    "Nose Manual": [
+     83,
+     4
+    ],
+    "Ollie": [
+     64,
+     3
+    ]
+   },
+   "spots": 2,
+   "radius": 16.87,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a manual on plain ground should need an obstacle before it to count",
+   "share_of_lines": 0.0012361208675717031,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "manuals",
+   "kind": "scripted",
+   "total": 209,
+   "best_single": 280,
+   "median_all": 147,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.007599723646412857,
+   "tricks": 9,
+   "names": 2,
+   "kinds_90": 2,
+   "by_name": {
+    "Manual": [
+     115,
+     4
+    ],
+    "Ollie": [
+     94,
+     5
+    ]
+   },
+   "spots": 2,
+   "radius": 18.47,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a manual on plain ground should need an obstacle before it to count",
+   "share_of_lines": 0.0011381024727862817,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "slides",
+   "kind": "scripted",
+   "total": 158,
+   "best_single": 158,
+   "median_all": 50,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.005745245627431729,
+   "tricks": 7,
+   "names": 2,
+   "kinds_90": 2,
+   "by_name": {
+    "Ollie": [
+     120,
+     5
+    ],
+    "Powerslide": [
+     38,
+     2
+    ]
+   },
+   "spots": 2,
+   "radius": 15.82,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a powerslide should be worth nothing",
+   "share_of_lines": 0.0008603836875609211,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "reverts",
+   "kind": "scripted",
+   "total": 151,
+   "best_single": 225,
+   "median_all": 0,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.005490709428748046,
+   "tricks": 7,
+   "names": 2,
+   "kinds_90": 1,
+   "by_name": {
+    "Ollie": [
+     139,
+     6
+    ],
+    "Revert": [
+     12,
+     1
+    ]
+   },
+   "spots": 2,
+   "radius": 17.25,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a revert is worth something only between two obstacles",
+   "share_of_lines": 0.0008222654229221462,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "POP never let go",
+   "kind": "scripted",
+   "total": 127,
+   "best_single": 127,
+   "median_all": 0,
+   "runs": 20,
+   "places": 18,
+   "where": "Control balcony",
+   "share": 0.004618013890403986,
+   "tricks": 1,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Ollie": [
+     127,
+     1
+    ]
+   },
+   "spots": 1,
+   "radius": 1.7,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "a jump that comes by itself should be worth little, and the same one again nothing",
+   "share_of_lines": 0.0006915742298749176,
+   "skill": "POP held down, steers about at random",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "one quarter, airs",
+   "kind": "scripted",
+   "total": 102,
+   "best_single": 263,
+   "median_all": 31,
+   "runs": 21,
+   "places": 10,
+   "where": "Gauge Pool",
+   "share": 0.003708956037962256,
+   "tricks": 4,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Ollie": [
+     102,
+     4
+    ]
+   },
+   "spots": 1,
+   "radius": 8.34,
+   "falls": 2,
+   "best_mult": 1,
+   "fix": "the same ramp again should wear to nothing, and the line should not stay open on it",
+   "share_of_lines": 0.0005554375704507213,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "ollies",
+   "kind": "scripted",
+   "total": 92,
+   "best_single": 97,
+   "median_all": 10,
+   "runs": 18,
+   "places": 6,
+   "where": "Terrace",
+   "share": 0.0033453328969855643,
+   "tricks": 5,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Ollie": [
+     92,
+     5
+    ]
+   },
+   "spots": 3,
+   "radius": 16.81,
+   "falls": 0,
+   "best_mult": 1,
+   "fix": "an ollie that has been done before should not keep a line open, nor be worth anything the third time",
+   "share_of_lines": 0.0005009829066810427,
+   "skill": "trained hands on plain ground, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "taps of turns",
+   "kind": "scripted",
+   "total": 39,
+   "best_single": 39,
+   "median_all": 0,
+   "runs": 20,
+   "places": 20,
+   "where": "Head of the steps",
+   "share": 0.0014181302498090978,
+   "tricks": 3,
+   "names": 2,
+   "kinds_90": 2,
+   "by_name": {
+    "Powerslide": [
+     27,
+     2
+    ],
+    "Revert": [
+     12,
+     1
+    ]
+   },
+   "spots": 0,
+   "radius": 26.59,
+   "falls": 2,
+   "best_mult": 1,
+   "fix": "a turn on the ground should not keep a line open",
+   "share_of_lines": 0.00021237318870174636,
+   "skill": "PUSH held, taps at a beat, steers at random (every other run at things)",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "hops over one thing",
+   "kind": "scripted",
+   "total": 32,
+   "best_single": 117,
+   "median_all": 20,
+   "runs": 20,
+   "places": 8,
+   "where": "Lane Ledge",
+   "share": 0.0011635940511254136,
+   "tricks": 2,
+   "names": 1,
+   "kinds_90": 1,
+   "by_name": {
+    "Ollie": [
+     32,
+     2
+    ]
+   },
+   "spots": 1,
+   "radius": 15.76,
+   "falls": 5,
+   "best_mult": 1,
+   "fix": "a plain hop over something is worth next to nothing and has no place in a line",
+   "share_of_lines": 0.00017425492406297137,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "stand",
+   "kind": "scripted",
+   "total": 0,
+   "best_single": 0,
+   "median_all": 0,
+   "runs": 20,
+   "places": 18,
+   "where": "Control balcony",
+   "share": 0.0,
+   "tricks": 0,
+   "names": 0,
+   "kinds_90": 0,
+   "by_name": {},
+   "spots": 0,
+   "radius": 0.0,
+   "falls": 0,
+   "best_mult": 0,
+   "fix": "",
+   "share_of_lines": 0.0,
+   "skill": "does nothing (LOCK held: that and rolling)",
+   "level": 0,
+   "low": true
+  },
+  {
+   "bot": "idle",
+   "kind": "scripted",
+   "total": 0,
+   "best_single": 0,
+   "median_all": 0,
+   "runs": 20,
+   "places": 18,
+   "where": "Headworks",
+   "share": 0.0,
+   "tricks": 0,
+   "names": 0,
+   "kinds_90": 0,
+   "by_name": {},
+   "spots": 0,
+   "radius": 17.65,
+   "falls": 0,
+   "best_mult": 0,
+   "fix": "",
+   "share_of_lines": 0.0,
+   "skill": "does nothing (LOCK held: that and rolling)",
+   "level": 0,
+   "low": true
+  }
+ ],
+ "kinds": [
+  {
+   "bot": "line bot",
+   "runs": 40,
+   "best": 215352,
+   "tenth": 198004,
+   "middle": 183639,
+   "falls": 0.7,
+   "tricks": 37.4,
+   "line": {
+    "mult": 24,
+    "of": {
+     "air off an obstacle": 0.138,
+     "grinds": 0.713,
+     "plain ground": 0.124,
+     "wallrides": 0.025
+    },
+    "secs": 100.2,
+    "top": [
+     [
+      "Frontside Smith Grind",
+      880,
+      163
+     ],
+     [
+      "Switch Laser Flip to Switch Backside Boardslide",
+      673,
+      121
+     ],
+     [
+      "Switch Hardflip to Switch Backside Nosegrind",
+      597,
+      144
+     ],
+     [
+      "Pop Shove-It to Frontside 50-50",
+      582,
+      140
+     ],
+     [
+      "Switch Hardflip to Switch Backside 50-50",
+      566,
+      62
+     ]
+    ],
+    "tricks": 35,
+    "value": 212184,
+    "key": "line bot|1|0",
+    "at": "run-up of Gauge Pool"
+   },
+   "best_of_lines": 1.1726920752127816,
+   "tenth_of_lines": 1.0782241245051432,
+   "middle_of_lines": 1.0
+  },
+  {
+   "bot": "varied",
+   "runs": 42,
+   "best": 58484,
+   "tenth": 37263,
+   "middle": 24880,
+   "falls": 2.0238095238095237,
+   "tricks": 33.30952380952381,
+   "line": {
+    "mult": 11,
+    "of": {
+     "air off an obstacle": 0.787,
+     "grinds": 0.125,
+     "plain ground": 0.089
+    },
+    "secs": 36.3,
+    "top": [
+     [
+      "Frontside 360",
+      631,
+      94
+     ],
+     [
+      "Hardflip",
+      614,
+      54
+     ],
+     [
+      "Nosegrab",
+      544,
+      97
+     ],
+     [
+      "Pop Shove-It to Frontside Tailslide",
+      422,
+      73
+     ],
+     [
+      "Laser Flip",
+      282,
+      56
+     ]
+    ],
+    "tricks": 13,
+    "value": 45606,
+    "key": "varied|43|0",
+    "at": "Terrace"
+   },
+   "best_of_lines": 0.31847265559058807,
+   "tenth_of_lines": 0.2029144136049532,
+   "middle_of_lines": 0.13548320345896026
+  },
+  {
+   "bot": "within 12 m",
+   "runs": 20,
+   "best": 45257,
+   "tenth": 22614,
+   "middle": 12483,
+   "falls": 2.7,
+   "tricks": 31.35,
+   "line": {
+    "mult": 10,
+    "of": {
+     "air off an obstacle": 0.529,
+     "grinds": 0.176,
+     "manuals": 0.02,
+     "plain ground": 0.198,
+     "wallrides": 0.077
+    },
+    "secs": 33.8,
+    "top": [
+     [
+      "Switch Hardflip to Switch Backside Lipslide",
+      490,
+      46
+     ],
+     [
+      "Switch Crail",
+      430,
+      48
+     ],
+     [
+      "Switch Pop Shove-It",
+      399,
+      45
+     ],
+     [
+      "Switch Laser Flip",
+      369,
+      65
+     ],
+     [
+      "Switch Inward Heelflip",
+      357,
+      187
+     ]
+    ],
+    "tricks": 14,
+    "value": 38000,
+    "key": "within 12 m|4|0",
+    "at": "20 obstacles round West Pipe Back"
+   },
+   "best_of_lines": 0.24644547182243423,
+   "tenth_of_lines": 0.12314377664875108,
+   "middle_of_lines": 0.06797575678368974
+  },
+  {
+   "bot": "stumble to bank",
+   "runs": 20,
+   "best": 38978,
+   "tenth": 34420,
+   "middle": 23358,
+   "falls": 1,
+   "tricks": 37.5,
+   "line": {
+    "mult": 5,
+    "of": {
+     "air off an obstacle": 0.152,
+     "grinds": 0.421,
+     "manuals": 0.011,
+     "plain ground": 0.339,
+     "wallrides": 0.076
+    },
+    "secs": 23.9,
+    "top": [
+     [
+      "Hardflip to Backside Smith Grind",
+      470,
+      8
+     ],
+     [
+      "Backside 180 Inward Heelflip",
+      398,
+      8
+     ],
+     [
+      "Laser Flip",
+      319,
+      0
+     ],
+     [
+      "Switch Backside 180 to Frontside 50-50",
+      280,
+      34
+     ],
+     [
+      "Switch Laser Flip",
+      245,
+      0
+     ]
+    ],
+    "tricks": 13,
+    "value": 13525,
+    "key": "stumble to bank|15|0",
+    "at": "Control balcony"
+   },
+   "best_of_lines": 0.21225338844145306,
+   "tenth_of_lines": 0.18743295269523358,
+   "middle_of_lines": 0.12719520363321515
+  },
+  {
+   "bot": "linker",
+   "runs": 20,
+   "best": 38617,
+   "tenth": 20828,
+   "middle": 11652,
+   "falls": 1.85,
+   "tricks": 25.3,
+   "line": {
+    "mult": 10,
+    "of": {
+     "air off an obstacle": 0.512,
+     "grinds": 0.464,
+     "manuals": 0.025
+    },
+    "secs": 35.5,
+    "top": [
+     [
+      "Backside 50-50",
+      298,
+      186
+     ],
+     [
+      "Basin Seventeen",
+      292,
+      40
+     ],
+     [
+      "Kickflip",
+      275,
+      189
+     ],
+     [
+      "Frontside 50-50",
+      204,
+      6
+     ],
+     [
+      "Frontside 50-50",
+      180,
+      194
+     ]
+    ],
+    "tricks": 13,
+    "value": 17820,
+    "key": "linker|13|0",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.21028757507936768,
+   "tenth_of_lines": 0.1134181736994865,
+   "middle_of_lines": 0.06345057422442946
+  },
+  {
+   "bot": "poor timing, flicking",
+   "runs": 20,
+   "best": 22716,
+   "tenth": 15690,
+   "middle": 10337,
+   "falls": 2.2,
+   "tricks": 36.75,
+   "line": {
+    "mult": 5,
+    "of": {
+     "air off an obstacle": 0.518,
+     "grinds": 0.213,
+     "manuals": 0.032,
+     "plain ground": 0.237
+    },
+    "secs": 18.4,
+    "top": [
+     [
+      "360 Flip to Frontside 50-50",
+      564,
+      3
+     ],
+     [
+      "Laser Flip",
+      353,
+      184
+     ],
+     [
+      "Kickflip",
+      308,
+      1
+     ],
+     [
+      "360 Flip",
+      271,
+      3
+     ],
+     [
+      "Hardflip",
+      230,
+      0
+     ]
+    ],
+    "tricks": 13,
+    "value": 13255,
+    "key": "poor timing, flicking|0|0",
+    "at": "Headworks"
+   },
+   "best_of_lines": 0.1236992142192018,
+   "tenth_of_lines": 0.08543936745462564,
+   "middle_of_lines": 0.056289785938716724
+  },
+  {
+   "bot": "two obstacles, everything",
+   "runs": 20,
+   "best": 20949,
+   "tenth": 16147,
+   "middle": 6616,
+   "falls": 2.25,
+   "tricks": 26.8,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.684,
+     "grinds": 0.096,
+     "plain ground": 0.22
+    },
+    "secs": 32.3,
+    "top": [
+     [
+      "Switch Laser Flip",
+      695,
+      54
+     ],
+     [
+      "Switch Frontside 360",
+      360,
+      55
+     ],
+     [
+      "Switch Hardflip to Switch Backside Nosegrind",
+      304,
+      56
+     ],
+     [
+      "Switch 360 Flip",
+      300,
+      54
+     ],
+     [
+      "Switch Heelflip",
+      298,
+      55
+     ]
+    ],
+    "tricks": 12,
+    "value": 9513,
+    "key": "two obstacles, everything|1|0",
+    "at": "Pit One and Pit One Spout"
+   },
+   "best_of_lines": 0.1140770751310996,
+   "tenth_of_lines": 0.08792794558889996,
+   "middle_of_lines": 0.03602720555001933
+  },
+  {
+   "bot": "three obstacles, everything",
+   "runs": 20,
+   "best": 18413,
+   "tenth": 13668,
+   "middle": 8497,
+   "falls": 1.95,
+   "tricks": 30.7,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 0.485,
+     "gaps": 0.148,
+     "grinds": 0.238,
+     "plain ground": 0.129
+    },
+    "secs": 33.2,
+    "top": [
+     [
+      "Switch Backside Crooked Grind",
+      597,
+      56
+     ],
+     [
+      "Switch Frontside 180, Spout Gap",
+      371,
+      10015
+     ],
+     [
+      "Switch Melon",
+      285,
+      55
+     ],
+     [
+      "Switch Mute",
+      274,
+      55
+     ],
+     [
+      "Crail",
+      235,
+      55
+     ]
+    ],
+    "tricks": 10,
+    "value": 10044,
+    "key": "three obstacles, everything|1|1",
+    "at": "Pit One and Pit One Spout and The Headrace"
+   },
+   "best_of_lines": 0.10026737239910913,
+   "tenth_of_lines": 0.07442863444039664,
+   "middle_of_lines": 0.046270127805095866
+  },
+  {
+   "bot": "tiny pops",
+   "runs": 20,
+   "best": 16741,
+   "tenth": 14693,
+   "middle": 6720,
+   "falls": 2.7,
+   "tricks": 14.55,
+   "line": {
+    "mult": 5,
+    "of": {
+     "air off an obstacle": 0.929,
+     "plain ground": 0.071
+    },
+    "secs": 23.6,
+    "top": [
+     [
+      "Switch Laser Flip",
+      713,
+      35
+     ],
+     [
+      "Switch Inward Heelflip",
+      488,
+      55
+     ],
+     [
+      "Switch Hardflip",
+      465,
+      43
+     ],
+     [
+      "Switch Heelflip",
+      362,
+      43
+     ],
+     [
+      "Switch Air Transfer",
+      282,
+      44
+     ]
+    ],
+    "tricks": 7,
+    "value": 13530,
+    "key": "tiny pops|11|0",
+    "at": "Channel west"
+   },
+   "best_of_lines": 0.09116255261681887,
+   "tenth_of_lines": 0.0800102374767887,
+   "middle_of_lines": 0.03659353405322399
+  },
+  {
+   "bot": "one obstacle, everything",
+   "runs": 20,
+   "best": 16606,
+   "tenth": 12727,
+   "middle": 4200,
+   "falls": 2.6,
+   "tricks": 28.05,
+   "line": {
+    "mult": 5,
+    "of": {
+     "air off an obstacle": 0.851,
+     "manuals": 0.035,
+     "plain ground": 0.114
+    },
+    "secs": 27.2,
+    "top": [
+     [
+      "Heelflip",
+      406,
+      107
+     ],
+     [
+      "Laser Flip",
+      296,
+      106
+     ],
+     [
+      "Frontside 360",
+      185,
+      106
+     ],
+     [
+      "Backside 360",
+      184,
+      94
+     ],
+     [
+      "Laser Flip",
+      135,
+      94
+     ]
+    ],
+    "tricks": 11,
+    "value": 7950,
+    "key": "one obstacle, everything|4|1",
+    "at": "The Elbow"
+   },
+   "best_of_lines": 0.09042741465592821,
+   "tenth_of_lines": 0.0693044505796699,
+   "middle_of_lines": 0.02287095878326499
+  },
+  {
+   "bot": "tiny grinds",
+   "runs": 21,
+   "best": 13652,
+   "tenth": 9538,
+   "middle": 4945,
+   "falls": 2.2857142857142856,
+   "tricks": 26.952380952380953,
+   "line": {
+    "mult": 7,
+    "of": {
+     "air off an obstacle": 0.068,
+     "grinds": 0.298,
+     "plain ground": 0.634
+    },
+    "secs": 36.6,
+    "top": [
+     [
+      "Switch Laser Flip",
+      288,
+      0
+     ],
+     [
+      "Switch Hardflip",
+      276,
+      0
+     ],
+     [
+      "Switch Frontside Shove-It",
+      144,
+      0
+     ],
+     [
+      "Switch Pop Shove-It",
+      132,
+      0
+     ],
+     [
+      "Heelflip",
+      130,
+      0
+     ]
+    ],
+    "tricks": 17,
+    "value": 10843,
+    "key": "tiny grinds|1|1",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.07434150697836517,
+   "tenth_of_lines": 0.0519388583035194,
+   "middle_of_lines": 0.026927831234106046
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide + flatland 7",
+   "bred": true,
+   "runs": 3,
+   "best": 10667,
+   "tenth": 10667,
+   "middle": 8260,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 0.234,
+     "grinds": 0.467,
+     "manuals": 0.102,
+     "plain ground": 0.197
+    },
+    "secs": 21.0,
+    "top": [
+     [
+      "Frontside 180 to Switch Backside Nosegrind",
+      378,
+      184
+     ],
+     [
+      "Switch Backside 180 to Backside Nosegrind",
+      326,
+      184
+     ],
+     [
+      "Switch Inward Heelflip",
+      325,
+      186
+     ],
+     [
+      "Switch Pop Shove-It",
+      132,
+      0
+     ],
+     [
+      "Inward Heelflip",
+      92,
+      0
+     ]
+    ],
+    "tricks": 12,
+    "value": 6024,
+    "key": "1|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.05808678984311611,
+   "tenth_of_lines": 0.05808678984311611,
+   "middle_of_lines": 0.04497955227375448
+  },
+  {
+   "bot": "POP and LOCK held, at things, flicking",
+   "runs": 20,
+   "best": 9546,
+   "tenth": 7730,
+   "middle": 4405,
+   "falls": 2.05,
+   "tricks": 21.45,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 0.278,
+     "gaps": 0.272,
+     "grinds": 0.276,
+     "manuals": 0.174
+    },
+    "secs": 20.8,
+    "top": [
+     [
+      "Kickflip, Basin Hip Transfer",
+      335,
+      10018
+     ],
+     [
+      "Rock to Fakie",
+      318,
+      35
+     ],
+     [
+      "Frontside Shove-It",
+      163,
+      35
+     ],
+     [
+      "Manual",
+      140,
+      32
+     ],
+     [
+      "Kickflip",
+      99,
+      43
+     ]
+    ],
+    "tricks": 8,
+    "value": 4932,
+    "key": "POP and LOCK held, at things, flicking|3|0",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.051982422034535146,
+   "tenth_of_lines": 0.04209345509396152,
+   "middle_of_lines": 0.023987279390543403
+  },
+  {
+   "bot": "revert + nollie 3 + grind on Guide Wall, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 9537,
+   "tenth": 9537,
+   "middle": 4565,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.192,
+     "grinds": 0.447,
+     "plain ground": 0.36
+    },
+    "secs": 16.2,
+    "top": [
+     [
+      "Switch Inward Heelflip",
+      276,
+      0
+     ],
+     [
+      "Switch Backside 5-0",
+      243,
+      184
+     ],
+     [
+      "Backside 5-0",
+      225,
+      184
+     ],
+     [
+      "Frontside Shove-It",
+      201,
+      43
+     ],
+     [
+      "Switch Frontside Shove-It",
+      101,
+      0
+     ]
+    ],
+    "tricks": 5,
+    "value": 3138,
+    "key": "1|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.05193341283714244,
+   "tenth_of_lines": 0.05193341283714244,
+   "middle_of_lines": 0.02485855401085826
+  },
+  {
+   "bot": "POP and LOCK held, flicking",
+   "runs": 20,
+   "best": 8637,
+   "tenth": 7344,
+   "middle": 3045,
+   "falls": 2.6,
+   "tricks": 16.6,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.439,
+     "grinds": 0.561
+    },
+    "secs": 21.5,
+    "top": [
+     [
+      "Switch Frontside 50-50",
+      965,
+      58
+     ],
+     [
+      "Switch 360 Flip",
+      408,
+      58
+     ],
+     [
+      "Switch Laser Flip",
+      335,
+      65
+     ],
+     [
+      "Switch Rock to Fakie",
+      248,
+      58
+     ],
+     [
+      "Switch Kickflip",
+      106,
+      58
+     ]
+    ],
+    "tricks": 6,
+    "value": 6483,
+    "key": "POP and LOCK held, flicking|6|0",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.047032493097871365,
+   "tenth_of_lines": 0.03999150507245193,
+   "middle_of_lines": 0.01658144511786712
+  },
+  {
+   "bot": "revert + flatland 3 + grind on Guide Wall, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 8437,
+   "tenth": 8437,
+   "middle": 6397,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 0.272,
+     "grinds": 0.554,
+     "manuals": 0.156,
+     "plain ground": 0.019
+    },
+    "secs": 18.5,
+    "top": [
+     [
+      "Switch Ollie to Switch Backside 5-0",
+      717,
+      184
+     ],
+     [
+      "Frontside Shove-It",
+      250,
+      1
+     ],
+     [
+      "Frontside Shove-It",
+      102,
+      43
+     ],
+     [
+      "Manual",
+      93,
+      0
+     ],
+     [
+      "Manual",
+      90,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 5180,
+    "key": "1|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.0459433998224778,
+   "tenth_of_lines": 0.0459433998224778,
+   "middle_of_lines": 0.03483464841346337
+  },
+  {
+   "bot": "poor timing",
+   "runs": 20,
+   "best": 6906,
+   "tenth": 3689,
+   "middle": 2131,
+   "falls": 1.45,
+   "tricks": 19.55,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 0.143,
+     "gaps": 0.257,
+     "grinds": 0.378,
+     "manuals": 0.087,
+     "plain ground": 0.011,
+     "wallrides": 0.124
+    },
+    "secs": 14.1,
+    "top": [
+     [
+      "Switch Frontside Crooked Grind",
+      343,
+      37
+     ],
+     [
+      "Switch Drop, Headwall Drop",
+      292,
+      10022
+     ],
+     [
+      "Switch Ollie",
+      163,
+      38
+     ],
+     [
+      "Wallride",
+      141,
+      36
+     ],
+     [
+      "Switch Frontside Crooked Grind",
+      87,
+      49
+     ]
+    ],
+    "tricks": 8,
+    "value": 4548,
+    "key": "poor timing|0|0",
+    "at": "Headworks"
+   },
+   "best_of_lines": 0.03760639079934001,
+   "tenth_of_lines": 0.02008832546463442,
+   "middle_of_lines": 0.0116042888493185
+  },
+  {
+   "bot": "pump",
+   "runs": 20,
+   "best": 6764,
+   "tenth": 3788,
+   "middle": 117,
+   "falls": 0.6,
+   "tricks": 5,
+   "line": {
+    "mult": 4,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 12.3,
+    "top": [
+     [
+      "Air Transfer",
+      323,
+      36
+     ],
+     [
+      "Air",
+      287,
+      43
+     ],
+     [
+      "Ollie",
+      204,
+      43
+     ],
+     [
+      "Air",
+      66,
+      39
+     ],
+     [
+      "Air",
+      64,
+      34
+     ]
+    ],
+    "tricks": 5,
+    "value": 3776,
+    "key": "pump|13|0",
+    "at": "The Slip"
+   },
+   "best_of_lines": 0.03683313457381057,
+   "tenth_of_lines": 0.020627426635954238,
+   "middle_of_lines": 0.0006371195661052391
+  },
+  {
+   "bot": "two ramps",
+   "runs": 21,
+   "best": 6607,
+   "tenth": 6235,
+   "middle": 1646,
+   "falls": 1.6666666666666667,
+   "tricks": 10.285714285714286,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 15.5,
+    "top": [
+     [
+      "Heelflip",
+      250,
+      106
+     ],
+     [
+      "Backside 360",
+      226,
+      106
+     ],
+     [
+      "Nosegrab",
+      211,
+      106
+     ],
+     [
+      "Pop Shove-It",
+      153,
+      94
+     ],
+     [
+      "Melon",
+      113,
+      94
+     ]
+    ],
+    "tricks": 5,
+    "value": 1906,
+    "key": "two ramps|5|0",
+    "at": "Viaduct Pier One and The Elbow"
+   },
+   "best_of_lines": 0.03597819635262662,
+   "tenth_of_lines": 0.03395248286039458,
+   "middle_of_lines": 0.00896323765648909
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide",
+   "bred": true,
+   "runs": 3,
+   "best": 6217,
+   "tenth": 6217,
+   "middle": 3239,
+   "falls": 0,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.308,
+     "grinds": 0.512,
+     "plain ground": 0.181
+    },
+    "secs": 24.8,
+    "top": [
+     [
+      "Switch Inward Heelflip",
+      424,
+      7
+     ],
+     [
+      "Frontside 180 to Switch Backside Nosegrind",
+      378,
+      184
+     ],
+     [
+      "Frontside 180 to Switch Backside Nosegrind",
+      176,
+      184
+     ],
+     [
+      "Switch Backside 180 to Backside Nosegrind",
+      174,
+      184
+     ],
+     [
+      "Switch Hardflip",
+      132,
+      0
+     ]
+    ],
+    "tricks": 11,
+    "value": 4269,
+    "key": "1|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.033854464465609156,
+   "tenth_of_lines": 0.033854464465609156,
+   "middle_of_lines": 0.017637865594998883
+  },
+  {
+   "bot": "grind on East Draft Hubba East, out: flip + nollie 5",
+   "bred": true,
+   "runs": 3,
+   "best": 5859,
+   "tenth": 5859,
+   "middle": 4222,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.744,
+     "grinds": 0.256
+    },
+    "secs": 7.8,
+    "top": [
+     [
+      "Switch Laser Flip",
+      509,
+      132
+     ],
+     [
+      "Frontside 180 to Switch Frontside Tailslide",
+      331,
+      80
+     ],
+     [
+      "Switch Laser Flip",
+      284,
+      80
+     ],
+     [
+      "Switch Kickflip",
+      167,
+      80
+     ]
+    ],
+    "tricks": 4,
+    "value": 2582,
+    "key": "2|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.031904987502654664,
+   "tenth_of_lines": 0.031904987502654664,
+   "middle_of_lines": 0.022990759043558285
+  },
+  {
+   "bot": "two ramps, reverts and manuals",
+   "runs": 20,
+   "best": 5771,
+   "tenth": 4512,
+   "middle": 1513,
+   "falls": 1.3,
+   "tricks": 12.6,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.71,
+     "manuals": 0.09,
+     "plain ground": 0.199
+    },
+    "secs": 18.4,
+    "top": [
+     [
+      "Switch Frontside 360",
+      476,
+      35
+     ],
+     [
+      "Heelflip",
+      417,
+      35
+     ],
+     [
+      "Switch Laser Flip",
+      288,
+      0
+     ],
+     [
+      "Pop Shove-It",
+      92,
+      43
+     ],
+     [
+      "Melon",
+      84,
+      43
+     ]
+    ],
+    "tricks": 9,
+    "value": 3010,
+    "key": "two ramps, reverts and manuals|9|0",
+    "at": "Basin North-east Corner and Gate Pier"
+   },
+   "best_of_lines": 0.031425786461481496,
+   "tenth_of_lines": 0.024569944292878964,
+   "middle_of_lines": 0.008238990628352365
+  },
+  {
+   "bot": "over on East Bench + nollie 3 + grind on Guide Wall, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 5681,
+   "tenth": 5681,
+   "middle": 4818,
+   "falls": 0,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.198,
+     "grinds": 0.467,
+     "plain ground": 0.335
+    },
+    "secs": 23.7,
+    "top": [
+     [
+      "Switch Frontside 5-0",
+      417,
+      184
+     ],
+     [
+      "Laser Flip",
+      240,
+      0
+     ],
+     [
+      "Frontside 5-0",
+      176,
+      184
+     ],
+     [
+      "Switch Pop Shove-It",
+      160,
+      7
+     ],
+     [
+      "Frontside Shove-It",
+      102,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 3810,
+    "key": "1|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.030935694487554385,
+   "tenth_of_lines": 0.030935694487554385,
+   "middle_of_lines": 0.02623625700423113
+  },
+  {
+   "bot": "grind on Guide Wall, out: end + slide + ollie",
+   "bred": true,
+   "runs": 3,
+   "best": 5596,
+   "tenth": 5596,
+   "middle": 4879,
+   "falls": 0,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.15,
+     "grinds": 0.667,
+     "plain ground": 0.183
+    },
+    "secs": 16.7,
+    "top": [
+     [
+      "Switch Backside 180 to Frontside Smith Grind",
+      395,
+      184
+     ],
+     [
+      "Frontside 180 to Switch Backside Nosegrind",
+      379,
+      184
+     ],
+     [
+      "Ollie",
+      174,
+      43
+     ],
+     [
+      "Switch Frontside Shove-It",
+      144,
+      0
+     ],
+     [
+      "Powerslide",
+      28,
+      0
+     ]
+    ],
+    "tricks": 7,
+    "value": 2320,
+    "key": "1|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.03047282984551212,
+   "tenth_of_lines": 0.03047282984551212,
+   "middle_of_lines": 0.026568430453226165
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + grind on West Hubba, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 5533,
+   "tenth": 5533,
+   "middle": 4842,
+   "falls": 4,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.806,
+     "plain ground": 0.194
+    },
+    "secs": 9.9,
+    "top": [
+     [
+      "Backside 180 to Switch Backside 50-50",
+      608,
+      18
+     ],
+     [
+      "Laser Flip",
+      168,
+      0
+     ],
+     [
+      "Frontside 5-0",
+      89,
+      4
+     ]
+    ],
+    "tricks": 3,
+    "value": 1730,
+    "key": "2|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.030129765463763145,
+   "tenth_of_lines": 0.030129765463763145,
+   "middle_of_lines": 0.026366948197278355
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + lip on Viaduct Pier Three stall",
+   "bred": true,
+   "runs": 3,
+   "best": 5439,
+   "tenth": 5439,
+   "middle": 4033,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.225,
+     "grinds": 0.686,
+     "plain ground": 0.089
+    },
+    "secs": 15.3,
+    "top": [
+     [
+      "Inward Heelflip to Frontside Boardslide",
+      377,
+      101
+     ],
+     [
+      "Inward Heelflip to Frontside Lipslide",
+      225,
+      101
+     ],
+     [
+      "Heelflip",
+      163,
+      104
+     ],
+     [
+      "Backside 5-0",
+      97,
+      96
+     ],
+     [
+      "Heelflip",
+      91,
+      0
+     ]
+    ],
+    "tricks": 7,
+    "value": 3057,
+    "key": "0|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.029617891624328166,
+   "tenth_of_lines": 0.029617891624328166,
+   "middle_of_lines": 0.02196156589831136
+  },
+  {
+   "bot": "one edge",
+   "runs": 21,
+   "best": 5415,
+   "tenth": 2323,
+   "middle": 917,
+   "falls": 3.7142857142857144,
+   "tricks": 9.238095238095237,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.862,
+     "plain ground": 0.138
+    },
+    "secs": 18.6,
+    "top": [
+     [
+      "Backside 50-50",
+      559,
+      140
+     ],
+     [
+      "Frontside 50-50",
+      337,
+      140
+     ],
+     [
+      "Heelflip",
+      130,
+      0
+     ],
+     [
+      "Heelflip",
+      14,
+      0
+     ]
+    ],
+    "tricks": 4,
+    "value": 2080,
+    "key": "one edge|9|1",
+    "at": "River Parapet 5"
+   },
+   "best_of_lines": 0.029487200431280936,
+   "tenth_of_lines": 0.012649818393696327,
+   "middle_of_lines": 0.004993492667679523
+  },
+  {
+   "bot": "POP and LOCK held",
+   "runs": 20,
+   "best": 5228,
+   "tenth": 2489,
+   "middle": 971,
+   "falls": 1.45,
+   "tricks": 10.3,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.069,
+     "grinds": 0.779,
+     "manuals": 0.035,
+     "wallrides": 0.118
+    },
+    "secs": 29.9,
+    "top": [
+     [
+      "Backside Crooked Grind",
+      428,
+      56
+     ],
+     [
+      "Switch Rock to Fakie",
+      382,
+      55
+     ],
+     [
+      "Switch Backside Crooked Grind",
+      316,
+      55
+     ],
+     [
+      "Wallride",
+      170,
+      55
+     ],
+     [
+      "Switch Ollie",
+      60,
+      54
+     ]
+    ],
+    "tricks": 10,
+    "value": 4338,
+    "key": "POP and LOCK held|3|0",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.02846889821878795,
+   "tenth_of_lines": 0.013553765812272993,
+   "middle_of_lines": 0.0052875478520357875
+  },
+  {
+   "bot": "POP and LOCK held, at things",
+   "runs": 20,
+   "best": 5081,
+   "tenth": 4694,
+   "middle": 1681,
+   "falls": 0.95,
+   "tricks": 13.2,
+   "line": {
+    "mult": 3,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 28.1,
+    "top": [
+     [
+      "Switch Frontside Crooked Grind",
+      589,
+      35
+     ],
+     [
+      "Switch Backside 50-50",
+      263,
+      37
+     ],
+     [
+      "Switch Axle Stall",
+      237,
+      37
+     ],
+     [
+      "Switch Rock to Fakie",
+      211,
+      36
+     ]
+    ],
+    "tricks": 4,
+    "value": 3900,
+    "key": "POP and LOCK held, at things|4|0",
+    "at": "Basin floor"
+   },
+   "best_of_lines": 0.027668414661373673,
+   "tenth_of_lines": 0.025561019173487114,
+   "middle_of_lines": 0.009153828979682964
+  },
+  {
+   "bot": "mash slowly",
+   "runs": 20,
+   "best": 4973,
+   "tenth": 2533,
+   "middle": 1276,
+   "falls": 0.8,
+   "tricks": 55.2,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.817,
+     "manuals": 0.072,
+     "plain ground": 0.111
+    },
+    "secs": 10.9,
+    "top": [
+     [
+      "Backside 180 Inward Heelflip",
+      317,
+      55
+     ],
+     [
+      "Double Pop Shove-It",
+      177,
+      56
+     ],
+     [
+      "Frontside Shove-It",
+      117,
+      55
+     ],
+     [
+      "Kickflip",
+      42,
+      0
+     ],
+     [
+      "Manual",
+      38,
+      0
+     ]
+    ],
+    "tricks": 10,
+    "value": 1610,
+    "key": "mash slowly|6|0",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.027080304292661145,
+   "tenth_of_lines": 0.013793366332859578,
+   "middle_of_lines": 0.006948415097010984
+  },
+  {
+   "bot": "grind on Guide Wall, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 4679,
+   "tenth": 4679,
+   "middle": 4335,
+   "falls": 0,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.605,
+     "grinds": 0.395
+    },
+    "secs": 10.0,
+    "top": [
+     [
+      "Laser Flip",
+      360,
+      7
+     ],
+     [
+      "Backside Crooked Grind",
+      135,
+      184
+     ],
+     [
+      "Frontside Nosegrind",
+      100,
+      184
+     ]
+    ],
+    "tricks": 3,
+    "value": 1785,
+    "key": "1|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.025479337177832597,
+   "tenth_of_lines": 0.025479337177832597,
+   "middle_of_lines": 0.023606096744155654
+  },
+  {
+   "bot": "taps and a flick",
+   "runs": 20,
+   "best": 4535,
+   "tenth": 2695,
+   "middle": 906,
+   "falls": 0.2,
+   "tricks": 33.8,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.764,
+     "plain ground": 0.236
+    },
+    "secs": 27.5,
+    "top": [
+     [
+      "Switch Heelflip",
+      303,
+      43
+     ],
+     [
+      "Air",
+      143,
+      38
+     ],
+     [
+      "Heelflip",
+      130,
+      0
+     ],
+     [
+      "Ollie",
+      125,
+      30
+     ],
+     [
+      "Ollie",
+      108,
+      30
+     ]
+    ],
+    "tricks": 16,
+    "value": 3945,
+    "key": "taps and a flick|9|0",
+    "at": "Basin floor"
+   },
+   "best_of_lines": 0.024695190019549226,
+   "tenth_of_lines": 0.014675531885928371,
+   "middle_of_lines": 0.004933592537532877
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + grind on West Hubba, out: flip",
+   "bred": true,
+   "runs": 3,
+   "best": 4491,
+   "tenth": 4491,
+   "middle": 4370,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.336,
+     "grinds": 0.45,
+     "plain ground": 0.214
+    },
+    "secs": 8.1,
+    "top": [
+     [
+      "Backside 180 to Switch Backside 50-50",
+      265,
+      18
+     ],
+     [
+      "Switch Inward Heelflip",
+      264,
+      18
+     ],
+     [
+      "Laser Flip",
+      168,
+      0
+     ],
+     [
+      "Frontside 5-0",
+      89,
+      4
+     ]
+    ],
+    "tricks": 4,
+    "value": 1572,
+    "key": "2|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.02445558949896264,
+   "tenth_of_lines": 0.02445558949896264,
+   "middle_of_lines": 0.02379668806734953
+  },
+  {
+   "bot": "slide + grind on River Parapet 2, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 4464,
+   "tenth": 4464,
+   "middle": 4154,
+   "falls": 0,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.905,
+     "plain ground": 0.095
+    },
+    "secs": 18.1,
+    "top": [
+     [
+      "Frontside Lipslide",
+      504,
+      143
+     ],
+     [
+      "Backside Boardslide",
+      320,
+      143
+     ],
+     [
+      "Frontside Shove-It",
+      72,
+      0
+     ],
+     [
+      "Powerslide",
+      15,
+      0
+     ]
+    ],
+    "tricks": 4,
+    "value": 1822,
+    "key": "0|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.024308561906784508,
+   "tenth_of_lines": 0.024308561906784508,
+   "middle_of_lines": 0.02262046732992447
+  },
+  {
+   "bot": "one edge, one grind",
+   "runs": 21,
+   "best": 4431,
+   "tenth": 1470,
+   "middle": 853,
+   "falls": 3.3333333333333335,
+   "tricks": 9.952380952380953,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.862,
+     "plain ground": 0.138
+    },
+    "secs": 18.6,
+    "top": [
+     [
+      "Backside 50-50",
+      559,
+      140
+     ],
+     [
+      "Frontside 50-50",
+      337,
+      140
+     ],
+     [
+      "Heelflip",
+      130,
+      0
+     ],
+     [
+      "Heelflip",
+      14,
+      0
+     ]
+    ],
+    "tricks": 4,
+    "value": 2080,
+    "key": "one edge, one grind|9|1",
+    "at": "River Parapet 5"
+   },
+   "best_of_lines": 0.024128861516344566,
+   "tenth_of_lines": 0.008004835574142747,
+   "middle_of_lines": 0.004644982819553581
+  },
+  {
+   "bot": "seeker",
+   "runs": 20,
+   "best": 4415,
+   "tenth": 2264,
+   "middle": 1529,
+   "falls": 3.65,
+   "tricks": 12.7,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 9.1,
+    "top": [
+     [
+      "Switch Air",
+      194,
+      36
+     ],
+     [
+      "Switch Air",
+      125,
+      43
+     ],
+     [
+      "Switch Air",
+      114,
+      34
+     ]
+    ],
+    "tricks": 3,
+    "value": 1299,
+    "key": "seeker|0|0",
+    "at": "Headworks"
+   },
+   "best_of_lines": 0.02404173405431308,
+   "tenth_of_lines": 0.012328535877455225,
+   "middle_of_lines": 0.00832611809038385
+  },
+  {
+   "bot": "ollie + nollie 5 + lip on Basin East Wall pop",
+   "bred": true,
+   "runs": 3,
+   "best": 4230,
+   "tenth": 4230,
+   "middle": 3699,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.839,
+     "plain ground": 0.161
+    },
+    "secs": 10.2,
+    "top": [
+     [
+      "Laser Flip",
+      420,
+      43
+     ],
+     [
+      "Nosegrab",
+      236,
+      36
+     ],
+     [
+      "Pop Shove-It",
+      110,
+      0
+     ],
+     [
+      "Ollie",
+      16,
+      0
+     ]
+    ],
+    "tricks": 4,
+    "value": 1564,
+    "key": "2|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.02303432277457403,
+   "tenth_of_lines": 0.02303432277457403,
+   "middle_of_lines": 0.0201427801284041
+  },
+  {
+   "bot": "grind on The Weighbridge, out: flip + nollie 3 + grind on Guide Wall, out: pop",
+   "bred": true,
+   "runs": 3,
+   "best": 4132,
+   "tenth": 4132,
+   "middle": 3797,
+   "falls": 4,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.11,
+     "grinds": 0.725,
+     "plain ground": 0.164
+    },
+    "secs": 12.5,
+    "top": [
+     [
+      "Inward Heelflip to Backside 5-0",
+      578,
+      184
+     ],
+     [
+      "Frontside Shove-It to Frontside Lipslide",
+      368,
+      4
+     ],
+     [
+      "Kickflip",
+      130,
+      0
+     ],
+     [
+      "Frontside Shove-It",
+      124,
+      4
+     ],
+     [
+      "Frontside Shove-It",
+      84,
+      0
+     ]
+    ],
+    "tricks": 6,
+    "value": 2608,
+    "key": "1|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.022500667069631178,
+   "tenth_of_lines": 0.022500667069631178,
+   "middle_of_lines": 0.020676435833346947
+  },
+  {
+   "bot": "flips and turns, slowly",
+   "runs": 21,
+   "best": 3950,
+   "tenth": 3695,
+   "middle": 3037,
+   "falls": 0.14285714285714285,
+   "tricks": 16.333333333333332,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 13.1,
+    "top": [
+     [
+      "Switch Frontside Heelflip",
+      271,
+      0
+     ],
+     [
+      "Backside Flip",
+      238,
+      0
+     ],
+     [
+      "Backside Bigspin",
+      132,
+      0
+     ],
+     [
+      "Switch Frontside Bigspin",
+      102,
+      0
+     ]
+    ],
+    "tricks": 4,
+    "value": 743,
+    "key": "flips and turns, slowly|20|0",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.021509592189023027,
+   "tenth_of_lines": 0.020120998262896227,
+   "middle_of_lines": 0.016537881386851378
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + flatland 6",
+   "bred": true,
+   "runs": 3,
+   "best": 3880,
+   "tenth": 3880,
+   "middle": 2539,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.012,
+     "grinds": 0.337,
+     "manuals": 0.212,
+     "plain ground": 0.439
+    },
+    "secs": 14.7,
+    "top": [
+     [
+      "Switch Hardflip",
+      276,
+      0
+     ],
+     [
+      "Switch Inward Heelflip to Switch Backside Boardslide",
+      264,
+      101
+     ],
+     [
+      "Inward Heelflip",
+      138,
+      0
+     ],
+     [
+      "Inward Heelflip to Frontside Boardslide",
+      124,
+      101
+     ],
+     [
+      "Manual",
+      92,
+      0
+     ]
+    ],
+    "tricks": 10,
+    "value": 2304,
+    "key": "0|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.021128409542635278,
+   "tenth_of_lines": 0.021128409542635278,
+   "middle_of_lines": 0.013826039131121385
+  },
+  {
+   "bot": "one quarter, tricks",
+   "runs": 21,
+   "best": 3776,
+   "tenth": 2764,
+   "middle": 2037,
+   "falls": 2.2857142857142856,
+   "tricks": 14.333333333333334,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 0.902,
+     "plain ground": 0.098
+    },
+    "secs": 23.5,
+    "top": [
+     [
+      "Switch Laser Flip Transfer",
+      417,
+      55
+     ],
+     [
+      "Backside 360",
+      348,
+      55
+     ],
+     [
+      "Mute",
+      200,
+      55
+     ],
+     [
+      "360 Flip",
+      173,
+      55
+     ],
+     [
+      "Pop Shove-It",
+      151,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 1546,
+    "key": "one quarter, tricks|0|1",
+    "at": "Pit One"
+   },
+   "best_of_lines": 0.02056208103943062,
+   "tenth_of_lines": 0.015051269065939153,
+   "middle_of_lines": 0.01109241500988352
+  },
+  {
+   "bot": "one block, on and off",
+   "runs": 20,
+   "best": 3585,
+   "tenth": 2760,
+   "middle": 2007,
+   "falls": 3.5,
+   "tricks": 19.1,
+   "line": {
+    "mult": 1,
+    "of": {
+     "grinds": 0.659,
+     "plain ground": 0.341
+    },
+    "secs": 13.9,
+    "top": [
+     [
+      "360 Flip to Frontside 50-50",
+      406,
+      3
+     ],
+     [
+      "Laser Flip to Frontside 50-50",
+      266,
+      3
+     ],
+     [
+      "Inward Heelflip",
+      230,
+      0
+     ],
+     [
+      "Hardflip to Frontside Nosegrind",
+      200,
+      3
+     ],
+     [
+      "Heelflip",
+      130,
+      0
+     ]
+    ],
+    "tricks": 6,
+    "value": 1323,
+    "key": "one block, on and off|1|0",
+    "at": "Planter One"
+   },
+   "best_of_lines": 0.019521996961429762,
+   "tenth_of_lines": 0.01502948720043128,
+   "middle_of_lines": 0.010929051018574486
+  },
+  {
+   "bot": "nollie 6 + revert + lip on Basin East Wall pop",
+   "bred": true,
+   "runs": 3,
+   "best": 3482,
+   "tenth": 3482,
+   "middle": 3353,
+   "falls": 3,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 5.9,
+    "top": [
+     [
+      "Nosegrab",
+      270,
+      36
+     ],
+     [
+      "Switch Hardflip",
+      138,
+      187
+     ],
+     [
+      "Hardflip",
+      24,
+      36
+     ]
+    ],
+    "tricks": 3,
+    "value": 864,
+    "key": "0|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.018961113924602074,
+   "tenth_of_lines": 0.018961113924602074,
+   "middle_of_lines": 0.01825864876197322
+  },
+  {
+   "bot": "one quarter, stalls",
+   "runs": 21,
+   "best": 3407,
+   "tenth": 2153,
+   "middle": 1473,
+   "falls": 2.142857142857143,
+   "tricks": 19.238095238095237,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.291,
+     "grinds": 0.709
+    },
+    "secs": 8.7,
+    "top": [
+     [
+      "Frontside 50-50",
+      246,
+      55
+     ],
+     [
+      "Heelflip",
+      126,
+      55
+     ],
+     [
+      "Axle Stall",
+      61,
+      55
+     ]
+    ],
+    "tricks": 3,
+    "value": 866,
+    "key": "one quarter, stalls|0|1",
+    "at": "Pit One"
+   },
+   "best_of_lines": 0.018552703946329484,
+   "tenth_of_lines": 0.011724089109611792,
+   "middle_of_lines": 0.008021171973273651
+  },
+  {
+   "bot": "fall on purpose",
+   "runs": 20,
+   "best": 3272,
+   "tenth": 2826,
+   "middle": 1173,
+   "falls": 13.5,
+   "tricks": 9.55,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 7.5,
+    "top": [
+     [
+      "Switch 360 Flip",
+      304,
+      90
+     ],
+     [
+      "Inward Heelflip",
+      273,
+      177
+     ],
+     [
+      "Kickflip",
+      67,
+      173
+     ],
+     [
+      "Ollie",
+      14,
+      177
+     ]
+    ],
+    "tricks": 4,
+    "value": 1974,
+    "key": "fall on purpose|0|0",
+    "at": "Headworks"
+   },
+   "best_of_lines": 0.01781756598543882,
+   "tenth_of_lines": 0.01538888798131116,
+   "middle_of_lines": 0.0063875320601832946
+  },
+  {
+   "bot": "grind on River Parapet 6, out: flip + flip 6 + nollie 2",
+   "bred": true,
+   "runs": 3,
+   "best": 3271,
+   "tenth": 3271,
+   "middle": 3263,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 1,
+    "of": {
+     "grinds": 0.492,
+     "plain ground": 0.508
+    },
+    "secs": 6.7,
+    "top": [
+     [
+      "Hardflip to Frontside Smith Grind",
+      527,
+      139
+     ],
+     [
+      "360 Flip",
+      216,
+      0
+     ],
+     [
+      "Hardflip",
+      138,
+      0
+     ],
+     [
+      "Hardflip",
+      138,
+      0
+     ],
+     [
+      "Pop Shove-It",
+      52,
+      0
+     ]
+    ],
+    "tricks": 5,
+    "value": 1071,
+    "key": "2|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.017812120519061857,
+   "tenth_of_lines": 0.017812120519061857,
+   "middle_of_lines": 0.017768556788046112
+  },
+  {
+   "bot": "up on Viaduct Pier Three air + grind on River Parapet 2, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 3253,
+   "tenth": 3253,
+   "middle": 2533,
+   "falls": 4,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.684,
+     "plain ground": 0.316
+    },
+    "secs": 11.4,
+    "top": [
+     [
+      "Backside Boardslide",
+      360,
+      143
+     ],
+     [
+      "Kickflip",
+      130,
+      0
+     ],
+     [
+      "Laser Flip",
+      36,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 1052,
+    "key": "0|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.017714102124276435,
+   "tenth_of_lines": 0.017714102124276435,
+   "middle_of_lines": 0.013793366332859578
+  },
+  {
+   "bot": "grind on West Hubba, out: flip",
+   "bred": true,
+   "runs": 3,
+   "best": 3195,
+   "tenth": 3195,
+   "middle": 1747,
+   "falls": 5,
+   "tricks": null,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.326,
+     "grinds": 0.343,
+     "plain ground": 0.331
+    },
+    "secs": 11.6,
+    "top": [
+     [
+      "Frontside Shove-It",
+      120,
+      0
+     ],
+     [
+      "Switch Inward Heelflip",
+      96,
+      16
+     ],
+     [
+      "Backside 180 to Switch Backside 50-50",
+      60,
+      18
+     ],
+     [
+      "Backside 180 to Switch Backside 50-50",
+      54,
+      18
+     ],
+     [
+      "Switch Inward Heelflip",
+      22,
+      17
+     ]
+    ],
+    "tricks": 6,
+    "value": 1086,
+    "key": "2|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.0173982650744123,
+   "tenth_of_lines": 0.0173982650744123,
+   "middle_of_lines": 0.009513229760562843
+  },
+  {
+   "bot": "mash pop and flip",
+   "runs": 20,
+   "best": 3187,
+   "tenth": 1748,
+   "middle": 793,
+   "falls": 31.1,
+   "tricks": 20.5,
+   "line": {
+    "mult": 3,
+    "of": {
+     "air off an obstacle": 0.905,
+     "plain ground": 0.095
+    },
+    "secs": 8.9,
+    "top": [
+     [
+      "360 Flip",
+      319,
+      179
+     ],
+     [
+      "Inward Heelflip",
+      85,
+      88
+     ],
+     [
+      "360 Flip",
+      53,
+      172
+     ],
+     [
+      "Nollie Hardflip",
+      52,
+      88
+     ],
+     [
+      "Switch Hardflip",
+      23,
+      172
+     ]
+    ],
+    "tricks": 12,
+    "value": 1872,
+    "key": "mash pop and flip|10|0",
+    "at": "Outfall"
+   },
+   "best_of_lines": 0.017354701343396554,
+   "tenth_of_lines": 0.009518675226939811,
+   "middle_of_lines": 0.004318254836935509
+  },
+  {
+   "bot": "wallrides",
+   "runs": 21,
+   "best": 2923,
+   "tenth": 1292,
+   "middle": 564,
+   "falls": 3.2857142857142856,
+   "tricks": 12.238095238095237,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.151,
+     "plain ground": 0.462,
+     "wallrides": 0.387
+    },
+    "secs": 17.7,
+    "top": [
+     [
+      "Wallride",
+      258,
+      87
+     ],
+     [
+      "Laser Flip",
+      240,
+      0
+     ],
+     [
+      "Hardflip",
+      230,
+      0
+     ],
+     [
+      "Pop Shove-It",
+      141,
+      113
+     ],
+     [
+      "Wallride",
+      81,
+      87
+     ]
+    ],
+    "tricks": 8,
+    "value": 2036,
+    "key": "wallrides|3|1",
+    "at": "Walk Ledge North"
+   },
+   "best_of_lines": 0.01591709821987704,
+   "tenth_of_lines": 0.007035542559042469,
+   "middle_of_lines": 0.0030712430366098705
+  },
+  {
+   "bot": "flatland 7 + grind on East Draft Hubba East, out: flip + slide",
+   "bred": true,
+   "runs": 3,
+   "best": 2878,
+   "tenth": 2878,
+   "middle": 2614,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.276,
+     "grinds": 0.387,
+     "manuals": 0.098,
+     "plain ground": 0.239
+    },
+    "secs": 10.3,
+    "top": [
+     [
+      "Switch Inward Heelflip",
+      166,
+      0
+     ],
+     [
+      "Switch Frontside 180 to Frontside Smith Grind",
+      159,
+      80
+     ],
+     [
+      "Switch Kickflip",
+      131,
+      78
+     ],
+     [
+      "Switch Backside 50-50",
+      110,
+      80
+     ],
+     [
+      "Manual",
+      68,
+      0
+     ]
+    ],
+    "tricks": 6,
+    "value": 1390,
+    "key": "2|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.01567205223291349,
+   "tenth_of_lines": 0.01567205223291349,
+   "middle_of_lines": 0.014234449109393974
+  },
+  {
+   "bot": "lip on Pit Two over + grind on East Draft Hubba East, out: flip",
+   "bred": true,
+   "runs": 3,
+   "best": 2788,
+   "tenth": 2788,
+   "middle": 708,
+   "falls": 3,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.25,
+     "grinds": 0.505,
+     "plain ground": 0.245
+    },
+    "secs": 9.1,
+    "top": [
+     [
+      "Backside 180, Off the Terrace to Switch Frontside Smith Grind",
+      475,
+      80
+     ],
+     [
+      "Hardflip",
+      230,
+      0
+     ],
+     [
+      "Switch Kickflip",
+      150,
+      80
+     ],
+     [
+      "Melon",
+      85,
+      58
+     ]
+    ],
+    "tricks": 4,
+    "value": 1880,
+    "key": "2|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.01518196025898638,
+   "tenth_of_lines": 0.01518196025898638,
+   "middle_of_lines": 0.0038553901948932415
+  },
+  {
+   "bot": "taps of LOCK",
+   "runs": 20,
+   "best": 2497,
+   "tenth": 1666,
+   "middle": 186,
+   "falls": 3.2,
+   "tricks": 3.6,
+   "line": {
+    "mult": 3,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 8.1,
+    "top": [
+     [
+      "Frontside Crooked Grind",
+      583,
+      56
+     ]
+    ],
+    "tricks": 1,
+    "value": 1749,
+    "key": "taps of LOCK|11|0",
+    "at": "West door"
+   },
+   "best_of_lines": 0.013597329543288735,
+   "tenth_of_lines": 0.009072146984028447,
+   "middle_of_lines": 0.001012856746116021
+  },
+  {
+   "bot": "grind on East Bench, out: end + grind on The Weighbridge, out: pop + slide",
+   "bred": true,
+   "runs": 3,
+   "best": 2405,
+   "tenth": 2405,
+   "middle": 2314,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.45,
+     "plain ground": 0.55
+    },
+    "secs": 9.9,
+    "top": [
+     [
+      "Switch 360 Flip",
+      259,
+      0
+     ],
+     [
+      "Switch Backside Crooked Grind",
+      113,
+      10
+     ],
+     [
+      "Switch Backside Smith Grind",
+      99,
+      4
+     ]
+    ],
+    "tricks": 3,
+    "value": 942,
+    "key": "0|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.013096346636607692,
+   "tenth_of_lines": 0.013096346636607692,
+   "middle_of_lines": 0.012600809196303617
+  },
+  {
+   "bot": "over one thing",
+   "runs": 20,
+   "best": 2376,
+   "tenth": 2155,
+   "middle": 1493,
+   "falls": 2.6,
+   "tricks": 16.25,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.155,
+     "gaps": 0.845
+    },
+    "secs": 7.5,
+    "top": [
+     [
+      "Switch Ollie, Off the Terrace",
+      268,
+      10027
+     ],
+     [
+      "Switch Pop Shove-It",
+      49,
+      27
+     ]
+    ],
+    "tricks": 2,
+    "value": 634,
+    "key": "over one thing|1|1",
+    "at": "Wing Wall"
+   },
+   "best_of_lines": 0.012938428111675624,
+   "tenth_of_lines": 0.011734980042365728,
+   "middle_of_lines": 0.008130081300813009
+  },
+  {
+   "bot": "up on Viaduct Pier Three air + slide + grind on River Parapet 2, out: end",
+   "bred": true,
+   "runs": 3,
+   "best": 2246,
+   "tenth": 2246,
+   "middle": 2071,
+   "falls": 1,
+   "tricks": null,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 0.935,
+     "plain ground": 0.065
+    },
+    "secs": 11.1,
+    "top": [
+     [
+      "Backside Boardslide",
+      531,
+      143
+     ],
+     [
+      "Heelflip",
+      20,
+      0
+     ],
+     [
+      "Powerslide",
+      17,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 1136,
+    "key": "0|3|1",
+    "at": ""
+   },
+   "best_of_lines": 0.012230517482669803,
+   "tenth_of_lines": 0.012230517482669803,
+   "middle_of_lines": 0.01127756086670043
+  },
+  {
+   "bot": "LOCK along an edge, hopping",
+   "runs": 20,
+   "best": 2243,
+   "tenth": 1208,
+   "middle": 483,
+   "falls": 2.3,
+   "tricks": 13.5,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.093,
+     "grinds": 0.502,
+     "plain ground": 0.019,
+     "wallrides": 0.386
+    },
+    "secs": 12.3,
+    "top": [
+     [
+      "Wallride",
+      162,
+      87
+     ],
+     [
+      "Switch Ollie to Switch Frontside 50-50",
+      83,
+      113
+     ],
+     [
+      "Wallride",
+      78,
+      87
+     ],
+     [
+      "Switch Ollie to Switch Frontside 50-50",
+      75,
+      113
+     ],
+     [
+      "Switch Frontside 50-50",
+      51,
+      113
+     ]
+    ],
+    "tricks": 11,
+    "value": 1244,
+    "key": "LOCK along an edge, hopping|1|1",
+    "at": "Walk Ledge North"
+   },
+   "best_of_lines": 0.012214181083538899,
+   "tenth_of_lines": 0.006578123383377169,
+   "middle_of_lines": 0.002630160260075474
+  },
+  {
+   "bot": "bad landings",
+   "runs": 18,
+   "best": 2208,
+   "tenth": 1782,
+   "middle": 819,
+   "falls": 0.2222222222222222,
+   "tricks": 33.27777777777778,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 8.3,
+    "top": [
+     [
+      "Kickflip",
+      130,
+      0
+     ],
+     [
+      "Heelflip",
+      78,
+      0
+     ],
+     [
+      "Hardflip",
+      62,
+      0
+     ],
+     [
+      "360 Flip",
+      58,
+      0
+     ],
+     [
+      "Frontside Shove-It",
+      48,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 446,
+    "key": "bad landings|1|2",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.012023589760345024,
+   "tenth_of_lines": 0.009703821083756718,
+   "middle_of_lines": 0.004459836962736673
+  },
+  {
+   "bot": "flip and revert",
+   "runs": 18,
+   "best": 2201,
+   "tenth": 2201,
+   "middle": 957,
+   "falls": 0,
+   "tricks": 36.333333333333336,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 7.1,
+    "top": [
+     [
+      "Kickflip",
+      130,
+      0
+     ],
+     [
+      "Switch Heelflip",
+      94,
+      0
+     ],
+     [
+      "360 Flip",
+      58,
+      0
+     ],
+     [
+      "Switch Laser Flip",
+      52,
+      0
+     ],
+     [
+      "Pop Shove-It",
+      44,
+      0
+     ]
+    ],
+    "tricks": 7,
+    "value": 429,
+    "key": "flip and revert|1|0",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.01198547149570625,
+   "tenth_of_lines": 0.01198547149570625,
+   "middle_of_lines": 0.005211311322758237
+  },
+  {
+   "bot": "mash",
+   "runs": 20,
+   "best": 2150,
+   "tenth": 2030,
+   "middle": 1322,
+   "falls": 3.8,
+   "tricks": 51.85,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 0.55,
+     "manuals": 0.02,
+     "plain ground": 0.43
+    },
+    "secs": 5.4,
+    "top": [
+     [
+      "Switch Backside 180 Laser Flip",
+      629,
+      175
+     ],
+     [
+      "Fakie Frontside 360 Hardflip",
+      448,
+      0
+     ],
+     [
+      "Switch Backside Heelflip",
+      31,
+      0
+     ],
+     [
+      "Manual",
+      23,
+      0
+     ],
+     [
+      "Switch Mute",
+      13,
+      0
+     ]
+    ],
+    "tricks": 5,
+    "value": 1144,
+    "key": "mash|15|0",
+    "at": "Foot of the towpath"
+   },
+   "best_of_lines": 0.01170775271048089,
+   "tenth_of_lines": 0.011054296745244746,
+   "middle_of_lines": 0.0071989065503515045
+  },
+  {
+   "bot": "nollies",
+   "runs": 18,
+   "best": 2121,
+   "tenth": 2121,
+   "middle": 1291,
+   "falls": 0,
+   "tricks": 50.666666666666664,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 6.1,
+    "top": [
+     [
+      "Laser Flip",
+      301,
+      0
+     ],
+     [
+      "Hardflip",
+      230,
+      0
+     ],
+     [
+      "Inward Heelflip",
+      138,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 669,
+    "key": "nollies|1|0",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.011549834185548821,
+   "tenth_of_lines": 0.011549834185548821,
+   "middle_of_lines": 0.007030097092665501
+  },
+  {
+   "bot": "grind on Baffle 3, out: pop + manual 1.3 s + grind on Terrace Ledge Three, out: pop",
+   "bred": true,
+   "runs": 3,
+   "best": 1992,
+   "tenth": 1992,
+   "middle": 1959,
+   "falls": 2,
+   "tricks": null,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 0.052,
+     "grinds": 0.948
+    },
+    "secs": 6.9,
+    "top": [
+     [
+      "Switch Frontside Shove-It to Switch Backside Smith Grind",
+      489,
+      84
+     ],
+     [
+      "Switch Ollie",
+      27,
+      76
+     ]
+    ],
+    "tricks": 2,
+    "value": 516,
+    "key": "0|3|0",
+    "at": ""
+   },
+   "best_of_lines": 0.010847369022919969,
+   "tenth_of_lines": 0.010847369022919969,
+   "middle_of_lines": 0.010667668632480028
+  },
+  {
+   "bot": "mash with LOCK held",
+   "runs": 20,
+   "best": 1827,
+   "tenth": 1349,
+   "middle": 389,
+   "falls": 0.35,
+   "tricks": 12.45,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.56,
+     "gaps": 0.101,
+     "grinds": 0.293,
+     "plain ground": 0.047
+    },
+    "secs": 21.5,
+    "top": [
+     [
+      "Ollie",
+      218,
+      94
+     ],
+     [
+      "Frontside Smith Grind",
+      194,
+      18
+     ],
+     [
+      "Upper Eight",
+      76,
+      16
+     ],
+     [
+      "Wallride to Fakie",
+      67,
+      20007
+     ],
+     [
+      "Lower Eight",
+      55,
+      17
+     ]
+    ],
+    "tricks": 10,
+    "value": 1326,
+    "key": "mash with LOCK held|1|0",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.009948867070720272,
+   "tenth_of_lines": 0.007345934142529637,
+   "middle_of_lines": 0.0021182864206404956
+  },
+  {
+   "bot": "one edge, short",
+   "runs": 21,
+   "best": 1791,
+   "tenth": 1406,
+   "middle": 788,
+   "falls": 3.238095238095238,
+   "tricks": 13.952380952380953,
+   "line": {
+    "mult": 2,
+    "of": {
+     "gaps": 0.827,
+     "grinds": 0.173
+    },
+    "secs": 3.7,
+    "top": [
+     [
+      "Drop, Haul Road Drop",
+      235,
+      10031
+     ],
+     [
+      "Backside 5-0",
+      49,
+      119
+     ]
+    ],
+    "tricks": 2,
+    "value": 568,
+    "key": "one edge, short|8|0",
+    "at": "Haul Parapet Middle"
+   },
+   "best_of_lines": 0.009752830281149429,
+   "tenth_of_lines": 0.007656325726016805,
+   "middle_of_lines": 0.00429102750505067
+  },
+  {
+   "bot": "one gap",
+   "runs": 21,
+   "best": 1702,
+   "tenth": 1190,
+   "middle": 330,
+   "falls": 4.428571428571429,
+   "tricks": 3.238095238095238,
+   "line": {
+    "mult": 1,
+    "of": {
+     "gaps": 1.0
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Kickflip, Spout Gap",
+      544,
+      10015
+     ]
+    ],
+    "tricks": 1,
+    "value": 544,
+    "key": "one gap|15|0",
+    "at": "gap Spout Gap"
+   },
+   "best_of_lines": 0.00926818377359929,
+   "tenth_of_lines": 0.006480104988591748,
+   "middle_of_lines": 0.0017970039043993923
+  },
+  {
+   "bot": "all flips",
+   "runs": 18,
+   "best": 1644,
+   "tenth": 1644,
+   "middle": 652,
+   "falls": 0.16666666666666666,
+   "tricks": 30.666666666666668,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 5.1,
+    "top": [
+     [
+      "360 Flip",
+      130,
+      0
+     ],
+     [
+      "Laser Flip",
+      96,
+      0
+     ],
+     [
+      "Frontside Shove-It",
+      84,
+      0
+     ],
+     [
+      "Hardflip",
+      62,
+      0
+     ],
+     [
+      "Inward Heelflip",
+      46,
+      0
+     ]
+    ],
+    "tricks": 5,
+    "value": 418,
+    "key": "all flips|1|0",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.008952346723735155,
+   "tenth_of_lines": 0.008952346723735155,
+   "middle_of_lines": 0.0035504440777830415
+  },
+  {
+   "bot": "mash turns and grabs",
+   "runs": 20,
+   "best": 1356,
+   "tenth": 847,
+   "middle": 665,
+   "falls": 0.35,
+   "tricks": 45.4,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.755,
+     "plain ground": 0.245
+    },
+    "secs": 5.9,
+    "top": [
+     [
+      "Frontside 180 Tailgrab Indy",
+      270,
+      34
+     ],
+     [
+      "Switch Indy",
+      50,
+      43
+     ],
+     [
+      "Mute",
+      43,
+      0
+     ],
+     [
+      "Switch Frontside 180 Crail Tailgrab",
+      28,
+      43
+     ],
+     [
+      "Switch Indy",
+      27,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 922,
+    "key": "mash turns and grabs|3|1",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.007384052407168412,
+   "tenth_of_lines": 0.004612310021291774,
+   "middle_of_lines": 0.003621235140683624
+  },
+  {
+   "bot": "one bank",
+   "runs": 20,
+   "best": 1314,
+   "tenth": 889,
+   "middle": 436,
+   "falls": 5.85,
+   "tricks": 2.6,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 1.6,
+    "top": [
+     [
+      "Switch 360 Flip",
+      578,
+      110
+     ]
+    ],
+    "tricks": 1,
+    "value": 578,
+    "key": "one bank|5|1",
+    "at": "Spillway Chute"
+   },
+   "best_of_lines": 0.007155342819335762,
+   "tenth_of_lines": 0.004841019609124424,
+   "middle_of_lines": 0.002374223340357985
+  },
+  {
+   "bot": "flips",
+   "runs": 21,
+   "best": 1177,
+   "tenth": 1103,
+   "middle": 730,
+   "falls": 0.19047619047619047,
+   "tricks": 31.904761904761905,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 4.0,
+    "top": [
+     [
+      "Laser Flip",
+      240,
+      0
+     ],
+     [
+      "Laser Flip",
+      144,
+      0
+     ],
+     [
+      "Laser Flip",
+      96,
+      0
+     ],
+     [
+      "Laser Flip",
+      65,
+      0
+     ],
+     [
+      "Laser Flip",
+      43,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 652,
+    "key": "flips|5|0",
+    "at": "Forecourt"
+   },
+   "best_of_lines": 0.006409313925691166,
+   "tenth_of_lines": 0.006006349413795545,
+   "middle_of_lines": 0.003975190455186534
+  },
+  {
+   "bot": "mash fast",
+   "runs": 20,
+   "best": 1164,
+   "tenth": 686,
+   "middle": 315,
+   "falls": 64.9,
+   "tricks": 4.25,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 3.9,
+    "top": [
+     [
+      "Fakie 360 Flip",
+      302,
+      0
+     ],
+     [
+      "Switch Laser Flip",
+      173,
+      0
+     ],
+     [
+      "Switch Laser Flip",
+      86,
+      0
+     ],
+     [
+      "Fakie Frontside Shove-It",
+      81,
+      0
+     ],
+     [
+      "Switch Hardflip",
+      60,
+      0
+     ]
+    ],
+    "tricks": 8,
+    "value": 793,
+    "key": "mash fast|11|0",
+    "at": "Channel west"
+   },
+   "best_of_lines": 0.006338522862790584,
+   "tenth_of_lines": 0.0037355899345999487,
+   "middle_of_lines": 0.0017153219087448744
+  },
+  {
+   "bot": "slappies",
+   "runs": 15,
+   "best": 1139,
+   "tenth": 664,
+   "middle": 453,
+   "falls": 3.933333333333333,
+   "tricks": 8.2,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 0.833,
+     "grinds": 0.167
+    },
+    "secs": 6.9,
+    "top": [
+     [
+      "Switch Ollie, Upper Eight",
+      214,
+      16
+     ],
+     [
+      "Switch Frontside Noseslide",
+      43,
+      4
+     ]
+    ],
+    "tricks": 2,
+    "value": 514,
+    "key": "slappies|0|0",
+    "at": "The Weighbridge"
+   },
+   "best_of_lines": 0.006202386203366387,
+   "tenth_of_lines": 0.003615789674306656,
+   "middle_of_lines": 0.0024667962687664386
+  },
+  {
+   "bot": "switch flips",
+   "runs": 18,
+   "best": 978,
+   "tenth": 978,
+   "middle": 724,
+   "falls": 0.16666666666666666,
+   "tricks": 36.611111111111114,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 4.6,
+    "top": [
+     [
+      "Switch Heelflip",
+      94,
+      0
+     ],
+     [
+      "Backside 180",
+      70,
+      0
+     ],
+     [
+      "Switch Pop Shove-It",
+      53,
+      0
+     ],
+     [
+      "Switch Laser Flip",
+      52,
+      0
+     ],
+     [
+      "Switch 360 Flip",
+      47,
+      0
+     ]
+    ],
+    "tricks": 7,
+    "value": 388,
+    "key": "switch flips|3|1",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.005325666116674563,
+   "tenth_of_lines": 0.005325666116674563,
+   "middle_of_lines": 0.003942517656924728
+  },
+  {
+   "bot": "flatland",
+   "runs": 18,
+   "best": 961,
+   "tenth": 951,
+   "middle": 549,
+   "falls": 0.2777777777777778,
+   "tricks": 17.88888888888889,
+   "line": {
+    "mult": 1,
+    "of": {
+     "manuals": 0.052,
+     "plain ground": 0.948
+    },
+    "secs": 5.9,
+    "top": [
+     [
+      "Inward Heelflip",
+      220,
+      0
+     ],
+     [
+      "Inward Heelflip",
+      161,
+      0
+     ],
+     [
+      "Manual",
+      21,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 402,
+    "key": "flatland|3|1",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.005233093188266109,
+   "tenth_of_lines": 0.005178638524496431,
+   "middle_of_lines": 0.0029895610409553528
+  },
+  {
+   "bot": "one pad, manuals",
+   "runs": 21,
+   "best": 958,
+   "tenth": 754,
+   "middle": 235,
+   "falls": 4.142857142857143,
+   "tricks": 6.285714285714286,
+   "line": {
+    "mult": 1,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 8.5,
+    "top": [
+     [
+      "Backside 50-50",
+      568,
+      60
+     ]
+    ],
+    "tricks": 1,
+    "value": 568,
+    "key": "one pad, manuals|3|1",
+    "at": "Number Three"
+   },
+   "best_of_lines": 0.0052167567891352054,
+   "tenth_of_lines": 0.004105881648233763,
+   "middle_of_lines": 0.001279684598587446
+  },
+  {
+   "bot": "POP held",
+   "runs": 20,
+   "best": 919,
+   "tenth": 779,
+   "middle": 287,
+   "falls": 1.75,
+   "tricks": 6.55,
+   "line": {
+    "mult": 2,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 8.1,
+    "top": [
+     [
+      "Air",
+      182,
+      34
+     ],
+     [
+      "Air",
+      137,
+      37
+     ]
+    ],
+    "tricks": 2,
+    "value": 638,
+    "key": "POP held|3|0",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.005004383600433459,
+   "tenth_of_lines": 0.004242018307657959,
+   "middle_of_lines": 0.0015628488501897744
+  },
+  {
+   "bot": "relock",
+   "runs": 21,
+   "best": 892,
+   "tenth": 687,
+   "middle": 430,
+   "falls": 4.0476190476190474,
+   "tricks": 11.952380952380953,
+   "line": {
+    "mult": 2,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 6.6,
+    "top": [
+     [
+      "Backside 50-50",
+      94,
+      140
+     ],
+     [
+      "Backside 50-50",
+      67,
+      140
+     ],
+     [
+      "Backside 50-50",
+      41,
+      139
+     ],
+     [
+      "Backside 50-50",
+      34,
+      139
+     ],
+     [
+      "Backside 50-50",
+      33,
+      139
+     ]
+    ],
+    "tricks": 5,
+    "value": 538,
+    "key": "relock|9|1",
+    "at": "River Parapet 5"
+   },
+   "best_of_lines": 0.004857356008255327,
+   "tenth_of_lines": 0.003741035400976917,
+   "middle_of_lines": 0.002341550542096178
+  },
+  {
+   "bot": "spins",
+   "runs": 18,
+   "best": 879,
+   "tenth": 879,
+   "middle": 723,
+   "falls": 0,
+   "tricks": 56.55555555555556,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 12.1,
+    "top": [
+     [
+      "Backside 180",
+      70,
+      0
+     ],
+     [
+      "Switch Backside 180",
+      50,
+      0
+     ],
+     [
+      "Switch Backside 180",
+      34,
+      0
+     ],
+     [
+      "Backside 180",
+      28,
+      0
+     ],
+     [
+      "Backside 180",
+      19,
+      0
+     ]
+    ],
+    "tricks": 10,
+    "value": 261,
+    "key": "spins|5|1",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.004786564945354745,
+   "tenth_of_lines": 0.004786564945354745,
+   "middle_of_lines": 0.00393707219054776
+  },
+  {
+   "bot": "POP held, at things",
+   "runs": 20,
+   "best": 806,
+   "tenth": 735,
+   "middle": 365,
+   "falls": 1.7,
+   "tricks": 8.25,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 12.5,
+    "top": [
+     [
+      "Air",
+      172,
+      94
+     ],
+     [
+      "Ollie",
+      145,
+      175
+     ],
+     [
+      "Ollie",
+      69,
+      106
+     ],
+     [
+      "Ollie",
+      37,
+      175
+     ]
+    ],
+    "tricks": 4,
+    "value": 423,
+    "key": "POP held, at things|14|0",
+    "at": "Head of the fish ladder"
+   },
+   "best_of_lines": 0.004389045899836091,
+   "tenth_of_lines": 0.004002417787071374,
+   "middle_of_lines": 0.001987595227593267
+  },
+  {
+   "bot": "horn",
+   "runs": 20,
+   "best": 664,
+   "tenth": 426,
+   "middle": 172,
+   "falls": 0.2,
+   "tricks": 1.1,
+   "line": {
+    "mult": 1,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 4.4,
+    "top": [
+     [
+      "Backside Boardslide",
+      664,
+      113
+     ]
+    ],
+    "tricks": 1,
+    "value": 664,
+    "key": "horn|9|0",
+    "at": "Training Wall"
+   },
+   "best_of_lines": 0.003615789674306656,
+   "tenth_of_lines": 0.0023197686765883065,
+   "middle_of_lines": 0.0009366202168384711
+  },
+  {
+   "bot": "long manual",
+   "runs": 18,
+   "best": 621,
+   "tenth": 544,
+   "middle": 406,
+   "falls": 0.05555555555555555,
+   "tricks": 8.277777777777779,
+   "line": {
+    "mult": 1,
+    "of": {
+     "manuals": 1.0
+    },
+    "secs": 13.3,
+    "top": [
+     [
+      "Manual",
+      140,
+      0
+     ],
+     [
+      "Manual",
+      63,
+      0
+     ],
+     [
+      "Manual",
+      57,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 260,
+    "key": "long manual|5|2",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.003381634620097038,
+   "tenth_of_lines": 0.0029623337090705134,
+   "middle_of_lines": 0.0022108593490489494
+  },
+  {
+   "bot": "LOCK up a bank beside a wall",
+   "runs": 20,
+   "best": 597,
+   "tenth": 505,
+   "middle": 144,
+   "falls": 3.85,
+   "tricks": 3.25,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 0.093,
+     "grinds": 0.907
+    },
+    "secs": 5.6,
+    "top": [
+     [
+      "Axle Stall",
+      284,
+      166
+     ],
+     [
+      "Ollie",
+      29,
+      166
+     ]
+    ],
+    "tricks": 2,
+    "value": 313,
+    "key": "LOCK up a bank beside a wall|40|0",
+    "at": "forecourt/Retaining Bank"
+   },
+   "best_of_lines": 0.0032509434270498096,
+   "tenth_of_lines": 0.002749960520368767,
+   "middle_of_lines": 0.0007841471582833712
+  },
+  {
+   "bot": "LOCK held",
+   "runs": 20,
+   "best": 545,
+   "tenth": 419,
+   "middle": 133,
+   "falls": 8.4,
+   "tricks": 2.45,
+   "line": {
+    "mult": 2,
+    "of": {
+     "gaps": 0.292,
+     "wallrides": 0.708
+    },
+    "secs": 3.2,
+    "top": [
+     [
+      "Wallride",
+      138,
+      27
+     ],
+     [
+      "Wallride to Fakie",
+      57,
+      20007
+     ]
+    ],
+    "tricks": 2,
+    "value": 390,
+    "key": "LOCK held|9|0",
+    "at": "Forecourt"
+   },
+   "best_of_lines": 0.002967779175447481,
+   "tenth_of_lines": 0.0022816504119495314,
+   "middle_of_lines": 0.0007242470281367247
+  },
+  {
+   "bot": "LOCK along an edge",
+   "runs": 20,
+   "best": 491,
+   "tenth": 394,
+   "middle": 170,
+   "falls": 4.05,
+   "tricks": 4.3,
+   "line": {
+    "mult": 1,
+    "of": {
+     "grinds": 1.0
+    },
+    "secs": 5.1,
+    "top": [
+     [
+      "Switch Frontside Crooked Grind",
+      312,
+      106
+     ]
+    ],
+    "tricks": 1,
+    "value": 312,
+    "key": "LOCK along an edge|3|0",
+    "at": "Pool Wall East"
+   },
+   "best_of_lines": 0.002673723991091217,
+   "tenth_of_lines": 0.002145513752525335,
+   "middle_of_lines": 0.0009257292840845354
+  },
+  {
+   "bot": "nose manuals",
+   "runs": 18,
+   "best": 301,
+   "tenth": 292,
+   "middle": 191,
+   "falls": 0.16666666666666666,
+   "tricks": 9.88888888888889,
+   "line": {
+    "mult": 1,
+    "of": {
+     "manuals": 1.0
+    },
+    "secs": 5.0,
+    "top": [
+     [
+      "Manual",
+      62,
+      0
+     ],
+     [
+      "Nose Manual",
+      36,
+      0
+     ],
+     [
+      "Nose Manual",
+      18,
+      0
+     ],
+     [
+      "Manual",
+      17,
+      0
+     ],
+     [
+      "Nose Manual",
+      12,
+      0
+     ]
+    ],
+    "tricks": 6,
+    "value": 156,
+    "key": "nose manuals|0|2",
+    "at": "Forecourt"
+   },
+   "best_of_lines": 0.0016390853794673245,
+   "tenth_of_lines": 0.0015900761820746138,
+   "middle_of_lines": 0.0010400840780008605
+  },
+  {
+   "bot": "manuals",
+   "runs": 18,
+   "best": 280,
+   "tenth": 245,
+   "middle": 147,
+   "falls": 0.16666666666666666,
+   "tricks": 7.555555555555555,
+   "line": {
+    "mult": 1,
+    "of": {
+     "manuals": 1.0
+    },
+    "secs": 5.0,
+    "top": [
+     [
+      "Manual",
+      62,
+      0
+     ],
+     [
+      "Manual",
+      30,
+      0
+     ],
+     [
+      "Manual",
+      17,
+      0
+     ],
+     [
+      "Manual",
+      15,
+      0
+     ],
+     [
+      "Manual",
+      11,
+      0
+     ]
+    ],
+    "tricks": 5,
+    "value": 135,
+    "key": "manuals|0|2",
+    "at": "Forecourt"
+   },
+   "best_of_lines": 0.0015247305855509996,
+   "tenth_of_lines": 0.0013341392623571246,
+   "middle_of_lines": 0.0008004835574142747
+  },
+  {
+   "bot": "one quarter, airs",
+   "runs": 21,
+   "best": 263,
+   "tenth": 130,
+   "middle": 31,
+   "falls": 3.1904761904761907,
+   "tricks": 1.2380952380952381,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Ollie",
+      221,
+      108
+     ]
+    ],
+    "tricks": 1,
+    "value": 221,
+    "key": "one quarter, airs|7|1",
+    "at": "Viaduct Pier One"
+   },
+   "best_of_lines": 0.001432157657142546,
+   "tenth_of_lines": 0.0007079106290058212,
+   "middle_of_lines": 0.0001688094576860035
+  },
+  {
+   "bot": "reverts",
+   "runs": 18,
+   "best": 225,
+   "tenth": 151,
+   "middle": 0,
+   "falls": 0,
+   "tricks": 2.2222222222222223,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 0.745,
+     "plain ground": 0.255
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Switch Ollie",
+      35,
+      172
+     ],
+     [
+      "Revert",
+      12,
+      0
+     ]
+    ],
+    "tricks": 2,
+    "value": 47,
+    "key": "reverts|2|2",
+    "at": "Terrace"
+   },
+   "best_of_lines": 0.0012252299348177675,
+   "tenth_of_lines": 0.0008222654229221462,
+   "middle_of_lines": 0.0
+  },
+  {
+   "bot": "slides",
+   "runs": 18,
+   "best": 158,
+   "tenth": 158,
+   "middle": 50,
+   "falls": 0.16666666666666666,
+   "tricks": 3.3333333333333335,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 8.1,
+    "top": [
+     [
+      "Powerslide",
+      22,
+      0
+     ],
+     [
+      "Powerslide",
+      15,
+      0
+     ],
+     [
+      "Powerslide",
+      13,
+      0
+     ]
+    ],
+    "tricks": 3,
+    "value": 50,
+    "key": "slides|3|1",
+    "at": "Turbine hall"
+   },
+   "best_of_lines": 0.0008603836875609211,
+   "tenth_of_lines": 0.0008603836875609211,
+   "middle_of_lines": 0.0002722733188483928
+  },
+  {
+   "bot": "POP never let go",
+   "runs": 20,
+   "best": 127,
+   "tenth": 37,
+   "middle": 0,
+   "falls": 0.35,
+   "tricks": 0.55,
+   "line": {
+    "mult": 1,
+    "of": {
+     "gaps": 1.0
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Switch Ollie, Balcony Drop",
+      127,
+      10011
+     ]
+    ],
+    "tricks": 1,
+    "value": 127,
+    "key": "POP never let go|7|0",
+    "at": "Control balcony"
+   },
+   "best_of_lines": 0.0006915742298749176,
+   "tenth_of_lines": 0.00020148225594781064,
+   "middle_of_lines": 0.0
+  },
+  {
+   "bot": "hops over one thing",
+   "runs": 20,
+   "best": 117,
+   "tenth": 96,
+   "middle": 20,
+   "falls": 4.8,
+   "tricks": 1.15,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Switch Ollie",
+      83,
+      179
+     ]
+    ],
+    "tricks": 1,
+    "value": 83,
+    "key": "hops over one thing|3|1",
+    "at": "The Weir"
+   },
+   "best_of_lines": 0.0006371195661052391,
+   "tenth_of_lines": 0.0005227647721889142,
+   "middle_of_lines": 0.00010890932753935711
+  },
+  {
+   "bot": "ollies",
+   "runs": 18,
+   "best": 97,
+   "tenth": 92,
+   "middle": 10,
+   "falls": 0.1111111111111111,
+   "tricks": 2.611111111111111,
+   "line": {
+    "mult": 1,
+    "of": {
+     "air off an obstacle": 1.0
+    },
+    "secs": 3.0,
+    "top": [
+     [
+      "Ollie",
+      58,
+      43
+     ]
+    ],
+    "tricks": 1,
+    "value": 58,
+    "key": "ollies|5|2",
+    "at": "Basin rim"
+   },
+   "best_of_lines": 0.000528210238565882,
+   "tenth_of_lines": 0.0005009829066810427,
+   "middle_of_lines": 5.4454663769678555e-05
+  },
+  {
+   "bot": "taps of turns",
+   "runs": 20,
+   "best": 39,
+   "tenth": 0,
+   "middle": 0,
+   "falls": 1.85,
+   "tricks": 0.15,
+   "line": {
+    "mult": 1,
+    "of": {
+     "plain ground": 1.0
+    },
+    "secs": 2.7,
+    "top": [
+     [
+      "Powerslide",
+      17,
+      0
+     ],
+     [
+      "Revert",
+      12,
+      0
+     ]
+    ],
+    "tricks": 2,
+    "value": 29,
+    "key": "taps of turns|2|0",
+    "at": "Head of the steps"
+   },
+   "best_of_lines": 0.00021237318870174636,
+   "tenth_of_lines": 0.0,
+   "middle_of_lines": 0.0
+  },
+  {
+   "bot": "stand",
+   "runs": 20,
+   "best": 0,
+   "tenth": 0,
+   "middle": 0,
+   "falls": 0,
+   "tricks": 0,
+   "line": null,
+   "best_of_lines": 0.0,
+   "tenth_of_lines": 0.0,
+   "middle_of_lines": 0.0
+  },
+  {
+   "bot": "idle",
+   "runs": 20,
+   "best": 0,
+   "tenth": 0,
+   "middle": 0,
+   "falls": 1.8,
+   "tricks": 0,
+   "line": null,
+   "best_of_lines": 0.0,
+   "tenth_of_lines": 0.0,
+   "middle_of_lines": 0.0
+  }
+ ],
+ "over_40_of_lines": {
+  "best": [],
+  "tenth": [],
+  "middle": []
+ },
+ "exploits": [
+  {
+   "bot": "within 12 m",
+   "kind": "scripted",
+   "total": 45257,
+   "best_single": 45257,
+   "median_all": 12483,
+   "runs": 20,
+   "places": 20,
+   "where": "16 obstacles round Pit Two",
+   "share": 1.645649249118214,
+   "tricks": 46,
+   "names": 27,
+   "kinds_90": 15,
+   "by_name": {
+    "360 Flip": [
+     6698,
+     6
+    ],
+    "Crail to 50-50": [
+     3512,
+     1
+    ],
+    "Heelflip": [
+     3146,
+     4
+    ],
+    "Inward Heelflip": [
+     6384,
+     3
+    ],
+    "Laser Flip": [
+     4636,
+     3
+    ],
+    "Laser Flip to Smith Grind": [
+     3888,
+     1
+    ]
+   },
+   "spots": 11,
+   "radius": 14.29,
+   "falls": 0,
+   "best_mult": 8,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.24644547182243423,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "linker",
+   "kind": "scripted",
+   "total": 38617,
+   "best_single": 38617,
+   "median_all": 11652,
+   "runs": 20,
+   "places": 20,
+   "where": "Turbine hall",
+   "share": 1.4042034835096906,
+   "tricks": 37,
+   "names": 9,
+   "kinds_90": 5,
+   "by_name": {
+    "50-50": [
+     9387,
+     5
+    ],
+    "Air Transfer": [
+     1771,
+     1
+    ],
+    "Basin Seventeen": [
+     2920,
+     1
+    ],
+    "Kickflip": [
+     16490,
+     19
+    ],
+    "Kickflip Transfer": [
+     3003,
+     2
+    ],
+    "Tailslide": [
+     3325,
+     1
+    ]
+   },
+   "spots": 18,
+   "radius": 34.74,
+   "falls": 0,
+   "best_mult": 10,
+   "fix": "a wheel lifted for a moment, or the same one trick at every place, should not keep a line open nor make it longer",
+   "share_of_lines": 0.21028757507936768,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off (misses 8 in 100), but one flick and one grind, one of them a place, and a wheel lifted between",
+   "level": 3,
+   "low": true
+  },
+  {
+   "bot": "poor timing, flicking",
+   "kind": "scripted",
+   "total": 19397,
+   "best_single": 22716,
+   "median_all": 10337,
+   "runs": 20,
+   "places": 18,
+   "where": "Basin rim",
+   "share": 0.705319806552489,
+   "tricks": 48,
+   "names": 11,
+   "kinds_90": 8,
+   "by_name": {
+    "Hardflip": [
+     3220,
+     4
+    ],
+    "Heelflip": [
+     1386,
+     6
+    ],
+    "Inward Heelflip": [
+     3910,
+     2
+    ],
+    "Laser Flip": [
+     2010,
+     9
+    ],
+    "Shove-It": [
+     2880,
+     5
+    ],
+    "Shove-It to Axle Stall": [
+     2037,
+     1
+    ]
+   },
+   "spots": 10,
+   "radius": 19.81,
+   "falls": 4,
+   "best_mult": 7,
+   "fix": "a jump anywhere near a thing that clears it all the same should be worth less than one that is timed",
+   "share_of_lines": 0.1056257113140455,
+   "skill": "as poor timing (no timing), and a random flick in every air",
+   "level": 1,
+   "low": true
+  },
+  {
+   "bot": "two obstacles, everything",
+   "kind": "scripted",
+   "total": 18352,
+   "best_single": 20949,
+   "median_all": 6616,
+   "runs": 20,
+   "places": 10,
+   "where": "Pit One and Pit One Spout",
+   "share": 0.6673211883204248,
+   "tricks": 32,
+   "names": 19,
+   "kinds_90": 12,
+   "by_name": {
+    "360 Flip": [
+     1685,
+     3
+    ],
+    "Hardflip": [
+     1428,
+     2
+    ],
+    "Inward Heelflip": [
+     1835,
+     4
+    ],
+    "Laser Flip": [
+     3156,
+     3
+    ],
+    "Nosegrab": [
+     2286,
+     1
+    ],
+    "Shove-It": [
+     1342,
+     3
+    ]
+   },
+   "spots": 6,
+   "radius": 11.64,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.09993519895011409,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "tiny pops",
+   "kind": "scripted",
+   "total": 16741,
+   "best_single": 16741,
+   "median_all": 6720,
+   "runs": 20,
+   "places": 18,
+   "where": "Channel west",
+   "share": 0.6087415003090797,
+   "tricks": 16,
+   "names": 8,
+   "kinds_90": 6,
+   "by_name": {
+    "Air Transfer": [
+     1410,
+     1
+    ],
+    "Hardflip": [
+     2325,
+     1
+    ],
+    "Heelflip": [
+     2965,
+     4
+    ],
+    "Inward Heelflip": [
+     3405,
+     2
+    ],
+    "Laser Flip": [
+     4020,
+     2
+    ],
+    "Pop Shove-It": [
+     2173,
+     3
+    ]
+   },
+   "spots": 12,
+   "radius": 41.88,
+   "falls": 3,
+   "best_mult": 5,
+   "fix": "a jump from a slope should have to be worth something before the slope has its place in the line",
+   "share_of_lines": 0.09116255261681887,
+   "skill": "trained hands, one kind of thing, tried until it comes off",
+   "level": 2,
+   "low": false
+  },
+  {
+   "bot": "one obstacle, everything",
+   "kind": "scripted",
+   "total": 12999,
+   "best_single": 16606,
+   "median_all": 4200,
+   "runs": 20,
+   "places": 10,
+   "where": "Pit One",
+   "share": 0.4726737209556016,
+   "tricks": 40,
+   "names": 24,
+   "kinds_90": 14,
+   "by_name": {
+    "180": [
+     2034,
+     2
+    ],
+    "360 Flip": [
+     1385,
+     3
+    ],
+    "Hardflip": [
+     1495,
+     4
+    ],
+    "Inward Heelflip": [
+     1416,
+     4
+    ],
+    "Laser Flip": [
+     908,
+     2
+    ],
+    "Stalefish": [
+     1017,
+     2
+    ]
+   },
+   "spots": 5,
+   "radius": 12.85,
+   "falls": 0,
+   "best_mult": 3,
+   "fix": "the same obstacle again should wear to nothing whatever is done on it",
+   "share_of_lines": 0.07078561743420515,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  },
+  {
+   "bot": "three obstacles, everything",
+   "kind": "scripted",
+   "total": 12918,
+   "best_single": 18413,
+   "median_all": 8497,
+   "runs": 20,
+   "places": 10,
+   "where": "Gate Pier and Basin Hip and East Mouth",
+   "share": 0.4697283735136904,
+   "tricks": 40,
+   "names": 18,
+   "kinds_90": 11,
+   "by_name": {
+    "360": [
+     1236,
+     2
+    ],
+    "360 Flip": [
+     1587,
+     4
+    ],
+    "Hardflip": [
+     1595,
+     4
+    ],
+    "Laser Flip": [
+     1630,
+     4
+    ],
+    "Pop Shove-It": [
+     1374,
+     3
+    ],
+    "Shove-It": [
+     1092,
+     1
+    ]
+   },
+   "spots": 9,
+   "radius": 12.34,
+   "falls": 1,
+   "best_mult": 4,
+   "fix": "obstacles that have been ridden wear in later lines too, until something new is ridden",
+   "share_of_lines": 0.07034453465767075,
+   "skill": "tries eight ways, looks one move further and keeps the best that came off, never misses, everything it can do, but only there",
+   "level": 3,
+   "low": false
+  }
+ ],
+ "varied_all": {
+  "runs": 37,
+  "middle": 24516
+ },
+ "fewest": {
+  "runs": 15,
+  "bot": "slappies"
+ },
+ "poor_timing": {
+  "poor timing": {
+   "runs": 20,
+   "middle": 2131,
+   "best": 6906,
+   "share": 0.07748809134213301
+  },
+  "poor timing, flicking": {
+   "runs": 20,
+   "middle": 10337,
+   "best": 22716,
+   "share": 0.37587724082760626
+  }
+ },
+ "low_skill": [
+  {
+   "bot": "linker",
+   "runs": 20,
+   "places": 20,
+   "middle": 11652,
+   "share": 0.4752814488497308
+  },
+  {
+   "bot": "poor timing, flicking",
+   "runs": 20,
+   "places": 18,
+   "middle": 10337,
+   "share": 0.42164300864741394
+  },
+  {
+   "bot": "POP and LOCK held, at things, flicking",
+   "runs": 20,
+   "places": 18,
+   "middle": 4405,
+   "share": 0.17967857725566977
+  },
+  {
+   "bot": "POP and LOCK held, flicking",
+   "runs": 20,
+   "places": 18,
+   "middle": 3045,
+   "share": 0.12420460107684778
+  },
+  {
+   "bot": "poor timing",
+   "runs": 20,
+   "places": 18,
+   "middle": 2131,
+   "share": 0.08692282590961005
+  },
+  {
+   "bot": "POP and LOCK held, at things",
+   "runs": 20,
+   "places": 18,
+   "middle": 1681,
+   "share": 0.06856746614455865
+  },
+  {
+   "bot": "seeker",
+   "runs": 20,
+   "places": 18,
+   "middle": 1529,
+   "share": 0.06236743351280796
+  },
+  {
+   "bot": "mash",
+   "runs": 20,
+   "places": 18,
+   "middle": 1322,
+   "share": 0.05392396802088432
+  },
+  {
+   "bot": "mash slowly",
+   "runs": 20,
+   "places": 18,
+   "middle": 1276,
+   "share": 0.0520476423560124
+  },
+  {
+   "bot": "POP and LOCK held",
+   "runs": 20,
+   "places": 18,
+   "middle": 971,
+   "share": 0.03960678740414423
+  },
+  {
+   "bot": "taps and a flick",
+   "runs": 20,
+   "places": 20,
+   "middle": 906,
+   "share": 0.036955457660303476
+  },
+  {
+   "bot": "mash pop and flip",
+   "runs": 20,
+   "places": 18,
+   "middle": 793,
+   "share": 0.032346222874857236
+  },
+  {
+   "bot": "mash turns and grabs",
+   "runs": 20,
+   "places": 18,
+   "middle": 665,
+   "share": 0.027125142763909284
+  },
+  {
+   "bot": "LOCK along an edge, hopping",
+   "runs": 20,
+   "places": 10,
+   "middle": 483,
+   "share": 0.019701419481155166
+  },
+  {
+   "bot": "mash with LOCK held",
+   "runs": 20,
+   "places": 18,
+   "middle": 389,
+   "share": 0.01586718877467776
+  },
+  {
+   "bot": "POP held, at things",
+   "runs": 20,
+   "places": 18,
+   "middle": 365,
+   "share": 0.01488823625387502
+  },
+  {
+   "bot": "mash fast",
+   "runs": 20,
+   "places": 18,
+   "middle": 315,
+   "share": 0.012848751835535976
+  },
+  {
+   "bot": "POP held",
+   "runs": 20,
+   "places": 18,
+   "middle": 287,
+   "share": 0.011706640561266113
+  },
+  {
+   "bot": "taps of LOCK",
+   "runs": 20,
+   "places": 20,
+   "middle": 186,
+   "share": 0.0075868820362212435
+  },
+  {
+   "bot": "LOCK along an edge",
+   "runs": 20,
+   "places": 10,
+   "middle": 170,
+   "share": 0.006934247022352749
+  },
+  {
+   "bot": "LOCK up a bank beside a wall",
+   "runs": 20,
+   "places": 20,
+   "middle": 144,
+   "share": 0.005873715124816446
+  },
+  {
+   "bot": "LOCK held",
+   "runs": 20,
+   "places": 18,
+   "middle": 133,
+   "share": 0.005425028552781857
+  },
+  {
+   "bot": "pump",
+   "runs": 20,
+   "places": 20,
+   "middle": 117,
+   "share": 0.0047723935389133625
+  },
+  {
+   "bot": "taps of turns",
+   "runs": 20,
+   "places": 20,
+   "middle": 0,
+   "share": 0.0
+  },
+  {
+   "bot": "stand",
+   "runs": 20,
+   "places": 18,
+   "middle": 0,
+   "share": 0.0
+  },
+  {
+   "bot": "POP never let go",
+   "runs": 20,
+   "places": 18,
+   "middle": 0,
+   "share": 0.0
+  },
+  {
+   "bot": "idle",
+   "runs": 20,
+   "places": 18,
+   "middle": 0,
+   "share": 0.0
+  }
+ ],
+ "stumbling": {
+  "runs": 20,
+  "median": 23358,
+  "best": 38978,
+  "varied": 34522,
+  "stumbles": 6,
+  "pays": false
+ },
+ "over_the_best_line": {
+  "value": 230025,
+  "lines": [],
+  "runs": []
+ },
+ "bred_runs": 732,
+ "most_after_horn": {
+  "points": 3497,
+  "bot": "varied",
+  "at": "Turbine hall"
+ },
+ "furthest_fall": {
+  "m": 37.5,
+  "bot": "LOCK along an edge, hopping"
+ },
+ "top_speed": {
+  "m_s": 12.02,
+  "bot": "varied"
+ },
+ "runs_that_did_not_end": []
+}

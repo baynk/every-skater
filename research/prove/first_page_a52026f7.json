@@ -1,0 +1,70 @@
+{
+ "level": "45fea00589",
+ "sim": "c3a424e0",
+ "what": "commit a52026f7 (sim and score as committed, level as committed) frozen 2026-11-29 16:46",
+ "made": "2026-11-29 21:03",
+ "surfaces_programs": "6b14",
+ "edges_programs": "a898",
+ "surfaces": {
+  "triangles": 394728,
+  "objects": 299,
+  "places": 47608,
+  "places_driven_at": 47608,
+  "reached": 34696,
+  "runs": 1092170,
+  "runs_by_fps": {
+   "120": 137621,
+   "30": 97028,
+   "any": 857521
+  },
+  "secs": 8174.103,
+  "ticks": 91833624,
+  "passed_through": 16,
+  "passed_through_as_drawn": 139,
+  "passed_through_only_by_the_program": 16,
+  "in_trees_tops": 29,
+  "kinds": {
+   "through body": 0,
+   "through board": 1,
+   "through legs": 0,
+   "inside": 4,
+   "sunk": 0,
+   "below": 11,
+   "through drawn body": 7,
+   "through drawn board": 132
+  }
+ },
+ "edges": {
+  "edges": 258,
+  "driven_at": 258,
+  "points": 1554,
+  "metres": 2055.1,
+  "flights": 91424,
+  "locked": 90991,
+  "fps": {
+   "30": [
+    45631,
+    45428
+   ],
+   "120": [
+    45793,
+    45563
+   ]
+  },
+  "verdicts": {
+   "good": 257,
+   "sometimes": 1
+  },
+  "never": [],
+  "passed_through": 0,
+  "bars_from_10_to_12_cm": 0,
+  "locks_on_bars": 4982,
+  "over_ledges_from_over_10_cm": 0,
+  "over_bars_from_over_12_cm": 0,
+  "whole_length": [
+   469,
+   469
+  ],
+  "secs": 814.373
+ }
+}

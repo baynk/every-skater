@@ -1,0 +1,41 @@
+LINES  level 45fea00589  simulation c3a424e0  programs a8c8: 19 rounds, 177860 tries, 128.9 hours of skating
+different lines (3 obstacles or more, different by their sequence of obstacles, landed with nobody falling): 19693
+  planned: 43 (10 named in the design and 33 gaps): MORE than planned
+  by number of obstacles: 3: 985, 4: 678, 5: 553, 6: 595, 7: 598, 8: 719, 9: 804, 10: 1025, 11: 1312, 12: 1522, 13: 1654, 14: 1603, 15: 1566, 16: 1454, 17: 1210, 18: 1049, 19: 827, 20: 604, 21: 388, 22: 259, 23: 166, 24: 111, 25: 10, 26: 1
+  7308 begin at a spawn, 12385 on a run-up; median length 52.3 s
+  longest: 26 obstacles in 73.2 s, worth 170664: Upper Haul Gap > Basin North-east Corner > Basin North Wall > Basin Hip > Basin Shoulder > Gauge Pool > Valve Cap > The Weighbridge > Upper Eight > Lower Eight > Marble One > Crane Rail > gap Off the Terrace > Viaduct Pier Three > The Weir > Viaduct Pier Two > Pipe Bridge > Viaduct Pier One > West Drain > River Parapet 4 > River Parapet 3 > Outfall South Wall > Outfall Corner > Outfall East Wall > Outfall Hip > Outfall North Wall
+  worth most: 233100 (25 obstacles, 100.2 s): The Fan > Crane Rail > Marble One > Forecourt Bank West > Viaduct Pier One > The Elbow > Retaining Wall Ledge > Retaining Bank > The Weighbridge > Basin Hubba South > The Slip > Gate Pier > Basin East Wall > Sluice Gates > Haul Kerb > Outfall North Wall > Gauge House > River Parapet 1 > River Parapet 2 > River Parapet 3 > River Parapet 4 > Wing Wall > Terrace Ledge Two > Pit One > The Headrace
+obstacles landed: 181 of 182; gaps landed: 25 of 25 (by name); different tricks: 1580
+moves tried and landed: up 6583 of 43674, grind 19171 of 39040, pad 6266 of 23411, lip 6108 of 15221, flat 10192 of 15127, over 6027 of 10293, gap 3881 of 7672, wall 3347 of 5736, slappy 186 of 502
+
+never landed (1):
+  Crates                             pad      ways   0 tries    0  the program found no way onto it
+landed, but in no line of three (3):
+  Arch Bank Middle                   bank     landed    1
+  Control Balcony                    ledge    landed    9
+  Roll-in                            bank     landed   43
+
+from obstacle to obstacle: 3668 different pairs, 39719 times; 53.7% of the times on pairs that take under 3 s on the average; median pair 3.71 s
+slow to leave (mean over 3 s, or never under 2 s): 102
+  20005                              mean 8.7 s, fastest 5.4 s, 4 different next, 4 times
+  Landing Parapet                    mean 5.4 s, fastest 0.0 s, 37 different next, 646 times
+  Landing Stage                      mean 5.4 s, fastest 0.1 s, 22 different next, 690 times
+  Haul Parapet Bottom                mean 5.0 s, fastest 0.0 s, 32 different next, 607 times
+  Counting House                     mean 4.9 s, fastest 1.2 s, 18 different next, 157 times
+  Outfall North Wall                 mean 4.9 s, fastest 0.0 s, 39 different next, 259 times
+  River Parapet 6                    mean 4.7 s, fastest 0.6 s, 13 different next, 95 times
+  20006                              mean 4.6 s, fastest 4.6 s, 1 different next, 1 times
+  Road Barriers                      mean 4.5 s, fastest 0.1 s, 10 different next, 105 times
+  20000                              mean 4.5 s, fastest 3.5 s, 3 different next, 6 times
+  River Parapet 3                    mean 4.5 s, fastest 0.0 s, 40 different next, 283 times
+  gap Elbow to the Steps             mean 4.5 s, fastest 2.9 s, 2 different next, 5 times
+  Screens Quarter                    mean 4.4 s, fastest 0.2 s, 25 different next, 125 times
+  Stoplogs                           mean 4.4 s, fastest 0.4 s, 7 different next, 31 times
+  Generator Plinth                   mean 4.4 s, fastest 1.3 s, 11 different next, 23 times
+  River Parapet 4                    mean 4.3 s, fastest 0.0 s, 31 different next, 311 times
+  Basin North-east Corner            mean 4.3 s, fastest 0.0 s, 27 different next, 164 times
+  River Parapet 1                    mean 4.2 s, fastest 0.5 s, 25 different next, 228 times
+  Gauge House                        mean 4.2 s, fastest 1.9 s, 15 different next, 163 times
+  Hall West Gable                    mean 4.2 s, fastest 0.1 s, 13 different next, 33 times
+landed three times or more, and nothing ever came after: gap Upper Eight (361), gap Lower Eight (221), gap Fish Steps One (154), gap Fish Steps Two (146), gap Fish Steps Three (116), gap Fish Steps Four (159), gap Fish Steps Five (141), gap Fish Steps Six (160), gap Basin Seventeen (117), gap Balcony Sixteen (142), gap Over the Weir (2362), gap Over the Weir (2362), gap Basin Hip Transfer (57), gap Outfall Hip Transfer (45), gap Headwall Drop (24), gap Off the Terrace (547), gap Off the Terrace (547), gap Off the Terrace (547), gap Haul Road Drop (243)
+only one or two different next ones: gap Headwall Drop (1 next, 4 times), 20012 (1 next, 4 times), 20006 (1 next, 1 times), Arch Bank East (1 next, 1 times), 20009 (1 next, 1 times), Undercroft Bank East (1 next, 1 times), Roll-in (1 next, 1 times), 20010 (1 next, 1 times), gap Elbow to the Steps (2 next, 5 times), gap Parapet Drop (2 next, 2 times), Pallets (2 next, 2 times)

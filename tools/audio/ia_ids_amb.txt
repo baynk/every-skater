@@ -1,0 +1,29 @@
+aporee_46126_52403 # weir at distance, Spree
+aporee_33066_37999 # Hohenzollernbruecke underpass trains
+aporee_5062_58413 # Hohenzollernbruecke midnight
+aporee_13561_15817 # Deutz viaduct
+aporee_58201_66727 # Culemborg train bridge
+aporee_35512_40781 # Panke weir
+aporee_37840_43304 # Caversham weir
+aporee_19295_22415 # dam gulls
+aporee_18749_21759 # empty factory
+aporee_40840_46617 # abandoned factory drips
+aporee_28106_32385 # cave drips
+aporee_51884_59251 # manhole drips
+aporee_13863_35053 # poplars
+aporee_13863_47360 # poplars early autumn light wind
+aporee_13863_17493 # poplars autumn morning
+aporee_46296_52699 # autumn forest birds
+aporee_55104_62986 # autumn robin trains
+aporee_50815_57971 # park
+aporee_63348_72883 # night near viaduct
+aporee_51232_58470 # gulls
+aporee_67707_78376 # gulls disused ferry terminal
+aporee_32837_37737 # gulls
+aporee_54195_61958 # gulls harbour
+aporee_12928_15152 # canal by railway bridge
+aporee_1694_2429 # train on steel bridge
+aporee_66112_76432 # railway bridge
+aporee_46502_52812 # under railway bridge drips
+aporee_4386_5758 # Lake St bridge
+aporee_59171_67900 # weir

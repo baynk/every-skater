@@ -1,0 +1,2756 @@
+[
+{
+"g": {
+"dir": -0.1584597690962255,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 42,
+"jump": true,
+"load": 25,
+"lock": true,
+"pop": 2.9960866048932076,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.882947564125061,
+0.4694715440273285
+],
+"p": [
+-9.833333015441895,
+4.104672908782959,
+-21.9421443939209
+],
+"speed": 9.272483423295999
+},
+"tape": "H4sIAAAAAAAAE7NrYLRrYLRtYLQBI2tsyAaGbBGIww6MZBoYKEAcA4IaiEZAR15q8AAAKfGTviMBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.20956197520717978,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 42,
+"jump": true,
+"load": 17,
+"lock": true,
+"pop": 2.947203077375889,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9078099727630615,
+0.4193817377090454
+],
+"p": [
+-10.666666984558105,
+3.3329334259033203,
+-20.484235763549805
+],
+"speed": 9.732926833289921
+},
+"tape": "H4sIAAAAAAAAE8XOPQ5AUBBF4dHNIiyF9/wbVnU3JyJKG8J9mUqhUEi+6lQnQgKkpOIh9UCRqltWU0MtddS7gUZnboImMzSHfKC/w5vr84DtsA22whbYCRRd9EhuAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11553370347246528,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W68aA8OtBcJ7YOh/WB0AIwONnAcAqPDDRwyDQJUQhJ0QE8aPCY0cADRxAaOlgaOugaO8gaO4gYO3wYOAIlBs+I7AQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.18248540675267577,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 48,
+"jump": true,
+"load": 17,
+"lock": true,
+"pop": 2.947203077375889,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9078099727630615,
+0.4193817377090454
+],
+"p": [
+-10.666666984558105,
+3.3329334259033203,
+-20.484235763549805
+],
+"speed": 10.318026173743737
+},
+"tape": "H4sIAAAAAAAAE73OW0qCARBAYXtzERIShGgWJYkiSqL9enRVZ4N5LwUtIlyIMqEp2EMIwccww1yYjqkkPO+0w75MDnS8+Nbd4VjvWP9Hei9j6gzpf+Yp20/WMpc3WUScyURGMpSBvBwYhGF0xzE2jfnXWNweWcq7fMpKPiL5kvXfZX53KVm5kmvJST4U5EaKcit3ci8PUpJHKUtFqlKTujTkSZrSkrYk0hVkA9fk0FI9AgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.3085668545681983,
+"moves": [
+{
+"aim": [
+-12.089070320129395,
+8.625222206115723,
+-26.32456398010254
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 52,
+"lock": true,
+"pop": 3.9982386752963066,
+"push": true,
+"spin": 1,
+"wait": 23,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-8.375,
+2.9316511154174805,
+-17.47188377380371
+],
+"speed": 10.647266575502218
+},
+"tape": "H4sIAAAAAAAAE73Oy0pCARhFYf+ZDyFoSSAN9JiZ5i212za7afU+6yHLKEQifRBxx6lGjiL4WOzhTsgkZCpW/hFfKpZY1Q6sRhxa3Y6sYU3imGgRbaJDdIkecUL0iSFxSpwR53ZhlyYb2ZWN7dpu7NbuUvc2sWnqIfVoTxvZb6tc4S+U/hlkt9t+eIwGaOj2UQ91UQe1UQs1UQPVUQ1VURntoz1URDsoj3K2iz7RB1qgOVr+2u/oDb2iGXpxn9EaYP/oUFgCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11866645165719092,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": false,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 27,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R68aC8OtA8J7YehA2B0EIwONTAcBqMjDQwyDQJDCD1scAAA5aGcUyMBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.17747910227626562,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 48,
+"jump": true,
+"load": 17,
+"lock": true,
+"pop": 2.947203077375889,
+"push": true,
+"spin": 1,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9078099727630615,
+0.4193817377090454
+],
+"p": [
+-10.666666984558105,
+3.3329334259033203,
+-20.484235763549805
+],
+"speed": 10.205057634040687
+},
+"tape": "H4sIAAAAAAAAE73OOwrCQAAAUe1yCAtLW7EQBEHUJJOod5rbmcT4wc7bGBcWjIWNILx6mNxB7iAL0r4syiNehp3iTRnt+vafkkM0cvyDyf9p8kV39ZC73OQirZykkVoqOb6pgjpqglPQBueo61xlKjOZy0KWspK1bGQrqeSCFFLKEzmORgbIAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.1151406709686853,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.2011156529188156,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W4i0B5saC8S2gdG+8HoABgdbOAAokMNHIcbOGQaBKiEJOiAnjR4TGjgAKKJDRytDRz1DRzlDRzFDRy+DRwAx115+zsBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.26905390270985663,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 32,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 3.3240399286150932,
+"push": true,
+"spin": 1,
+"wait": 18,
+"x": 1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 10.155447537981939
+},
+"tape": "H4sIAAAAAAAAE8XOOQrCYBRF4fd3WYRFCkEFKyuN8/zUOM+u5i42C1EOBBTEQgvhK87tbiJLZI0n9deZoIkW2ujIuujJ+hjIhrKRbKwwUZjCMVOYY4EUS6ywxgZb7LDHIXfECefcBdfcDXSUZfFXyn8kRW89jtXkVXlFXpIX5bG88IPsozviXLmdGQIAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11738657747628167,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.339888572692871,
+8.520547866821289,
+-25.59572410583496
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.2011156529188156,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLizgXEXGO0Goz1Eo72oaB8M7YehA2B0EIQ4DjVwHG7gONLAIdMgQCUkQQf0qMGjv4EDAPnkK4ImAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.1978146764449775,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 42,
+"jump": true,
+"load": 24,
+"lock": true,
+"pop": 2.947203077375889,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9078099727630615,
+0.4193817377090454
+],
+"p": [
+-10.666666984558105,
+3.3329334259033203,
+-20.484235763549805
+],
+"speed": 9.89103482207333
+},
+"tape": "H4sIAAAAAAAAE8XOSw6CQBgD4HE3h/AuwChS8VI9oUbC8HLLQRxrfmDhjoXJt2rTpIGuoMtNtjrkUkgwJzlLaS6mEmxcTf3hv270R7od/B/xl/TqRYxER7REQzyJB3EneiIqXETpJLWDhhMxyxstoMd6kgEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.1181240570731461,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 0,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R7i0F4MtA8J7QejA2B0EIwONXAA0eEGjiMNHDINAlRCEnRAjxo8ZjVwAAD2zKzBJgEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.42809056595433503,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.521939617601262
+},
+"tape": "H4sIAAAAAAAAE73Oy1YBABiF0f/MDBs2UIRI7kUrinK/X8oLfQ/rQeKMzFNr7QfYSSL5azfELZEi0sSdZYgskbN7Ik8U7IEoEo9WIspWsSpRQ0d11EBP9oyaqIVe0Ctqow56s3fUtR76QJ/WRwMbopGN0cSmaGZzW6ClrWyNNra1nX3Zt+1PEkcHrv7S9WVB4tx/Pn8AYOuJ1lsCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11594868758402299,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 67,
+"jump": true,
+"load": 59,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W4Y2kMK2ouE9sHQfjA6AEYHGzgOgdHhBg6ZBgEqIQk6oCcNHhMaOOCouIGjpIGjoIEDAIACFJQ4AQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.46194948733318597,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 38,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.290861933560953
+},
+"tape": "H4sIAAAAAAAAE73Ot3ECABBFwfsZISEBRngjvPBewnsEFPSKpRCJC6gAmNkCNoyFXymCRbEY9uHiWAJLYimXxjJY1uWwPFa40ycqohIqowqqohqqoy/UQE3UQm3UQV3UQ300cEM0QmM3Qd/ox03RDM3dAi3Ryq3Rxm3Rzu3dAR3dyf2is7u4K4F/N4JvF3oKCDw8d/gHNO9PB08CAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.26073809736408293,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 32,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 3.6896504685282703,
+"push": true,
+"spin": 0,
+"wait": 18,
+"x": 1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 9.900582581639991
+},
+"tape": "H4sIAAAAAAAAE83OvUpCARyG8fPfvIgokKKGICIUs9Onpa+p2feX5rU8l9UkBC1NLS0Ogci5EPUFh4azNAm/4RmflCQlOciR2iHJkR3biZ3OxRlRI87tgqgTDUJEk7gkWta2DnFlXbu2G7sl7uzeHhYe7cme7cVeF3rWt7e5wszAsiz5l8ISglyz5w1URhW0j6qOEtpDO2gbbaF1tIZW8q2iItpEu+gdDdEH+kRf6Bv9oBH6RWM0QdlfU9o64RZAAgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11731503996998072,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLizgXEXGO0Goz1Eo72oaB8S2g9GB8DoIAhxHGrgONzAcaSBQ6ZBgEpIgg7oUYPH1gYOADcRVCQmAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11548761394806206,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 56,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W68aA8OtBcJ7YOh/WB0AIwONnAcAqPDDRwyDQJUQhJ0QE8aPCY0cADRxAaO1gaO+gaO8gaO4gYO3wYOAA7W7cA7AQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.16034581395797431,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 42,
+"jump": true,
+"load": 25,
+"lock": true,
+"pop": 2.9960866048932076,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.882947564125061,
+0.4694715440273285
+],
+"p": [
+-9.833333015441895,
+4.104672908782959,
+-21.9421443939209
+],
+"speed": 9.201512283545979
+},
+"tape": "H4sIAAAAAAAAE7NrYLRtYLQBI2swskJFEEEbGLKFIg4gsmvgkHnCQAHiGCjU0EACAjr1RoPH2QYPAMS1qjQsAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.38754924305249006,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 4.180008687078953,
+"push": true,
+"spin": -1,
+"wait": 38,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.747220285746156
+},
+"tape": "H4sIAAAAAAAAE73ONw7CABSD4ectIyMLEHrvvffe4UI+LAchsiASMwjpm355sEuL0MJvoU9+9zauRGkxWpyWkCQtRUtLhpaVHC0vBVpRSrSyVKQqNVqd8DSkKS2iLR2iS/SIPjEghsSIGMuEmMqMmMtClsRK1rKRLbGTvRzkKCc5y0WuL85N7nQeDPxd8Buk4/vJnyfdUjEJIgIAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11731675022747368,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 56,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-10.309510231018066,
+9.260725021362305,
+-28.06797218322754
+],
+"flip": false,
+"grab": false,
+"hop": 11,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 2.6446123123168945,
+"push": false,
+"spin": 0,
+"wait": 14,
+"x": 1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLizgXEXGO0Goz1Eo72oaB8S2g9GB8DoIAhxHGrgONzAcaSBQ6ZBgEpIgg7oUYPH1gYOADcRVCQmAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.2718794816173613,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 34,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 3.3240399286150932,
+"push": true,
+"spin": 1,
+"wait": 18,
+"x": 1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 9.955678286360124
+},
+"tape": "H4sIAAAAAAAAE83OSQrCUBCE4X67HCI44SIgCKKCxiHOtvNsnA5Th81BfJQ8XChZuBK+VfW/6BDSpMY3r1MIaVGbOtSlCNKD9GkAGUJGkDFkAplCFMaa0RxmQUtawaxpQ1va0Z4OdKQTnSmmi3OlG92dx5uXJLmfBP8A8NLZV31oDVqFVqBlaAkaQIvQLNRPlYEWGNehsRvz9BnbJoI+AfN/vjAuAgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.40478931798134,
+"moves": [
+{
+"aim": [
+-12.089070320129395,
+8.625222206115723,
+-26.32456398010254
+],
+"flip": false,
+"grab": false,
+"hop": 37,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.572160141433221
+},
+"tape": "H4sIAAAAAAAAE73Ot3FCARRFwfeyHxIS4K1wwnvhjfBIVHSKpRCGS0pCADNbwEawyCuiWEziWAJLYilJYxksKzksj31JAStKCStLBfuW6p3XpI43pIm3pI138C7ew/v4AB/iP/hIxvhEpvhM5vhClrLC1/IrG3wrO9nLQY5ykrP8yT/Bw4XgSuidwu8AwVMfaN8AA8Da6VUCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4376748484792188,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 36,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.333452745459613
+},
+"tape": "H4sIAAAAAAAAE73ON1KCARSF0Xc7SkuKH1QQEESSSBiQoCQDUXQ932JdiM5tbRlmzgJOQiQnkiGyxCVxRVwTOSJvN0SBKBIluyXKViHuiKrdEzWrEw3UtBZ6QG30iDqoi3qojwY2RE9ohMY2QVP0bC9oZnO0QEtboVd7s3f0YWu0sa3t0N4O9mlH+7JvUn9+uDij9ElA6r8znH8BFGNmSmQCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11887173273134975,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 37,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 67,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 11,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R4Y2gtGaFxcaB8S2g9DB8DoIBgdauA4DEZHGjhkGgSohCTogB42eGQ1cOQ2cBQ2cBQ3cNQ0cLQ3cLQ0cDSA2RUNHACfn0u+QQEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11834290041588245,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-27.13640594482422,
+7.130817413330078,
+-39.759254455566406
+],
+"flip": false,
+"grab": false,
+"hop": 14,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 2.0184922218322754,
+"push": true,
+"spin": 0,
+"wait": 13,
+"x": 0.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 67,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R4i0F5saB8M7YehA2B0EIwONXAA0eEGjiMNHDINAlRCEnRADxs8AH1oczwjAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11604853428434579,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 37,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 57,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 11,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHY1MO6GoT0kor1IaB8M7QejA2B0sIHjEBgdbuCQaRCgEpKgA3rS4DGhgQOIJjZwtDZw1DVwlDdwFDdwAAADfxxWOAEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11604189965873957,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHY1MO6GoT0kor1IaB8M7QejA2B0sIHjEBgdbuCQkRGgEpKgA3rS4DGhgQOIJjZwtDZw1DVwlDdwFDdwAAAH8WiuOAEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.1155470993835479,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 50,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W7caA9utBcJ7YOh/WB0AIwONnAcAqPDDRwyDQJUQhJ0QE8aPCY0cADRxAaO1gaO+gaO8gaO4gYO3wYOAMaFJWo7AQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11899194377474487,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R4Y2ouE0LiYaB8S2g9DB8DoIBgdauA4DEZHGjhkZASohCTogB42eAAA71KJNiMBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11853345329291187,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R5CaC8OtA+G9sPQATA6CEaHGjgOg9GRBg4ZGQEqIQk6oIcNHgDPV7P1IwEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.3683621744858101,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.747220285746156
+},
+"tape": "H4sIAAAAAAAAE7XON3ICARAF0ZmMkJAYFg/COyGBJLz3nOcfloNQ9NYqI4Oql3XSgSyF5BNhDWRpZGRZWQ55WQFFWUlWxoesgipqsjoaaMpaaKOD7oP38Cnv40v+LR/Ih/If+a/8Tz7CWD7BFDPMsZAvscIaG2yxwx4HHCMnnHGJXBUL3RR/p8RrSbF/L5+8A97Qtog0AgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11906604244722985,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 46,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 0,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLgLjHaD0R4Y2ksK2oeE9sPQATA6CEaHGjgOg9GRBg4ZGQEqIQk6oIcNHlkNHLkNHIUNHMUNHDUNHO0NHC0NHA1gdkUDBwAx+26gQQEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.1009320612938609,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 46,
+"lock": true,
+"pop": 2.2440945343114436,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 0,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vSwLgVjLbB0HZS0A5UtBOGdsHQbhDi2NPAsReMZGQEqIQk6IYA9lQt7SMBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4543527435744181,
+"moves": [
+{
+"aim": [
+-12.089070320129395,
+8.625222206115723,
+-26.32456398010254
+],
+"flip": false,
+"grab": false,
+"hop": 18,
+"jump": true,
+"load": 47,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": 0,
+"wait": 31,
+"x": 0.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-10.458333015441895,
+2.713787317276001,
+-14.70366382598877
+],
+"speed": 11.008055815403775
+},
+"tape": "H4sIAAAAAAAAE7XPxw3CUAAE0b8304PJYHLOOYPL2mIpBDHi4AKw9O6jiR3inBUdSg5lVKwqalYdDauJBC2rjQ666KGPAYYYWWNrgqk1s+bWAktrhbW1wdbaYY8DjtYJZ1xwxQ13PPD8il5IHfkd8hTlxVmFn0w6cfqXhQ94WgnvWwIAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.2998544425354339,
+"moves": [
+{
+"aim": [
+1.662643313407898,
+8.87181568145752,
+-31.40739631652832
+],
+"flip": false,
+"grab": false,
+"hop": 19,
+"jump": true,
+"load": 29,
+"lock": true,
+"pop": 1.506977662444115,
+"push": true,
+"spin": 0,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+4.351107597351074,
+2.5999999046325684,
+-14.770210266113281
+],
+"flip": false,
+"grab": false,
+"hop": 30,
+"jump": true,
+"load": 35,
+"lock": false,
+"pop": 1.950955152511597,
+"push": true,
+"spin": 1,
+"wait": 23,
+"x": 1.0,
+"y": -1.0
+},
+{
+"aim": [
+1.4931796789169312,
+8.481428146362305,
+-31.844465255737305
+],
+"flip": false,
+"grab": false,
+"hop": 60,
+"jump": true,
+"load": 47,
+"lock": true,
+"pop": 1.2955417186021805,
+"push": true,
+"spin": -1,
+"wait": 22,
+"x": 0.0,
+"y": 1.0
+},
+{
+"aim": [
+1.9941012859344482,
+8.265209197998047,
+-30.559825897216797
+],
+"flip": false,
+"grab": false,
+"hop": 65,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 2.2138431146740913,
+"push": true,
+"spin": 1,
+"wait": 14,
+"x": 0.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+1.0,
+0.0
+],
+"p": [
+2.319999933242798,
+5.5,
+-34.619998931884766
+],
+"speed": 6.983282223260072
+},
+"tape": "H4sIAAAAAAAAEzNrYDRtYDRpYDRuYDQCI0McyAiGjHEjI1RDDBo4gEhGhoFKiINC1NCAhjghCGj4kwaPhicCxCMAwPk8bzgBAAA=",
+"tree": 1
+},
+{
+"g": {
+"dir": -0.38559162884484977,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 4.180008687078953,
+"push": true,
+"spin": -1,
+"wait": 38,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.747220285746156
+},
+"tape": "H4sIAAAAAAAAE73ON25CARQF0fe6X1JSkXPOJufoQNzQLJaFYF0EHZUtpFNOMTEsKpHX7kEMi2MJSWIpLI1lJIvlJI8VpIiVpIxVpIrVpC4NaeItaUtHPvAu3pM+PsCH+Agf4xN8is9kLgt8KStZ4xvZyk4+8S/5lh/Zy+HhKCc5E/y6yJXQ24X/AoKnf/m5AWsOiWciAgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.13745697727426887,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 1.92254718253389,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.06220795214176178,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.619344498762059
+},
+"tape": "H4sIAAAAAAAAE9vXwLgfjA40MB6EoUPkosNI6AgMHQWjYw2Mx8HoRAPjyQYOmQYBKiEJOqAnDR6zGjiAaCaYnA1GFQ0c5Q0cAHIZ/N9BAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4156653314130381,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 48,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.581311266611388
+},
+"tape": "H4sIAAAAAAAAE83OOU4CABRF0f86SksLEAQEkVlBAwrKPOPAhu5iWYj6EhJqgwnJWcBJEsk/SRFXRNoyxDWRJXKWJ26IghWJW1SyO1S2CqpazeqoYU10bw+ohdr2iJ5QB3XRM3qxHuqjV3tDAxuikY3RxKY2Q3Nb2BKtbG0b29o7+rDPgy/b/Ur82HPxny5PCxLHzuT5DdzB/QdzAgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.1257776734419167,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 1.92254718253389,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-10.86605167388916,
+7.702589511871338,
+-27.1783390045166
+],
+"flip": false,
+"grab": false,
+"hop": 18,
+"jump": true,
+"load": 10,
+"lock": false,
+"pop": 2.1259608268737793,
+"push": true,
+"spin": 0,
+"wait": 14,
+"x": 0.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.757185955305529
+},
+"tape": "H4sIAAAAAAAAE9vdwLgHjPaC0T4Y2g9D+1DRftzoAAwdhKFDYHQYjI40MB4Fo+MNHDINAlRCEnRATxo8pjY4AAAXhdwLKQEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11526597469492117,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 41,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": -0.13031557202339172,
+"push": false,
+"spin": 1,
+"wait": 0,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLgTjHaB0W5CaA8OtBeG9sHQfjA6AEYHGziA6FADx+EGDpkGASohCTqgJw0eExo4gGhiA0drA0d9A0d5A0dxA4dvAwcAQ4nCNjsBAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.36818078078795224,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 48,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": 0,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.311126445951858
+},
+"tape": "H4sIAAAAAAAAE73OOVICARgF4f9lHMJIQXED2RR3QIURkE3cgbP0YT2IU08nMCLSqi/qqPPEVmbzt++YtwKxbTtEkdgl9oh9OyAOiRJRtiOiYlWiRtStQRzbCUo10amdoXO7sEu7QteoZW3UQTfoFt2hLuqhBN2jvg3Q0B5shMY2sanN7NHm6Mme7cVeM2/2bh+2sOWP3CrzSfyl3D9gnfRkg+QLhYLy0CICAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.25308032357133925,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 32,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 3.3240399286150932,
+"push": true,
+"spin": 1,
+"wait": 18,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 10.513931370783464
+},
+"tape": "H4sIAAAAAAAAE8XOOwrCUBRF0dwug3gEEYTgGPT5S/Sq8RMTdTpnsA4kesKxEGxshFXtakckEclUJvIuUWY0pwUtafViBayErWEbmNOWdrSnig50pJOcqZYLNdLKVW5y/5Q+wuAn+V8Aae/5EOBjeA4fwYfwDB6+6wDZ1Y9suQEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11654201398050645,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 50,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": 0.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": -0.13031557202339172,
+"push": false,
+"spin": 1,
+"wait": 0,
+"x": 1.0,
+"y": -1.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vRwLizgXEXGO2GoT2koL1IaB8M7YehAw2MB0GI41ADx2EwkmkQoBKSoAN61OAxp4EDAHzCg6UmAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.45057064353022724,
+"moves": [
+{
+"aim": [
+-12.089070320129395,
+8.625222206115723,
+-26.32456398010254
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 47,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.403908126502236
+},
+"tape": "H4sIAAAAAAAAE73Ot3ECAQBEUTa7kFDBYSS89957ELakXyyFMGxIfsy8Al5ILIxGAiUthdLoF/1ZBmVRzvKoYEVUsjKqWBXVUB01UBO1UBt1UBf1UB8N0BCNbIwmaGozNEcLW6KVrdHGtmhne3SwIzrZv53tgq52ewvu9iB4Eo/ST3Qg+PCF9gt6FZjvXgIAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.42800328240264207,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 50,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 36,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.37995237617732
+},
+"tape": "H4sIAAAAAAAAE73ON1JCARiF0f92r7S0eKgkBREQREwEMaEgSNL1fItlIcJtKXWYOQs4KZH+TYY4Io6JEyJrOSJPFIjilk7RGSqhsp2jil2gqtVQ3S5Rw5roCrXQNWqjG3SL7tA9ekAd1EU966NHNLAn9Ixe7BW92RC92wca2dg+0cSm9oVmNreFLW1l3/ZDsrHmYI8O/wUku/Zw/gXbPdRsYQIAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.40585933451075107,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": 0,
+"wait": 36,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.091713301481006
+},
+"tape": "H4sIAAAAAAAAE73Sx1ECAABE0d0bRWDACAZUVFRQxISYc8JQyy+WQhzXkSPjRWdeCa+Iir82gkbRGBpHJTSBJtEUmkYzaDbKqILm0DxaiEVURUtoOVZQDa3GGlqPOtqITbQVDdRE23gHt/AubuM9vI8P8CE+wh18HF18gk/jDJ/HRVziq7jGN3Ebd/g+HuIxnvBzvEQvXuMt3n98UPjWR/+o8KcYqv91oDvwCUwO+n46AgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.19737259997054935,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 77,
+"jump": true,
+"load": 17,
+"lock": true,
+"pop": 2.947203077375889,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9078099727630615,
+0.4193817377090454
+],
+"p": [
+-10.666666984558105,
+3.3329334259033203,
+-20.484235763549805
+],
+"speed": 10.00646367019917
+},
+"tape": "H4sIAAAAAAAAE3NqYHAEIwcwskdCEBFHGHICI+cGRghyASNXGHKDIXck5AFDnlDEAUFeDRwyDQwUII6BQg24EdBhFxs8Tjd4nGzwAABW1uHQVgEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4244485675590113,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 38,
+"lock": true,
+"pop": 3.8947372883558273,
+"push": true,
+"spin": -1,
+"wait": 36,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.53082487992355
+},
+"tape": "H4sIAAAAAAAAE73OyVbBARjG4e/dWVq2ECJThEqGBjJUf0Mqbuh3sV1InfdYsHZ0znMBT4bIHOHcskSOyBMXViCKxCVRsjJRIapWI66sTjTsmmhay9roBt3aHeqge9RFPdRHA/SAHtETerYhGqEXG6OJTdHMXtGbvVuC5rawJVrZh63tE33Zt21su5P680P6H50dCVL7TvqckTQO1a1GUiX5BctWDAZqAgAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.27297301893122494,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 34,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 3.3240399286150932,
+"push": true,
+"spin": 1,
+"wait": 18,
+"x": 1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 10.14484382634756
+},
+"tape": "H4sIAAAAAAAAE8XOOwrCQBSF4TtdFmGRQlDBzkLHV4zPq/Gt0WQ3Z7GzEOXAwAiCMI3wNX/3W4iFDAL9z7Q0pBGNaQKZUgaZUQ6ZQxaQJcwKZk0bGKUt7aigPcyBjnSiM128K93oTiU9vCdVXh2okDiXRmn/EZB89R7rQbvQDrQFbUJTaCOW++UFoD93hRkCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11759631216409616,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 52,
+"jump": true,
+"load": 46,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLizgXEXGO0Goz3Eob0YaB8M7YehA2B0sIHxUAMHEB1u4DjSwCEjI0AlJEEH9KjBY0sDBwDnZuoAJgEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": 0.11725686292629689,
+"moves": [
+{
+"aim": [
+-11.439621925354004,
+8.625222206115723,
+-24.709409713745117
+],
+"flip": false,
+"grab": false,
+"hop": 52,
+"jump": true,
+"load": 46,
+"lock": true,
+"pop": 2.185525468084961,
+"push": true,
+"spin": -1,
+"wait": 24,
+"x": -1.0,
+"y": -1.0
+},
+{
+"aim": [
+3.3774380683898926,
+5.0,
+-15.727493286132812
+],
+"flip": false,
+"grab": false,
+"hop": 14,
+"jump": true,
+"load": 15,
+"lock": false,
+"pop": 0.6687912344932556,
+"push": true,
+"spin": -1,
+"wait": 4,
+"x": 0.0,
+"y": 1.0
+},
+{
+"aim": [
+-12.04462718963623,
+8.520547866821289,
+-25.587444305419922
+],
+"flip": false,
+"grab": false,
+"hop": 70,
+"jump": true,
+"load": 58,
+"lock": true,
+"pop": 0.34597916901111603,
+"push": false,
+"spin": 1,
+"wait": 1,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.8915482759475708,
+0.45292574167251587
+],
+"p": [
+-13.583333015441895,
+3.362056016921997,
+-20.54347801208496
+],
+"speed": 10.838978777910325
+},
+"tape": "H4sIAAAAAAAAE9vZwLizgXEXGO0Goz1Eo72oaB8S2g9GB8DoIAhxHGrgONzAcaSBQ0ZGgEpIgg7oUYPHtgYOABbtmTgmAQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.15419177431613207,
+"moves": [
+{
+"aim": [
+-11.698694229125977,
+8.625222206115723,
+-25.72376823425293
+],
+"flip": false,
+"grab": false,
+"hop": 39,
+"jump": true,
+"load": 25,
+"lock": true,
+"pop": 2.9960866048932076,
+"push": true,
+"spin": 0,
+"wait": 20,
+"x": -1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.882947564125061,
+0.4694715440273285
+],
+"p": [
+-9.833333015441895,
+4.104672908782959,
+-21.9421443939209
+],
+"speed": 9.449317691042454
+},
+"tape": "H4sIAAAAAAAAE3NoYLRvYLRrYLQFIxscyBYJ2YEQBwTJNDBQgDjoiRqIQ0CHXWnwAADArnLdFwEAAA==",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.3253327684942633,
+"moves": [
+{
+"aim": [
+-11.989130973815918,
+8.625222206115723,
+-26.27203941345215
+],
+"flip": false,
+"grab": false,
+"hop": 32,
+"jump": true,
+"load": 37,
+"lock": true,
+"pop": 2.862780176103115,
+"push": true,
+"spin": 1,
+"wait": 18,
+"x": 1.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.9910686016082764,
+-18.226852416992188
+],
+"speed": 10.395707914719999
+},
+"tape": "H4sIAAAAAAAAE63NSQrCUBgD4P/tPIZLUes8z9XW5tkigiCIHsFD5LA9iJBSceFKCt8uCQlobWlJ85ciKmqBdGhd6UmfNpAhbUQb0ya0qcxoc1nQLWVFt5aNbOl2Esqe7iCRxHKURCBeTpJK9iUtI1/2i22e1//SqBBZ+6j8+kU8iQdxJ27ElbgQZyIjPJEQERESbyqXo3D1AQAA",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4138592166127637,
+"moves": [
+{
+"aim": [
+-12.128870010375977,
+8.625222206115723,
+-26.59455680847168
+],
+"flip": false,
+"grab": false,
+"hop": 27,
+"jump": true,
+"load": 35,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": -1,
+"wait": 31,
+"x": 1.0,
+"y": 0.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-9.625,
+2.7930099964141846,
+-15.71028995513916
+],
+"speed": 10.597478106178961
+},
+"tape": "H4sIAAAAAAAAE7XON25CARRFwfc6SpcuPsEm55zBgE00GTZ0FstCkC5CokUCaRYwARY8LywRLIrFsC/5xuJYAktKCktLBstiOcljBSlKCStLBatKDatLA2/iLbyNd/Au3sP7+AAfyg8+kjE+kV/8T6b4TOaywJeywv9lLRvZyk72+EGOcro7E7q58PFOny8EoUfvS14BaBQCl0MCAAA=",
+"tree": 4
+},
+{
+"g": {
+"dir": -0.4681925863260403,
+"moves": [
+{
+"aim": [
+-12.089070320129395,
+8.625222206115723,
+-26.32456398010254
+],
+"flip": false,
+"grab": false,
+"hop": 5,
+"jump": true,
+"load": 47,
+"lock": true,
+"pop": 3.956126518547535,
+"push": true,
+"spin": 0,
+"wait": 31,
+"x": 0.0,
+"y": 1.0
+}
+],
+"n": [
+0.0,
+0.9969173073768616,
+0.07845904678106308
+],
+"p": [
+-10.458333015441895,
+2.713787317276001,
+-14.70366382598877
+],
+"speed": 10.824279355626881
+},
+"tape": "H4sIAAAAAAAAE73PxRXCAABEwewt9BCc4G7BXQJVbbEUAvwTDZD3poGJHERZyTsooGiVULYqVhU1K0YdDauJFtpWB1300LcG1hAja2xNrKk1s+ZIrAWW1gpra4OttcMeB+uIE87WBVfccEeKh8OPJ/wK/inMgnM/vqPY6Rt6ponUHAIAAA==",
+"tree": 4
+}
+]

@@ -1,0 +1,78 @@
+LINES  level 45fea00589  simulation c3a424e0  programs f369: 16 rounds, 34940 tries, 25.0 hours of skating
+only moves that also land 6 times out of 6 with their own presses moved by up to 0.1 s, and with every press alone 0.10 s too early and too late, are kept: 7340 of 12874 (grind 1173 of 3450, flat 1831 of 2118, up 1264 of 1845, pad 781 of 1694, gap 812 of 1217, lip 845 of 1128, over 349 of 985, wall 266 of 403, slappy 19 of 34)
+  and nothing is counted with less than 1.0 s left of the line's time: 4237 moves came too late for that
+different lines (3 obstacles or more, different by their sequence of obstacles, landed with nobody falling): 679
+  planned: 43 (10 named in the design and 33 gaps): MORE than planned
+  by number of obstacles: 3: 240, 4: 164, 5: 105, 6: 81, 7: 48, 8: 26, 9: 10, 10: 2, 11: 3
+  190 begin at a spawn, 489 on a run-up; median length 11.2 s
+  longest: 11 obstacles in 26.8 s, worth 32417: Sluice Gates > Basin East Wall > Basin South-east Corner > East Mouth > East Penstock > Pit Two > gap Off the Terrace > Viaduct Pier Three > The Weir > Viaduct Pier Two > West Drain
+  worth most: 32417 (11 obstacles, 26.8 s): Sluice Gates > Basin East Wall > Basin South-east Corner > East Mouth > East Penstock > Pit Two > gap Off the Terrace > Viaduct Pier Three > The Weir > Viaduct Pier Two > West Drain
+obstacles landed: 180 of 182; gaps landed: 25 of 25 (by name); different tricks: 1071
+moves tried and landed: up 1292 of 8891, grind 3763 of 7274, pad 1240 of 4620, lip 1479 of 3506, flat 2150 of 2957, over 1251 of 1993, gap 1079 of 1910, wall 509 of 794, slappy 35 of 85
+
+never landed (2):
+  Arch Bank Middle                   bank     ways   8 tries  121  up: stumbled (26); up: fell: Hit the wall (20); up: not enough speed for it (20)
+  Crates                             pad      ways   0 tries    0  the program found no way onto it
+landed, but in no line of three (37):
+  The Wave                           bank     landed   15
+  gap Balcony Sixteen                gap      landed   33
+  gap Over the Pool                  gap      landed   12
+  gap Spout Gap                      gap      landed   15
+  gap Outfall Hip Transfer           gap      landed    9
+  gap Headwall Drop                  gap      landed    8
+  gap Parapet Drop                   gap      landed   14
+  gap Off the Forecourt              gap      landed   22
+  gap Elbow to the Steps             gap      landed    5
+  East Tree Planter                  ledge    landed   45
+  Levee Bank Five                    bank     landed   10
+  East Brick Bank                    bank     landed   51
+  Arch Bank West                     bank     landed    1
+  Arch Bank East                     bank     landed    4
+  West Hubba                         hubba    landed   49
+  Undercroft Passage                 bank     landed    6
+  Pallets                            pad      landed   60
+  Stoplogs                           ledge    landed   31
+  Gatehouse Wall                     wall     landed   28
+  Upper Handrail                     rail     landed   52
+  Lower Handrail                     rail     landed   34
+  Retaining Bank                     bank     landed    7
+  West Pipe Back                     bump     landed   13
+  East Pipe Back                     bump     landed    9
+  Hall West Gable                    wall     landed   21
+  Draft Trench West                  quarter  landed   18
+  Draft Trench East                  quarter  landed   14
+  Generator Plinth                   ledge    landed   43
+  Bus Gallery                        ledge    landed   42
+  Control Balcony                    ledge    landed    2
+  Roll-in                            bank     landed    9
+  Balcony Sixteen                    stairs   landed   42
+  Balcony Handrail                   rail     landed   36
+  Undercroft Bank West               bank     landed    1
+  Undercroft Bank East               bank     landed    2
+  The Turnaround                     bank     landed    6
+  Undercroft Ledge West              ledge    landed   37
+
+from obstacle to obstacle: 616 different pairs, 2268 times; 76.7% of the times on pairs that take under 3 s on the average; median pair 2.33 s
+slow to leave (mean over 3 s, or never under 2 s): 47
+  West Drain                         mean 6.8 s, fastest 3.7 s, 3 different next, 4 times
+  Basin South-west Corner            mean 5.1 s, fastest 5.1 s, 1 different next, 2 times
+  Baffle 4                           mean 4.8 s, fastest 1.6 s, 4 different next, 4 times
+  The Headrace                       mean 4.7 s, fastest 0.1 s, 5 different next, 7 times
+  River Parapet 2                    mean 4.7 s, fastest 4.1 s, 2 different next, 3 times
+  East Brick Bank                    mean 4.5 s, fastest 4.4 s, 2 different next, 2 times
+  Hall East Gable                    mean 4.3 s, fastest 1.5 s, 2 different next, 2 times
+  Planter One                        mean 4.0 s, fastest 0.9 s, 6 different next, 9 times
+  Stoplog Slab East                  mean 4.0 s, fastest 2.5 s, 2 different next, 4 times
+  River Parapet 5                    mean 4.0 s, fastest 1.4 s, 5 different next, 12 times
+  Marble One                         mean 4.0 s, fastest 3.4 s, 3 different next, 3 times
+  Transformer Pads                   mean 4.0 s, fastest 4.0 s, 1 different next, 1 times
+  West Draft Bank                    mean 3.9 s, fastest 3.9 s, 1 different next, 1 times
+  Pit Two                            mean 3.9 s, fastest 2.5 s, 4 different next, 7 times
+  River Parapet 3                    mean 3.8 s, fastest 2.2 s, 5 different next, 8 times
+  gap Balcony Drop                   mean 3.8 s, fastest 0.7 s, 6 different next, 12 times
+  Pit One                            mean 3.8 s, fastest 1.6 s, 4 different next, 7 times
+  gap Off the Sill                   mean 3.5 s, fastest 0.0 s, 5 different next, 6 times
+  Outfall North Wall                 mean 3.5 s, fastest 0.8 s, 4 different next, 11 times
+  Basin Hip                          mean 3.5 s, fastest 1.9 s, 7 different next, 16 times
+landed three times or more, and nothing ever came after: The Wave (15), Gatehouse Wall (28), Corner Parapet (45), Upper Handrail (52), Lower Handrail (34), Retaining Bank (7), Basin North-west Corner (14), Basin Hubba North (99), Hall West Gable (21), Number Three (91), Generator Plinth (43), Bus Gallery (42), Balcony Wall Hubba (51), Balcony Handrail (36), Terrace Ledge Two (34), Undercroft Ledge West (37), Undercroft Ledge East (43), Flip Landing (86), East Drain (13), Levee Bank Five (10)
+only one or two different next ones: Fish Steps Six (1 next, 76 times), Retaining Wall Ledge (1 next, 5 times), gap Off the Forecourt (1 next, 3 times), Middle Draft Bank (1 next, 2 times), Basin South-west Corner (1 next, 2 times), Draft Trench West (1 next, 1 times), gap Basin Hip Transfer (1 next, 1 times), Transformer Pads (1 next, 1 times), gap Off the Slip (1 next, 1 times), West Hubba (1 next, 1 times), East Hubba (1 next, 1 times), West Draft Bank (1 next, 1 times), Pool Ramp West (1 next, 1 times), East Draft Bank (1 next, 1 times), Draft Trench East (1 next, 1 times), West Brick Bank (1 next, 1 times), Marble Two (1 next, 1 times), West Bench (1 next, 1 times), gap Outfall Hip Transfer (1 next, 1 times), Hall North Wall (1 next, 1 times)

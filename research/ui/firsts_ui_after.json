@@ -1,0 +1,248 @@
+{
+ "by": {
+  "a fall": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 304,
+   "slowest_ms": 60.242,
+   "special": 0,
+   "tex": 0.0
+  },
+  "a jump": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 114,
+   "slowest_ms": 19.79,
+   "special": 0,
+   "tex": 0.0
+  },
+  "a line of many places": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 380,
+   "slowest_ms": 168.503,
+   "special": 0,
+   "tex": 0.0
+  },
+  "banked": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 150,
+   "slowest_ms": 34.813,
+   "special": 0,
+   "tex": 0.0
+  },
+  "boot": {
+   "canvas": 6,
+   "draw": 97,
+   "pictures": 83,
+   "slowest_ms": 12814.258,
+   "special": 165,
+   "tex": 1311.18701171875
+  },
+  "card": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 44,
+   "slowest_ms": 25.286,
+   "special": 0,
+   "tex": 0.0
+  },
+  "carry on": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 129,
+   "slowest_ms": 20.36,
+   "special": 0,
+   "tex": 0.0
+  },
+  "controls": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 109,
+   "slowest_ms": 157.323,
+   "special": 0,
+   "tex": 0.0
+  },
+  "every lesson": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 234,
+   "slowest_ms": 51.997,
+   "special": 0,
+   "tex": 0.0
+  },
+  "gap and goal": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 190,
+   "slowest_ms": 105.372,
+   "special": 0,
+   "tex": 0.0
+  },
+  "keys": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 148,
+   "slowest_ms": 36.996,
+   "special": 0,
+   "tex": 0.0
+  },
+  "last 20 seconds": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 186,
+   "slowest_ms": 81.96,
+   "special": 0,
+   "tex": 0.0
+  },
+  "pause": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 64,
+   "slowest_ms": 50.118,
+   "special": 0,
+   "tex": 0.0
+  },
+  "place": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 243,
+   "slowest_ms": 51.575,
+   "special": 0,
+   "tex": 0.0
+  },
+  "practice": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 213,
+   "slowest_ms": 139.056,
+   "special": 0,
+   "tex": 0.0
+  },
+  "result": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 120,
+   "slowest_ms": 45.814,
+   "special": 0,
+   "tex": 0.0
+  },
+  "run begins": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 64,
+   "slowest_ms": 40.805,
+   "special": 0,
+   "tex": 0.0
+  },
+  "settings": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 61,
+   "slowest_ms": 33.926,
+   "special": 0,
+   "tex": 0.0
+  },
+  "sources": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 123,
+   "slowest_ms": 40.191,
+   "special": 0,
+   "tex": 0.0
+  },
+  "the last ten seconds": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 681,
+   "slowest_ms": 54.94,
+   "special": 0,
+   "tex": 0.0
+  },
+  "the meter": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 40,
+   "slowest_ms": 31.76,
+   "special": 0,
+   "tex": 0.0
+  },
+  "title": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 60,
+   "slowest_ms": 18.011,
+   "special": 0,
+   "tex": 0.0
+  },
+  "title again": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 108,
+   "slowest_ms": 52.615,
+   "special": 0,
+   "tex": 0.0
+  },
+  "watch the line": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 219,
+   "slowest_ms": 53.747,
+   "special": 0,
+   "tex": 0.0
+  },
+  "watch the one he lost": {
+   "canvas": 0,
+   "draw": 0,
+   "pictures": 195,
+   "slowest_ms": 91.661,
+   "special": 0,
+   "tex": 0.0
+  }
+ },
+ "canvas": 0,
+ "columns": [
+  "label",
+  "ms",
+  "canvas",
+  "mesh",
+  "surface",
+  "draw",
+  "special",
+  "tex_mb"
+ ],
+ "order": [
+  "boot",
+  "title",
+  "card",
+  "run begins",
+  "a jump",
+  "every lesson",
+  "a line of many places",
+  "the meter",
+  "gap and goal",
+  "banked",
+  "a fall",
+  "pause",
+  "controls",
+  "place",
+  "settings",
+  "keys",
+  "last 20 seconds",
+  "carry on",
+  "the last ten seconds",
+  "result",
+  "watch the line",
+  "watch the one he lost",
+  "title again",
+  "sources",
+  "practice"
+ ],
+ "size": [
+  1920,
+  1080
+ ],
+ "tex_mb": 0.0,
+ "how": "godot --path game --windowed --resolution 1920x1080 -s res://tests/firsts_ui.gd -- --nosave --windowed=1 --out ABS.json (its rows, one for every picture, left out)"
+}

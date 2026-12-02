@@ -1,0 +1,77 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Every Skater"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/Tailrace"
+config/version="1.0.0"
+config/icon="res://icon/icon.png"
+run/main_scene="res://src/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/bg_color=Color(0.07, 0.062, 0.054, 1)
+boot_splash/show_image=true
+boot_splash/image="res://icon/boot.png"
+boot_splash/stretch_mode=1
+
+[audio]
+
+buses/default_bus_layout="res://audio/bus_layout.tres"
+driver/output_latency=12
+
+[autoload]
+
+Drive="*res://src/drive/drive.gd"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=0
+gdscript/warnings/unused_parameter=0
+gdscript/warnings/shadowed_variable=0
+gdscript/warnings/integer_division=0
+gdscript/warnings/narrowing_conversion=0
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+
+[editor]
+
+movie_writer/mjpeg_quality=0.94
+movie_writer/speaker_mode=0
+movie_writer/mix_rate=48000
+
+[physics]
+
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=16
+common/physics_jitter_fix=0.0
+common/physics_interpolation=false
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=9.81
+jolt_physics_3d/queries/use_enhanced_internal_edge_removal=true
+jolt_physics_3d/simulation/velocity_steps=20
+jolt_physics_3d/simulation/position_steps=8
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+textures/canvas_textures/default_texture_filter=1
+anti_aliasing/quality/msaa_3d=0
+reflections/reflection_atlas/reflection_count=4
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=4
+textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_bptc=false
+
+[threading]
+
+; three quarters: nine first starts (cold.py --fresh --there, rounds/04/world/row5) under much the same load (8.5 to 10.4 before each), three each of 0.9 / 0.75 / 0.6:
+; the place is there after 61.3-64.2 / 62.0-62.3 / 65.5-66.1 s, pictures of the title over 100 ms add up to 31.4-32.6 / 26.4-28.2 / 24.1-26.5 s (in them nothing answers)
+worker_pool/low_priority_thread_ratio=0.75

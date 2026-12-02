@@ -1,0 +1,147 @@
+{
+ "level": "9319856f59",
+ "sim": "455206a3",
+ "programs": "8711",
+ "lines": 220,
+ "covering_every_obstacle": 38,
+ "replayed_exactly": 220,
+ "steered": 0.031363636363636364,
+ "plain": 0.014772727272727272,
+ "tricks_steered": 0.1331420068027211,
+ "tricks_plain": 0.08954081632653062,
+ "shift": {
+  "-0.10": {
+   "plain": 0.013636363636363636,
+   "steered": 0.00909090909090909
+  },
+  "-0.05": {
+   "plain": 0.02727272727272727,
+   "steered": 0.031818181818181815
+  },
+  "+0.05": {
+   "plain": 0.00909090909090909,
+   "steered": 0.09545454545454546
+  },
+  "+0.10": {
+   "plain": 0.0,
+   "steered": 0.04090909090909091
+  }
+ },
+ "kinds": {
+  "grab": {
+   "times": 713,
+   "landed": 257,
+   "share": 0.36044880785413747
+  },
+  "flip or spin into a grind": {
+   "times": 1441,
+   "landed": 668,
+   "share": 0.4635669673837613
+  },
+  "grind": {
+   "times": 1420,
+   "landed": 788,
+   "share": 0.5549295774647888
+  },
+  "lip stall": {
+   "times": 21,
+   "landed": 12,
+   "share": 0.5714285714285714
+  },
+  "slide": {
+   "times": 875,
+   "landed": 515,
+   "share": 0.5885714285714285
+  },
+  "flip": {
+   "times": 2224,
+   "landed": 1353,
+   "share": 0.608363309352518
+  },
+  "manual": {
+   "times": 867,
+   "landed": 543,
+   "share": 0.6262975778546713
+  },
+  "revert": {
+   "times": 49,
+   "landed": 31,
+   "share": 0.6326530612244898
+  },
+  "spin": {
+   "times": 460,
+   "landed": 293,
+   "share": 0.6369565217391304
+  },
+  "air": {
+   "times": 2158,
+   "landed": 1561,
+   "share": 0.7233549582947173
+  },
+  "wall": {
+   "times": 297,
+   "landed": 242,
+   "share": 0.8148148148148148
+  }
+ },
+ "broke_on": {
+  "Ollie": 254,
+  "Nose Manual": 192,
+  "Frontside 50-50": 157,
+  "Switch Kickflip": 148,
+  "Hardflip": 133,
+  "Manual": 132,
+  "Kickflip": 131,
+  "Backside Lipslide": 112,
+  "Switch Ollie": 102,
+  "Backside 50-50": 90,
+  "Pop Shove-It": 77,
+  "Basin Seventeen": 75,
+  "Frontside Crooked Grind": 68,
+  "Air": 66,
+  "Nosegrab, Upper Eight": 63,
+  "Switch Heelflip": 61,
+  "Backside Tailslide": 58,
+  "Wallride": 55,
+  "Indy": 54,
+  "Backside 5-0": 54,
+  "360 Flip, Upper Eight": 50,
+  "Stalefish": 50,
+  "Mute, Upper Eight": 49,
+  "Frontside Shove-It": 48,
+  "Switch Stalefish": 47,
+  "Switch Frontside 50-50": 44,
+  "Switch Frontside Tailslide": 40,
+  "360 Flip to Backside Tailslide": 40,
+  "Method to Frontside 50-50": 40,
+  "Laser Flip": 39
+ },
+ "by_tricks_in_line": {
+  "3": 0.161,
+  "4": 0.125,
+  "5": 0.068,
+  "6": 0.036,
+  "7": 0.013,
+  "8": 0.005,
+  "9": 0.016,
+  "10": 0.0,
+  "11": 0.0,
+  "12": 0.0,
+  "13": 0.005,
+  "14": 0.0,
+  "15": 0.0,
+  "16": 0.0,
+  "17": 0.0,
+  "18": 0.0,
+  "19": 0.0,
+  "20": 0.0,
+  "21": 0.0,
+  "22": 0.0,
+  "23": 0.0,
+  "24": 0.0,
+  "25": 0.0,
+  "26": 0.0,
+  "30": 0.0,
+  "31": 0.0
+ }
+}

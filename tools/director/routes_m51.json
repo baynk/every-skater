@@ -1,0 +1,809 @@
+[
+ {
+  "name": "p1a",
+  "start": {
+   "pos": [
+    27.0,
+    2.4,
+    -36.6
+   ],
+   "dir": [
+    0.99,
+    0,
+    0.14
+   ],
+   "speed": 8.5
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.2,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Basin East Wall",
+    "by": 3.3,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 360
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 6.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 10.5,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "by": 14,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.3
+   }
+  ]
+ },
+ {
+  "name": "p1b",
+  "start": {
+   "pos": [
+    47.0,
+    0.4,
+    27.5
+   ],
+   "dir": [
+    0.4,
+    0,
+    -0.9
+   ],
+   "speed": 8.2
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.2,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Outfall East Wall",
+    "by": 4,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.6,
+    "spin": 360
+   },
+   {
+    "spot": "Viaduct Pier Four",
+    "by": 8,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.5
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 12,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.6,
+    "spin": 540
+   }
+  ]
+ },
+ {
+  "name": "p1c",
+  "start": {
+   "pos": [
+    -16.0,
+    0.4,
+    23.0
+   ],
+   "dir": [
+    -0.97,
+    0,
+    -0.1
+   ],
+   "speed": 8.4
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.2,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "The Elbow",
+    "by": 4,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 360
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 8,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   },
+   {
+    "spot": "Viaduct Pier Two",
+    "by": 12,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.5
+   }
+  ]
+ },
+ {
+  "name": "p1d",
+  "start": {
+   "pos": [
+    22.0,
+    2.4,
+    -44.0
+   ],
+   "dir": [
+    0.9,
+    0,
+    0.1
+   ],
+   "speed": 8.2
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.2,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Basin East Wall",
+    "by": 4,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   },
+   {
+    "spot": "Intake Nose",
+    "by": 8,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 11,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 15,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 720
+   }
+  ]
+ },
+ {
+  "name": "p1e",
+  "start": {
+   "pos": [
+    47.2,
+    5.0,
+    -50.0
+   ],
+   "dir": [
+    0.0,
+    0,
+    1.0
+   ],
+   "speed": 8.4
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.3,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "gap Off the Sill",
+    "by": 3,
+    "worth": 2.0
+   },
+   {
+    "spot": "The Fan",
+    "by": 7,
+    "worth": 4.0,
+    "kind": "air",
+    "secs": 1.5
+   }
+  ]
+ },
+ {
+  "name": "p1f",
+  "start": {
+   "pos": [
+    27.0,
+    2.4,
+    -36.6
+   ],
+   "dir": [
+    0.99,
+    0,
+    0.14
+   ],
+   "speed": 8.5
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.3,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Basin East Wall",
+    "by": 3.3,
+    "worth": 3.5,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   },
+   {
+    "spot": "Gate Pier",
+    "by": 6.5,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Basin South-east Corner",
+    "by": 10.0,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4,
+    "spin": 360
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 14,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 720
+   }
+  ]
+ },
+ {
+  "name": "p1g",
+  "start": {
+   "pos": [
+    56.0,
+    5.0,
+    -51.0
+   ],
+   "dir": [
+    0.0,
+    0,
+    1.0
+   ],
+   "speed": 8.4
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.2,
+   "flat": 0.3,
+   "manual": 0.1
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "gap Off the Sill",
+    "by": 3,
+    "worth": 1.5
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 8,
+    "worth": 2.0
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 12,
+    "worth": 3.5,
+    "kind": "air",
+    "secs": 1.6,
+    "spin": 360
+   }
+  ]
+ },
+ {
+  "name": "p6a",
+  "start": "Control balcony",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.0,
+   "flat": 0.4,
+   "manual": 0.2
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "gap Balcony Sixteen",
+    "by": 3.5,
+    "worth": 1.2
+   },
+   {
+    "spot": "Pit One",
+    "by": 6.5,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 360
+   },
+   {
+    "spot": "Pit One",
+    "by": 9.5,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   },
+   {
+    "spot": "The Headrace",
+    "by": 13,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.3
+   }
+  ]
+ },
+ {
+  "name": "p6b",
+  "start": "West door",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.0,
+   "flat": 0.4,
+   "manual": 0.2
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Pit Two",
+    "by": 5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Headrace",
+    "by": 9,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "Pit One",
+    "by": 12,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   }
+  ]
+ },
+ {
+  "name": "p6c",
+  "start": {
+   "pos": [
+    8.0,
+    2.6,
+    -2.0
+   ],
+   "dir": [
+    0.83,
+    0,
+    -0.56
+   ],
+   "speed": 7.5
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "big": 2.0,
+   "flat": 0.4,
+   "manual": 0.2
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Pit Two",
+    "by": 4,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.4,
+    "spin": 360
+   },
+   {
+    "spot": "Pit Two",
+    "by": 7,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.4
+   },
+   {
+    "spot": "Pit One",
+    "by": 11.5,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.5,
+    "spin": 540
+   }
+  ]
+ },
+ {
+  "name": "p9a",
+  "start": "Headworks",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "flat": 1.0,
+   "grind": 1.3,
+   "manual": 0.2,
+   "big": 0.4
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 5,
+    "worth": 2.0,
+    "kind": "grind",
+    "secs": 0.8
+   },
+   {
+    "spot": "The Weighbridge",
+    "by": 9,
+    "worth": 1.5,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "p9b",
+  "start": "The Wave",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "flat": 1.0,
+   "grind": 1.3,
+   "manual": 0.2,
+   "big": 0.4
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Gauge Rail",
+    "by": 5,
+    "worth": 2.0
+   },
+   {
+    "spot": "The Weighbridge",
+    "by": 9,
+    "worth": 2.0
+   },
+   {
+    "spot": "Planter Two",
+    "by": 13,
+    "worth": 1.5
+   }
+  ]
+ },
+ {
+  "name": "p9c",
+  "start": "Head of the steps",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "flat": 1.0,
+   "grind": 1.3,
+   "manual": 0.2,
+   "big": 0.4
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "gap Upper Eight",
+    "by": 4,
+    "worth": 3.0,
+    "kind": "air"
+   },
+   {
+    "spot": "gap Lower Eight",
+    "by": 8,
+    "worth": 3.0,
+    "kind": "air"
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 12,
+    "worth": 2.0
+   },
+   {
+    "spot": "Bus Rail",
+    "by": 15,
+    "worth": 2.0
+   }
+  ]
+ },
+ {
+  "name": "p9d",
+  "start": "Forecourt",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "flat": 1.0,
+   "grind": 1.3,
+   "manual": 0.2,
+   "big": 0.4
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Transformer Pads",
+    "by": 4,
+    "worth": 2.0
+   },
+   {
+    "spot": "Bus Rail",
+    "by": 8,
+    "worth": 2.0
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 12,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ]
+ },
+ {
+  "name": "p9e",
+  "start": {
+   "pos": [
+    -33.99,
+    5.0,
+    -36.96
+   ],
+   "dir": [
+    1.0,
+    0,
+    0.0
+   ],
+   "speed": 2.2
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "flat": 1.0,
+   "grind": 1.3,
+   "manual": 0.2,
+   "big": 0.4
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 6,
+    "worth": 1.5
+   },
+   {
+    "spot": "The Wave",
+    "by": 9,
+    "worth": 2.0
+   },
+   {
+    "spot": "Gauge Rail",
+    "by": 12,
+    "worth": 2.0
+   }
+  ]
+ },
+ {
+  "name": "p4a",
+  "start": "Forecourt",
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "manual": 0.9,
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Gable Quarter",
+    "by": 4.5,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 8,
+    "worth": 3.0,
+    "kind": "grind"
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 11,
+    "worth": 2.5
+   },
+   {
+    "spot": "Bus Rail",
+    "by": 14,
+    "worth": 2.0
+   }
+  ]
+ },
+ {
+  "name": "p4b",
+  "start": {
+   "pos": [
+    -28.0,
+    2.6,
+    -4.0
+   ],
+   "dir": [
+    0.9,
+    0,
+    0.4
+   ],
+   "speed": 7.6
+  },
+  "secs": 18,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "manual": 0.8,
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Gable Quarter",
+    "by": 5.5,
+    "worth": 2.5,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 10,
+    "worth": 3.5,
+    "kind": "grind"
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 14,
+    "worth": 2.5,
+    "kind": "manual"
+   }
+  ]
+ },
+ {
+  "name": "p4d",
+  "start": "Crest",
+  "secs": 20,
+  "ticks": 2000000,
+  "width": 24,
+  "likes": {
+   "manual": 0.8,
+   "grind": 1.4,
+   "flat": 0.5
+  },
+  "ban": [
+   "Retaining Bank"
+  ],
+  "goals": [
+   {
+    "spot": "Gable Quarter",
+    "by": 9,
+    "worth": 3.0,
+    "kind": "air",
+    "secs": 1.3
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 12,
+    "worth": 2.5,
+    "kind": "grind"
+   }
+  ]
+ }
+]

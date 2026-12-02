@@ -1,0 +1,28 @@
+# Pictures between which the view changes in one step, found with camera_jumps.py (111 candidates) and looked at one by one (jump_sheet.py and larger strips). Candidates that are fast but smooth camera swings, rail contacts, flashes and beams passing in front are left out.
+# kind: camera jump = the camera (or camera and skater) is somewhere else in the next picture; bail start = pose and view replaced when the bail begins; doorway = the level moves the player through a dark doorway; effect pop = a screen-filling effect vanishes in one picture
+# clip|from|to|kind|what
+thps34-pc-a|1036|1037|effect pop|the white burst clears in one picture
+thps34-pc-a|2087|2088|bail start|falls off a lip grind
+thps34-pc-a|2415|2416|camera jump|onto the fence rail above the bowl: skater and camera lifted in one picture
+thps34-pc-a|6320|6321|camera jump|onto the bowl coping: board below the coping, then standing on it, camera lifted (6320 repeats 6319, so two frames of game time)
+thps34-pc-a|7797|7800|camera jump|close in one picture (7798), inside a wooden beam for one picture (7799), out at 7800
+thps34-pc-b|1729|1730|camera jump|out of a pillar it was inside (black 1727-1729)
+thps34-pc-b|2207|2208|camera jump|about twice as close, past a ledge
+thps34-pc-b|2858|2859|doorway|Waterpark
+thps34-pc-b|6069|6070|effect pop|white smoke over the whole picture is gone in one picture
+thps34-pc-b|7788|7792|camera jump|to his back for three pictures (7789-7791) and out again (7792), then he is hidden behind the edge of a ramp
+thps34-pc-b|8011|8012|camera jump|to his back, close-up until 8023
+thps34-pc-b|8023|8027|camera jump|inside a wooden floor for one picture (8024), then a dark roof edge flickers (8025 on, 8026 off, 8027 on)
+thps34-pc-b|8512|8513|camera jump|revert: the view turns strongly in one picture
+thps34-pc-c|875|876|doorway|Waterpark
+thps34-pc-c|1013|1014|camera jump|landing on the slide, body turned 37 degrees in the same picture
+thps34-pc-c|1793|1794|doorway|Waterpark
+thps34-pc-c|1935|1936|bail start|kickflip lands wrong on the slide
+thps34-pc-c|2550|2551|bail start|hardflip lands wrong on the slide
+thps34-pc-c|4317|4318|doorway|Waterpark
+thps34-pc-c|4559|4560|camera jump|about twice as close, past a pillar
+thps34-pc-c|5525|5526|camera jump|landing on a sloped deck beside the pool, body turned 48 degrees in the same picture
+thps34-pc-c|6108|6109|camera jump|off the pool-edge rail onto the pool wall, body turned 79 degrees in the same picture
+thps34-pc-c|6449|6450|bail start|at the pool edge beside a pillar, body turned 72 degrees in the same picture
+thps34-pc-c|7147|7148|camera jump|past the pillar that hid half of him
+thps34-pc-c|8764|8765|camera jump|through the pool rail; at 8767 the camera is in a dark wall on the right

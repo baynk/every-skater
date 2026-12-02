@@ -1,0 +1,39 @@
+WILD PLAYERS  level 45fea00589  sim c3a424e0  programs c279
+200 of 200 runs, 400 minutes, 2877639 ticks; they were over 9366 of the 9558 square metres that have a floor (98.0%)
+ticks: AIR 1398707, RIDE 1232670, GRIND 50671, WALL 11170, BAIL 184421; at 30 pictures a second 930414, 60 pictures a second 950081, 120 pictures a second 997144
+what they did: pop 20573, land 17828, lock 1310, wall 369, bail 2521, respawn 2437, respawn far 156, fell again 180
+what went wrong: put back: not free to stand 1; told, not judged: went through: 1.6 m 6
+  put back: not free to stand    1 times in 1 runs   at [7.21, 3.35, -16.039]  e.g. run 106 tick 0, RIDE>RIDE, v [2.914, 0.0, -0.711] up [0.0, 1.0, 0.0], 30 pictures, not free to stand
+  went through: 1.6 m            6 times in 3 runs  terrace/Undercroft wall at [46.965, 0.4, 8.297]  e.g. run 47 tick 993, RIDE>RIDE, v [-5.478, 0.0, -1.631] up [0.0, 1.0, 0.0], 60 pictures
+  (one again: show_wild.gd -- --file work/prove/<..>/wild_<..>.jsonl --run N --event K)
+
+FALLS ON EVERY SQUARE METRE  programs e0e7: 89156 falls (flung 39470, off an edge 2780, riding 30266, riding steep 13300, riding vert 3340) on 47608 of 47608 patches and off the edges, 20562885 ticks
+left out: a wall 10812, no room to be flung from 10451, no room to ride 718, nobody gets there 14797, over the border from high up 3
+what went wrong: went through: board 1
+  went through: board             1  haulroad/Upper Haul Gap            riding steep 1  e.g. riding steep from [60.034, 4.493, -40.474] at [6.684, 6.01, 7.95], tick 1
+  (one again: prove_falls.gd -- --show work/prove/<..>/falls_<..>.jsonl --match "check|object")
+
+LOCK AT EVERY WALL  programs 5c8d: 19728 runs (along 7593, at 7625, from the ground 4510, in a slot 1924) at 7330 of 22777 upright square metres, 203 of them in front of something less than 1.8 m off, 2382451 ticks
+got on: plant 3366, ride 2897; left by: blocked 178, end 1008, ground 593, plant 2527, pop 1939
+left out: higher than anybody gets 2394, no floor to come from 146, no room to come from 2160, nobody gets there 10814, over nothing 1679, over the border from high up 4, too narrow for a board 69
+what went wrong: nothing
+  (one again: prove_walls.gd -- --show work/prove/<..>/walls_<..>.jsonl --match "check|object")
+
+STANDING STILL  programs bfd5: 300 places (corner 90, kerb foot 30, kerb top 30, open 30, wall 120) of 300, 0 not found; stood 298, got away 298; 30: 100, 60: 100, 120: 100 frames a second
+turned 720 degrees both ways on the spot, the least of it 3; moved off it at most 0.42 m; told: cannot turn right round 8
+what went wrong: cannot turn on the spot 23, did not come to stand 2
+  cannot turn on the spot         9  kerb foot  30 fps 5, 60 fps 2, 120 fps 2  e.g. place 66, 30 frames, turn 1
+  cannot turn on the spot         7  corner     30 fps 3, 60 fps 3, 120 fps 1  e.g. place 4, 60 frames, turn 1
+  cannot turn on the spot         7  wall       30 fps 2, 60 fps 4, 120 fps 1  e.g. place 78, 30 frames, turn 1
+  did not come to stand           1  kerb foot  120 fps 1  e.g. place 86, 120 frames, brake
+  did not come to stand           1  kerb top   60 fps 1  e.g. place 67, 60 frames, brake
+  (one again: prove_stand.gd -- --show work/prove/<..>/stand_<..>.jsonl --match "check|kind")
+
+IN THE GAME'S OWN SESSION  programs and body b723 (hero): 120 of 120 runs of wild players, 240 minutes, 1726366 ticks; 1282 falls with the body that gets up in its own time, looked at in 204844 pictures
+up by himself 569, by POP 528, after 7.5 s 0, still down when his time was over 185; put back somewhere else 67 (in the water 27, nothing under him 19, on a slope 16, no room 5)
+fell: Landed before the catch 260, Landed sideways 228, Board still turning 195, Still holding the board 98, Hit the wall 88, Fell off the ledge 69, Looped out of the manual 49, Caught the ledge 39, In the river 39, Caught the hubba 23, Clipped the ledge 21, Hit the ledge 21, Hit the rail 15, Hung up on the rail 15, Clipped the hubba 14, Came down on the stairs 13, Caught the steps 12, Hit the hubba 12, Too far to flat 11, Hung up on the ledge 9, Clipped the block 5, Fell off the rail 5, Hit the ramp 5, Clipped the edge 4, Clipped the ramp 4, Fell down the stairs 4, Hit the block 4, Went over the nose 4, Clipped the wall 3, Caught the block 2, Clipped the steps 2, Hung up on the steps 2, Came down crooked 1, Caught in the tree 1, Fell off the coping 1, Hit the bank 1, Hit the pipe 1, Hit the post 1, Hung up on the ramp 1
+down for 1.2 s in the middle, 95 in 100 no longer than 6.2 s, the longest 7.5 s; rolls again so far from where he lay: 0.2 m in the middle, 95 in 100 within 1.6 m
+what went wrong: got up: no way there 1; told, not judged: went through: 1.6 m 2
+  got up: no way there           1 times in 1 runs   at [-3.742, 2.6, -4.349]  e.g. run 116 tick 654, after "Hit the ramp"
+  went through: 1.6 m            2 times in 1 runs  terrace/Undercroft wall at [46.992, 0.4, 5.687]  e.g. run 31 tick 292
+  (one again: prove_session.gd -- --show work/prove/<..>/session_<..>.jsonl --run N --event K)

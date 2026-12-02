@@ -1,0 +1,17 @@
+{
+ "pack": "work/ui/bake/game_plain.pck",
+ "bytes": 750282932,
+ "code": 0,
+ "loading_ms": 227671,
+ "longest_ms": 23342,
+ "pictures": 115,
+ "pipelines": 821,
+ "engine_made_files": 178,
+ "engine_made_bytes": 56291804,
+ "metal_made_bytes": 318978216,
+ "load": [
+  60.3,
+  68.4
+ ],
+ "whole_s": 244.0
+}

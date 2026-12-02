@@ -1,0 +1,74 @@
+{
+ "first": 5.03,
+ "in_ten": [
+  "landed: Ollie, 10"
+ ],
+ "read": 3.5,
+ "seen": [
+  [
+   0.4,
+   "he can read: Hold Space, let go: a jump. The longer you hold, the higher",
+   "(-32, 5.0, -37)"
+  ],
+  [
+   5.03,
+   "landed: Ollie, 10",
+   "(-7, 5.0, -37)"
+  ],
+  [
+   5.03,
+   "(land)",
+   "(-7, 5.0, -37)"
+  ],
+  [
+   5.52,
+   "he can read: In the air, hold J: the board flips. Let go to catch it",
+   "(-5, 5.0, -37)"
+  ],
+  [
+   8.83,
+   "(land)",
+   "(13, 3.0, -37)"
+  ],
+  [
+   10.08,
+   "landed: Kickflip, 151",
+   "(24, 2.4, -36)"
+  ],
+  [
+   10.08,
+   "(land)",
+   "(24, 2.4, -36)"
+  ],
+  [
+   11.08,
+   "he can read: Roll at an edge, jump, and hold L: you grind it A and D to balance, Space to get off",
+   "(33, 2.4, -35)"
+  ],
+  [
+   13.23,
+   "(land)",
+   "(40, 4.1, -35)"
+  ],
+  [
+   15.65,
+   "landed: Ollie, 14",
+   "(22, 2.4, -37)"
+  ],
+  [
+   15.65,
+   "(land)",
+   "(22, 2.4, -37)"
+  ],
+  [
+   16.22,
+   "landed: Manual, 56",
+   "(18, 2.4, -38)"
+  ],
+  [
+   16.42,
+   "(bail Caught the hubba)",
+   "(16, 2.4, -38)"
+  ]
+ ]
+}

@@ -1,0 +1,172 @@
+[
+ {
+  "name": "r_hand",
+  "start": "Head of the steps",
+  "secs": 20,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Upper Handrail",
+    "by": 4,
+    "worth": 2.0,
+    "kind": "grind"
+   },
+   {
+    "spot": "Lower Handrail",
+    "by": 9,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "r_bus",
+  "start": "Forecourt",
+  "secs": 18,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Bus Rail",
+    "by": 5,
+    "worth": 2.2,
+    "kind": "grind",
+    "give_up": 5
+   },
+   {
+    "spot": "Transformer Pads",
+    "by": 10,
+    "worth": 1.2,
+    "give_up": 5
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "r_eel",
+  "start": "Head of the fish ladder",
+  "secs": 20,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Eel Rail",
+    "by": 6,
+    "worth": 2.2,
+    "kind": "grind",
+    "secs": 1.6
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "t_gable",
+  "start": "Forecourt",
+  "secs": 20,
+  "likes": {
+   "air": 1.2,
+   "manual": 0.6,
+   "flat": 0.5
+  },
+  "goals": [
+   {
+    "spot": "Gable Quarter",
+    "by": 5.5,
+    "worth": 2.2,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "Bus Rail",
+    "by": 11,
+    "worth": 1.8,
+    "kind": "grind",
+    "give_up": 5
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "e_walk",
+  "start": {
+   "pos": [
+    47.6,
+    5.0,
+    -49.5
+   ],
+   "dir": [
+    -0.05,
+    0,
+    1.0
+   ],
+   "speed": 5.5
+  },
+  "secs": 20,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Walk Ledge North",
+    "by": 5,
+    "worth": 2.0,
+    "kind": "grind"
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "e_guide",
+  "start": "Headworks",
+  "secs": 20,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Rake Kerb",
+    "by": 3.5,
+    "worth": 1.5,
+    "kind": "grind"
+   },
+   {
+    "spot": "Guide Wall",
+    "by": 8,
+    "worth": 1.6,
+    "kind": "grind",
+    "secs": 1.2
+   }
+  ],
+  "points": 0.4
+ },
+ {
+  "name": "e_haul",
+  "start": "Crest",
+  "secs": 20,
+  "likes": {
+   "grind": 1.4,
+   "flat": 0.4
+  },
+  "goals": [
+   {
+    "spot": "Haul Parapet Middle",
+    "by": 7,
+    "worth": 1.8,
+    "kind": "grind",
+    "secs": 1.2
+   }
+  ],
+  "points": 0.4
+ }
+]

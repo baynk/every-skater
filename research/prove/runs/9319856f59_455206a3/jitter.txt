@@ -1,0 +1,17 @@
+JITTER  220 lines (38 of them cover every obstacle that is in one), replayed exactly from their tapes: 220 of 220
+every press and release moved by up to 0.1 s on its own, 20 times a line: the whole line again 3.1% (steering and balance corrected by sight), 1.5% (hands as on the tape)
+tricks landed in order before the first that was not: 13.3% corrected, 9.0% as on the tape
+everything shifted together: -0.10 s: 0.9% corrected, 1.4% as on the tape; -0.05 s: 3.2% corrected, 2.7% as on the tape; +0.05 s: 9.5% corrected, 0.9% as on the tape; +0.10 s: 4.1% corrected, 0.0% as on the tape
+most fragile first (corrected, share of the times the trick was landed when all before it was):
+  grab                          36.0%  of 713
+  flip or spin into a grind     46.4%  of 1441
+  grind                         55.5%  of 1420
+  lip stall                     57.1%  of 21
+  slide                         58.9%  of 875
+  flip                          60.8%  of 2224
+  manual                        62.6%  of 867
+  revert                        63.3%  of 49
+  spin                          63.7%  of 460
+  air                           72.3%  of 2158
+  wall                          81.5%  of 297
+broke on: Ollie 254, Nose Manual 192, Frontside 50-50 157, Switch Kickflip 148, Hardflip 133, Manual 132, Kickflip 131, Backside Lipslide 112, Switch Ollie 102, Backside 50-50 90, Pop Shove-It 77, Basin Seventeen 75

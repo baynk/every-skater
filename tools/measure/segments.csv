@@ -1,0 +1,17 @@
+# frames of actual play (menus, loading, pauses, cutscenes left out), read from overview sheets; +-15 frames
+clip,from,to,place
+thps34-pc-a,0,5640,Canada
+thps34-pc-a,6230,8230,Canada
+thps34-pc-a,8470,8990,Canada (interior and street)
+thps34-pc-b,0,4090,Waterpark
+thps34-pc-b,4880,8990,Kona contest
+thps34-pc-c,0,1465,Waterpark
+thps34-pc-c,1510,8990,Waterpark
+thps12-pc-a,20,3350,Warehouse
+thps12-pc-a,3530,5440,Warehouse
+thps12-pc-a,7500,8416,School
+thps12-pc-a,8540,8990,School
+thps12-pc-b,0,3824,Hangar
+thps12-pc-b,3945,4424,Hangar
+thps12-pc-b,4768,7480,Hangar
+thps12-pc-b,7540,8730,Hangar

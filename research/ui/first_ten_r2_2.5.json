@@ -1,0 +1,55 @@
+{
+ "first": 3.92,
+ "in_ten": [
+  "landed: Ollie, 33",
+  "landed: Double Kickflip, 303"
+ ],
+ "read": 2.5,
+ "seen": [
+  [
+   0.4,
+   "he can read: Hold Space, let go: a jump. The longer you hold, the higher",
+   "(-32, 5.0, -37)"
+  ],
+  [
+   3.92,
+   "landed: Ollie, 33",
+   "(-13, 5.2, -37)"
+  ],
+  [
+   3.92,
+   "(land)",
+   "(-13, 5.2, -37)"
+  ],
+  [
+   4.52,
+   "he can read: In the air, hold J: the board flips. Let go to catch it",
+   "(-10, 5.2, -37)"
+  ],
+  [
+   8.38,
+   "landed: Double Kickflip, 303",
+   "(12, 3.7, -37)"
+  ],
+  [
+   8.38,
+   "(land)",
+   "(12, 3.7, -37)"
+  ],
+  [
+   12.92,
+   "(land)",
+   "(40, 4.1, -35)"
+  ],
+  [
+   13.25,
+   "he can read: At a wall, hold Space through the curve and let go at the top: you push off it, and the air is bigger",
+   "(38, 2.6, -35)"
+  ],
+  [
+   16.1,
+   "(bail Caught the hubba)",
+   "(16, 2.4, -38)"
+  ]
+ ]
+}

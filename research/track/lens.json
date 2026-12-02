@@ -1,0 +1,73 @@
+{
+ "real/commons-paris-montage.webm": {
+  "f": 536.1,
+  "lo": 510.0,
+  "hi": 580.0,
+  "score": 0.514,
+  "score_pinhole": 0.316,
+  "angle": 87.3,
+  "frames": {
+   "960": {
+    "f": 518.9,
+    "lo": 500.0,
+    "hi": 580.0,
+    "score": 0.505,
+    "score_pinhole": 0.298,
+    "angle": 87.1
+   },
+   "970": {
+    "f": 535.2,
+    "lo": 520.0,
+    "hi": 550.0,
+    "score": 0.609,
+    "score_pinhole": 0.254,
+    "angle": 88.2
+   },
+   "972": {
+    "f": 528.4,
+    "lo": 520.0,
+    "hi": 540.0,
+    "score": 0.655,
+    "score_pinhole": 0.24,
+    "angle": 89.2
+   },
+   "1990": {
+    "f": 550.7,
+    "lo": 450.0,
+    "hi": 760.0,
+    "score": 0.53,
+    "score_pinhole": 0.428,
+    "angle": 87.1
+   },
+   "2030": {
+    "f": 581.0,
+    "lo": 540.0,
+    "hi": 650.0,
+    "score": 0.528,
+    "score_pinhole": 0.373,
+    "angle": 41.4
+   },
+   "2060": {
+    "f": 557.2,
+    "lo": 520.0,
+    "hi": 590.0,
+    "score": 0.451,
+    "score_pinhole": 0.301,
+    "angle": 72.4
+   },
+   "2085": {
+    "f": 563.1,
+    "lo": 530.0,
+    "hi": 590.0,
+    "score": 0.458,
+    "score_pinhole": 0.321,
+    "angle": 74.2
+   }
+  },
+  "size": [
+   1280,
+   720
+  ],
+  "note": "equidistant lens; f in pixels of the film; lo and hi: where the share of edges that run to two vanishing points is above 0.9 of its best"
+ }
+}

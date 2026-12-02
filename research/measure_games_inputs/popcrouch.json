@@ -1,0 +1,130 @@
+[
+ {
+  "id": "O1",
+  "clip": "thps34-pc-b",
+  "rise": 705,
+  "hip_before": 0.615,
+  "hip_low": 0.285,
+  "drop": 0.33,
+  "visible": true,
+  "crouch_frames": [
+   681,
+   704
+  ],
+  "crouch_s": 0.384,
+  "hip_top": 0.782,
+  "extension_frames": [
+   704,
+   711
+  ],
+  "extension_s": 0.117
+ },
+ {
+  "id": "O2",
+  "clip": "thps34-pc-b",
+  "rise": 6845,
+  "hip_before": 0.489,
+  "hip_low": 0.489,
+  "drop": 0.0,
+  "visible": false,
+  "crouch_frames": null,
+  "crouch_s": null,
+  "hip_top": 0.814,
+  "extension_frames": [
+   6841,
+   6851
+  ],
+  "extension_s": 0.167
+ },
+ {
+  "id": "O3",
+  "clip": "thps34-pc-c",
+  "rise": 5609,
+  "hip_before": 0.613,
+  "hip_low": 0.578,
+  "drop": 0.035,
+  "visible": false,
+  "crouch_frames": null,
+  "crouch_s": null,
+  "hip_top": 0.86,
+  "extension_frames": [
+   5608,
+   5614
+  ],
+  "extension_s": 0.1
+ },
+ {
+  "id": "O4",
+  "clip": "thps34-pc-c",
+  "rise": 7203,
+  "hip_before": 0.704,
+  "hip_low": 0.673,
+  "drop": 0.031,
+  "visible": false,
+  "crouch_frames": null,
+  "crouch_s": null,
+  "hip_top": 0.771,
+  "extension_frames": [
+   7203,
+   7207
+  ],
+  "extension_s": 0.067
+ },
+ {
+  "id": "O5",
+  "clip": "thps34-pc-b",
+  "rise": 6598,
+  "hip_before": 0.628,
+  "hip_low": 0.461,
+  "drop": 0.167,
+  "visible": true,
+  "crouch_frames": [
+   6584,
+   6596
+  ],
+  "crouch_s": 0.2,
+  "hip_top": 0.806,
+  "extension_frames": [
+   6596,
+   6602
+  ],
+  "extension_s": 0.1
+ },
+ {
+  "id": "P1",
+  "clip": "thps12-pc-a",
+  "rise": 3960,
+  "hip_before": 0.821,
+  "hip_low": 0.55,
+  "drop": 0.271,
+  "visible": true,
+  "crouch_frames": [
+   3944,
+   3960
+  ],
+  "crouch_s": 0.267,
+  "hip_top": 0.76,
+  "extension_frames": [
+   3960,
+   3965
+  ],
+  "extension_s": 0.083
+ },
+ {
+  "id": "P2",
+  "clip": "thps12-pc-b",
+  "rise": 3393,
+  "hip_before": 0.728,
+  "hip_low": 0.666,
+  "drop": 0.062,
+  "visible": false,
+  "crouch_frames": null,
+  "crouch_s": null,
+  "hip_top": 0.813,
+  "extension_frames": [
+   3393,
+   3397
+  ],
+  "extension_s": 0.067
+ }
+]

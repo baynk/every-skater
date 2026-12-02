@@ -1,0 +1,100 @@
+id|clip|kind|label|marks|note
+# One row per event read by eye from step-1 strips (tools/measure/strip.py). marks are frame numbers
+# (half frames mean "between two frames"). Reading error is +-1 frame unless a note says otherwise.
+# ollie/flip marks: rise = first visible upward motion out of the crouch; leave = wheels leave the ground/rail;
+# flip0/flip1 = board starts/stops rotating; level = board level under both feet (ollie); catch = feet on the board again;
+# td = wheels touch; low = lowest crouch after td; up = back in the rolling stance; man = settled in the manual
+O1|thps34-pc-b|ollie|flat ollie over a rail|rise=705 leave=708 level=727 td=746 low=749|next ollie starts at 751 so no recovery read
+O2|thps34-pc-b|ollie|ollie over a low ledge on grass|rise=6845 leave=6850 level=6866 td=6886 low=6891.5 up=6910|board 75-80 deg nose-up 6852-6858; pose pop 6885->6886
+O3|thps34-pc-c|ollie|flat ollie over a rail|rise=5609 leave=5613 level=5631 td=5651 low=5654|pose pop 5650->5651; next ollie about 5668
+O4|thps34-pc-c|ollie|flat ollie over a rail|rise=7203 leave=7205.5 level=7222 td=7241.5 low=7245|next pop 7246
+O5|thps34-pc-b|ollie|flat ollie over a pad corner|rise=6598 leave=6602 level=6618 td=6637 low=6641.5 up=6654|pose pop 6636->6637
+F1|thps34-pc-b|flip|Impossible out of a manual, flat grass, lands rolling|leave=6152 flip0=6153 flip1=6174 catch=6174 td=6190 low=6195 up=6210|dust at 6190; no obvious one-frame pop
+F2|thps34-pc-a|flip|Hardflip off a rail into a manual|leave=3743.5 flip1=3765 catch=3766 td=3785 low=3789 man=3806|leave +-2; pose pop 3784->3785; balance meter at 3786
+F3|thps34-pc-b|flip|Hardflip off a low edge into a manual|rise=5130 leave=5133 flip0=5136 flip1=5151 catch=5152.5 td=5176 low=5181 man=5194|pose pop 5175->5176; meter 5177
+F4|thps34-pc-c|flip|Kickflip off a low ledge into a manual|leave=4196.5 flip0=4200 flip1=4216 catch=4216.5 td=4239.5 low=4244 man=4255|meter 4239
+F5|thps34-pc-b|flip|Pop shove-it off a small box rail into a manual|leave=5430 flip0=5431 flip1=5443 catch=5443.5 td=5471 low=5476 man=5488|pose pop 5470->5471 (arm jumps overhead in one frame); meter 5472
+F6|thps34-pc-a|flip|Impossible off a bluntslide into a manual|leave=4284.5 flip0=4286 flip1=4307 catch=4308 td=4321 low=4324 man=4338|pose pop 4320->4321; meter 4321
+F7|thps34-pc-a|flip|Kickflip (second of two flips) off a log to ice|catch=970.5 td=985.5 low=990.5 up=1004|step 1; first flip named 955, second 964; take-off hidden behind a log
+P1|thps12-pc-a|ollie|ollie over the rail, Warehouse|rise=3960 leave=3962.5 level=3983 td=4000 low=4003.5 up=4017|board 70-80 deg nose-up 3965-3972
+P2|thps12-pc-b|ollie|ollie over a low rail, night snow|rise=3393 leave=3395 level=3413 td=3431.5 low=3435.5|board 75-80 deg nose-up 3396-3403; camera goes into darkness after 3438
+G1|thps12-pc-a|flip|Impossible on flat, School, lands rolling|rise=8598 leave=8600 flip0=8601 flip1=8625 catch=8625.5 td=8636.5 low=8642 up=8653|
+G2|thps12-pc-a|flip|Impossible off a lip grind into a manual|leave=2910 flip0=2911 flip1=2933 catch=2933.5 td=2949 man=2968|meter 2949; no deep crouch on this manual entry
+G3|thps12-pc-a|flip|Impossible off a ledge grind into a manual|leave=5075 flip0=5076 flip1=5097 catch=5097.5 td=5119.5 low=5123.5 man=5138|meter 5118
+# vert air marks: leave = board passes the coping going up; apex = read only where stated; cop = board passes the coping coming down; td = wheels on the transition; low, up as above
+V1|thps34-pc-a|vert|360 Indy, Canada quarter|leave=100.5 cop=170 td=175 low=185 up=199|step 2, +-2; white/yellow full-screen flash 144-156 hides the world
+V2|thps34-pc-a|vert|540 Indy into coping 50-50, Canada|leave=1946.5 td=2043|step 2, +-2; lands as a lip grind (meter 2044)
+V3|thps34-pc-a|vert|360 Indy, Canada bowl|leave=2259.5 cop=2334 td=2339|step 2, +-2; lands into FS Revert (named at 2342)
+V4|thps34-pc-b|vert|360 Varial McTwist, Kona|leave=5237 cop=5312 td=5317 low=5324|step 2, +-2; revert named 5320
+V5|thps34-pc-b|vert|The 900, Kona (after a boneless)|leave=8240 cop=8351 td=8357 low=8368|step 2, +-2; revert named 8360; arms-out pose barely changes 8334-8352
+V6|thps34-pc-b|vert|720 Japan, Kona|leave=8404.5 cop=8509 td=8512.5|step 2, +-2; revert 8514, camera yaws about 40 deg between 8512 and 8516
+V7|thps34-pc-c|vert|540 Cannonball, Waterpark pool|leave=5268.5 cop=5363 td=5367 low=5374|step 2, +-2
+V8|thps34-pc-c|vert|540 Japan, Waterpark pool|leave=6869.5 cop=6962 td=6965.5 low=6970|step 2, +-2
+V9|thps34-pc-a|vert|180 grab into revert, Canada bowl|leave=3952.5 cop=4004 td=4009 low=4018|step 2, +-2; slow low air at the end of a combo
+V10|thps34-pc-a|vert|540 Indy transfer between two quarters|leave=6904 td=7007 low=7010|step 2, +-2; take-off and landing ramps differ
+W1|thps12-pc-a|vert|The 900, Warehouse|leave=708 td=793 low=800 up=814|step 2, +-2
+W2|thps12-pc-a|vert|The 900, Warehouse back room|leave=2198 td=2283 low=2292|step 2, +-2; revert named 2284
+W3|thps12-pc-a|vert|Indy, Warehouse channel|leave=4468.5 td=4552.5 low=4560 up=4570|step 2, +-2
+W4|thps12-pc-b|vert|360 Shove-it, Hangar|leave=202.5 td=307 low=312 up=324|step 2, +-2
+W5|thps12-pc-b|vert|540 Indy, Hangar|leave=559.5 td=663 low=670 up=692|step 2, +-2; revert 664
+W6|thps12-pc-b|vert|540 Melon, Hangar|leave=2281 td=2361 low=2374|step 2, +-2; revert 2362
+# grind marks: snap = last frame before / first frame after the board is put on the rail (value = the half frame between); named = frame the trick name appears (game has latched it); low = lowest crouch on the rail; settled = upright, arms out, pose stops changing
+GR1|thps34-pc-b|grind|ollie to BS 50-50 on a thin pool rail|snap=784.5 named=800 low=790 settled=805|board already above the rail; lateral pull about 14 px
+GR2|thps34-pc-a|grind|big drop to BS nosegrind on a log|snap=1228.5 named=1244 settled=1240|
+GR3|thps34-pc-b|grind|ollie to FS boardslide on slide edge|snap=2910.5 named=2927 low=2915 settled=2930|body and board turn 90 deg between 2910 and 2914 (4 frames)
+GR4|thps34-pc-b|grind|wallride, wallie to FS 50-50|snap=3121.5 named=3138 low=3129 settled=3142|whole body changes pose between 3121 and 3122; also 3104->3105 and 3118->3119
+GR5|thps34-pc-b|grind|ollie to BS 50-50 on the kinked box rail, Kona|snap=5057.5 named=5072 low=5062 settled=5077.5|leaves ground 5054.5; board jumps from beside the post to the top of the rail 5057->5058 (frames 5056 and 5057 are duplicates)
+GR6|thps34-pc-c|grind|pop shove-it to FS 50-50 on a pool ledge|snap=730.5 named=747 low=739 settled=749|
+GH1|thps12-pc-a|grind|ollie to BS 50-50 on the big rail, Warehouse|snap=233.5 named=249 low=240 settled=259|
+GH2|thps12-pc-a|grind|ollie to BS nosegrind, School handrail|snap=7875.5 named=7892 low=7883 settled=7891|
+GH3|thps12-pc-b|grind|ollie to FS nosegrind on a helicopter blade|snap=401.5 named=418 settled=415|reaches the blade over 401-404
+GH4|thps12-pc-b|grind|from a vert wall to FS nosegrind on a beam|snap=4959.5 named=4975 settled=4973|
+GH5|thps12-pc-b|grind|boneless to grind on the light pipe|snap=6116.5 named=6132 low=6125 settled=6137.5|meter already on at 6116
+GH6|thps12-pc-a|grind|quarter pipe to lip FS 50-50|snap=2840.5 named=2857 low=2848 settled=2863.5|body rotates about 70 deg 2840->2841
+# landing marks (drop or off a rail): td, low, up as above
+L1|thps12-pc-b|landing|off the end of a nosegrind, about 1 m drop, Hangar|td=473.5 low=477.5 up=490|
+L2|thps12-pc-a|landing|noseblunt off the end of the School handrail|leave=8049 straight=8058 td=8061.5 low=8065.5 up=8076.5|board turns 90 deg back to straight 8049-8058
+# manual exits by ollie: meter = first frame without the balance meter; leave = wheels leave
+ME1|thps34-pc-b|manual_exit|manual to ollie to rail, Kona|meter=5404 rail=5410|grind meter on at 5410, 6 frames after the manual meter went off
+ME2|thps34-pc-c|manual_exit|manual to ollie onto a tube|meter=616 leave=617|
+ME3|thps34-pc-b|manual_exit|manual to Impossible on grass, Kona (same trick as F1)|meter=6148 leave=6152|score stops counting at 6148; sheet manex_F1
+ME4|thps34-pc-a|manual_exit|manual to ollie off a snow edge, Canada|meter=853 leave=858|leave +-1; score stops at 853; sheet manex_MA1
+ME5|thps34-pc-b|manual_exit_ramp|manual carried up a quarter pipe, Kona|meter=8777|meter goes while still on the ramp, 8 or 9 frames before the coping; sheet manex_MA2
+ME6|thps12-pc-a|manual_exit_ramp|nose manual carried up a quarter pipe, Warehouse|meter=2505|board leaves the ramp about 2511; sheet manex_MA3
+# manual entry marks: td (if from the air), meter = first frame with the balance meter, named = trick name appears, settled = upright balance pose, off = meter gone
+MA1|thps34-pc-a|manual|big drop into manual on snow|td=825.5 meter=827.5 named=842 settled=846 off=853|entry step 2, +-2
+MA2|thps34-pc-b|manual|rolling (after revert) into manual, flat|meter=8703 named=8717 off=8777|entry step 3, +-3
+MA3|thps12-pc-a|manual|revert into nose manual|meter=2485 named=2500 off=2505|rides up a quarter at the end
+MA4|thps12-pc-b|manual|roll-in drop, Impossible into manual|td=4859.5 meter=4860 named=4874 settled=4886|step 2, +-2; stands straight up two frames after touchdown, no compression
+# bail marks: loss = last controlled / first ragdoll frame (half frame); glitch = the picture-tearing effect starts on the body; up = the body is swapped for an upright skater on the board; clean = effect gone, rolling
+BA1|thps34-pc-a|bail|falls off a lip grind into the bowl|loss=2087.5 glitch=2137 up=2166 clean=2184|step 3, +-2
+BA2|thps34-pc-c|bail|hardflip lands wrong on a ramp edge|loss=2550.5 glitch=2599 up=2629 clean=2647|step 3, +-2
+BA3|thps34-pc-c|bail|falls forward onto the pool floor|loss=5094.5 glitch=5143 up=5173 clean=5191|step 3, +-2
+BA5|thps12-pc-b|bail|900 under-rotated, sits down on the transition|loss=5272.5 glitch=5318 up=5348 clean=5366|step 3, +-2
+BA6|thps12-pc-a|bail|lands on his back on the transition|loss=2577.5 glitch=2623 up=2653 clean=2671|step 3, +-2
+BA4|thps12-pc-a|bail|360 double impossible into a wall|glitch=1041 up=1071 clean=1092|step 3; first contact hidden, no loss frame read
+F8|thps34-pc-a|flip|Impossible off a high log, drop to ground|flip1=1307 catch=1308 td=1324 low=1328 up=1338|take-off before 1298 not read; drop
+F9|thps34-pc-a|flip|flip out of a lip slide, into manual (named 2608)|leave=2596 flip0=2597 flip1=2610 catch=2611.5 td=2631 low=2635.5 man=2649|pose pop 2630->2631; meter 2632
+F10|thps34-pc-a|flip|Impossible off a low funbox lip to flat|leave=6341 flip0=6342 flip1=6364 catch=6365.5 td=6374.5 low=6378 up=6386|no visible pop at touchdown
+F11|thps34-pc-c|flip|Kickflip off a ledge to wet floor|leave=757.5 flip0=760 flip1=777 catch=778 td=799.5 low=804.5 up=815.5|about 1 m drop
+F12|thps34-pc-a|flip|Heelflip off a log into a long drop|leave=6683 flip0=6689 flip1=6702 catch=6703|lands after 6731
+P3|thps12-pc-a|flip|Heelflip off a kicker, gap (named 8178)|leave=8162 flip0=8167 flip1=8183 catch=8184 td=8210.5 low=8216 up=8229|up is the last frame read; extended 8209 -> crouched 8212
+P4|thps12-pc-b|flip|Double Impossible off a roll-in, gap (named 2483)|leave=2459.5 flip0=2462 flip1=2497 catch=2498 td=2535 low=2538.5 up=2549|two board turns; up is the last frame read
+P5|thps12-pc-b|flip|Impossible after a boneless, gap (named 8048)|leave=8033 flip0=8039 flip1=8055 catch=8057 td=8117 low=8122 up=8140|read at step 2 (+-1 frame)
+P6|thps12-pc-a|flip|180 Kickflip through a window onto a deck (named 2030)|leave=2014 flip0=2016.5 flip1=2039 catch=2040 td=2056|lands without visible compression; burst hides him 2048-2062
+# contrast games. Skate 3 runs at 30 frames/s (33 ms per frame); only 360p
+SK1|skate3-x360-360p|ollie|pop on flat plaza tiles|leave=666 catch=675 td=691.5 low=695 up=705|one foot swings behind at the pop
+SK2|skate3-x360-360p|grind|ollie up to a ledge 50-50|leave=1017 catch=1025 snap=1040 low=1043 settled=1048|no visible pull-in; leaves the ledge 1057
+SK3|skate3-x360-360p|bail|lands on a pedestrian's rail, falls, slides, fade to respawn|loss=483.5 up=556|screen cut at 533.5, fade-in 538-556; step 2
+SK4|skate3-x360-360p|landing|180 off the end of the ledge|leave=1057.5 td=1069 low=1080 up=1091|he turns while landing so low is soft
+T2a|thps2-ps1|grind|ollie to BS 50-50 on a power line, THPS2 Hangar|leave=8885 snap=8895 settled=8908|step 2, +-2; PS1 game updates every second captured frame
+T2b|thps2-ps1|landing|ollie off the power line to flat|leave=8961 td=9011 low=9022|step 2, +-2; lands on a bank
+T2c|thps2-ps1|bail|hits the barrel|loss=10304 up=10450|step 4, +-4; he pushes himself up (10412-10440) before standing on the board
+XL1|skater-xl-clip|vert|mega ramp gap (user replay, speed of playback unknown)|leave=141 td=454 low=464|read at step 1; no recovery to upright in the clip; no pose pop at touchdown
+XL2|skater-xl-trailer|landing|off a planter wall, trailer edit 29.97 frames/s|td=1104 low=1109 up=1124|playback speed of the edit unknown
+# push marks: off = foot leaves the deck, on = foot back on the deck
+PU2|thps34-pc-b|push|slow-speed push, Waterpark|on=116.5|foot already on the ground at 96 (take-off not read); foot kicks back with the sole showing 104-114
+PU4|thps34-pc-b|push|push from slow speed, Waterpark|off=363.5 on=387.5|+-2
+PU6|thps34-pc-b|push|first push after standing still, Waterpark|off=510.5 on=529|foot flat beside the deck 511-516, kicks back 517-527; speed 5 -> 17 m/s during it
+PU7|thps34-pc-b|push|push at about 20 m/s on the bridge, Waterpark|off=603 on=627|foot beside the deck 604-614 slides along
+PU8|thps34-pc-a|push|push after a stop, Canada|on=5563|foot comes off before 5537 in a close-up

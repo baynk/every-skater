@@ -1,0 +1,230 @@
+[
+ {
+  "name": "flow1",
+  "start": "Headworks",
+  "goals": [
+   {
+    "spot": "gap Off the Slip",
+    "by": 9,
+    "worth": 1.5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 13,
+    "worth": 1.8,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 3
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 28,
+    "worth": 1.5,
+    "give_up": 4
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 34,
+    "worth": 1.2,
+    "give_up": 3
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 44
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 60,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "The Mosaic",
+    "by": 70,
+    "worth": 1.0,
+    "give_up": 4
+   },
+   {
+    "spot": "Gable Quarter",
+    "by": 76,
+    "worth": 1.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 4
+   },
+   {
+    "spot": "gap Off the Forecourt",
+    "by": 82,
+    "worth": 1.2,
+    "give_up": 3
+   },
+   {
+    "spot": "The Elbow",
+    "by": 90,
+    "worth": 1.5,
+    "kind": "air",
+    "secs": 1.3,
+    "give_up": 4
+   },
+   {
+    "spot": "Pipe Bridge",
+    "by": 96,
+    "worth": 1.0,
+    "kind": "grind",
+    "give_up": 4
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 116,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.2
+   }
+  ]
+ },
+ {
+  "name": "flow2",
+  "start": "Head of the steps",
+  "goals": [
+   {
+    "spot": "Upper Handrail",
+    "by": 4,
+    "worth": 1.5,
+    "kind": "grind",
+    "give_up": 3
+   },
+   {
+    "spot": "Lower Handrail",
+    "by": 9,
+    "worth": 1.5,
+    "kind": "grind",
+    "give_up": 3
+   },
+   {
+    "spot": "Bus Rail",
+    "by": 17,
+    "worth": 1.4,
+    "kind": "grind",
+    "give_up": 4
+   },
+   {
+    "spot": "Gable Quarter",
+    "by": 24,
+    "worth": 1.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 4
+   },
+   {
+    "zone": "Turbine hall",
+    "r": 1,
+    "by": 36
+   },
+   {
+    "spot": "gap Spout Gap",
+    "by": 50,
+    "worth": 1.2,
+    "give_up": 5
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 66,
+    "worth": 1.8,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 84,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Flip Gap",
+    "by": 90,
+    "worth": 1.2,
+    "give_up": 4
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 116,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.2
+   }
+  ]
+ },
+ {
+  "name": "flow3",
+  "start": "The Wave",
+  "goals": [
+   {
+    "spot": "Screens Quarter",
+    "by": 6,
+    "worth": 1.5,
+    "kind": "air",
+    "secs": 1.2,
+    "give_up": 4
+   },
+   {
+    "spot": "Rake Kerb",
+    "by": 14,
+    "worth": 1.0,
+    "kind": "grind",
+    "give_up": 4
+   },
+   {
+    "spot": "gap Over the Pool",
+    "by": 20,
+    "worth": 1.3,
+    "give_up": 4
+   },
+   {
+    "spot": "Basin East Wall",
+    "by": 28,
+    "worth": 1.8,
+    "kind": "air",
+    "secs": 1.4,
+    "give_up": 5
+   },
+   {
+    "spot": "gap Off the Sill",
+    "by": 44,
+    "worth": 1.5,
+    "give_up": 5
+   },
+   {
+    "spot": "Eel Rail",
+    "by": 60,
+    "worth": 1.8,
+    "kind": "grind",
+    "secs": 1.5,
+    "give_up": 8
+   },
+   {
+    "spot": "The Elbow",
+    "by": 78,
+    "worth": 1.5,
+    "kind": "air",
+    "secs": 1.3,
+    "give_up": 6
+   },
+   {
+    "spot": "Viaduct Pier One",
+    "by": 88,
+    "worth": 1.2,
+    "kind": "air",
+    "give_up": 6
+   },
+   {
+    "spot": "Outfall East Wall",
+    "by": 116,
+    "worth": 2.0,
+    "kind": "air",
+    "secs": 1.2
+   }
+  ]
+ }
+]

@@ -1,0 +1,7 @@
+# Pictures between which the whole body is turned in one step (found with camera_jumps.py, looked at on strips). id|clip|from|to|x0,y0,x1,y1 (search box, fractions of the picture)|what
+S1|thps34-pc-c|6108|6109|0.36,0.30,0.62,0.80|off the pool-edge rail onto the pool wall
+S2|thps34-pc-c|6449|6450|0.36,0.30,0.72,0.85|start of a bail at the pool edge, pillar beside him
+S3|thps34-pc-c|1013|1014|0.36,0.30,0.64,0.85|kickflip landing on the slide
+S4|thps34-pc-c|5525|5526|0.36,0.30,0.64,0.85|landing on a sloped deck beside the pool
+S5|thps34-pc-a|6320|6321|0.36,0.30,0.64,0.85|onto the bowl coping (50-50); 6320 repeats 6319, so two frames of game time
+S6|thps34-pc-a|2416|2417|0.36,0.20,0.66,0.85|on the fence rail above the bowl, one picture after the camera jump 2415->2416 that puts him there

@@ -1,0 +1,14 @@
+# slug  page  files (impulse responses of real places; what each is for in the game: tools/audio/rooms.py)
+terrys-factory-warehouse 735 b-format/terrys_warehouse_b_format.wav stereo/terrys_warehouse_stereo.wav
+r1-nuclear-reactor-hall 626 stereo/r1_ortf-48k.wav b-format/r1_bformat-48k.wav
+air-museum 1274 b-format/AR_bformat_S1R1_1.wav b-format/AM_spist_S2R1.wav b-format/AM_spist_S3R1.wav
+hoffmann-lime-kiln-langcliffeuk 518 b-format/ir_p1.wav b-format/ir_p2.wav b-format/ir_p3.wav
+innocent-railway-tunnel 525 b-format/tunnel_entrance_a_4way_bformat.wav b-format/tunnel_entrance_c_4way_bformat.wav b-format/middle_tunnel_4way_bformat.wav
+gill-heads-mine 494 b-format/mine_site1_2way_bformat.wav b-format/mine_site2_2way_bformat.wav
+trollers-gill 745 b-format/dales_site1_4way_bformat.wav b-format/dales_site2_4way_bformat.wav b-format/dales_site3_4way_bformat.wav
+falkland-palace-royal-tennis-court 476 stereo/falkland_tennis_court_ortf.wav b-format/falkland_tennis_court_b_format.wav
+koli-national-park-summer 577 b-format/koli_summer_site1_4way_bformat.wav b-format/koli_summer_site2_4way_bformat.wav b-format/koli_summer_site3_4way_bformat.wav
+wheldrake-wood 1293 IR_SF/S1R1_SF.wav IR_SF/S2R2_SF.wav
+creswell-crags 441 b-format/4_r_cragent_s_boathouse.wav b-format/3_r_rhcbottom_s_acrosswater.wav
+spring-lane-building-university-york 670 b-format/stairwell_ir_bformat_trimmed.wav stereo/stairwell_ir_stereo_trimmed.wav
+terrys-typing-room 740 stereo/terrys_typing_ortf.wav
